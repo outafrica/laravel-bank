@@ -1,0 +1,257 @@
+[
+    {
+        "input": "021000021",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "021000021",
+            "electronic": "021000021",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "JPMorgan Chase, New York"
+    },
+    {
+        "input": "011000015",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "011000015",
+            "electronic": "011000015",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "Federal Reserve Bank of Boston"
+    },
+    {
+        "input": "026009593",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "026009593",
+            "electronic": "026009593",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "Bank of America"
+    },
+    {
+        "input": "314159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314159265",
+            "electronic": "314159265",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 59265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314159265",
+            "electronic": "314159265",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "314159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314159265",
+            "electronic": "314159265",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "3141592651",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "3141592651",
+            "electronic": "3141592651",
+            "country": "US",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "31415926",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "31415926",
+            "electronic": "31415926",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "",
+            "electronic": "",
+            "country": "US",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "",
+            "electronic": "",
+            "country": "US",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.4159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "31.4159265",
+            "electronic": "31.4159265",
+            "country": "US",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é4159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "31é4159265",
+            "electronic": "31é4159265",
+            "country": "US",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "A14159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "A14159265",
+            "electronic": "A14159265",
+            "country": "US",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    },
+    {
+        "input": "314159266",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": true,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "314159266",
+            "electronic": "314159266",
+            "country": "US",
+            "confidence": null,
+            "reason": "bad_check_digits",
+            "warnings": []
+        },
+        "note": "wrong check digit"
+    }
+]

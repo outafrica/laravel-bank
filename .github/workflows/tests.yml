@@ -55,11 +55,11 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          for file in iban.json countries.json; do
+          for file in iban.json countries.json schemes.json; do
             cmp data/$file go/$file && cmp data/$file rust/$file
           done
       - name: The cases come out the same when worked out again
-        run: python3 -I e2e/iban.py && python3 -I e2e/bic.py && git diff --exit-code e2e/cases
+        run: python3 -I e2e/iban.py && python3 -I e2e/bic.py && python3 -I e2e/schemes.py && git diff --exit-code e2e/cases
 
   go:
     name: Go

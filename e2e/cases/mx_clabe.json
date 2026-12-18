@@ -1,0 +1,223 @@
+[
+    {
+        "input": "032180000118359719",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "032 180 00011835971 9",
+            "electronic": "032180000118359719",
+            "country": "MX",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the example on Wikipedia's CLABE page"
+    },
+    {
+        "input": "314159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 0",
+            "electronic": "314159265358979320",
+            "country": "MX",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 59265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 0",
+            "electronic": "314159265358979320",
+            "country": "MX",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "314159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 0",
+            "electronic": "314159265358979320",
+            "country": "MX",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "3141592653589793201",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 0 1",
+            "electronic": "3141592653589793201",
+            "country": "MX",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "31415926535897932",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932",
+            "electronic": "31415926535897932",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "",
+            "electronic": "",
+            "country": "MX",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "",
+            "electronic": "",
+            "country": "MX",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.4159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 18,
+            "formatted": "31. 415 92653589793 2 0",
+            "electronic": "31.4159265358979320",
+            "country": "MX",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é4159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 18,
+            "formatted": "31é 415 92653589793 2 0",
+            "electronic": "31é4159265358979320",
+            "country": "MX",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "A14159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 18,
+            "formatted": "A14 159 26535897932 0",
+            "electronic": "A14159265358979320",
+            "country": "MX",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    },
+    {
+        "input": "314159265358979321",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": true,
+            "can_complete": false,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 1",
+            "electronic": "314159265358979321",
+            "country": "MX",
+            "confidence": null,
+            "reason": "bad_check_digits",
+            "warnings": []
+        },
+        "note": "wrong check digit"
+    }
+]

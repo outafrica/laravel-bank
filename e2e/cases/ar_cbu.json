@@ -1,0 +1,223 @@
+[
+    {
+        "input": "2850590940090418135201",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "28505909 40090418135201",
+            "electronic": "2850590940090418135201",
+            "country": "AR",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the example in python-stdnum"
+    },
+    {
+        "input": "3141592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238468",
+            "electronic": "3141592753589793238468",
+            "country": "AR",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238468",
+            "electronic": "3141592753589793238468",
+            "country": "AR",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "3141592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238468",
+            "electronic": "3141592753589793238468",
+            "country": "AR",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "31415927535897932384681",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238468 1",
+            "electronic": "31415927535897932384681",
+            "country": "AR",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "314159275358979323846",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5358979323846",
+            "electronic": "314159275358979323846",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "",
+            "electronic": "",
+            "country": "AR",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "",
+            "electronic": "",
+            "country": "AR",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.41592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "31.41592 75358979323846 8",
+            "electronic": "31.41592753589793238468",
+            "country": "AR",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é41592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "31é41592 75358979323846 8",
+            "electronic": "31é41592753589793238468",
+            "country": "AR",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "A141592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "A1415927 53589793238468",
+            "electronic": "A141592753589793238468",
+            "country": "AR",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    },
+    {
+        "input": "3141592753589793238469",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": true,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238469",
+            "electronic": "3141592753589793238469",
+            "country": "AR",
+            "confidence": null,
+            "reason": "bad_check_digits",
+            "warnings": []
+        },
+        "note": "wrong check digit"
+    }
+]

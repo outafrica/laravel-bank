@@ -68,3 +68,28 @@ let answer = laravel_bank::bic::check("DEUTDEFF500");
 ```
 
 A BIC is checked against ISO 9362: 8 or 11 characters, letters or digits for the institution, a real country, then the location and the branch. Whether the bank exists comes with the bank lists, in a later version.
+
+## National bank numbers
+
+```php
+use Outafrica\Bank\Routing;
+
+Routing::schemes();   // ['ar_cbu', 'au_bsb', 'ca_routing', 'gb_sort_code', 'in_ifsc', ...]
+
+$answer = Routing::check('gb_sort_code', '200000');
+$answer->formatted;   // '20-00-00'
+$answer->valid;       // true
+
+Routing::check('us_aba', '011000016')->reason;   // Reason::BadCheckDigits
+Routing::check('mx_clabe', '0321800')->complete;  // false: still being typed
+```
+
+```go
+answer, err := bank.CheckRouting("us_aba", "011000015")
+```
+
+```rust
+let answer = laravel_bank::routing::check("us_aba", "011000015")?;
+```
+
+Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
