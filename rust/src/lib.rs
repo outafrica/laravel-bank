@@ -2,7 +2,9 @@
 //! Go packages.
 
 mod answer;
+pub mod bic;
 pub mod iban;
+mod input;
 mod national;
 
 pub use answer::{Answer, BankDetails, Confidence, Reason, Source, Warning};

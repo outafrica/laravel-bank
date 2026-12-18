@@ -44,3 +44,27 @@ answer := bank.CheckIBAN("GB82 WEST 1234 5698 7654 32")
 ```rust
 let answer = laravel_bank::iban::check("GB82 WEST 1234 5698 7654 32");
 ```
+
+## BICs (SWIFT codes)
+
+```php
+use Outafrica\Bank\Bic;
+
+$answer = Bic::check('deut de ff 500');
+$answer->valid;       // true
+$answer->formatted;   // 'DEUT DE FF 500'
+$answer->country;     // 'DE'
+
+Bic::check('ABCDGB20')->warnings;   // [Warning::TestBic]: a BIC used only for testing
+Bic::check('DEUTZZFF')->reason;     // Reason::UnknownCountry
+```
+
+```go
+answer := bank.CheckBIC("DEUTDEFF500")
+```
+
+```rust
+let answer = laravel_bank::bic::check("DEUTDEFF500");
+```
+
+A BIC is checked against ISO 9362: 8 or 11 characters, letters or digits for the institution, a real country, then the location and the branch. Whether the bank exists comes with the bank lists, in a later version.

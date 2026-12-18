@@ -99,3 +99,8 @@ fn check_cases(scheme: &str, check: impl Fn(&str) -> Answer) {
 fn ibans_are_answered_as_the_shared_cases_say() {
     check_cases("iban", laravel_bank::iban::check);
 }
+
+#[test]
+fn bics_are_answered_as_the_shared_cases_say() {
+    check_cases("bic", laravel_bank::bic::check);
+}

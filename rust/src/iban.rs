@@ -1,10 +1,11 @@
 //! Checks IBANs (ISO 13616), finished or still being typed.
 
-use std::collections::{HashMap, HashSet};
+use std::collections::HashMap;
 use std::sync::LazyLock;
 
 use serde::Deserialize;
 
+use crate::input::{self, COUNTRIES};
 use crate::{Answer, Confidence, Reason};
 
 #[derive(Deserialize)]
@@ -17,16 +18,10 @@ struct Layout {
 static LAYOUTS: LazyLock<HashMap<String, Layout>> =
     LazyLock::new(|| serde_json::from_str(include_str!("../iban.json")).expect("iban.json"));
 
-static COUNTRIES: LazyLock<HashSet<String>> =
-    LazyLock::new(|| serde_json::from_str(include_str!("../countries.json")).expect("countries.json"));
-
 /// Checks an IBAN, finished or still being typed.
 pub fn check(input: &str) -> Answer {
-    // Unicode's White_Space characters are spaces, such as the no-break space that copying from a
-    // page brings. Only a to z become capitals: any other letter is never part of an IBAN.
-    let electronic: String = input.chars().filter(|c| !c.is_whitespace()).map(|c| c.to_ascii_uppercase()).collect();
-    let chars: Vec<char> = electronic.chars().collect();
-    let formatted = chars.chunks(4).map(|group| group.iter().collect::<String>()).collect::<Vec<_>>().join(" ");
+    let electronic = input::electronic(input);
+    let formatted = input::grouped(&electronic, &[4]);
     let mut answer = Answer {
         scheme: "iban".into(),
         valid: false,
@@ -53,7 +48,7 @@ pub fn check(input: &str) -> Answer {
         answer.reason = Some(Reason::Empty);
         return answer;
     }
-    if !electronic.bytes().all(|c| c.is_ascii_uppercase() || c.is_ascii_digit()) {
+    if !input::only_letters_and_digits(&electronic) {
         return stop(answer, Reason::BadCharacters);
     }
     let bytes = electronic.as_bytes();

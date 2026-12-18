@@ -1,0 +1,484 @@
+[
+    {
+        "input": "DEUTDEFF",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT DE FF",
+            "electronic": "DEUTDEFF",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "a head office, 8 characters"
+    },
+    {
+        "input": "DEUTDEFFXXX",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF XXX",
+            "electronic": "DEUTDEFFXXX",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the same head office written with XXX"
+    },
+    {
+        "input": "DEUTDEFF500",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF 500",
+            "electronic": "DEUTDEFF500",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "a branch"
+    },
+    {
+        "input": "deut de ff 500",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF 500",
+            "electronic": "DEUTDEFF500",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case and spaces"
+    },
+    {
+        "input": "NEDSZAJJ",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "NEDS ZA JJ",
+            "electronic": "NEDSZAJJ",
+            "country": "ZA",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "South Africa"
+    },
+    {
+        "input": "KCBLKENX",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "KCBL KE NX",
+            "electronic": "KCBLKENX",
+            "country": "KE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "Kenya"
+    },
+    {
+        "input": "1234GB22",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "1234 GB 22",
+            "electronic": "1234GB22",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "ISO 9362:2014 allows digits in the institution code"
+    },
+    {
+        "input": "ABCDXK22",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "ABCD XK 22",
+            "electronic": "ABCDXK22",
+            "country": "XK",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "Kosovo uses XK"
+    },
+    {
+        "input": "ABCDGB20",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "ABCD GB 20",
+            "electronic": "ABCDGB20",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "test_bic"
+            ]
+        },
+        "note": "a test BIC: the location ends in 0"
+    },
+    {
+        "input": "ABCDGB21",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "ABCD GB 21",
+            "electronic": "ABCDGB21",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "passive_bic"
+            ]
+        },
+        "note": "a passive participant: the location ends in 1"
+    },
+    {
+        "input": "ABCDGB20XXX",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "ABCD GB 20 XXX",
+            "electronic": "ABCDGB20XXX",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "test_bic"
+            ]
+        },
+        "note": "a test BIC with a branch"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "",
+            "electronic": "",
+            "country": null,
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " ",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "",
+            "electronic": "",
+            "country": null,
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only a space"
+    },
+    {
+        "input": "D",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "D",
+            "electronic": "D",
+            "country": null,
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "still being typed"
+    },
+    {
+        "input": "DEUT",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT",
+            "electronic": "DEUT",
+            "country": null,
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the institution so far"
+    },
+    {
+        "input": "DEUTD",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT D",
+            "electronic": "DEUTD",
+            "country": null,
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "half a country code"
+    },
+    {
+        "input": "DEUTDE",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT DE",
+            "electronic": "DEUTDE",
+            "country": "DE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the country is known"
+    },
+    {
+        "input": "DEUTDEF",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT DE F",
+            "electronic": "DEUTDEF",
+            "country": "DE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short"
+    },
+    {
+        "input": "DEUTDEFF5",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF 5",
+            "electronic": "DEUTDEFF5",
+            "country": "DE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "a branch being typed"
+    },
+    {
+        "input": "DEUTDEFF50",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF 50",
+            "electronic": "DEUTDEFF50",
+            "country": "DE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "a branch being typed"
+    },
+    {
+        "input": "DEUTDEFF5000",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF 5000",
+            "electronic": "DEUTDEFF5000",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "DEUT1EFF",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 8,
+            "formatted": "DEUT 1E FF",
+            "electronic": "DEUT1EFF",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a digit in the country code"
+    },
+    {
+        "input": "DEUTD1",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 8,
+            "formatted": "DEUT D1",
+            "electronic": "DEUTD1",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a digit in the country code, still being typed"
+    },
+    {
+        "input": "DEUTZZFF",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 8,
+            "formatted": "DEUT ZZ FF",
+            "electronic": "DEUTZZFF",
+            "country": null,
+            "confidence": null,
+            "reason": "unknown_country",
+            "warnings": []
+        },
+        "note": "not a country"
+    },
+    {
+        "input": "DEUT-DE-FF",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "DEUT -D E- FF",
+            "electronic": "DEUT-DE-FF",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a dash"
+    },
+    {
+        "input": "DEUT DE FF",
+        "expect": {
+            "scheme": "bic",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 8,
+            "formatted": "DEUT DE FF",
+            "electronic": "DEUTDEFF",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "no-break spaces"
+    },
+    {
+        "input": "DEÜTDEFF",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 8,
+            "formatted": "DEÜT DE FF",
+            "electronic": "DEÜTDEFF",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "DEUTDEFF​",
+        "expect": {
+            "scheme": "bic",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "DEUT DE FF ​",
+            "electronic": "DEUTDEFF​",
+            "country": null,
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a zero-width space is a character, not a space"
+    }
+]

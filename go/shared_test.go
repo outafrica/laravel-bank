@@ -170,3 +170,7 @@ func jsonEqual(t *testing.T, a, b json.RawMessage) bool {
 func TestIBANsAreAnsweredAsTheSharedCasesSay(t *testing.T) {
 	checkCases(t, "iban", CheckIBAN)
 }
+
+func TestBICsAreAnsweredAsTheSharedCasesSay(t *testing.T) {
+	checkCases(t, "bic", CheckBIC)
+}

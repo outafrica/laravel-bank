@@ -2,6 +2,7 @@
 
 namespace Outafrica\Bank\Tests;
 
+use Outafrica\Bank\Bic;
 use Outafrica\Bank\Iban;
 use PHPUnit\Framework\Attributes\Test;
 
@@ -14,6 +15,12 @@ class SharedCasesTest extends TestCase
     public function ibans_are_answered_as_the_shared_cases_say(): void
     {
         $this->assertCases('iban', fn (string $input) => Iban::check($input)->toArray());
+    }
+
+    #[Test]
+    public function bics_are_answered_as_the_shared_cases_say(): void
+    {
+        $this->assertCases('bic', fn (string $input) => Bic::check($input)->toArray());
     }
 
     /**
