@@ -31,6 +31,9 @@ CHECKS = {
     # CLABE: the last digit makes the units of 3, 7 and 1 times the digits add up to a multiple of 10.
     'clabe': lambda n: int(n[17]) == (10 - sum(int(d) * w % 10 for d, w in zip(n[:17], [3, 7, 1] * 6)) % 10) % 10,
     # CBU: two blocks, each ending in a check digit over the weights 7, 1, 3, 9 (block one) and 3, 9, 7, 1.
+    # UK account numbers: Vocalink's modulus rules, which apps fetch themselves (docs/uk-modulus.md).
+    # Without a copy, as here, the account can't be checked; e2e/modulus.py has the cases with one.
+    'uk_modulus': lambda n: True,
     'cbu': lambda n: int(n[7]) == (10 - weighted(n[:7], [7, 1, 3, 9, 7, 1, 3]) % 10) % 10
     and int(n[21]) == (10 - weighted(n[8:21], [3, 9, 7, 1] * 4) % 10) % 10,
 }
@@ -97,6 +100,8 @@ def answer(scheme, text):
         return stop('bad_check_digits')
     out['valid'] = True
     out['confidence'] = 'format'
+    if spec.get('check') == 'uk_modulus':
+        out['warnings'] = ['account_not_checked']
     return out
 
 
@@ -110,7 +115,7 @@ def made_up(scheme):
         for place in [7, len(number) - 1] if spec['check'] == 'cbu' else [len(number) - 1]:
             for d in string.digits:
                 number[place] = d
-                if spec['check'] != 'cbu' and CHECKS[spec['check']](''.join(number)):
+                if spec['check'] not in ('cbu', 'uk_modulus') and CHECKS[spec['check']](''.join(number)):
                     break
                 if spec['check'] == 'cbu':
                     block = ''.join(number)
@@ -130,6 +135,7 @@ PUBLISHED = {
     'in_ifsc': [('SBIN0000300', 'State Bank of India, Mumbai main branch')],
     'au_bsb': [('062-000', 'Commonwealth Bank of Australia')],
     'gb_sort_code': [('20-00-00', 'Barclays')],
+    'gb_account': [('200000 12345678', 'a Barclays sort code and a made-up account number')],
     'za_branch': [('250655', 'First National Bank, universal branch code')],
 }
 
@@ -166,7 +172,7 @@ def cases(scheme):
         i = fixed[0]
         other = '1' if layout[i] != '1' else '2'
         out.append(case(scheme, number[:i] + other + number[i + 1:], f'not the "{layout[i]}" the layout needs'))
-    if 'check' in spec:
+    if 'check' in spec and spec['check'] != 'uk_modulus':
         last = number[-1]
         out.append(case(scheme, number[:-1] + str((int(last) + 1) % 10), 'wrong check digit'))
     return out

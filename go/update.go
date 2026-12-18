@@ -49,11 +49,16 @@ var fetchFunc = fetch
 
 // fetch gets a URL, at most maxDownload bytes of it.
 func fetch(ctx context.Context, url string) ([]byte, error) {
+	return fetchUpTo(ctx, url, maxDownload, "application/vnd.github+json")
+}
+
+// fetchUpTo gets a URL, at most limit bytes of it.
+func fetchUpTo(ctx context.Context, url string, limit int64, accept string) ([]byte, error) {
 	request, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
 	if err != nil {
 		return nil, err
 	}
-	request.Header.Set("Accept", "application/vnd.github+json")
+	request.Header.Set("Accept", accept)
 	response, err := http.DefaultClient.Do(request)
 	if err != nil {
 		return nil, err
@@ -62,12 +67,12 @@ func fetch(ctx context.Context, url string) ([]byte, error) {
 	if response.StatusCode != http.StatusOK {
 		return nil, fmt.Errorf("%s: %s", url, response.Status)
 	}
-	body, err := io.ReadAll(io.LimitReader(response.Body, maxDownload+1))
+	body, err := io.ReadAll(io.LimitReader(response.Body, limit+1))
 	if err != nil {
 		return nil, err
 	}
-	if len(body) > maxDownload {
-		return nil, fmt.Errorf("%s: more than %d bytes", url, maxDownload)
+	if int64(len(body)) > limit {
+		return nil, fmt.Errorf("%s: more than %d bytes", url, limit)
 	}
 	return body, nil
 }

@@ -67,7 +67,7 @@ Rules, not data: how 23 countries compute the check digits inside the national p
 - **Licence:** none is given. The specification says "© Vocalink Limited 2026. All rights reserved", and that its information "shall only be used for the purpose for which it was originally provided". It grants no right to redistribute.
 - **Updates:** several times a year, as sort codes are added or removed.
 - **Decision (2026-12-18):** the package never ships these files. Each app's update command downloads them from Vocalink's own site, so the app uses them as Vocalink provides them and we redistribute nothing. Until an app has run the update, UK sort codes are checked for format only. The other options were our own table, checked against Vocalink's (the same risk as the IBAN table, and the rules change more often), and format only.
-- **Status:** approved as a download by each app, not as a file to ship.
+- **Status:** approved as a download by each app, not as a file to ship. Built in [UK account numbers](uk-modulus.md); `e2e/no_vocalink.py` checks in CI that the repository and each data release hold none of Vocalink's files.
 
 ## National bank number layouts and check digits
 

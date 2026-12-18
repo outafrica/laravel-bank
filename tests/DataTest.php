@@ -10,6 +10,7 @@ use Outafrica\Bank\Routing;
 use Outafrica\Bank\Tar;
 use Outafrica\Bank\UpdateFailed;
 use Outafrica\Bank\Updater;
+use Outafrica\Bank\VocalinkUpdater;
 use PHPUnit\Framework\Attributes\Test;
 use RuntimeException;
 
@@ -170,6 +171,14 @@ class DataTest extends TestCase
     {
         $directory = $this->folder();
         Data::useDirectory($directory);
+        // Vocalink's files, which the command fetches too, from the made-up tables.
+        $made = self::E2E.'/data/modulus/';
+        $files = [
+            VocalinkUpdater::PAGE => '<a href="/v/valacdos.txt"></a><a href="/s/scsubtab.txt"></a>',
+            'https://www.vocalink.com/v/valacdos.txt' => (string) file_get_contents($made.'valacdos.txt'),
+            'https://www.vocalink.com/s/scsubtab.txt' => (string) file_get_contents($made.'scsubtab.txt'),
+        ];
+        $this->app?->instance(VocalinkUpdater::class, new VocalinkUpdater($directory, fn (string $url) => $files[$url]));
         $this->app?->instance(Updater::class, $this->updater($directory, ['data-2026.12.20']));
         $this->artisan('bank:update')->expectsOutput('Updated the bank data to 2026-12-20.')->assertSuccessful();
 

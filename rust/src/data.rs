@@ -181,6 +181,10 @@ struct State {
     /// when it was last looked at.
     seen: (Option<String>, Option<Vec<u8>>),
     checked: u64,
+    /// The app's own copy of Vocalink's files, the copy in use, and when it was last looked for.
+    vocalink_copy: Option<PathBuf>,
+    vocalink: Option<Option<Arc<vocalink::Copy>>>,
+    vocalink_checked: u64,
     #[cfg(test)]
     keys: Option<Keys>,
     #[cfg(test)]
@@ -277,6 +281,37 @@ pub fn use_dir(dir: Option<PathBuf>) {
     let mut state = lock(&STATE);
     state.dir = dir;
     state.chosen = None;
+    state.vocalink = None;
+}
+
+/// Uses the app's own copy of Vocalink's modulus checking files: a folder holding `valacdos.txt`
+/// and `scsubtab.txt` as Vocalink publishes them. Its date is the day `valacdos.txt` was last
+/// changed (UTC). When the copy [`update_vocalink`] keeps in the directory given to [`use_dir`] is
+/// newer, that is used instead. `None` uses only the downloaded copy. A copy that can't be read or
+/// doesn't parse is passed over. See docs/uk-modulus.md.
+pub fn use_vocalink_copy(folder: Option<PathBuf>) {
+    let mut state = lock(&STATE);
+    state.vocalink_copy = folder;
+    state.vocalink = None;
+}
+
+/// The copy of Vocalink's rules in use, if any: looked for again at most every minute.
+fn vocalink_copy() -> Option<Arc<vocalink::Copy>> {
+    let mut state = lock(&STATE);
+    let now = state.now();
+    if state.vocalink.is_none() || now >= state.vocalink_checked.saturating_add(RECHECK_SECONDS) {
+        let copy = vocalink::load(state.vocalink_copy.as_deref(), state.dir.as_deref());
+        state.vocalink = Some(copy.map(Arc::new));
+        state.vocalink_checked = now;
+    }
+    state.vocalink.clone().flatten()
+}
+
+/// Checks a UK sort code and account number with Vocalink's rules: whether they pass, and the date
+/// of the copy. `None` when there is no copy or the rules can't say.
+pub(crate) fn check_uk_account(sort_code: &str, account: &str) -> Option<(bool, String)> {
+    let copy = vocalink_copy()?;
+    copy.check(sort_code, account).map(|passes| (passes, copy.date.clone()))
 }
 
 /// The data in use, if any.
@@ -419,6 +454,21 @@ fn days(date: &str) -> Option<i64> {
     Some(era * 146_097 + doe - 719_468)
 }
 
+/// `YYYY-MM-DD` for days since 1970-01-01.
+fn date(days: i64) -> String {
+    // Howard Hinnant's civil_from_days.
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z - era * 146_097;
+    let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let d = doy - (153 * mp + 2) / 5 + 1;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 };
+    let y = yoe + era * 400 + i64::from(m <= 2);
+    format!("{y:04}-{m:02}-{d:02}")
+}
+
 /// Today in UTC, in days since 1970-01-01.
 fn today() -> i64 {
     #[cfg(test)]
@@ -429,7 +479,7 @@ fn today() -> i64 {
     i64::try_from(seconds / 86_400).unwrap_or(0)
 }
 
-fn stale(date: &str) -> bool {
+pub(crate) fn stale(date: &str) -> bool {
     days(date).is_some_and(|date| today() - date > STALE_DAYS)
 }
 
@@ -583,11 +633,29 @@ pub struct Updated {
 
 /// Why an update failed. The data held is as it was.
 #[derive(Clone, Debug, PartialEq, Eq)]
-pub struct UpdateError(String);
+pub struct UpdateError {
+    message: String,
+    /// Whether it was the update of Vocalink's files that failed.
+    vocalink: bool,
+}
+
+impl UpdateError {
+    fn data(message: String) -> UpdateError {
+        UpdateError { message, vocalink: false }
+    }
+
+    fn vocalink(message: String) -> UpdateError {
+        UpdateError { message, vocalink: true }
+    }
+}
 
 impl std::fmt::Display for UpdateError {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
-        write!(f, "the bank data wasn't updated: {}", self.0)
+        if self.vocalink {
+            write!(f, "Vocalink's modulus checking files weren't fetched: {}", self.message)
+        } else {
+            write!(f, "the bank data wasn't updated: {}", self.message)
+        }
     }
 }
 
@@ -595,7 +663,7 @@ impl std::error::Error for UpdateError {}
 
 #[cfg_attr(not(feature = "update"), allow(dead_code))]
 fn fail<T>(message: impl Into<String>) -> Result<T, UpdateError> {
-    Err(UpdateError(message.into()))
+    Err(UpdateError::data(message.into()))
 }
 
 /// Fetches the newest data release into `dir` if it is newer than the data in use, as
@@ -621,10 +689,53 @@ pub fn update(dir: &Path) -> Result<Updated, UpdateError> {
 
 #[cfg(feature = "update")]
 fn fetch(url: &str) -> Result<Vec<u8>, String> {
+    fetch_limited(url, "application/vnd.github+json", MAX_DOWNLOAD)
+}
+
+/// A URL's body, refused if it is more than `limit` bytes.
+#[cfg(feature = "update")]
+fn fetch_limited(url: &str, accept: &str, limit: usize) -> Result<Vec<u8>, String> {
     static AGENT: LazyLock<ureq::Agent> = LazyLock::new(ureq::Agent::new_with_defaults);
-    let mut response =
-        AGENT.get(url).header("Accept", "application/vnd.github+json").call().map_err(|e| format!("{url}: {e}"))?;
-    response.body_mut().with_config().limit(MAX_DOWNLOAD as u64 + 1).read_to_vec().map_err(|e| format!("{url}: {e}"))
+    let mut response = AGENT
+        .get(url)
+        .header("Accept", accept)
+        .header("User-Agent", "outafrica-laravel-bank")
+        .call()
+        .map_err(|e| format!("{url}: {e}"))?;
+    let body =
+        response.body_mut().with_config().limit(limit as u64 + 1).read_to_vec().map_err(|e| format!("{url}: {e}"))?;
+    if body.len() > limit {
+        return Err(format!("{url} is larger than {} MiB", limit >> 20));
+    }
+    Ok(body)
+}
+
+/// What fetching Vocalink's files did.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct VocalinkUpdated {
+    /// Whether either file differs from the copy held before.
+    pub updated: bool,
+    /// The copy's date now: today (UTC).
+    pub date: String,
+    /// The date of the copy held before, or `None` if there was none.
+    pub previous: Option<String>,
+}
+
+/// Fetches Vocalink's modulus checking files from Vocalink's own site into `dir` as
+/// `vocalink.json`, as docs/uk-modulus.md says, and uses them from then on if `dir` is the
+/// directory given to [`use_dir`] and they are newer than the app's own copy. Each fetch is limited
+/// to 4 MiB.
+///
+/// # Errors
+///
+/// [`UpdateError`] if the page, either file or the link to it can't be had, a file doesn't parse or
+/// the weight table lost more than a tenth of its lines. Nothing in `dir` changes then.
+#[cfg(feature = "update")]
+pub fn update_vocalink(dir: &Path) -> Result<VocalinkUpdated, UpdateError> {
+    let fetch = |url: &str| fetch_limited(url, "text/html, text/plain, */*;q=0.8", vocalink::MAX_FILE);
+    let updated = vocalink::update_with(dir, &fetch)?;
+    lock(&STATE).vocalink = None;
+    Ok(updated)
 }
 
 #[cfg_attr(not(feature = "update"), allow(dead_code))]
@@ -654,9 +765,9 @@ pub(crate) fn update_with(
     shipped: Option<Arc<Data>>,
 ) -> Result<Updated, UpdateError> {
     // 1. The newest data release.
-    let listing = fetch(RELEASES).map_err(UpdateError)?;
-    let releases: Vec<Release> =
-        serde_json::from_slice(&listing).map_err(|e| UpdateError(format!("the release list doesn't read: {e}")))?;
+    let listing = fetch(RELEASES).map_err(UpdateError::data)?;
+    let releases: Vec<Release> = serde_json::from_slice(&listing)
+        .map_err(|e| UpdateError::data(format!("the release list doesn't read: {e}")))?;
     let Some((release, date)) = releases
         .iter()
         .filter(|r| !r.draft && !r.prerelease)
@@ -677,7 +788,7 @@ pub(crate) fn update_with(
 
     // 3. The manifest, its signature and any key change.
     let tag = &release.tag_name;
-    let download = |name: &str| fetch(&format!("{DOWNLOADS}/{tag}/{name}")).map_err(UpdateError);
+    let download = |name: &str| fetch(&format!("{DOWNLOADS}/{tag}/{name}")).map_err(UpdateError::data);
     let manifest_bytes = download("manifest.json")?;
     let signature = download("manifest.json.sig")?;
     let has = |name: &str| release.assets.iter().any(|a| a.name == name);
@@ -702,7 +813,7 @@ pub(crate) fn update_with(
     if archive.len() > MAX_DOWNLOAD {
         return fail("the archive is more than 64 MiB");
     }
-    let mut files = unpack(&archive).map_err(UpdateError)?;
+    let mut files = unpack(&archive).map_err(UpdateError::data)?;
     if files.remove("manifest.json").as_deref() != Some(manifest_bytes.as_slice()) {
         return fail("the archive's manifest isn't the one signed");
     }
@@ -724,7 +835,7 @@ pub(crate) fn update_with(
     }
     let before = current_folder(dir);
     install(dir, tag, &files)
-        .map_err(|e| UpdateError(format!("the data couldn't be written to {}: {e}", dir.display())))?;
+        .map_err(|e| UpdateError::data(format!("the data couldn't be written to {}: {e}", dir.display())))?;
     if let Ok(entries) = fs::read_dir(dir) {
         for entry in entries.flatten() {
             let name = entry.file_name().to_string_lossy().into_owned();
@@ -775,6 +886,10 @@ fn install(dir: &Path, tag: &str, files: &HashMap<String, Vec<u8>>) -> std::io::
     }
     Ok(())
 }
+
+mod vocalink;
+
+pub(crate) use vocalink::SOURCE as VOCALINK_SOURCE;
 
 #[cfg(test)]
 mod tests;

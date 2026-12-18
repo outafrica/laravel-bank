@@ -107,7 +107,10 @@ func checkIBAN(input string) Answer {
 	if ibanRemainder(electronic) != 1 {
 		return stop(ReasonBadCheckDigits)
 	}
-	if layout.National != "" && !nationalCheckDigits(layout.National, electronic[4:]) {
+	// A UK IBAN holds a sort code and account number, which Vocalink's rules check when the app has
+	// a copy (docs/uk-modulus.md).
+	if (layout.National != "" && !nationalCheckDigits(layout.National, electronic[4:])) ||
+		(country == "GB" && ukAccountFails(electronic[8:14], electronic[14:22])) {
 		return stop(ReasonBadNationalCheckDigits)
 	}
 	a.Valid = true

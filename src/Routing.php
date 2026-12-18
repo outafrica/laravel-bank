@@ -71,11 +71,37 @@ final class Routing
         if (strlen($electronic) < $length) {
             return $answer();
         }
+        if (($spec['check'] ?? null) === 'uk_modulus') {
+            return self::ukAccount($answer(valid: true, complete: true), $electronic);
+        }
         if (isset($spec['check']) && ! self::checkDigits($spec['check'], $electronic)) {
             return $answer(complete: true, canComplete: false, reason: Reason::BadCheckDigits);
         }
 
         return $answer(valid: true, complete: true);
+    }
+
+    /**
+     * A complete UK sort code and account number, checked with Vocalink's rules when the app has a
+     * copy (docs/uk-modulus.md).
+     */
+    private static function ukAccount(Answer $valid, string $electronic): Answer
+    {
+        $passes = Modulus::check(substr($electronic, 0, 6), substr($electronic, 6));
+        if ($passes === null) {
+            return new Answer(...[...get_object_vars($valid), 'warnings' => [Warning::AccountNotChecked]]);
+        }
+        $date = (string) Modulus::date();
+
+        return new Answer(...[
+            ...get_object_vars($valid),
+            'valid' => $passes,
+            'canComplete' => $passes,
+            'confidence' => $passes ? Confidence::Format : null,
+            'source' => new Source(Modulus::SOURCE, $date),
+            'stale' => Data::stale($date),
+            'reason' => $passes ? null : Reason::BadCheckDigits,
+        ]);
     }
 
     private static function checkDigits(string $rule, string $number): bool

@@ -8,6 +8,7 @@ The PHP, Go and Rust tests each read these files, so the three give the same ans
 - `schemes.py` writes `cases/<scheme>.json` for each scheme in `data/schemes.json`, with numbers that banks publish.
 - `bic.py` writes `cases/bic.json` the same way, from ISO 9362 and `data/countries.json`.
 - `requirements.py` writes `cases/requirements.json`: the fields a payment to each country needs.
+- `modulus.py` writes a made-up copy of Vocalink's UK modulus rules in `data/modulus/` (every sort code starts with 99), and the cases that use it: `cases/modulus.json` (UK accounts and GB IBANs checked with it) and `cases/vocalink_updates.json` (what fetching Vocalink's files does). See [UK account numbers](../docs/uk-modulus.md). `no_vocalink.py` checks that no real Vocalink file is in the repository or a data release.
 - `data.py` writes signed test data releases in `data/releases/`, with test keys in `data/keys/`, and the cases that use them: `cases/updates.json` (which release an update takes or refuses) and `cases/lookups.json` (what checks answer from a release's data). It needs OpenSSL.
 
 ## A case

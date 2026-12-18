@@ -91,6 +91,13 @@ func checkRoutingFormat(name, input string) (Answer, error) {
 		return a, nil
 	}
 	a.Complete = true
+	if spec.Check == "uk_modulus" {
+		a.Valid = true
+		confidence := ConfidenceFormat
+		a.Confidence = &confidence
+		withUKAccount(&a)
+		return a, nil
+	}
 	if spec.Check != "" && !routingCheckDigits(spec.Check, electronic) {
 		return stop(ReasonBadCheckDigits)
 	}

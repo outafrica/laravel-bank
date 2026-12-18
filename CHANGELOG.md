@@ -6,10 +6,11 @@
 - Checks IBANs for the 89 countries that use them: the country, the length, the kind of character in each place, and the check digits, finished or still being typed
 - Checks the national check digits inside IBANs from 23 countries, such as France's RIB key and Italy's CIN
 - Checks BICs (SWIFT codes): the length, the country and the kind of character in each place, finished or still being typed, and warns about test BICs and passive participants
-- Checks national bank numbers for nine schemes: US routing numbers, UK sort codes, Australian BSBs, Canadian routing numbers, Indian IFSCs, Kenyan bank and branch codes, Mexican CLABEs, Argentine CBUs and South African branch codes, with the check digits where a scheme has them
+- Checks national bank numbers for ten schemes: US routing numbers, UK sort codes and accounts, Australian BSBs, Canadian routing numbers, Indian IFSCs, Kenyan bank and branch codes, Mexican CLABEs, Argentine CBUs and South African branch codes, with the check digits where a scheme has them
 - A monthly data build, `data.yml`: bank names, BICs and towns for Germany, Austria, Belgium, Spain and Mexico, and a BIC directory from GLEIF. The data is signed with Ed25519 and Sigstore and published as `data-YYYY.MM.DD` releases (see docs/data-file.md)
 - Lists the fields a form needs to send money to a country from abroad, and the check for each: IBAN and BIC (optional within SEPA), or BIC, account number and the national bank code where one is needed
 - Answers name the bank from the signed bank data, with its source and date, and warn when a valid bank code isn't in the list; `php artisan bank:update`, `bank.Update` (Go) and `data::update` (Rust, `update` feature) fetch each month's data and keep the old data if anything fails
 - Laravel validation rules `iban`, `bic` and `routing:<scheme>`, as strings or rule objects, with translatable messages, and a `Bank` facade
+- Checks UK sort codes and account numbers together (`gb_account`), and the account inside GB IBANs, with Vocalink's modulus rules, which each app fetches from Vocalink itself or keeps its own copy of
 - The data file is format 2: the BICs come in one file per country, and each bank list says where its code sits in an IBAN or CLABE
 - Flags an IBAN's check digits 00, 01 and 99 as soon as they are typed, since they are never valid

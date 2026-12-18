@@ -49,10 +49,13 @@ const (
 	WarningTestBIC Warning = "test_bic"
 	// WarningPassiveBIC means a BIC of a passive participant, which isn't connected to SWIFT directly.
 	WarningPassiveBIC Warning = "passive_bic"
+	// WarningAccountNotChecked means a UK account number that couldn't be checked against its sort
+	// code: there is no copy of Vocalink's rules, or they don't cover it.
+	WarningAccountNotChecked Warning = "account_not_checked"
 )
 
 // Warnings lists every Warning, in the order of e2e/codes.json.
-var Warnings = []Warning{WarningBankNotListed, WarningTestBIC, WarningPassiveBIC}
+var Warnings = []Warning{WarningBankNotListed, WarningTestBIC, WarningPassiveBIC, WarningAccountNotChecked}
 
 // BankDetails is the bank or branch a list has for the input. Any part the list doesn't give is nil.
 type BankDetails struct {

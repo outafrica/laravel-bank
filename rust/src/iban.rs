@@ -102,6 +102,14 @@ fn shape(input: &str) -> Answer {
     {
         return stop(answer, Reason::BadNationalCheckDigits);
     }
+    // A UK IBAN holds a sort code and account number, which Vocalink's rules check when the app has
+    // a copy (docs/uk-modulus.md).
+    if country == "GB"
+        && let (Some(sort_code), Some(account)) = (electronic.get(8..14), electronic.get(14..22))
+        && crate::data::check_uk_account(sort_code, account).is_some_and(|(passes, _)| !passes)
+    {
+        return stop(answer, Reason::BadNationalCheckDigits);
+    }
     answer.valid = true;
     answer.confidence = Some(Confidence::Format);
     answer

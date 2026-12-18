@@ -1,0 +1,667 @@
+{
+    "page": "https://www.vocalink.com/tools/modulus-checking/",
+    "texts": {
+        "a": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n",
+        "b": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n991500 991599 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n",
+        "s": "990701 990702\r\n990750 990700\r\n",
+        "shrunk": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n",
+        "nine_tenths": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n",
+        "a_lf": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\n",
+        "bad_method": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n991600 991699 MOD12    1    1    1    1    1    1    1    1    1    1    1    1    1    1\r\n",
+        "bad_exception": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n991600 991699 MOD10    1    1    1    1    1    1    1    1    1    1    1    1    1    1 15\r\n",
+        "backwards": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n991699 991600 MOD10    1    1    1    1    1    1    1    1    1    1    1    1    1    1\r\n",
+        "short_line": "990000 990099 MOD10    0    0    0    0    0    0    7    1    3    7    1    3    7    1\r\n990100 990199 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1\r\n990200 990299 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1\r\n990200 990299 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n990300 990399 DBLAL    0    0    2    1    2    1    2    1    2    1    2    1    2    1  1\r\n990400 990499 MOD11    0    0    3    2    9    8    5    7    6    5    4    3    2    1  2\r\n990400 990499 MOD11    0    0    3    2    9    8    1    7    6    5    4    3    2    1  9\r\n990500 990599 MOD11    0    0    1    8    2    6    3    7    9    5    8    4    2    1\r\n990500 990599 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  3\r\n990600 990699 MOD11    0    0    0    7    5    9    8    4    6    3    5    2    0    0  4\r\n990700 990799 MOD11    7    6    5    4    3    2    7    6    5    4    3    2    0    0  5\r\n990700 990799 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    0  5\r\n990800 990899 MOD11    0    0    0    0    0    0    0    7    6    5    4    3    2    1  6\r\n990800 990899 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1  6\r\n990900 990999 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1  7\r\n991000 991099 MOD10    0    0    3    7    1    3    7    1    3    7    1    3    7    1  8\r\n991100 991199 MOD11    0    0    1    2    5    3    6    4    8    7   10    9    3    1 10\r\n991100 991199 MOD11    0    0    5   10    9    8    0    7    6    5    4    3    2    1 11\r\n991200 991299 MOD11    0    0    7    6    5    8    9    4    5    6    7    8    9   -1 12\r\n991200 991299 MOD10    0    3    2    4    5    8    9    4    5    6    7    8    9   -1 13\r\n991300 991399 MOD11    0    0    0    0    0    0    8    7    6    5    4    3    2    1 14\r\n991400 991400 DBLAL    2    1    2    1    2    1    2    1    2    1    2    1    2    1\r\n991600 991699 MOD10    1    1    1    1    1    1    1    1    1    1    1    1    1\r\n",
+        "empty": "\r\n",
+        "bad_subs": "990701 990702\r\n990750 990700\r\n99070 990702\r\n",
+        "no_subs": ""
+    },
+    "cases": [
+        {
+            "note": "the first download",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the same files again: not updated, but the date moves on",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": false,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a newer table",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "b"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "b",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "lines ending in \\n alone",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a_lf"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a_lf",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "full links, and names in capitals",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"https://www.vocalink.com/media/abc123/VALACDOS.TXT\">file</a><a href=\"https://www.vocalink.com/media/def456/SCSUBTAB.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/VALACDOS.TXT": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/SCSUBTAB.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the same link twice counts once",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "an empty substitution table",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "no_subs"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "no_subs"
+            }
+        },
+        {
+            "note": "at least 90% of the lines",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "nine_tenths"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "nine_tenths",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the page can't be fetched",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": null,
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the page can't be fetched, and there is no copy",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": null,
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": null,
+                "valacdos": null,
+                "scsubtab": null
+            }
+        },
+        {
+            "note": "no link to the weight table",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "no link to the substitution table",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "two different links to the weight table",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/zzz/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a link to another site",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"https://example.com/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://example.com/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a link to a site whose name starts the same",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"https://www.vocalink.com.example.com/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com.example.com/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a link without https",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"http://www.vocalink.com/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "http://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a relative link",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the weight table can't be fetched",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": null,
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "the substitution table can't be fetched",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "b"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": null
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a method that doesn't exist",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "bad_method"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "an exception that doesn't exist",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "bad_exception"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a range that ends before it starts",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "backwards"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a line with 13 weights",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "short_line"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "an empty weight table",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "empty"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a substitution that isn't 6 digits",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "bad_subs"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a table with fewer than 90% of the lines",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "shrunk"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a copy that doesn't parse doesn't stop the update",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "bad_method",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a><a href=\"/media/x/validating-account-numbers.pdf\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        }
+    ]
+}

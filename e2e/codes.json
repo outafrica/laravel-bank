@@ -28,5 +28,6 @@
         "bad_check_digits",
         "bad_national_check_digits"
     ],
-    "warnings": ["bank_not_listed", "test_bic", "passive_bic"]
+    "warnings": ["bank_not_listed", "test_bic", "passive_bic",
+        "account_not_checked"]
 }
