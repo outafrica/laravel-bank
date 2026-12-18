@@ -1,0 +1,47 @@
+{
+    "name": "outafrica/laravel-bank",
+    "description": "Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel PHP, Rust and Go, with the same answers in all three",
+    "keywords": ["laravel", "iban", "bic", "swift", "routing-number", "sort-code", "validation", "rust", "go"],
+    "license": "MIT",
+    "homepage": "https://github.com/outafrica/laravel-bank",
+    "support": {
+        "issues": "https://github.com/outafrica/laravel-bank/issues",
+        "source": "https://github.com/outafrica/laravel-bank",
+        "security": "https://github.com/outafrica/laravel-bank/security/policy"
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33"
+    },
+    "autoload": {
+        "psr-4": {
+            "Outafrica\\Bank\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Outafrica\\Bank\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "format": "pint"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Outafrica\\Bank\\BankServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

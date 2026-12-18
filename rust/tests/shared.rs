@@ -1,0 +1,72 @@
+//! The cases in e2e/ that PHP and Go must pass too.
+
+use laravel_bank::{Answer, BankDetails, Confidence, Reason, Source, Warning};
+use serde::Deserialize;
+use serde_json::Value;
+
+fn read<T: for<'de> Deserialize<'de>>(name: &str) -> Option<T> {
+    let path = format!("{}/../e2e/{name}", env!("CARGO_MANIFEST_DIR"));
+    // Only the repository has e2e/; a published crate doesn't.
+    let text = std::fs::read_to_string(path).ok()?;
+    Some(serde_json::from_str(&text).unwrap())
+}
+
+#[derive(Deserialize)]
+struct Codes {
+    fields: Vec<String>,
+    bank: Vec<String>,
+    source: Vec<String>,
+    confidence: Vec<String>,
+    reasons: Vec<String>,
+    warnings: Vec<String>,
+}
+
+fn codes<T: serde::Serialize>(values: &[T]) -> Vec<String> {
+    values.iter().map(|value| serde_json::to_value(value).unwrap().as_str().unwrap().to_owned()).collect()
+}
+
+fn keys(value: &Value) -> Vec<String> {
+    value.as_object().unwrap().keys().cloned().collect()
+}
+
+#[test]
+fn it_knows_exactly_the_shared_codes() {
+    let Some(want) = read::<Codes>("codes.json") else { return };
+    assert_eq!(codes(Confidence::ALL), want.confidence);
+    assert_eq!(codes(Reason::ALL), want.reasons);
+    assert_eq!(codes(Warning::ALL), want.warnings);
+}
+
+#[test]
+fn an_answer_has_exactly_the_shared_fields() {
+    let Some(want) = read::<Codes>("codes.json") else { return };
+    let answer = Answer {
+        scheme: "iban".into(),
+        valid: true,
+        complete: true,
+        can_complete: true,
+        expected_length: Some(22),
+        formatted: "GB82 WEST 1234 5698 7654 32".into(),
+        electronic: "GB82WEST12345698765432".into(),
+        country: Some("GB".into()),
+        confidence: Some(Confidence::Bank),
+        bank: Some(BankDetails {
+            name: Some("A bank".into()),
+            bic: Some("WESTGB2L".into()),
+            branch: None,
+            address: None,
+            city: Some("London".into()),
+        }),
+        source: Some(Source { name: "A list".into(), date: "2026-12-01".into() }),
+        stale: false,
+        reason: None,
+        warnings: vec![Warning::TestBic],
+    };
+    let value = serde_json::to_value(&answer).unwrap();
+    assert_eq!(keys(&value), want.fields);
+    assert_eq!(keys(&value["bank"]), want.bank);
+    assert_eq!(keys(&value["source"]), want.source);
+    assert_eq!(value["confidence"], "bank");
+    assert_eq!(value["reason"], Value::Null);
+    assert_eq!(value["warnings"], serde_json::json!(["test_bic"]));
+}

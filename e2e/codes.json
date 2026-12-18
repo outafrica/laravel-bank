@@ -1,0 +1,32 @@
+{
+    "fields": [
+        "scheme",
+        "valid",
+        "complete",
+        "can_complete",
+        "expected_length",
+        "formatted",
+        "electronic",
+        "country",
+        "confidence",
+        "bank",
+        "source",
+        "stale",
+        "reason",
+        "warnings"
+    ],
+    "bank": ["name", "bic", "branch", "address", "city"],
+    "source": ["name", "date"],
+    "confidence": ["format", "bank", "branch"],
+    "reasons": [
+        "empty",
+        "bad_characters",
+        "unknown_country",
+        "unsupported_country",
+        "bad_length",
+        "bad_format",
+        "bad_check_digits",
+        "bad_national_check_digits"
+    ],
+    "warnings": ["bank_not_listed", "test_bic", "passive_bic"]
+}

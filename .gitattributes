@@ -1,0 +1,12 @@
+# The Composer package is the PHP code and the data. Go and Rust are published from go/ and rust/
+# on their own.
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/e2e export-ignore
+/go export-ignore
+/rust export-ignore
+/phpstan.neon export-ignore
+/pint.json export-ignore
+/phpunit.xml export-ignore
+/tests export-ignore
