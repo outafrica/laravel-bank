@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+The first release. Version 0.1.0 reached only crates.io, as its release run couldn't finish, and is yanked there.
+
+- The data build downloads over https only and refuses XML with a DOCTYPE
+- CodeQL and Semgrep scan the code, and OpenSSF Scorecard checks the repository
+
 ## 0.1.0
 
 - The answer every check gives, the same in PHP, Rust and Go

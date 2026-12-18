@@ -36,15 +36,15 @@ Each release is signed with [Sigstore](https://www.sigstore.dev/) by the release
 - **Rust:** download the crate that crates.io serves, and check it:
 
   ```bash
-  curl -sSfLO https://static.crates.io/crates/laravel-bank/laravel-bank-0.1.0.crate
-  gh attestation verify laravel-bank-0.1.0.crate --repo outafrica/laravel-bank
+  curl -sSfLO https://static.crates.io/crates/laravel-bank/laravel-bank-0.1.1.crate
+  gh attestation verify laravel-bank-0.1.1.crate --repo outafrica/laravel-bank
   ```
 
 - **PHP and Go:** Composer and Go install from the release's tag. Each GitHub release has the same files as `laravel-bank-<version>.tar.gz`. Check it, and compare it with what you installed:
 
   ```bash
-  gh release download v0.1.0 --repo outafrica/laravel-bank --pattern '*.tar.gz'
-  gh attestation verify laravel-bank-0.1.0.tar.gz --repo outafrica/laravel-bank
+  gh release download v0.1.1 --repo outafrica/laravel-bank --pattern '*.tar.gz'
+  gh attestation verify laravel-bank-0.1.1.tar.gz --repo outafrica/laravel-bank
   ```
 
 - **Tags:** the `v<version>` and `go/v<version>` tags are signed by the release workflow with [gitsign](https://github.com/sigstore/gitsign). GitHub doesn't list them as verified, since it doesn't know Sigstore's certificates. Check one with gitsign itself, in a clone of the repository:
