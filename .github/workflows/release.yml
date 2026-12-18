@@ -1,0 +1,265 @@
+# Run this from the Actions tab on the main branch. Nothing is tagged or published until
+# every test passes, each fuzz target has run for an hour, and the newest data release has been
+# verified and shipped in the package. It is safe to run again if a step fails.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish, such as 0.1.0
+        required: true
+
+permissions:
+  contents: read
+
+concurrency: release
+
+jobs:
+  check:
+    name: Check the version
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: .github/check-release.sh
+        env:
+          VERSION: ${{ inputs.version }}
+
+  tests:
+    needs: check
+    uses: ./.github/workflows/tests.yml
+    with:
+      fuzz_seconds: 3600
+
+  # Each release ships the newest data, so an app has bank names before its first update. The
+  # repository's data folders are empty: the release adds the data in a commit of its own on top
+  # of main, and tags that commit.
+  data:
+    name: Ship the newest data
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      attestations: read # To check the data release's Sigstore signature
+    outputs:
+      tag: ${{ steps.find.outputs.tag }}
+      commit: ${{ steps.commit.outputs.commit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # A version already tagged keeps the data it shipped, so running this again makes the same commit.
+      - id: find
+        name: Find the data release
+        env:
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git ls-remote --exit-code origin "refs/tags/v$VERSION" > /dev/null; then
+            git fetch -q --depth=1 origin "refs/tags/v$VERSION:refs/tags/v$VERSION"
+            tag=data-$(git show "v$VERSION:data/bank/manifest.json" | jq -r .date | tr - .)
+          else
+            tag=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 100 --json tagName \
+              --jq '[.[].tagName | select(test("^data-[0-9]{4}\\.[0-9]{2}\\.[0-9]{2}$"))] | sort | last // empty')
+          fi
+          [ -n "$tag" ] || { echo "::error::There is no data release yet. Run the Data workflow first."; exit 1; }
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "Shipping $tag"
+      - name: Download and verify it
+        env:
+          TAG: ${{ steps.find.outputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/data"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/data" \
+            --pattern bank-data.tar.gz --pattern manifest.json --pattern manifest.json.sig
+          python3 -I data-build/verify.py --key monthly --file "$RUNNER_TEMP/data/manifest.json" --signature "$RUNNER_TEMP/data/manifest.json.sig" ||
+            { echo "::error::$TAG isn't signed by the pinned monthly key. After a key change, pin the new key first."; exit 1; }
+          for file in bank-data.tar.gz manifest.json; do
+            gh attestation verify "$RUNNER_TEMP/data/$file" --repo "$GITHUB_REPOSITORY" \
+              --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/data.yml"
+          done
+      - run: .github/ship-data.sh "$RUNNER_TEMP/data"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: shipped-data
+          path: ${{ runner.temp }}/data
+          if-no-files-found: error
+          retention-days: 7
+      # The shared cases expect no data, so with data in place only these tests apply.
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.4'
+          extensions: sodium, zlib
+          coverage: none
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - name: The shipped data verifies and is used, in PHP, Go and Rust
+        run: |
+          date=$(jq -r .date data/bank/manifest.json)
+          export SHIPPED_DATA_DATE=$date
+          composer update --no-interaction --no-progress --quiet
+          vendor/bin/phpunit --filter ShippedData --fail-on-skipped
+          (cd go && go test -count=1 -run '^TestTheShippedData' -v .)
+          (cd rust && cargo test --lib -- --exact data::tests::the_shipped_data_verifies_with_the_pinned_keys_and_is_used)
+      - id: commit
+        name: Make the release commit
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          rm -rf vendor composer.lock rust/target
+          commit=$(.github/release-commit.sh)
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "The release commit is $commit, shipping $(jq -r .date data/bank/manifest.json)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+  rust:
+    name: Publish to crates.io
+    needs: [tests, data]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: release
+    permissions:
+      contents: read
+      id-token: write # Proves to crates.io and Sigstore that this workflow is ours, so no token or key is stored
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: shipped-data
+          path: ${{ runner.temp }}/data
+      - name: Make the release commit again
+        env:
+          VERSION: ${{ inputs.version }}
+          WANT: ${{ needs.data.outputs.commit }}
+        run: |
+          .github/ship-data.sh "$RUNNER_TEMP/data"
+          [ "$(.github/release-commit.sh)" = "$WANT" ] || { echo "::error::The release commit came out different"; exit 1; }
+      - id: published
+        name: See if this version is already there
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          status=$(curl -sS -o versions -w '%{http_code}' https://index.crates.io/la/ra/laravel-bank)
+          case $status in
+            200) jq -e --arg v "$VERSION" 'select(.vers == $v)' versions > /dev/null && echo "yes=true" >> "$GITHUB_OUTPUT" || echo "yes=false" >> "$GITHUB_OUTPUT" ;;
+            404) echo "::error::Publish the first version by hand. See RELEASING.md."; exit 1 ;;
+            *) echo "::error::crates.io answered $status"; exit 1 ;;
+          esac
+          rm versions
+      - if: steps.published.outputs.yes == 'false'
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - if: steps.published.outputs.yes == 'false'
+        id: auth
+        uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+      - if: steps.published.outputs.yes == 'false'
+        run: cargo publish
+        working-directory: rust
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+      # Signs the exact file that crates.io serves, so users can check what they downloaded.
+      - name: Download the published crate
+        env:
+          VERSION: ${{ inputs.version }}
+        run: curl -sSfL --retry 10 --retry-all-errors -o "laravel-bank-$VERSION.crate" "https://static.crates.io/crates/laravel-bank/laravel-bank-$VERSION.crate"
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: laravel-bank-${{ inputs.version }}.crate
+
+  tags:
+    name: Publish for PHP and Go
+    needs: [rust, data]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: release
+    permissions:
+      contents: write
+      id-token: write # Signs the tags and the source archive with Sigstore, so no key is stored
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: shipped-data
+          path: ${{ runner.temp }}/data
+      - name: Make the release commit again
+        env:
+          VERSION: ${{ inputs.version }}
+          WANT: ${{ needs.data.outputs.commit }}
+        run: |
+          .github/ship-data.sh "$RUNNER_TEMP/data"
+          [ "$(.github/release-commit.sh)" = "$WANT" ] || { echo "::error::The release commit came out different"; exit 1; }
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      # gitsign signs tags with a short-lived Sigstore certificate for this workflow, so no key is
+      # stored. Go checks the download against its checksum database.
+      - name: Install gitsign
+        run: go install github.com/sigstore/gitsign@v0.18.0
+      # Packagist reads the first tag. Go needs its folder's name in the second. Both name the
+      # release commit, are signed, and are checked before they are pushed with it.
+      - name: Create the tags
+        env:
+          VERSION: ${{ inputs.version }}
+          COMMIT: ${{ needs.data.outputs.commit }}
+          GITSIGN_TOKEN_PROVIDER: github-actions
+          IDENTITY: https://github.com/${{ github.repository }}/.github/workflows/release.yml@refs/heads/main
+        run: |
+          [ "$(git ls-remote origin "refs/tags/v$VERSION" | cut -f1)" = "" ] || exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config gpg.format x509
+          git config gpg.x509.program gitsign
+          for tag in "v$VERSION" "go/v$VERSION"; do
+            git tag -s -m "$tag" "$tag" "$COMMIT"
+            gitsign verify-tag --certificate-identity "$IDENTITY" \
+              --certificate-oidc-issuer https://token.actions.githubusercontent.com "$tag"
+          done
+          git push --atomic origin "v$VERSION" "go/v$VERSION"
+      - name: Create the GitHub release
+        env:
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+          DATA: ${{ needs.data.outputs.tag }}
+        run: |
+          gh release view "v$VERSION" > /dev/null 2>&1 && exit 0
+          case $VERSION in 0.*|*-*) early=--prerelease ;; *) early= ;; esac
+          {
+            awk -v v="$VERSION" '/^## /{show = ($2 == v); next} show' CHANGELOG.md
+            echo
+            echo "Ships the bank data of [$DATA](https://github.com/$GITHUB_REPOSITORY/releases/tag/$DATA)."
+          } > "$RUNNER_TEMP/notes.md"
+          gh release create "v$VERSION" --verify-tag --title "v$VERSION" --notes-file "$RUNNER_TEMP/notes.md" $early
+      - name: Make the source archive
+        env:
+          VERSION: ${{ inputs.version }}
+        run: git archive --format=tar.gz --prefix="laravel-bank-$VERSION/" -o "laravel-bank-$VERSION.tar.gz" "v$VERSION"
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: laravel-bank-${{ inputs.version }}.tar.gz
+      - name: Attach the source archive
+        env:
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "v$VERSION" "laravel-bank-$VERSION.tar.gz" --clobber
+      - name: Wait for Packagist
+        env:
+          VERSION: ${{ inputs.version }}
+          COMMIT: ${{ needs.data.outputs.commit }}
+        run: .github/check-packagist.sh
+      - name: Tell Go about the new version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          module=$(awk '$1 == "module" {print $2}' go/go.mod)
+          cd "$RUNNER_TEMP" && GOPROXY=https://proxy.golang.org go list -m "$module@v$VERSION"

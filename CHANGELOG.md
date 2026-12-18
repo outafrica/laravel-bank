@@ -13,6 +13,7 @@
 - Laravel validation rules `iban`, `bic` and `routing:<scheme>`, as strings or rule objects, with translatable messages, and a `Bank` facade
 - Checks UK sort codes and account numbers together (`gb_account`), and the account inside GB IBANs, with Vocalink's modulus rules, which each app fetches from Vocalink itself or keeps its own copy of
 - The data file is format 2: the BICs come in one file per country, and each bank list says where its code sits in an IBAN or CLABE
+- A release workflow that ships the newest verified data in each version, publishes to crates.io with trusted publishing and signs the tags, crate and source archive with Sigstore
 - SECURITY.md says how to verify code and data releases, with an assurance case, RELEASING.md and ROADMAP.md, and the README a coverage table and what each confidence means
 - Fuzz tests in all three languages for every parser: what users type, data archives, manifests and Vocalink's files
 - Flags an IBAN's check digits 00, 01 and 99 as soon as they are typed, since they are never valid
