@@ -30,7 +30,7 @@ type codes struct {
 	Warnings   []string `json:"warnings"`
 }
 
-func strings[T ~string](values []T) []string {
+func asStrings[T ~string](values []T) []string {
 	out := make([]string, len(values))
 	for i, v := range values {
 		out[i] = string(v)
@@ -42,9 +42,9 @@ func TestItKnowsExactlyTheSharedCodes(t *testing.T) {
 	var want codes
 	readCases(t, "codes.json", &want)
 	for name, got := range map[string][2][]string{
-		"confidence": {strings(Confidences), want.Confidence},
-		"reasons":    {strings(Reasons), want.Reasons},
-		"warnings":   {strings(Warnings), want.Warnings},
+		"confidence": {asStrings(Confidences), want.Confidence},
+		"reasons":    {asStrings(Reasons), want.Reasons},
+		"warnings":   {asStrings(Warnings), want.Warnings},
 	} {
 		if !reflect.DeepEqual(got[0], got[1]) {
 			t.Errorf("%s: %v, want %v", name, got[0], got[1])
@@ -122,4 +122,51 @@ func TestAnAnswerHasExactlyTheSharedFields(t *testing.T) {
 	if empty.Warnings == nil {
 		t.Errorf("warnings is null in %s", data)
 	}
+}
+
+type sharedCase struct {
+	Input  string                     `json:"input"`
+	Expect map[string]json.RawMessage `json:"expect"`
+	Note   string                     `json:"note"`
+}
+
+// checkCases compares each answer with the fields its case names.
+func checkCases(t *testing.T, scheme string, check func(string) Answer) {
+	t.Helper()
+	var cases []sharedCase
+	readCases(t, "cases/"+scheme+".json", &cases)
+	if len(cases) == 0 {
+		t.Fatal("no cases")
+	}
+	for _, c := range cases {
+		data, err := json.Marshal(check(c.Input))
+		if err != nil {
+			t.Fatal(err)
+		}
+		var got map[string]json.RawMessage
+		if err := json.Unmarshal(data, &got); err != nil {
+			t.Fatal(err)
+		}
+		for field, want := range c.Expect {
+			if !jsonEqual(t, got[field], want) {
+				t.Errorf("%q (%s): %s is %s, want %s", c.Input, c.Note, field, got[field], want)
+			}
+		}
+	}
+}
+
+func jsonEqual(t *testing.T, a, b json.RawMessage) bool {
+	t.Helper()
+	var x, y any
+	if err := json.Unmarshal(a, &x); err != nil {
+		return false
+	}
+	if err := json.Unmarshal(b, &y); err != nil {
+		t.Fatal(err)
+	}
+	return reflect.DeepEqual(x, y)
+}
+
+func TestIBANsAreAnsweredAsTheSharedCasesSay(t *testing.T) {
+	checkCases(t, "iban", CheckIBAN)
 }

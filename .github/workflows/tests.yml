@@ -44,6 +44,23 @@ jobs:
       - if: matrix.versions == 'highest'
         run: composer audit
 
+  # The data is copied into the Go module and the Rust crate, which can't read files above their own
+  # folder once published. The copies must not drift, and the cases must be what e2e/ works out.
+  shared:
+    name: Shared data and cases
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          for file in iban.json countries.json; do
+            cmp data/$file go/$file && cmp data/$file rust/$file
+          done
+      - name: The IBAN cases come out the same when worked out again
+        run: python3 -I e2e/iban.py && git diff --exit-code e2e/cases
+
   go:
     name: Go
     runs-on: ubuntu-latest
