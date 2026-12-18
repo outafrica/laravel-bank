@@ -1,0 +1,735 @@
+{
+ "bics": {
+  "AAAPBGS1XXX": {
+   "address": "Blvd Todor Aleksandrov 20",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "4851007D5RB6R4HIV903",
+   "name": "АЛАРИК КЕПИТЪЛ"
+  },
+  "AAESBGS1XXX": {
+   "address": "SREDNA GORA 49 / 8",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "8945007D4ZW9B7R88H71",
+   "name": "ASTRA ASSET MANAGEMENT"
+  },
+  "AAMJBGS1XXX": {
+   "address": "бул. Христофор Колумб 43",
+   "city": "София",
+   "country": "BG",
+   "lei": "74780000I7F89N4F3281",
+   "name": "АКТИВА АСЕТ МЕНИДЖМЪНТ"
+  },
+  "ABIEBGS1XXX": {
+   "address": "Княз Борис 1, бул.",
+   "city": "Варна",
+   "country": "BG",
+   "lei": "8945007TB0JVC9EJXT20",
+   "name": "АБВ ИНВЕСТИЦИИ"
+  },
+  "ADCRBGS1XXX": {
+   "address": "str. ул. Червена стена № 7-9",
+   "city": "София",
+   "country": "BG",
+   "lei": "2138003J5QNXXY2V3W55",
+   "name": "\"АДАМАНТ КЕПИТЪЛ ПАРТНЪРС\" АД"
+  },
+  "ALUDBGS2XXX": {
+   "address": "ул. бул. Тодор Александров 20",
+   "city": "София",
+   "country": "BG",
+   "lei": "549300I48OJHSE9OZS95",
+   "name": "Аларик Секюритис"
+  },
+  "AMNMBGS1XXX": {
+   "address": "бул. Христофор Колумб 43",
+   "city": "София",
+   "country": "BG",
+   "lei": "747800G0901HMZE4RR55",
+   "name": "ЕФ АСЕТ МЕНИДЖМЪНТ"
+  },
+  "AVCABGS1XXX": {
+   "address": "ЛЪЧЕЗАР СТАНЧЕВ (ЛИТЕКС ТАУЪР) 3, Fl. 10",
+   "city": "софия",
+   "country": "BG",
+   "lei": "549300TGZX4PLYAP3S87",
+   "name": "ТРЕЙДИНГ 212"
+  },
+  "AVFIBGS1XXX": {
+   "address": "бул. Тодор Александров N 141, ет. 9",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945006N483IFCZMNL10",
+   "name": "АВС ФИНАНС"
+  },
+  "AVJCBGS1XXX": {
+   "address": "бул.Тодор Александров № 73",
+   "city": "София",
+   "country": "BG",
+   "lei": "894500BF9BZU4JWO6P79",
+   "name": "Ви Си Инвестмънт Груп"
+  },
+  "BCRCBGS1XXX": {
+   "address": "101 Aleksandar Stamboliyskil Blvd., Sofia Tower II, fl.5, office 3A",
+   "city": "SO0FIA",
+   "country": "BG",
+   "lei": "747800Z0IC3P66HTQ142",
+   "name": "БАКР - Агенция за кредитен рейтинг"
+  },
+  "BEFNBGS1XXX": {
+   "address": "ул. Вискяр планина 19, ет.2",
+   "city": "София",
+   "country": "BG",
+   "lei": "529900E7ED2Z8WLU4F66",
+   "name": "БЕНЧМАРК ФИНАНС"
+  },
+  "BGUSBGSFXXX": {
+   "address": "2, Slavyanska street",
+   "city": "Sofia City",
+   "country": "BG",
+   "lei": "529900UTZ5VF4APIJR57",
+   "name": "БЪЛГАРО-АМЕРИКАНСКА КРЕДИТНА БАНКА"
+  },
+  "BIGKBGSFXXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "BLITBGS2XXX": {
+   "address": "бул. \"България\" № 81В, ет. 4, ап. 15",
+   "city": "София",
+   "country": "BG",
+   "lei": "254900G2XHIBKDXU1431",
+   "name": "Блусмарт Инвестмънтс АД"
+  },
+  "BNBGBGSFXXX": {
+   "address": "1 Knyaz Alexander I. Platz",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299001WEKCK7E65TI48",
+   "name": "Българска народна банка"
+  },
+  "BNPABGSXXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BPBIBGSFXXX": {
+   "address": "UL. OKOLOVRASTEN PAT, 260",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300IRGNL8Q3O8Y413",
+   "name": "ЮРОБАНК БЪЛГАРИЯ"
+  },
+  "BSBGBGSFXXX": {
+   "address": "41, TZAR BORIS III BLVD",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100W9O3MXIP9PCS03",
+   "name": "БОРИКА АД"
+  },
+  "BUAABGS1XXX": {
+   "address": "14 TSAR OSVOBODITEL BLVD.",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300LV55M0M833HD25",
+   "name": "БУЛБРОКЪРС"
+  },
+  "BUINBGSFXXX": {
+   "address": "София Сребърна 16",
+   "city": "София",
+   "country": "BG",
+   "lei": "259400UB1DGSK7SCP470",
+   "name": "АЛИАНЦ БАНК БЪЛГАРИЯ"
+  },
+  "BUIVBG21XXX": {
+   "address": "PARCHEVICH 9",
+   "city": "VARNA",
+   "country": "BG",
+   "lei": "89450074D1LHX9Y3XT67",
+   "name": "BULEX INVEST"
+  },
+  "BUTKBGS1XXX": {
+   "address": "51A NIKOLA Y.VAPTSAROV BLVD, fl. 1",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "5299009HLC6H9JQPNI29",
+   "name": "ЪП ТРЕНД"
+  },
+  "CAIJBGS1XXX": {
+   "address": "Стефан Караджа 2",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945009A9TFYXUX10X89",
+   "name": "КЕПИТЪЛ ИНВЕСТ"
+  },
+  "CAMJBGS1XXX": {
+   "address": "GSRakovski No 96, fl. 1",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "254900OQWHGEY91VSD63",
+   "name": "Кепитъл Маркетс"
+  },
+  "CECBBGSFXXX": {
+   "address": "Tsarigradsko shose No 87",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299002142DS5ONT5540",
+   "name": "ЦЕНТРАЛНА КООПЕРАТИВНА БАНКА"
+  },
+  "CEDPBGSFXXX": {
+   "address": "6 TRI USHI STR",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "74780000G07H7WL0WI31",
+   "name": "ЦЕНТРАЛЕН ДЕПОЗИТАР АД"
+  },
+  "CITIBGSFXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CNAEBGS1XXX": {
+   "address": "бул. Тодор Александров № 117",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945006MYOJQSDNR0127",
+   "name": "КОНКОРД АСЕТ МЕНИДЖМЪНТ"
+  },
+  "COIJBGS1XXX": {
+   "address": "ул. Алабин № 36, ет. 4",
+   "city": "София",
+   "country": "BG",
+   "lei": "259400YRY78F8IFJ3035",
+   "name": "КОМПАС ИНВЕСТ"
+  },
+  "CPNMBGS1XXX": {
+   "address": "8, Tri Ushi, et. 6",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299003795MPR9UZ1J25",
+   "name": "КАПМАН"
+  },
+  "CPSMBGS1XXX": {
+   "address": "8 TRI USHI STR, FL. 6",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "4851007GFMBTP2MFQW15",
+   "name": "КАПМАН АСЕТ МЕНИДЖМЪНТ"
+  },
+  "CREXBGSFXXX": {
+   "address": "21, Georg Washington Str.",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299005OQIUZZAFLA333",
+   "name": "ТОКУДА БАНК"
+  },
+  "CSMEBGS1XXX": {
+   "address": "бул. \"Цариградско шосе\" № 87",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "8945007CTWSQ193GXD03",
+   "name": "ЦКБ АСЕТС МЕНИДЖМЪНТ"
+  },
+  "DEEABGS1XXX": {
+   "address": "2 Malyovitsa Street, 1st floor",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "213800STLYQPIPETHY46",
+   "name": "Смарт Фънд Асет Мениджмънт"
+  },
+  "DEMIBGSFXXX": {
+   "address": "8, Gen.Eduard Totleben Blvd",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299007I6XULEQYH1B18",
+   "name": "ТЪРГОВСКА БАНКА Д"
+  },
+  "DETTBGS1XXX": {
+   "address": "\"KORAB PLANINA\" 6",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "213800Z9KFBIC4EEGW98",
+   "name": "ДЕЛТАСТОК"
+  },
+  "DIFKBGS1XXX": {
+   "address": "Tzar Assen 7",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "48510000B6SRIZZNRR26",
+   "name": "ДИЛИНГОВА ФИНАНСОВА КОМПАНИЯ"
+  },
+  "DISJBGS1XXX": {
+   "address": "ул. Цар Освободител 8",
+   "city": "София",
+   "country": "BG",
+   "lei": "529900V49HHFDTKMRZ22",
+   "name": "МК Брокерс"
+  },
+  "DPCDBGS2XXX": {
+   "address": "бул./ул. Цариградско шосе № 115А",
+   "city": "Столична",
+   "country": "BG",
+   "lei": "984500BA7940037D6242",
+   "name": "ДАТЕКС ПЕЙМЪНТ ТЕХНОЛОДЖИ"
+  },
+  "EAMGBGS1XXX": {
+   "address": "Str. Г.С. Раковски № 96А",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "549300WZWM393AWUNK20",
+   "name": "ЕКСПАТ АСЕТ МЕНИДЖМЪНТ ЕАД"
+  },
+  "EAPSBGS2XXX": {
+   "address": "ж.к. Люлин 7, бул./ул. бул. „Джавахарлал Неру” № 28, ет. 2, офис 40-46",
+   "city": "Столична",
+   "country": "BG",
+   "lei": "9845002E8E5E888DEO35",
+   "name": "ИЗИ ПЕЙМЪНТ СЪРВИСИЗ"
+  },
+  "EBPBBGS2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "ECFEBG22XXX": {
+   "address": "str. Славянски № 16",
+   "city": "Русе",
+   "country": "BG",
+   "lei": "984500CD4663A969J318",
+   "name": "ЕКОНТ ФИНАНСОВИ УСЛУГИ"
+  },
+  "EEERBGS1XXX": {
+   "address": "ALEXANDER STAMBOLIYSKI BLVD 84-86",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "5493000RSX2413D2TO63",
+   "name": "ЕВЪР ФАЙНЕНШЪЛ"
+  },
+  "ELFGBGS1XXX": {
+   "address": "NO 4, FL. 2, KUZMAN SHAPKAREV STR",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "21380021TLO2CMFTYT54",
+   "name": "ЕЛАНА ФОНД МЕНИДЖМЪНТ"
+  },
+  "ELTABGS1XXX": {
+   "address": "УЛ. КУЗМАН ШАПКАРЕВ 4",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "213800RDGIF6Y5WLOJ02",
+   "name": "ЕЛАНА ТРЕЙДИНГ"
+  },
+  "EUFCBGS1XXX": {
+   "address": "5-ти етаж",
+   "city": "София",
+   "country": "BG",
+   "lei": "5493008YPOF2ZCVQJ061",
+   "name": "Евро-Финанс АД"
+  },
+  "FALSBGS1XXX": {
+   "address": "бул. Тотлебен N 97",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945006IYK9S6V2VZL14",
+   "name": "ИП ФАВОРИТ"
+  },
+  "FFAMBGS1XXX": {
+   "address": "2, Enos str.",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299002694PD6CEZMG66",
+   "name": "ПФБК Асет Мениджмънт"
+  },
+  "FFBHBGS1XXX": {
+   "address": "Enos No 2, fl. 4",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900DFH5RRA8PU9E80",
+   "name": "Първа Финансова Брокерска Къща"
+  },
+  "FINVBGSFXXX": {
+   "address": "NO 111 P, STR. BUL. TSARIGRADSKO SHOSE",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300UY81ESCZJ0GR95",
+   "name": "\"ПЪРВА ИНВЕСТИЦИОННА БАНКА\" АД"
+  },
+  "FIRYBGS1XXX": {
+   "address": "159, TSAR BORIS III BOUL., FL.6",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300ON2S1SHJ78XL05",
+   "name": "ФК ФИНА-С АД"
+  },
+  "FNEXBGS1XXX": {
+   "address": "Industrial Zone Orion, 34, 3020 Street, floor 4",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100IX6YUAAFSAYU72",
+   "name": "Гранд Кепитал ООД"
+  },
+  "FPIJBGS1XXX": {
+   "address": "бул. „ТОДОР АЛЕКСАНДРОВ” № 73",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945007Z03V9YKM35D18",
+   "name": "ФОУКАЛ ПОЙНТ ИНВЕСТМЪНТС"
+  },
+  "GLMKBGS1XXX": {
+   "address": "38 Master Alexy Riletz Strasse",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "549300T0RVNRGTRFB762",
+   "name": "Global Markets OOD"
+  },
+  "IABGBGSFXXX": {
+   "address": "81-83 Todor Alexandrov blvd.",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900RPGHC6DQEQL615",
+   "name": "ИНТЕРНЕШЪНЪЛ АСЕТ БАНК"
+  },
+  "INCJBGS1XXX": {
+   "address": "ул. Стефан Караджа 2",
+   "city": "София",
+   "country": "BG",
+   "lei": "549300V3QHO9FX7LC461",
+   "name": "ИНВЕСТ КЕПИТЪЛ"
+  },
+  "INGBBGSFXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INMKBGSSXXX": {
+   "address": "str. Георги Раковски № 140",
+   "city": "София",
+   "country": "BG",
+   "lei": "549300MWSEJVHQAMN503",
+   "name": "ИП \"ИНТЕРКАПИТАЛ МАРКЕТС\""
+  },
+  "INTFBGSFXXX": {
+   "address": "BUSINESS PARK VARNA, BUILDING B1",
+   "city": "VARNA",
+   "country": "BG",
+   "lei": "529900T17H7IA9SJUK38",
+   "name": "АЙКАРТ АД"
+  },
+  "IORTBGSFXXX": {
+   "address": "85 Bulgaria blvd.",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900N42RG1Q1474762",
+   "name": "ИНВЕСТБАНК"
+  },
+  "IVFMBGS1XXX": {
+   "address": "str. бул. Христофор Колумб № 43",
+   "city": "София",
+   "country": "BG",
+   "lei": "254900PSCFOPH8SBJ277",
+   "name": "\"ИНВЕСТ ФОНД МЕНИДЖМЪНТ\" АД"
+  },
+  "KACABGS1XXX": {
+   "address": "СОФИЯ ХРИСТО БОТЕВ 57",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "259400MZ26PMTB5ZSQ73",
+   "name": "КАРОЛ КАПИТАЛ МЕНИДЖМЪНТ"
+  },
+  "KAOLBGS1XXX": {
+   "address": "СОФИЯ ХРИСТО БОТЕВ 57",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "2594009OZZQZDNQS0M10",
+   "name": "КАРОЛ"
+  },
+  "LTZIBG22XXX": {
+   "address": "str. ул. Атон № 1А, bl. сграда 6, fl. 5, ap. 26",
+   "city": "Пловдив",
+   "country": "BG",
+   "lei": "984500DFZ464CBB5AE37",
+   "name": "ЛТЗ ИНВЕСТМЪНТС"
+  },
+  "LUMIBGS1XXX": {
+   "address": "BUCHAREST 1ST DISTRICT, STR.NICOLAE TITULESCU NR.4-8, 6TH FLOOR",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "549300CGLRBLXD8PLZ18",
+   "name": "BANCA COMERCIALA INTESA SANPAOLO ROMANIA S.A."
+  },
+  "MAJSBG21XXX": {
+   "address": "7A KOLYU FICHETO STR",
+   "city": "PLOVDIV",
+   "country": "BG",
+   "lei": "549300LJO8ORMI8ZWM80",
+   "name": "ЮГ МАРКЕТ"
+  },
+  "MCDABGS1XXX": {
+   "address": "ul. MOSKOVSKA No 19",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900EPTJVDT8IMMK55",
+   "name": "ДСК УПРАВЛЕНИЕ НА АКТИВИ"
+  },
+  "MNCIBGS2XXX": {
+   "address": "51A Sitniyakovo Blvd, Office 3",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "485100Q2NGWGIXNMB290",
+   "name": "МАНИКЯН КЕПИТЪЛ"
+  },
+  "MUAABGS1XXX": {
+   "address": "VRABCHA 10",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100GWOD9PIXVHNO58",
+   "name": "УПРАВЛЯВАЩО ДРУЖЕСТВО ОБЩИНСКА БАНКА АСЕТ МЕНИДЖМЪНТ"
+  },
+  "MYFNBGSFXXX": {
+   "address": "111 P Tzarigradsko shose blvd.",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100MHXT75FGBMVG91",
+   "name": "МАЙФИН"
+  },
+  "NASBBGSFXXX": {
+   "address": "DYAKON IGNATII STR. 1",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300615CPXQO52J309",
+   "name": "БЪЛГАРСКА БАНКА ЗА РАЗВИТИЕ"
+  },
+  "NODABGS1XXX": {
+   "address": "Hristo Belchev str. 28",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900AJUGLKKAJ0HV95",
+   "name": "Де Ново"
+  },
+  "PRCBBGSFXXX": {
+   "address": "T. Aleksandrov Nr. 26",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900NLNI85YIRQX052",
+   "name": "ПроКредит Банк (България)"
+  },
+  "REIABG21XXX": {
+   "address": "Варна СВ. СВ. КОНСТАНТИН И ЕЛЕНА Админ. B",
+   "city": "Варна",
+   "country": "BG",
+   "lei": "2594006NSRRSXP5DNI15",
+   "name": "РЕАЛ ФИНАНС"
+  },
+  "RFAABG21XXX": {
+   "address": "к.к. \"Св. Св. Константин и Елена\", Административна сграда",
+   "city": "ВАРНА",
+   "country": "BG",
+   "lei": "8945007ETYXPC0DWFL87",
+   "name": "РЕАЛ ФИНАНС АСЕТ МЕНИДЖМЪНТ"
+  },
+  "SATGBGS1XXX": {
+   "address": "бул. Тодор Александров 109-115",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945006KT2UZUN1FU941",
+   "name": "СТРАТЕГИЯ АСЕТ МЕНИДЖМЪНТ"
+  },
+  "SATTBGS1XXX": {
+   "address": "БЪЛГАРИЯ 58 / 24",
+   "city": "София",
+   "country": "BG",
+   "lei": "8945007TM3NEM82B8X34",
+   "name": "СЕЛЕКТ АСЕТ МЕНИДЖМЪНТ"
+  },
+  "SKSMBGS1XXX": {
+   "address": "УЛ.ЕКЗАРХ ЙОСИФ 31",
+   "city": "СОФИЯ",
+   "country": "BG",
+   "lei": "254900TUWUA8VFCLD808",
+   "name": "СКАЙ УПРАВЛЕНИЕ НА АКТИВИ АД"
+  },
+  "SOIUBGS1XXX": {
+   "address": "ул. Георги С. Раковски No 140, ет. 4",
+   "city": "София",
+   "country": "BG",
+   "lei": "2138009HCMOFPLJDX642",
+   "name": "СОФИЯ ИНТЕРНЕШЪНЪЛ СЕКЮРИТИЗ"
+  },
+  "SOMBBGSFXXX": {
+   "address": "6, VRABCHA STREET",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "2138007DX2PGI77JX128",
+   "name": "ОБЩИНСКА БАНКА"
+  },
+  "STSABGSFXXX": {
+   "address": "Moskovska Street 19",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900GEH0DAUTAXUA94",
+   "name": "Банка ДСК"
+  },
+  "STVVBGS1XXX": {
+   "address": "BL.29, ENTR. B",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300QZGCE8CXPCBV22",
+   "name": "СТАНДАРТ ИНВЕСТМЪНТ АД"
+  },
+  "TASGBGS1XXX": {
+   "address": "1-ви етаж",
+   "city": "София",
+   "country": "BG",
+   "lei": "549300U9TE44KB7LLW50",
+   "name": "Ди Ви Асет Мениджмънт ЕАД"
+  },
+  "TBIBBGSFXXX": {
+   "address": "Dimitar Hadjikotsev No 52-54",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900KIX7269PVMPY26",
+   "name": "ТИ БИ АЙ Банк"
+  },
+  "TBIEBGS1XXX": {
+   "address": "бул. Цариградско шосе № 101, бл. Бизнес център Актив, ет.партер",
+   "city": "София",
+   "country": "BG",
+   "lei": "549300B0U0OFPCO3XJ79",
+   "name": "Стелар Бизнес Солюшънс"
+  },
+  "TCZBBGSFXXX": {
+   "address": "FINANSKENT MAHALLESI, FINANS CADDESI 44/A",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800K5KTZFSUS8MR51",
+   "name": "TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"
+  },
+  "TEPJBGSFXXX": {
+   "address": "Todor Alexandrov Blvd 20",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900MQPROZR0XRKK24",
+   "name": "Тенен Пеймънтс"
+  },
+  "TESMBGS1XXX": {
+   "address": "TODOR ALEXANDROV 117",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100XSGAPEC3B0UB30",
+   "name": "ТЕКСИМ АСЕТ МЕНИДЖМЪНТ"
+  },
+  "TESTBGS1XXX": {
+   "address": "AKSAKOV 28, FLOOR 2, AP.5",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "4851007RRBMQ08CSIL73",
+   "name": "ТРЕНД АСЕТ МЕНИДЖМЪНТ АД"
+  },
+  "TEXIBGSFXXX": {
+   "address": "117 \"Todor Alexandrov\" Blvd.",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900EKPN8EYA3AX590",
+   "name": "ТЕКСИМ БАНК"
+  },
+  "THRIBGS2XXX": {
+   "address": "r. Младост 4, str. Околовръстен път № 251Г,ММ Бизнес Център, fl. 4",
+   "city": "Столична",
+   "country": "BG",
+   "lei": "9845002ADD2WF743C826",
+   "name": "Трейшън Инвест"
+  },
+  "TRIVBGS1XXX": {
+   "address": "8 Silistra Str.",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "485100K88SFI7LR6CO65",
+   "name": "ТРАНСКАРТ ФАЙНЕНШЪЛ СЪРВИСИС АД"
+  },
+  "UBBSBGSFXXX": {
+   "address": "Vitosha 89 B",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "5299000PCY1EP8QJFV48",
+   "name": "ОБЕДИНЕНА БЪЛГАРСКА БАНКА"
+  },
+  "UGMJBG21XXX": {
+   "address": "7-a, kolio Ficheto",
+   "city": "PLOVDIV",
+   "country": "BG",
+   "lei": "8945006G6SDYP7527L35",
+   "name": "ЮГ МАРКЕТ ФОНД МЕНИДЖМЪНТ - ЕАД"
+  },
+  "UNCRBGSFXXX": {
+   "address": "7 SVETA NEDELYA SQ",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "549300Z7V2WOFIMUEK50",
+   "name": "УНИКРЕДИТ БУЛБАНК"
+  },
+  "VAFEBG21XXX": {
+   "address": "ul. Makedoniya № 52",
+   "city": "Varna",
+   "country": "BG",
+   "lei": "529900H1OT06BP9DAT78",
+   "name": "ВАРЧЕВ ФИНАНС"
+  },
+  "VGAGBGSFXXX": {
+   "address": "Große Elbstraße 39",
+   "city": "Hamburg",
+   "country": "DE",
+   "lei": "529900BIK4WRWS06MR52",
+   "name": "Ascory Bank AG"
+  },
+  "VMCEBG21XXX": {
+   "address": "VLADISLAV VARNENCHIK 186, FLOOR 3",
+   "city": "VARNA",
+   "country": "BG",
+   "lei": "4851005ESWF3CGFC7G38",
+   "name": "ВАРЧЕВ МЕНИДЖИНГ КОМПАНИ"
+  },
+  "VPAYBGS2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "XBULBGS1XXX": {
+   "address": "6, TRI USHI",
+   "city": "SOFIA",
+   "country": "BG",
+   "lei": "747800W0XA9OV4MSRW74",
+   "name": "БЪЛГАРСКА ФОНДОВА БОРСА"
+  },
+  "ZAFIBG21XXX": {
+   "address": "DOBRUDJA № 10, ENT. B, FL. 2",
+   "city": "HASKOVO",
+   "country": "BG",
+   "lei": "213800AU3TK8WLTHMK32",
+   "name": "ЗАГОРА ФИНАКОРП АД"
+  },
+  "ZLLCBGS1XXX": {
+   "address": "бул. “Тодор Александров” № 73, ет. 3",
+   "city": "София",
+   "country": "BG",
+   "lei": "894500ET7EVVPT92EP37",
+   "name": "ЗЛАТЕН ЛЕВ КАПИТАЛ"
+  }
+ },
+ "country": "BG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

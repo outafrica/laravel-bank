@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "CDCGWF2MXXX": {
+   "address": "56 RUE DE LILLE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500Q2PFTTP0Y5QL44",
+   "name": "CAISSE DES DEPOTS ET CONSIGNATIONS"
+  },
+  "INDDWF21XXX": {
+   "address": "164 RUE DE RIVOLI",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500SFMNPPQ97EO325",
+   "name": "INSTITUT D'EMISSION D'OUTRE-MER"
+  },
+  "WAFTWF21XXX": {
+   "address": "MATA'UTU HAHAKE",
+   "city": "MATA UTU",
+   "country": "WF",
+   "lei": "529900JJNTINV5OPR895",
+   "name": "BANQUE DE WALLIS ET FUTUNA"
+  }
+ },
+ "country": "WF",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

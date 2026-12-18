@@ -1,0 +1,63 @@
+{
+ "bics": {
+  "BCIMDJJXXXX": {
+   "address": "BOÎTE POSTALE 2122",
+   "city": "DJIBOUTI",
+   "country": "DJ",
+   "lei": "5493001YYG3UPV5AZD29",
+   "name": "BANQUE POUR LE COMMERCE ET L'INDUSTRIE MER-ROUGE"
+  },
+  "BKCHDJJDXXX": {
+   "address": "ZONE INDUSTRIELLE SUD",
+   "city": "DJIBOUTI",
+   "country": "DJ",
+   "lei": "549300AJ1Q8WP58TPP33",
+   "name": "BANQUE DE CHINE (DJIBOUTI) S.A."
+  },
+  "BMISDJJDXXX": {
+   "address": "151 Mohamed Farid st",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "549300ZW0H9ORV7CWL52",
+   "name": "بنك مصر ش.م.م."
+  },
+  "CACDDJJDXXX": {
+   "address": "IMMEUBLE DAR-AL-KARAM",
+   "city": "DJIBOUTI",
+   "country": "DJ",
+   "lei": "54930093MNT6UWNWI306",
+   "name": "CAC INTERNATIONAL BANK"
+  },
+  "EABDDJJDXXX": {
+   "address": "2l, Ploce du27",
+   "city": "Djibouti",
+   "country": "DJ",
+   "lei": "254900GINSFG7HCO9A13",
+   "name": "East Africa Bank"
+  },
+  "EXTNDJJDXXX": {
+   "address": "Exim House",
+   "city": "Djibouti",
+   "country": "DJ",
+   "lei": "254900TEZ4QAHQICVG09",
+   "name": "EXIM BANK (DJIBOUTI) SA"
+  },
+  "ISEADJJDXXX": {
+   "address": "AVENUE PIERRE PASCAL",
+   "city": "DJIBOUTI",
+   "country": "DJ",
+   "lei": "549300UFT67YZ4UOSZ02",
+   "name": "SALAAM AFRICAN BANK SA"
+  },
+  "MRINDJJDXXX": {
+   "address": "10 PLACE LAGARDE",
+   "city": "DJIBOUTI CITY",
+   "country": "DJ",
+   "lei": "213800YDKF8QAT7S7R14",
+   "name": "BANK OF AFRICA MER ROUGE SA"
+  }
+ },
+ "country": "DJ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

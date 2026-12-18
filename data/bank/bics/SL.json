@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "ABSFSLFRXXX": {
+   "address": "30, Siaka Stevens Street",
+   "city": "Freetown",
+   "country": "SL",
+   "lei": "254900S9RUZCQQBOY679",
+   "name": "Access Bank (SL) Limited"
+  },
+  "ECOCSLFRXXX": {
+   "address": "3 Charlotte Street",
+   "city": "Freetown",
+   "country": "SL",
+   "lei": "254900TR3TYJYAR82U03",
+   "name": "Ecobank Sierra Leone Limited"
+  }
+ },
+ "country": "SL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "CITILRL1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "ECOCLRLMXXX": {
+   "address": "B/W Randall & Ashman Opp. Old Masion",
+   "city": "Monrovia",
+   "country": "LR",
+   "lei": "254900ZNFT68JR9KGI39",
+   "name": "Ecobank Liberia Limited"
+  },
+  "PHBXLRLMXXX": {
+   "address": "5th Street Sinkor",
+   "city": "Monrovia",
+   "country": "LR",
+   "lei": "894500C0YWF34XFNG766",
+   "name": "Bloom Bank Africa Liberia Limited"
+  }
+ },
+ "country": "LR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

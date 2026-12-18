@@ -1,0 +1,427 @@
+{
+ "bics": {
+  "AFALGGS2XXX": {
+   "address": "PO BOX 60, FOURTH FLOOR",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800WB16RTWVWRXQ16",
+   "name": "IQ EQ FUND SERVICES (GUERNSEY) LIMITED"
+  },
+  "AFALGGSPXXX": {
+   "address": "PO BOX 60, FOURTH FLOOR",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800WB16RTWVWRXQ16",
+   "name": "IQ EQ FUND SERVICES (GUERNSEY) LIMITED"
+  },
+  "ASBGGGSPXXX": {
+   "address": "Suite 1, Block C",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "2549006V9LWC0F2YJT14",
+   "name": "Bank Aston Limited"
+  },
+  "ASGUGGS2XXX": {
+   "address": "C1, Hirzel Court",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "254900TMZJOR98MCAQ11",
+   "name": "Aston CM (Guernsey) Limited"
+  },
+  "BAERGGSPXXX": {
+   "address": "Bahnhofstrasse 36",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "PNWU8O0BLT17BBV61Y18",
+   "name": "Bank Julius Bär & Co. AG"
+  },
+  "BARCGGS10S2": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCGGS10WG": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCGGS1XXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BBCOGGSPXXX": {
+   "address": "PO BOX 71",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "549300CACBCAF4N7SH07",
+   "name": "NORTHERN TRUST (GUERNSEY) LIMITED"
+  },
+  "BCPGGGSPXXX": {
+   "address": "PO BOX 404, TRAFALGAR COURT, LES BANQUES",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "549300Z3L8G427TKJN33",
+   "name": "BC PARTNERS HOLDINGS LIMITED"
+  },
+  "BLICGGSXXXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "BNTBGGSXXXX": {
+   "address": "P.O. BOX 25, MARTELLO COURT",
+   "city": "ST. PETER PORT",
+   "country": "GG",
+   "lei": "2138007LUPBTFEH45U88",
+   "name": "BUTTERFIELD BANK (CHANNEL ISLANDS) LIMITED"
+  },
+  "BPPBGGS1XXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "CGWIGGSPXXX": {
+   "address": "DOREY COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "21380098NKAKODAG8W73",
+   "name": "CANACCORD GENUITY WEALTH (INTERNATIONAL) LIMITED"
+  },
+  "CNFAGGS2XXX": {
+   "address": "SARNIA HOUSE",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800C1QJ4I6OQHJ146",
+   "name": "CONFIANCE LIMITED"
+  },
+  "COLTGGS1XXX": {
+   "address": "DOREY COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "21380098NKAKODAG8W73",
+   "name": "CANACCORD GENUITY WEALTH (INTERNATIONAL) LIMITED"
+  },
+  "COYBGGS2XXX": {
+   "address": "ODDFELLOWS HALL",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800H16XOZFB815138",
+   "name": "CORNER BANK LTD, GUERNSEY BRANCH"
+  },
+  "EFGBGGSPXXX": {
+   "address": "PO BOX 603, EFG HOUSE",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800ZYGBT68NCM6Q12",
+   "name": "EFG PRIVATE BANK (CHANNEL ISLANDS) LIMITED"
+  },
+  "EFGFGGSPXXX": {
+   "address": "Level 1",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "549300SCKU4B0LXWV721",
+   "name": "Leonteq Securities AG (Guernsey Branch)"
+  },
+  "ETHNGGS1XXX": {
+   "address": "86 EOLOU STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "5UMCZOEYKCVFAW8ZLO05",
+   "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε."
+  },
+  "FIRNGGSPXXX": {
+   "address": "P O BOX 602",
+   "city": "SAINT PETER PORT",
+   "country": "GG",
+   "lei": "549300DVLV9DUMK9FV76",
+   "name": "FIRSTRAND BANK LIMITED, GUERNSEY BRANCH"
+  },
+  "GFFMGGS1XXX": {
+   "address": "FIRST FLOOR, DOREY COURT, ELIZABETH AVENUE",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "21380038XUUU6JI5WI02",
+   "name": "NINETY ONE GUERNSEY LIMITED"
+  },
+  "GMGUGGSPXXX": {
+   "address": "Glategny Court",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "254900Y57D1K0R7PLT13",
+   "name": "Investec Bank (Channel Islands) Limited"
+  },
+  "GREIGGS1XXX": {
+   "address": "DOREY COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "21380098NKAKODAG8W73",
+   "name": "CANACCORD GENUITY WEALTH (INTERNATIONAL) LIMITED"
+  },
+  "GRGUGGSPXXX": {
+   "address": "WEIGHBRIDGE HOUSE",
+   "city": "ST. PETER PORT",
+   "country": "GG",
+   "lei": "9845006D597B09FAI807",
+   "name": "Gravity Group Limited"
+  },
+  "HAMBGGSPXXX": {
+   "address": "ONE BANK STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "549300KR3CB1AXT4LT74",
+   "name": "UNION BANCAIRE PRIVEE (UK) LIMITED"
+  },
+  "LIWEGGB1XXX": {
+   "address": "1ST FLOOR, ROYAL CHAMBERS",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "21380086HP4FCV669J97",
+   "name": "LIBERUM WEALTH LIMITED"
+  },
+  "LOYDGGS1001": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1002": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1003": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1004": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1005": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1006": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1007": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS1XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDGGS2XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "MIDLGGS101A": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLGGS101B": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLGGS101C": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLGGS101D": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLGGS101E": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLGGS1XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "NETMGGS2XXX": {
+   "address": "PO BOX 296 Regency Court, Glategny Esplanade, St Peter Port",
+   "city": "Guernsey",
+   "country": "GG",
+   "lei": "549300BX4TGA2STJHH03",
+   "name": "NERINE TRUST COMPANY LIMITED"
+  },
+  "NREIGGSPXXX": {
+   "address": "Level 5, Mill Court",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "549300AUKCCP620VUG64",
+   "name": "Nomura Reinsurance 1 IC Limited"
+  },
+  "OAKTGGSPXXX": {
+   "address": "Oak House",
+   "city": "St Peter Port",
+   "country": "GG",
+   "lei": "254900AVAVLK0058RW26",
+   "name": "Oak Trust (Guernsey) Limited"
+  },
+  "ODWMGGS1XXX": {
+   "address": "LEVEL 3, ST JULIAN'S COURT, ST JULIAN'S AVENUE",
+   "city": "SAINT PETER PORT",
+   "country": "GG",
+   "lei": "549300FJA5MR6Q1FPS46",
+   "name": "ODEY WEALTH MANAGEMENT (C.I.) LIMITED"
+  },
+  "PRDGGGSPXXX": {
+   "address": "PO BOX 321, ROYAL BANK PLACE",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800SIBC5KH8VFX532",
+   "name": "PRICEWATERHOUSECOOPERS (MIDDLE EAST GROUP) LIMITED"
+  },
+  "PXISGGSPXXX": {
+   "address": "REGENCY COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "2138007TW2T6EAHOTJ15",
+   "name": "PRAXISIFM TRUST LIMITED"
+  },
+  "PXISGGSXXXX": {
+   "address": "REGENCY COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "2138007TW2T6EAHOTJ15",
+   "name": "PRAXISIFM TRUST LIMITED"
+  },
+  "RAVEGGSPXXX": {
+   "address": "PO BOX 222, 20 NEW STREET",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800K6VJ62SKV9VL48",
+   "name": "TITAN WEALTH (CI) LIMITED"
+  },
+  "RBOSGG21XXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSGGS1029": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSGGS1886": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSGGSPXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSGGSXXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "ROTHGGSPXXX": {
+   "address": "ST. JULIAN'S COURT",
+   "city": "SAINT PETER PORT",
+   "country": "GG",
+   "lei": "549300XRKUVU11ECMD71",
+   "name": "ROTHSCHILD & CO BANK INTERNATIONAL LIMITED"
+  },
+  "SARAGGSPXXX": {
+   "address": "P.O. BOX 348, 1ST FLOOR",
+   "city": "ST. PETER PORT",
+   "country": "GG",
+   "lei": "21380064L66MSMCOHV48",
+   "name": "BANK J. SAFRA SARASIN LIMITED, GUERNSEY BRANCH"
+  },
+  "SCHDGGSPXXX": {
+   "address": "P.O. BOX 334 REGENCY COURT GLATEGNY ESPLANADE",
+   "city": "SAINT PETER PORT",
+   "country": "GG",
+   "lei": "5493003UV8YK5KL5HT27",
+   "name": "SCHRODERS (C.I.) LIMITED"
+  },
+  "SIMGGGS1XXX": {
+   "address": "PO BOX 255, TRAFALGAR COURT",
+   "city": "ST PETER PORT",
+   "country": "GG",
+   "lei": "213800NRHA6N6788C286",
+   "name": "SCHRODER INVESTMENT MANAGEMENT (GUERNSEY) LIMITED"
+  },
+  "UBPGGGSPXXX": {
+   "address": "ONE BANK STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "549300KR3CB1AXT4LT74",
+   "name": "UNION BANCAIRE PRIVEE (UK) LIMITED"
+  }
+ },
+ "country": "GG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

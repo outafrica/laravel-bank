@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "CBLELSMXXXX": {
+   "address": "Corner Airport & Moshoeshoe Roads",
+   "city": "Maseru",
+   "country": "LS",
+   "lei": "2549000TI4IJJKZA8M91",
+   "name": "Central Bank Of Lesotho"
+  },
+  "SBICLSMXXXX": {
+   "address": "Bank Building",
+   "city": "Maseru",
+   "country": "LS",
+   "lei": "254900ZY2R9BTDHOAR90",
+   "name": "STANDARD LESOTHO BANK LTD"
+  }
+ },
+ "country": "LS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

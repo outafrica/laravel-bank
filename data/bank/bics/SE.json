@@ -1,0 +1,1694 @@
+{
+ "bics": {
+  "AABBSE22XXX": {
+   "address": "Broderna Ugglas Gata",
+   "city": "Linkoping",
+   "country": "SE",
+   "lei": "549300ZHO4JCQQI13M69",
+   "name": "SAAB Aktiebolag"
+  },
+  "AAFCSEMMXXX": {
+   "address": "PULPETGATAN 20",
+   "city": "MALMO",
+   "country": "SE",
+   "lei": "549300CJLSRN0BOE2N78",
+   "name": "AARHUSKARLSHAMN FINANCE AB"
+  },
+  "AAFESES2XXX": {
+   "address": "Box 70340",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300Z8OG67W8DBH881",
+   "name": "ASSA ABLOY Financial Services AB"
+  },
+  "AAMISEG1XXX": {
+   "address": "Drottninggatan 71",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300SVES86KMRYW688",
+   "name": "Ability Asset Management Scandinavia Aktiebolag"
+  },
+  "ABUCSES1XXX": {
+   "address": "Regeringsgatan 25, plan 8",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FMOYCQNLVRRP95",
+   "name": "ABG Sundal Collier AB"
+  },
+  "ABVOSEGGXXX": {
+   "address": "Vastra Gotaland",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300HGV012CNC8JD22",
+   "name": "Aktiebolaget Volvo"
+  },
+  "AFAISESSXXX": {
+   "address": "C/O Afa Försäkring tjänstepensionsaktiebolag",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300V54X1NJ9FZXW98",
+   "name": "Afa Försäkring tjänstepensionsaktiebolag"
+  },
+  "AGNTSES2XXX": {
+   "address": "Kungsgatan 3",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300WZMFF1RXV1FD47",
+   "name": "Agenta Investment Management AB"
+  },
+  "AIVESES1XXX": {
+   "address": "Box 7785",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300CGKM4BC1DNJK63",
+   "name": "Aktieinvest FK AB"
+  },
+  "AKNVSES1XXX": {
+   "address": "Box 16066",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300LSYQGRUUNKDU12",
+   "name": "Nineteen Private Capital AB"
+  },
+  "ALKFSES1XXX": {
+   "address": "Klara Norra Kyrkogata 29",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800XR4JOMD5RMVH93",
+   "name": "Alfa Kraft Fonder AB"
+  },
+  "ALKSSES1XXX": {
+   "address": "C/O Advokatfirman DLA Piper Sweden KB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300KJD6WXP2OOPT58",
+   "name": "Pepins Sweden AB"
+  },
+  "ALORSES1XXX": {
+   "address": "Birger Jarlsgatan 55, 2 tr",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "635400RFMJ6VY7ILFP84",
+   "name": "Alsback Forvaltning AB"
+  },
+  "ALTASESSXXX": {
+   "address": "Regeringsgatan 107",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493003P9RHFT66VQS66",
+   "name": "Alecta Tjänstepension Ömsesidigt"
+  },
+  "ALYNSE22XXX": {
+   "address": "Box 73",
+   "city": "Lund",
+   "country": "SE",
+   "lei": "549300JCAG8ICQAUC638",
+   "name": "Alfa Laval Treasury International AB (publ)"
+  },
+  "AMFDSES1XXX": {
+   "address": "Klara Sodra Kyrkogata 18",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300J6GFO6DALBE134",
+   "name": "AMF Fonder AB"
+  },
+  "AMPNSES1XXX": {
+   "address": "Klara Sodra Kyrkogata 18",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930085BFZPCZ115298",
+   "name": "AMF Tjänstepension AB"
+  },
+  "ANAFSEG1XXX": {
+   "address": "C/O Andra AP-fonden",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "OYBTEPGMMVOOBN382445",
+   "name": "Andra AP-fonden"
+  },
+  "ANNISES1XXX": {
+   "address": "SANDHAMNSGATAN 63A",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800NSS3EIP9IEMK16",
+   "name": "ALNAIR AB"
+  },
+  "APSCSES1XXX": {
+   "address": "MAILBOX 642",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "2138004XB9VDV2ENW753",
+   "name": "APS CAPITAL AB"
+  },
+  "AQFOSE21XXX": {
+   "address": "Box 7461",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300QHMHYHV6PN4S68",
+   "name": "Aqurat Fondkommission AB"
+  },
+  "ASABSESSXXX": {
+   "address": "Box 70",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "529900329VS14ZIML164",
+   "name": "SSAB AB"
+  },
+  "ASMKSES1XXX": {
+   "address": "Strandvägen 5B",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300OW8GZUKSGDZF75",
+   "name": "CB Asset Management Aktiebolag"
+  },
+  "ATIISE21XXX": {
+   "address": "Norra Vallgatan 64",
+   "city": "MALMÖ",
+   "country": "SE",
+   "lei": "984500AVFD6D009F6D82",
+   "name": "Sedermera Corporate Finance AB"
+  },
+  "ATLPSESSXXX": {
+   "address": "NACKA KOMMUN, STOCKHOLMS LÄN",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800T8PC8Q4FYJZR07",
+   "name": "ATLAS COPCO AKTIEBOLAG"
+  },
+  "AUTBSESSXXX": {
+   "address": "Box 70381",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493005BQW8MFXOWCZ07",
+   "name": "Autoliv Aktiebolag"
+  },
+  "AVANSESXXXX": {
+   "address": "BOX 1399",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493009VJC01E4H6HH77",
+   "name": "Avanza Bank AB"
+  },
+  "AVZASES1XXX": {
+   "address": "Box 1399",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300MBWR5H8SIJLE03",
+   "name": "Avanza Bank Holding AB"
+  },
+  "BAUBSES1XXX": {
+   "address": "Holländargatan 10",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "6367004XPYLNNNNXZL49",
+   "name": "Bankomat AB"
+  },
+  "BCIRSE22XXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "BIGKSES1XXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "BIHPSES2XXX": {
+   "address": "KUNGSGATAN 8",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "8945005KXR8O1G3DE373",
+   "name": "Billhop AB"
+  },
+  "BKABSE22XXX": {
+   "address": "Box 703",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "549300YJUYJ9A24RXL71",
+   "name": "Billerud Aktiebolag (publ)"
+  },
+  "BKCHSESSXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BLIGSES1XXX": {
+   "address": "MALMSKILLNADSGATAN 32",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300G82IHLL5I26H31",
+   "name": "BLACKROCK INVESTMENT MANAGEMENT (UK) LIMITED, STOCKHOLM FILIAL"
+  },
+  "BNPASESSXXX": {
+   "address": "Box 1171",
+   "city": "Kista",
+   "country": "SE",
+   "lei": "549300PBUN0RPL1FYV60",
+   "name": "Express Bank Sverige Filial"
+  },
+  "BRMUSES1XXX": {
+   "address": "BOX 7030",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800GWQW3S3JI32H60",
+   "name": "BRUMMER MULTI-STRATEGY AB"
+  },
+  "BRPSSES1XXX": {
+   "address": "NORRMALMSTORG 14",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800XLPZI6PECOUC58",
+   "name": "BRUMMER & PARTNERS AB"
+  },
+  "BRTESESSXXX": {
+   "address": "Linnégatan 5",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "8945007N5HWPQH56RV83",
+   "name": "Brite AB"
+  },
+  "BSNOSESSXXX": {
+   "address": "Strandveien 18",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "549300A08LH2961IPN13",
+   "name": "SANTANDER CONSUMER BANK AS"
+  },
+  "BSTPSESSXXX": {
+   "address": "Box 23138",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493004FETDD2Z2FY510",
+   "name": "Enity Bank Group AB (publ)"
+  },
+  "BSUISESSXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "BURDSES1XXX": {
+   "address": "Tollbugata 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZXHDL433",
+   "name": "OSLO BØRS ASA"
+  },
+  "CARNSES2XXX": {
+   "address": "C/O Carnegie Investment Bank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900BR5NZNQZEVQ417",
+   "name": "DNB Carnegie Investment Bank AB"
+  },
+  "CCTKSE22XXX": {
+   "address": "Stockholms Brevboxar 1803",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "984500B1411F2EA83J70",
+   "name": "CAB CAPITAL TRUST Kommanditbolag"
+  },
+  "CFNNSESSXXX": {
+   "address": "Regeringsgatan 56",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300HW6Q43WKYCB077",
+   "name": "Carnegie Fonder AB"
+  },
+  "CITISESXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CMSFSES1XXX": {
+   "address": "133 HOUNDSDITCH",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800IU529ADVZ1GL50",
+   "name": "CMC MARKETS UK PLC"
+  },
+  "COONSES1XXX": {
+   "address": "Box 3317",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493005EHQXZDZVUXS17",
+   "name": "Coeli Asset Management AB"
+  },
+  "CWMNSES1XXX": {
+   "address": "Box 3317",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300HYJ8M4BZGBVY86",
+   "name": "Coeli Wealth Management AB"
+  },
+  "DABASESXXXX": {
+   "address": "Box 7523",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300PLIQC17ABD1N68",
+   "name": "Danske Bank A/S, Danmark, Sverige Filial"
+  },
+  "DAHLSES1XXX": {
+   "address": "Box 7523",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300R24NNCTGT7CW53",
+   "name": "Danske Hypotek AB (publ)"
+  },
+  "DNBASE21XXX": {
+   "address": "SE 105 88",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300OY8LKCT4PMVP79",
+   "name": "DNB Asset Management AB"
+  },
+  "DNBASESXXXX": {
+   "address": "Dronning Eufemias gate 30",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300GKFG0RYRRQ1414",
+   "name": "DNB BANK ASA"
+  },
+  "EGSVSEM1XXX": {
+   "address": "Neptunigatan 70",
+   "city": "MALMÖ",
+   "country": "SE",
+   "lei": "529900SNBQ8EYP5AWC57",
+   "name": "Axpo Sverige Aktiebolag"
+  },
+  "EKMLSE2SXXX": {
+   "address": "Box 19188",
+   "city": "Södertälje",
+   "country": "SE",
+   "lei": "5493004BIDJYKO7H1O08",
+   "name": "Ekobanken medlemsbank"
+  },
+  "EKTKSES2XXX": {
+   "address": "Englebrektsgatan 9-11",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "894500N5REQHTHDFN695",
+   "name": "Europeisk Kommersiell Trust Kommandibolag"
+  },
+  "ELETSES1XXX": {
+   "address": "Sankt Goransgatan 143",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300Y3HHZB1ZGFPJ93",
+   "name": "Aktiebolaget Electrolux"
+  },
+  "ELKTSESSXXX": {
+   "address": "Box 7593",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930044O54BK617EP80",
+   "name": "Elekta AB (publ)"
+  },
+  "ELLFSESSXXX": {
+   "address": "Tegeluddsvägen 11-13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300C6TUMDXNOVXS82",
+   "name": "Länsförsäkringar Bank Aktiebolag"
+  },
+  "ELMASES1XXX": {
+   "address": "Box 55635",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300F4W38GKH4BOS71",
+   "name": "Elementa Management AB"
+  },
+  "EMIOSES1XXX": {
+   "address": "Biblioteksgatan 3, 3 tr",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300Q65OLJQDCR6033",
+   "name": "Eminova Fondkommission AB"
+  },
+  "EPRCSE22XXX": {
+   "address": "P.O. Box 4015",
+   "city": "Nacka",
+   "country": "SE",
+   "lei": "5493004Q73OEYW1SPE91",
+   "name": "Epiroc Aktiebolag"
+  },
+  "EQTSSESSXXX": {
+   "address": "BOX 16409",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "213800U7P9GOIRKCTB34",
+   "name": "EQT AB"
+  },
+  "ERPFSES2XXX": {
+   "address": "Box 7405",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300ZI0VP87LWFWK38",
+   "name": "EP Bank AB"
+  },
+  "ESSESESSXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "ETRYSESSXXX": {
+   "address": "Box 200",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300GMW50UQLFLHV20",
+   "name": "Essity Treasury AB"
+  },
+  "EUOLSES1XXX": {
+   "address": "Box 17026",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300DC0M8DMLX0G290",
+   "name": "Bambora AB"
+  },
+  "EUPTSES1XXX": {
+   "address": "Flaggan 1072",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "222100J8J1P6R6T1AQ07",
+   "name": "European Private Trust Kommanditbolag"
+  },
+  "EVATSES1XXX": {
+   "address": "Bulevardi 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700VK1NB8HRGTQH74",
+   "name": "Alisa Pankki Oyj"
+  },
+  "EYFOSEG1XXX": {
+   "address": "Lilla Nygatan 2",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300BMVV7VTFX98010",
+   "name": "Partner Fondkommission AB"
+  },
+  "FOAPSES1XXX": {
+   "address": "BOX 16294",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300UWFMHLVSNJ8978",
+   "name": "FÖRSTA AP-FONDEN"
+  },
+  "FOIRSES1XXX": {
+   "address": "C/O Försäkringsaktiebolaget Agria (publ)",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300Y3H3YIK6S2H942",
+   "name": "Försäkringsaktiebolaget Agria (publ)"
+  },
+  "FOUFSES1XXX": {
+   "address": "Lästmakargatan 22",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300J0U7C8RDJRQX84",
+   "name": "Max Matthiessen Värdepapper AB"
+  },
+  "FRTDSES2XXX": {
+   "address": "Postbox 2049",
+   "city": "Saltsjo-Boo",
+   "country": "SE",
+   "lei": "254900YYOWJ536R87582",
+   "name": "Freetrade Europa AB"
+  },
+  "FTSBSESSXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GAFKSES1XXX": {
+   "address": "Box 7364",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300SUPDLSXO6YWJ42",
+   "name": "Garantum Fondkommission Aktiebolag"
+  },
+  "GIFVSE21XXX": {
+   "address": "Stora Torget 3",
+   "city": "Linköping",
+   "country": "SE",
+   "lei": "5493000BL5KNTG8LNU32",
+   "name": "Global Invest Finansförmedling Sverige AB"
+  },
+  "GLSYSES2XXX": {
+   "address": "C/O Gamla Livförsäkringsaktiebolaget SEB Trygg Liv (publ)",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493007QZK2UFPJ6NV33",
+   "name": "Gamla Livförsäkringsaktiebolaget SEB Trygg Liv (publ)"
+  },
+  "GOEESES1XXX": {
+   "address": "MÄSTER SAMUELSGATAN 42 5 TR",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300NUBCPBLVYI6F75",
+   "name": "Gottex Securities AB"
+  },
+  "GSSKSES1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "GSTASEG1XXX": {
+   "address": "KOPMANSGATAN 20",
+   "city": "GÖTEBORG",
+   "country": "SE",
+   "lei": "2138006NIWZKTBTEQ490",
+   "name": "GÖTEBORGS STAD"
+  },
+  "GTRESEGGXXX": {
+   "address": "Lindholmspiren 7",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "5493005MEHCF72DWPT16",
+   "name": "Getinge Treasury AB"
+  },
+  "GUWKSES1XXX": {
+   "address": "Kungsgatan 62, 4tr",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300DDJSGA38RBYY14",
+   "name": "Günther & Wikberg Kapitalförvaltning AB"
+  },
+  "HAAFSES1XXX": {
+   "address": "Jungfrugatan 35",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300G4CQJMNBDGI305",
+   "name": "Bergs Securities AB"
+  },
+  "HANDSESSXXX": {
+   "address": "C/O Svenska Handelsbanken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "NHBDILHZTYCNBV5UYZ31",
+   "name": "Svenska Handelsbanken AB"
+  },
+  "HEMASES1XXX": {
+   "address": "Mäster Samuelsgatan 46 A",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "529900O5RR7R39FRDM42",
+   "name": "H & M Hennes & Mauritz AB"
+  },
+  "HESRSES1XXX": {
+   "address": "Hewlett Packard Enterprise AB",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "5493000HZ5LD7S594M08",
+   "name": "Hewlett-Packard, Sverige, Aktiebolag"
+  },
+  "HIAASES1XXX": {
+   "address": "C/O HENRIC ANKARCRONA",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300SH2TNOYSD2NI40",
+   "name": "Hinc Asset Management AB"
+  },
+  "HMHMSESSXXX": {
+   "address": "Mäster Samuelsgatan 46 A",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "213800YUV362W4E1LP46",
+   "name": "H & M Hennes & Mauritz GBC AB"
+  },
+  "HUKASES1XXX": {
+   "address": "Box 5769",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300GA3RS3DYEQGU89",
+   "name": "Humle Kapitalförvaltning AB"
+  },
+  "IBCASES1XXX": {
+   "address": "Box 4075",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "54930000FBL4N1E6OH14",
+   "name": "ICA BANKEN AB"
+  },
+  "IFHLSES1XXX": {
+   "address": "C/O If Koncernjuridik",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930050EIFH3WMNHK29",
+   "name": "If Skadeförsäkring Holding AB (publ)"
+  },
+  "IFLFSES1XXX": {
+   "address": "c/o IF Livförsäkring AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300DVVBP5RUR81I12",
+   "name": "IF Livförsäkring AB"
+  },
+  "IFPCSES1XXX": {
+   "address": "C/O If Skadeförsäkring AB (publ)",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493000HIT9G4VHYFR25",
+   "name": "If Skadeförsäkring AB (publ)"
+  },
+  "IKANSE21XXX": {
+   "address": "Box 31066",
+   "city": "Malmö",
+   "country": "SE",
+   "lei": "5493004D82XDFVPWQJ91",
+   "name": "Ikano Bank AB (publ)"
+  },
+  "IKCPSEM1XXX": {
+   "address": "KUNGSGATAN 6 VÅN 5",
+   "city": "Malmö",
+   "country": "SE",
+   "lei": "549300KANWUH74ELG813",
+   "name": "IKC Capital AB"
+  },
+  "INLASES1XXX": {
+   "address": "Box 2015",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493006RC2FVJUZW4Q16",
+   "name": "Catella Bank Filial"
+  },
+  "INPPSES1XXX": {
+   "address": "Box 24131",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FD2MYRJTMNZG42",
+   "name": "Indecap AB"
+  },
+  "INUFSES1XXX": {
+   "address": "Arsenalsgatan 8C",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300B7H0E251VLNX71",
+   "name": "Aktiebolaget Investor Group Finance"
+  },
+  "ISAESESSXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "ISESSES1XXX": {
+   "address": "Vattugatan 17",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300G2P8MX7J4PPT95",
+   "name": "ISEC Services AB"
+  },
+  "IVVRSES1XXX": {
+   "address": "Karlavägen 108, 14 tr.",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493008S0C1NNCV8Y088",
+   "name": "Investerum AB"
+  },
+  "JAKMSE22XXX": {
+   "address": "Box 216",
+   "city": "Skövde",
+   "country": "SE",
+   "lei": "549300LQR5JY5EOLWS35",
+   "name": "JAK Medlemsbank"
+  },
+  "JRAMSES1XXX": {
+   "address": "Box 586",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "213800IGL3A63R6G2948",
+   "name": "JRS Asset Management AB"
+  },
+  "JUNTSEGGXXX": {
+   "address": "Masthamnsgatan 21",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "984500AC77A9RAFUD076",
+   "name": "Juni Technology AB"
+  },
+  "KAMRSES2XXX": {
+   "address": "BOX 2218",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493005OXHDNL864UI78",
+   "name": "Kammarkollegiet"
+  },
+  "KAPFSES1XXX": {
+   "address": "BOX 7515",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300KXK2BI4PYWQ807",
+   "name": "Kåpan Tjänstepensionsförening"
+  },
+  "KEEASES2XXX": {
+   "address": "Sveavägen 28-30",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300XRW34CJZEXFG78",
+   "name": "Keel Capital AB"
+  },
+  "KIABSE22XXX": {
+   "address": "Box 124",
+   "city": "Örebro",
+   "country": "SE",
+   "lei": "EV2XZWMLLXF2QRX0CD47",
+   "name": "Kommuninvest i Sverige Aktiebolag"
+  },
+  "KLRNSESSXXX": {
+   "address": "Sveavägen 46",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300O3HXYXXUHR0897",
+   "name": "Klarna Bank AB"
+  },
+  "LAFOSES1XXX": {
+   "address": "Tegeluddsvägen 11-13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930025SK6LRZC6QF89",
+   "name": "Länsförsäkringar Fondförvaltning Aktiebolag"
+  },
+  "LAGUSES1XXX": {
+   "address": "Tegeluddsvägen 11-13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493000PQMGYILN5JL39",
+   "name": "Länsförsäkringar Grupplivförsäkringsaktiebolag"
+  },
+  "LAHYSESSXXX": {
+   "address": "Box 14092",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493004WUGGU2BQI7F14",
+   "name": "Landshypotek Bank Aktiebolag"
+  },
+  "LAJOSES1XXX": {
+   "address": "Kungsgatan 44",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "8945005WMPS0QDM5JJ90",
+   "name": "Lage Jonason AB"
+  },
+  "LALFSES1XXX": {
+   "address": "Tegeluddsvägen 11 - 13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493000M8THYN8D5I395",
+   "name": "Länsförsäkringar Liv Försäkringsaktiebolag (publ)"
+  },
+  "LAMKSES1XXX": {
+   "address": "BOX 16172",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800CT66HTAXDLJ372",
+   "name": "LANCELOT ASSET MANAGEMENT AKTIEBOLAG"
+  },
+  "LANASES1XXX": {
+   "address": "Tegeluddsvägen 11-13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FOASW7JFUQV048",
+   "name": "Länsförsäkringar AB (publ)"
+  },
+  "LANTSESSXXX": {
+   "address": "BOX 30192",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900AB08F05L4HWU11",
+   "name": "Lantmännen ek för"
+  },
+  "LETESES2XXX": {
+   "address": "Biblioteksgatan 11",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "98450060855S8BDDB946",
+   "name": "Lesslie Technologies AB"
+  },
+  "LFFPSES1XXX": {
+   "address": "Tegeluddsvägen 11 - 13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300M8P0LTMZZSMQ10",
+   "name": "Länsförsäkringar Fondliv Försäkringsaktiebolag (publ)"
+  },
+  "LFKBSES1XXX": {
+   "address": "Box 5216",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "5493007J5XU14RRVVD44",
+   "name": "H. Lundén Holding Aktiebolag"
+  },
+  "LKABSE21XXX": {
+   "address": "Box 952",
+   "city": "Luleå",
+   "country": "SE",
+   "lei": "549300ONBUTV20237K19",
+   "name": "Luossavaara-Kiirunavaara Aktiebolag"
+  },
+  "LNDXSEGGXXX": {
+   "address": "Box 233",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "5493007RN7O98MYBX124",
+   "name": "Aktiebolag Lindex"
+  },
+  "LUFOSES1XXX": {
+   "address": "Kungsgatan 62",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "254900PDIOQKLNLT8190",
+   "name": "Centaur Fondförvaltning AB"
+  },
+  "LYAASES1XXX": {
+   "address": "NORRMALMSTORG 12",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800GW5HSVEA8QZR95",
+   "name": "LYNX ASSET MANAGEMENT AB"
+  },
+  "MAFDSES1XXX": {
+   "address": "Nybrogatan 55",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300GIWCYFWC3THC56",
+   "name": "Mangold Fondkommission AB"
+  },
+  "MAFJSE21XXX": {
+   "address": "Box 14",
+   "city": "Västerås",
+   "country": "SE",
+   "lei": "549300O6JIWFHX6Z0E31",
+   "name": "Mälarenergi Försäljning AB"
+  },
+  "MARGSESSXXX": {
+   "address": "Box 1000",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300OWBDK3ZWOL2C57",
+   "name": "Marginalen Bank Bankaktiebolag"
+  },
+  "MEEOSES1XXX": {
+   "address": "Riddargatan 23 A, 2Tr",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493009KL3VM5M7SB986",
+   "name": "Humle Fonder AB"
+  },
+  "MEMMSE21XXX": {
+   "address": "Englundavagen 4",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "5493008S5MN0S6ASBL22",
+   "name": "MedMera Bank Aktiebolag"
+  },
+  "MFEXSESSXXX": {
+   "address": "Box 5378",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493002P1XNBHSSY3Q29",
+   "name": "MFEX Mutual Funds Exchange AB"
+  },
+  "MSFISES1XXX": {
+   "address": "LANGBRYGGEN 9",
+   "city": "ARENDAL",
+   "country": "NO",
+   "lei": "213800MZ412TC3WMLB35",
+   "name": "VOLUE MARKET SERVICES AS"
+  },
+  "NATXSESSXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NAVESES1XXX": {
+   "address": "Lästmakargatan 22",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900P92XZB1E10PN07",
+   "name": "Navigera Aktie"
+  },
+  "NCTKSES2XXX": {
+   "address": "Postfack 2526",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "9845005F7F4E581D9154",
+   "name": "National Capital Trust Kommanditbolag"
+  },
+  "NDEASESSXXX": {
+   "address": "Hamnbanegatan 5",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "529900ODI3047E2LIV03",
+   "name": "Nordea Bank Abp"
+  },
+  "NGMNSES1XXX": {
+   "address": "Stureplan 2",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300RUEBDP37NOGI48",
+   "name": "Nordic Growth Market NGM Aktiebolag"
+  },
+  "NNSESE22XXX": {
+   "address": "Box 30099",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300JSC82O1L4XV837",
+   "name": "Nordnet Bank AB"
+  },
+  "NNSESES1XXX": {
+   "address": "Box 30099",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300JSC82O1L4XV837",
+   "name": "Nordnet Bank AB"
+  },
+  "NOEDSES1XXX": {
+   "address": "Box 7238",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FSBNOGRM9E0L70",
+   "name": "Nordic Equities Förvaltnings Aktiebolag"
+  },
+  "NOERSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300ESL2942F72EZ93",
+   "name": "Nordea Stratega 70"
+  },
+  "NOFBSESSXXX": {
+   "address": "PO BOX 23124",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "21380057HUGFEAF25W84",
+   "name": "NOBA BANK GROUP AB (PUBL)"
+  },
+  "NOGDSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300N5HX3RYYLUTB74",
+   "name": "Nordea Generationsfond 60-Tal"
+  },
+  "NOGNSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300SY18GCXLMU8636",
+   "name": "Nordea Generationsfond 50-Tal"
+  },
+  "NOGOSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300W1QKTVF4YTRL67",
+   "name": "Nordea Generationsfond 70-Tal"
+  },
+  "NOGTSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493005NGFZDNT3RG241",
+   "name": "Nordea Stratega 50"
+  },
+  "NOHLSESSXXX": {
+   "address": "Box 3616",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "2549005TTUFPR93NZP53",
+   "name": "Northmill Bank AB"
+  },
+  "NOIESES1XXX": {
+   "address": "M 540",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300PHQH3Q74O5YT52",
+   "name": "Nordea Investment Management AB"
+  },
+  "NOLSSES2XXX": {
+   "address": "n.a.",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900MUOVW4H06TQA34",
+   "name": "Nordea Livförsäkring Sverige AB"
+  },
+  "NONRSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300WS4Y6131F94Q29",
+   "name": "Nordea Generationsfond 80-Tal"
+  },
+  "NOTGSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300HZZA8KEK9MI141",
+   "name": "Nordea Stratega 35"
+  },
+  "NPCOSES2XXX": {
+   "address": "C/O Svenska Bankföreningen",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "636700PQQC47V4PX3M75",
+   "name": "Nordic Payments Council"
+  },
+  "NRDISE22XXX": {
+   "address": "Box 947",
+   "city": "BORÅS",
+   "country": "SE",
+   "lei": "89450069VIVHIYM0DY51",
+   "name": "TF Bank Nordic AB"
+  },
+  "NYCASES2XXX": {
+   "address": "C/O iOffice",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300Z13FLNFBQX7333",
+   "name": "Nyhavn Capital AB"
+  },
+  "OHFOSES1XXX": {
+   "address": "Box 7837",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300VKZ5UYSWL0KI68",
+   "name": "Lannebo Kapitalförvaltning AB"
+  },
+  "OHMJSESSXXX": {
+   "address": "Box 7415",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300446KJF7NHIXJ61",
+   "name": "Pareto Securities AB"
+  },
+  "OMECSESSXXX": {
+   "address": "Tullvaktsvägen 15",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930002A8LR1AAUCU78",
+   "name": "Nasdaq Clearing Aktiebolag"
+  },
+  "OOFFSES1XXX": {
+   "address": "Mailbox 594",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493009NYEQTN2KDBX66",
+   "name": "OOF AB"
+  },
+  "OPMSSES1XXX": {
+   "address": "Box 16376",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300AO3U8TJW5KLN17",
+   "name": "CAAM Fund Services AB"
+  },
+  "OPSTSES2XXX": {
+   "address": "Karlavagen 18, BV",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "254900PUMLSQAJAUK329",
+   "name": "OPPENHEIM SAVINGS AND LOANS TRUST KOMMANDITBOLAG"
+  },
+  "OSBRSE21XXX": {
+   "address": "Box 400",
+   "city": "Linköping",
+   "country": "SE",
+   "lei": "5493008Z8AK11QIL1E97",
+   "name": "Länsförsäkringar Östgöta"
+  },
+  "OUBISE22XXX": {
+   "address": "Box 3095",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "549300WF2SASVIWM6U79",
+   "name": "Arelion AB"
+  },
+  "PANXSES2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PNFOSES1XXX": {
+   "address": "Box 7136",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300X3BDG37I68ON28",
+   "name": "Prior & Nilsson Fond- och Kapitalförvaltning Aktiebolag"
+  },
+  "PPSPSES1XXX": {
+   "address": "Vasagatan 10",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300HNOEWVOXIE8187",
+   "name": "SPP Spar AB"
+  },
+  "PRSFSEG1XXX": {
+   "address": "Box 5390",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300Y8ZX6716L5AZ68",
+   "name": "Meriti Capital AB"
+  },
+  "PULLSE21XXX": {
+   "address": "Box 947",
+   "city": "Borås",
+   "country": "SE",
+   "lei": "529900BGZZZTLLBR1X49",
+   "name": "Avarda Bank AB"
+  },
+  "QUKASES1XXX": {
+   "address": "C/O Ingvar Håkansson",
+   "city": "Halmstad",
+   "country": "SE",
+   "lei": "549300CRCUZB7SBPEP17",
+   "name": "Quesada Kapitalförvaltning AB"
+  },
+  "REEESES1XXX": {
+   "address": "Box 7141",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FBWNT4JV6LO844",
+   "name": "Redeye Aktiebolag"
+  },
+  "REVOSESSXXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100NUOK3CEDCUTW40",
+   "name": "Revolut Bank UAB"
+  },
+  "RIKSSESSXXX": {
+   "address": "Brunkebergstorg 11",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300VLYM2XZE4FJF95",
+   "name": "Sveriges Riksbank"
+  },
+  "RILUSES2XXX": {
+   "address": "Box 337",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "984500JD94H7B3QDCC31",
+   "name": "RIGEL LUMINOUS Kommanditbolag"
+  },
+  "ROBRSESSXXX": {
+   "address": "Landsvägen 40",
+   "city": "Sundbyberg",
+   "country": "SE",
+   "lei": "549300NXP7NMRCRG3P34",
+   "name": "Swedbank Robur Fonder AB"
+  },
+  "RRPMSES1XXX": {
+   "address": "Tyska Brinken 30",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300JNOD6D228BRU50",
+   "name": "RPM Risk & Portfolio Management AB"
+  },
+  "SBAVSESSXXX": {
+   "address": "Box 6134",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "H0YX5LBGKDVOWCXBZ594",
+   "name": "SBAB Bank AB (publ)"
+  },
+  "SCDRSEMMXXX": {
+   "address": "Box 392",
+   "city": "Malmö",
+   "country": "SE",
+   "lei": "549300N4W45PST8EVZ40",
+   "name": "Verisure Group AB"
+  },
+  "SCNNSE21XXX": {
+   "address": "Vagnmakarvägen 1",
+   "city": "SÖDERTÄLJE",
+   "country": "SE",
+   "lei": "529900BZYSUQLQSPNR07",
+   "name": "Scania CV Aktiebolag"
+  },
+  "SCTPSES1XXX": {
+   "address": "Styrmansgatan 3",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300NB2DWIX90LZM81",
+   "name": "Invium Partners AB"
+  },
+  "SECTSES1XXX": {
+   "address": "BOX 1235",
+   "city": "KISTA",
+   "country": "SE",
+   "lei": "549300KPKY7DRCHYZF60",
+   "name": "SAMSUNG ELECTRONICS NORDIC AKTIEBOLAG"
+  },
+  "SEFDSE21XXX": {
+   "address": "Hamngatan 4",
+   "city": "MALMÖ",
+   "country": "SE",
+   "lei": "54930035ZLP36ALFE803",
+   "name": "Spotlight Stock Market AB"
+  },
+  "SEFSSEG1XXX": {
+   "address": "MASTHUGGSKAJEN",
+   "city": "GÖTEBORG",
+   "country": "SE",
+   "lei": "213800171YARKXTJAF17",
+   "name": "AKTIEBOLAGET STENA FINANS"
+  },
+  "SEKXSESSXXX": {
+   "address": "Box 194",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "1FOLRR5RWTWWI397R131",
+   "name": "Aktiebolaget Svensk Exportkredit"
+  },
+  "SEONSES1XXX": {
+   "address": "Grev Turegatan 14",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493004M92EB41UP1092",
+   "name": "Sensor Fonder AB"
+  },
+  "SEPYSES1XXX": {
+   "address": "Sankt Eriksgatan 121",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300GLJYPQ5MNW0Q85",
+   "name": "SEQR Payments AB"
+  },
+  "SEWMSES1XXX": {
+   "address": "C/O SEB Funds AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300DNI5UYVM6X6N69",
+   "name": "SEB Funds AB"
+  },
+  "SINRSES1XXX": {
+   "address": "Strandvägen 1",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300K8ZGR1UGJM1U10",
+   "name": "SIP Nordic Fondkommission AB"
+  },
+  "SJAFSEG2XXX": {
+   "address": "Box 11155",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300P554N1K0KFBD25",
+   "name": "SJÄTTE AP-FONDEN"
+  },
+  "SJAPSES1XXX": {
+   "address": "Vasagatan 16",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900VOAIYTPJ16RT88",
+   "name": "Sjunde AP-fonden"
+  },
+  "SKFISEG1XXX": {
+   "address": "Sven Wingquists gata 2",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300MWNS3RG3CUSA56",
+   "name": "SKF International Aktiebolag"
+  },
+  "SKIASESSXXX": {
+   "address": "Lindhagensgatan 86",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300MM2G2LFEPR2M50",
+   "name": "Skandiabanken Aktiebolag (publ)"
+  },
+  "SKICSES1XXX": {
+   "address": "Lindhagensgatan 86",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300NKKEOXL1K82T73",
+   "name": "Försäkringsaktiebolaget Skandia (publ)"
+  },
+  "SKIMSE31XXX": {
+   "address": "C/O Skandia, Bolagsjuridik",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300EGQ2E1GMXZAR74",
+   "name": "Skandia Investment Management Aktiebolag"
+  },
+  "SMTASE22XXX": {
+   "address": "Engelbrektsplan 1",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "529900IC6NJ6E1BYIA41",
+   "name": "Alleima Treasury AB"
+  },
+  "SNAASES1XXX": {
+   "address": "Box 24134",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493009BFHD1NRI4BL33",
+   "name": "Finserve Nordic AB"
+  },
+  "SNDOSESSXXX": {
+   "address": "Olof Palmes gata 17",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "ERE94C0BSULG2RM19605",
+   "name": "RIKSGÄLDSKONTORET"
+  },
+  "SNDVSE22XXX": {
+   "address": "Box 510",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5299008ZUAXN43LVZF54",
+   "name": "Sandvik Aktiebolag"
+  },
+  "SOFVSE21XXX": {
+   "address": "BOX 3194",
+   "city": "UMEÅ",
+   "country": "SE",
+   "lei": "213800GMMG27S6C61412",
+   "name": "ETERUM AB"
+  },
+  "SOPDSES1XXX": {
+   "address": "Box 7785",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300GC21INBQ4L7O39",
+   "name": "Söderberg & Partners Wealth Management AB"
+  },
+  "SPFDSES1XXX": {
+   "address": "Riddargatan 17",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493009OVVDK1BR3GM24",
+   "name": "Spiltan Fonder AB"
+  },
+  "SPIBSES1XXX": {
+   "address": "C/O Swedbank Hypotek AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300TJREQ7GHIXWR36",
+   "name": "Swedbank Hypotek AB"
+  },
+  "SPOTSESSXXX": {
+   "address": "Regeringsgatan 19",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493004INDUJX1TDHI57",
+   "name": "Spotify AB"
+  },
+  "SPSDSE23XXX": {
+   "address": "Box 252",
+   "city": "Ystad",
+   "country": "SE",
+   "lei": "549300FRBP5L0O1HY885",
+   "name": "SPARBANKEN SYD"
+  },
+  "SSLTSE22XXX": {
+   "address": "Stockholms Brevboxar 1904",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "254900EIKHTGN5O6CN24",
+   "name": "Scandinavian Savings And Loans Trust Kommanditbolag"
+  },
+  "STAYSES1XXX": {
+   "address": "Torsgatan 14",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300UOX05QGUJJ5707",
+   "name": "Stadshypotek AB"
+  },
+  "STEFSES1XXX": {
+   "address": "C/O Intertrust (Sweden) AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300KWBK7CWIYDD351",
+   "name": "Equinor OTS AB"
+  },
+  "STFDSEG1XXX": {
+   "address": "Stora Badhusgatan 18-20",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "5493001PRPGL0IF5SB56",
+   "name": "Strivo AB"
+  },
+  "STFGSES1XXX": {
+   "address": "Sveavägen 9",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930097HE5G32A3ZP26",
+   "name": "Statkraft Financial Energy AB"
+  },
+  "STFMSEG1XXX": {
+   "address": "Box 5365",
+   "city": "GÖTEBORG",
+   "country": "SE",
+   "lei": "984500D60CB98D1E8857",
+   "name": "FoF AuAg Asset Management AB"
+  },
+  "STKISES1XXX": {
+   "address": "Artillerigatan 6, 2tr",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493007YFTCJBV2JMB32",
+   "name": "Strand Kapitalförvaltning AB"
+  },
+  "STTFSES1XXX": {
+   "address": "David Bagares gata 3B",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300RHWXGEVOPFMQ03",
+   "name": "Stockholm Corporate Finance AB"
+  },
+  "SVEASES1XXX": {
+   "address": "Evenemangsgatan 31",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "54930034HWW2QC4U7Z48",
+   "name": "Svea Bank AB"
+  },
+  "SVEASESSXXX": {
+   "address": "Evenemangsgatan 31",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "54930034HWW2QC4U7Z48",
+   "name": "Svea Bank AB"
+  },
+  "SVKRSES1XXX": {
+   "address": "Sturegatan 50",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300MB1I00PC3H9U60",
+   "name": "Svensk Kraftmäkling AB"
+  },
+  "SVTRSESSXXX": {
+   "address": "Box 510",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "5299001G94UPTI8C7N54",
+   "name": "Sandvik Treasury Aktiebolag (publ)"
+  },
+  "SVVVSESSXXX": {
+   "address": "Sturegatan 4",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "6488F8W91TC710DQP387",
+   "name": "Steven AB"
+  },
+  "SWEDSESSXXX": {
+   "address": "C/O Swedbank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "M312WZV08Y7LYUC71685",
+   "name": "Swedbank AB"
+  },
+  "SWIHSEM2XXX": {
+   "address": "C/O Pragati AB",
+   "city": "Malmö",
+   "country": "SE",
+   "lei": "549300GU3WB221KOYG86",
+   "name": "SWEDISH INTERNATIONAL HOLDING AB"
+  },
+  "TEDTSES1XXX": {
+   "address": "Gustav III:s Boulevard 32",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300EUACLGQD4X9I61",
+   "name": "TD SYNNEX Sweden AB"
+  },
+  "TEERSESSXXX": {
+   "address": "Torshamnsgatan 21",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300W9JLPW15XIFM52",
+   "name": "Telefonaktiebolaget LM Ericsson"
+  },
+  "TEFOSES1XXX": {
+   "address": "Box 5222",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "2138008X4AGVXBZN9J59",
+   "name": "Tellus Fonder AB"
+  },
+  "TEYDSES2XXX": {
+   "address": "C/O Ioffice",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "254900PHL1OM4R6ROT47",
+   "name": "Treyd AB"
+  },
+  "TJFFSES1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300KQPH36X3TWWB38",
+   "name": "Tjänstemannarörelsens Förvaltningsfond"
+  },
+  "TLSNSESSXXX": {
+   "address": "STOCKHOLM KOMMUN",
+   "city": "SOLNA",
+   "country": "SE",
+   "lei": "213800FSR9RNDUOTXO25",
+   "name": "TELIA COMPANY AB"
+  },
+  "TMHESE22XXX": {
+   "address": "Svarvargatan 8",
+   "city": "Mjölby",
+   "country": "SE",
+   "lei": "549300QJFOTFCCGFG488",
+   "name": "Toyota Material Handling Europe AB"
+  },
+  "TRBKSESSXXX": {
+   "address": "Lilla Nygatan 23",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "391200RR6CMTMWHVGC33",
+   "name": "Trade Republic Bank GmbH Filial Sweden"
+  },
+  "TRIISES2XXX": {
+   "address": "FLEMINGGATAN 14",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "213800YD7WP4IMB52K89",
+   "name": "TRIOPTIMA AB"
+  },
+  "TRLYSESSXXX": {
+   "address": "Rådmansgatan 40",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "5493008FHV9NM1RASP51",
+   "name": "Trustly Group AB"
+  },
+  "TUFNSES1XXX": {
+   "address": "NYBROGATAN 34",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300PSZ3ZWM6B81P43",
+   "name": "Tundra Fonder AB"
+  },
+  "VAEASES1XXX": {
+   "address": "C/O Nidoco AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300SDTKBGV1C10168",
+   "name": "Nidoco AB"
+  },
+  "VASESES2XXX": {
+   "address": "C/O Gryningskust Holding AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FFR8ZVZMZL3Y65",
+   "name": "Vator Securities AB"
+  },
+  "VATFSES1XXX": {
+   "address": "Evenemangsgatan 13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300T5RZ1HA5HZ3109",
+   "name": "Vattenfall AB"
+  },
+  "VCARSEGGXXX": {
+   "address": "Avd. 50090 HB3S",
+   "city": "GÖTEBORG",
+   "country": "SE",
+   "lei": "5299003QF94FZCIIRP54",
+   "name": "Volvo Personvagnar Aktiebolag"
+  },
+  "VIBGSE21XXX": {
+   "address": "Box 400",
+   "city": "Gustavsberg",
+   "country": "SE",
+   "lei": "5299009Y1W2P2N6J2X89",
+   "name": "Villeroy & Boch Gustavsberg AB"
+  },
+  "VIKNSEG1XXX": {
+   "address": "C/O Nidoco AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300BJXDG25HKNNC94",
+   "name": "Viknum AB"
+  },
+  "VOTRSEG2XXX": {
+   "address": "Gothenburg Municipality, Vastra Gotaland County",
+   "city": "Göteborg",
+   "country": "SE",
+   "lei": "549300PD69T87IGZG395",
+   "name": "Volvo Treasury Aktiebolag"
+  },
+  "VPAYSES2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VPCSSESSXXX": {
+   "address": "Box 191",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493006WLDSUHWHCT321",
+   "name": "Euroclear Sweden AB"
+  },
+  "VPMASES1XXX": {
+   "address": "Evenemangsgatan 13",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300OMCGXMJEDNIY61",
+   "name": "Vattenfall Power Management Aktiebolag"
+  },
+  "WIFFSE21XXX": {
+   "address": "C/O Wictor Family Office AB",
+   "city": "Halmstad",
+   "country": "SE",
+   "lei": "549300KULHTCGKZVUP07",
+   "name": "Wictor Family Office AB"
+  },
+  "ZIMPSES2XXX": {
+   "address": "Vasagatan 10",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "894500QQ0R50KZ8VOY20",
+   "name": "Zimpler AB"
+  }
+ },
+ "country": "SE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

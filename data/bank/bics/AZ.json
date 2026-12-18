@@ -1,0 +1,161 @@
+{
+ "bics": {
+  "ACABAZ22XXX": {
+   "address": "3, Tbilisskiy Avenue",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "2534002K28P0AJGQJZ40",
+   "name": "\"AccessBank\" Closed Joint-Stock Company"
+  },
+  "AIIBAZ2XXXX": {
+   "address": "153 Neftchilar Ave., Nasimi district, Port Baku Towers 2",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "5299002VV7U9J9VYOD44",
+   "name": "\"KAPİTAL BANK\" AÇIQ SƏHMDAR CƏMİYYƏTİ"
+  },
+  "ANDCAZ22XXX": {
+   "address": "27, BULBUL AVENUE",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "213800BNX9QP1G5HBQ10",
+   "name": "NATIONAL DEPOSITORY CENTER OF THE REPUBLIC OF AZERBAIJAN"
+  },
+  "AZALAZ22XXX": {
+   "address": "Hasan Aliyev, 131 A",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900TQTU2BJVOLZW59",
+   "name": "PREMIUM BANK AÇIQ SƏHMDAR CƏMİYYƏTİ"
+  },
+  "AZENAZ22XXX": {
+   "address": "Yusif Vazir Chamanzaminli",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900L26S2VPJHHT179",
+   "name": "\"EXPRESSBANK\" OPEN JOINT STOCK COMPANY"
+  },
+  "AZRTAZ22XXX": {
+   "address": "192/193, 85 J.Mammadguluzadeh",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "529900IT6W2EZ3SKN373",
+   "name": "Azer-Turk Bank Open Joint-Stock Company"
+  },
+  "BRESAZ22XXX": {
+   "address": "Khagani Str, 21",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900LMO0IXGYX3FW12",
+   "name": "Bank Respublika"
+  },
+  "CAPNAZ22XXX": {
+   "address": "Surakhani distr., Hovsan dairy farm territory, \"Dreamland\" Residential Complex",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "894500J9CD9VJXDBWS55",
+   "name": "Azerbaijan Industry Bank OJSC"
+  },
+  "HAJCAZ22XXX": {
+   "address": "22L, Inshaatchilar ave",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "2549007C1O8DHHSJ3G19",
+   "name": "ASC \"Xalq\" Bankı"
+  },
+  "IBAZAZ2XXXX": {
+   "address": "67, NIZAMI STREET",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "549300Y3ZQ0BCCDJGI40",
+   "name": "INTERNATIONAL BANK OF AZERBAIJAN OJSC"
+  },
+  "JBBKAZ22XXX": {
+   "address": "BAKU CITY NARIMANOV DISTRICT",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "213800KV5KMVMN5HCC92",
+   "name": "\"BANK OF BAKU\" AÇIQ SƏHMDAR CƏMİYYƏTİ"
+  },
+  "KABAAZ22XXX": {
+   "address": "Jalil Mammadguluzada Street, Home 73G",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900S9IFSYPAQBMD29",
+   "name": "\"Yapı Kredi Bank Azərbaycan\" Qapalı Səhmdar Cəmiyyəti"
+  },
+  "MELIAZ21XXX": {
+   "address": "FERDOWSI AVE N 140",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "549300DK3GGPVDIPPV39",
+   "name": "BANK MELLI IRAN"
+  },
+  "MLCYAZ22XXX": {
+   "address": "Albert Agarunov Street 7A",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900QOHHZGWU9GO315",
+   "name": "“Modenis” Məhdud Məsuliyyətli Cəmiyyəti"
+  },
+  "NABZAZ2XXXX": {
+   "address": "167 HEYDAR ALIYEV AVENUE",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "549300P74FF45UQVU281",
+   "name": "THE CENTRAL BANK OF THE REPUBLIC OF AZERBAIJAN"
+  },
+  "NICBAZ22XXX": {
+   "address": "81K, HASANBEY ZARDABI AVE.",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "254900MXK485VHW2KD07",
+   "name": "Yelo Bank Açıq Səhmdar Cəmiyyətinin"
+  },
+  "PAHAAZ22XXX": {
+   "address": "13, Yusif Mammadaliyev Str.",
+   "city": "Baku City",
+   "country": "AZ",
+   "lei": "529900C4ED1UQX2LSR90",
+   "name": "\"PASHA Bank\" Open Joint Stock Company"
+  },
+  "PSMMAZ22XXX": {
+   "address": "Neftchiler ave. 153",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "254900O1505DD5AM4Z96",
+   "name": "PashaPay MMC"
+  },
+  "RBTAAZ22XXX": {
+   "address": "71 Fuzuli Street",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "2549001YGPI509AQA664",
+   "name": "Rabitabank"
+  },
+  "SOILAZ22XXX": {
+   "address": "165 HEYDAR ALIYEV AVENUE",
+   "city": "BAKU",
+   "country": "AZ",
+   "lei": "5493002K5QUF4XMWKS74",
+   "name": "THE STATE OIL FUND OF THE REPUBLIC OF AZERBAIJAN"
+  },
+  "TCZBAZ22XXX": {
+   "address": "Yasamal Region",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "894500Y8EBD5KAOWOI69",
+   "name": "\"ZİRAAT BANK AZƏRBAYCAN\" AÇIQ SƏHMDAR CƏMİYYƏTİ"
+  },
+  "UBAZAZ22XXX": {
+   "address": "55, Rashid Behbudov Street",
+   "city": "Baku",
+   "country": "AZ",
+   "lei": "2549004CVHPXSF0QQA30",
+   "name": "“UNIBANK Kommersiya Bankı” Açıq Səhmdar Cəmiyyəti"
+  }
+ },
+ "country": "AZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

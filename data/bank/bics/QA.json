@@ -1,0 +1,329 @@
+{
+ "bics": {
+  "ABDIQAQAXXX": {
+   "address": "PO Box 313",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "5493006DOLY8O98XHD74",
+   "name": "Abu Dhabi Islamic Bank"
+  },
+  "ABQQQAQAXXX": {
+   "address": "Ahli Bank Building No. 91",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "213800KXAR1MXC1DZ106",
+   "name": "Ahli Bank (Q.P.S.C)"
+  },
+  "ACGTQAQAXXX": {
+   "address": "22nd Floor",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300RGUFR9ZF0W7X26",
+   "name": "أفينتيكوم كابيتال مانيجمنت (قطر) ذ.م.م."
+  },
+  "AEXCQAQDXXX": {
+   "address": "Ooredoo Building, Build No. 63",
+   "city": "AD DAWHAH",
+   "country": "QA",
+   "lei": "2138006REMIK9KHZ3424",
+   "name": "AL JAZEERA EXCHANGE COMPANY"
+  },
+  "AFEWQAQAXXX": {
+   "address": "Street 15 building 14 al dar for exchang",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "2138002DFHCS6QER7P29",
+   "name": "AL DAR FOR EXCHANGE WORKS"
+  },
+  "ALZAQAQAXXX": {
+   "address": "H & A Building, Building No. 90",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "875500PX9FY1XJG17697",
+   "name": "AL ZAMAN EXCHANGE W.L.L"
+  },
+  "ARABQAQAXXX": {
+   "address": "Building No.12",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763XI5XJWWC6GNHAZ54",
+   "name": "ARAB BANK PLC"
+  },
+  "AUDBQAQAXXX": {
+   "address": "OFFICE 1801, 18TH FLOOR, QFC TOWER 1",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300WFKHBSB2RDVJ87",
+   "name": "BANK AUDI LLC"
+  },
+  "BBMEQAQXXXX": {
+   "address": "Building No. 2",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "27633OTAF8526CAHL637",
+   "name": "HSBC BANK MIDDLE EAST LIMITED"
+  },
+  "BCITQAQAXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BKCHQAQAXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BLOMQAQAXXX": {
+   "address": "SUITE 1110, 11TH FLOOR, NBK (AMWAL) TOWER, AL WAHDA STREET, AL QASSAR AREA, WEST BAY",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300CEYDGRIHEM9C63",
+   "name": "BLOM BANK QATAR LLC"
+  },
+  "BNPAQAQAXXX": {
+   "address": "Al Fardan Office Tower No. 12",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763TSAJ0VP4CVMFM028",
+   "name": "BNP PARIBAS"
+  },
+  "BRWAQAQAXXX": {
+   "address": "Old Ghanem Building No. 47",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900QN4LRSP4RV8D17",
+   "name": "DUKHAN BANK"
+  },
+  "CBQAQAQAXXX": {
+   "address": "Commercial Bank Plaza, Building No. 14",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "2138004FUUD4I7X8H721",
+   "name": "THE COMMERCIAL BANK (P.S.Q.C.)"
+  },
+  "CITIQAQAXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CQURQAQDXXX": {
+   "address": "19th Floor, Doha Tower",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900464JJKK3AJB760",
+   "name": "بنك سكيور ذ.م.م"
+  },
+  "DOHBQAQAXXX": {
+   "address": "ALDAFNA STREET 61 - STREET 875",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300O5KAG21BMZ8N83",
+   "name": "DOHA BANK Q.P.S.C"
+  },
+  "EHQSQAQAXXX": {
+   "address": "UNIT 26, PROPERTY NO: 230, 303 BALHANIN STREET, 69 LUILLE 69",
+   "city": "LUILLE",
+   "country": "QA",
+   "lei": "2138007EM894YQ19S568",
+   "name": "استثمار القابضة ش.م.ع.ق"
+  },
+  "GLECQAQAXXX": {
+   "address": "Gulf Exchange Building, Building No. 34",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "213800DTIGD1UVIFJZ29",
+   "name": "GULF EXCHANGE COMPANY"
+  },
+  "GQICQAQAXXX": {
+   "address": "Ooredoo Tower (Building 14)",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "5493008JZL5CRK3VS565",
+   "name": "هيئة قطر للاستثمار"
+  },
+  "GRPSQAQAXXX": {
+   "address": "42/ Building",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900ONCX2AWFGMPB76",
+   "name": "The Group Securities"
+  },
+  "GSQBQAQ1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "ICBKQAQAXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "IMLLQAQ2XXX": {
+   "address": "FLOOR 22, BL 21, TORNADO TOWER",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "54930031LS2Y35G7PQ18",
+   "name": "ICM LLC"
+  },
+  "MAFRQAQAXXX": {
+   "address": "Building 6, Alad Al Sharqi Street 325",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900KFL51VLXABR231",
+   "name": "AlRayan Bank Q.P.S.C"
+  },
+  "MIIFQAQAXXX": {
+   "address": "Abdulla Bin Jasim Street",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900FDC45TUNFIE061",
+   "name": "وزارة المالية"
+  },
+  "MPHCQAQAXXX": {
+   "address": "P.O. Box 3212",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763NLQLXUEYYXDUAV36",
+   "name": "مسيعيد للبتروكيماويات القابضة"
+  },
+  "MSHQQAQAXXX": {
+   "address": "Musherib Building No.44",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763YQG8WJKP6TR4X305",
+   "name": "MASHREQ BANK"
+  },
+  "QAAGQAQAXXX": {
+   "address": "No. 42",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300HDF99L84TF2D68",
+   "name": "مجموعة الخطوط الجوية القطرية"
+  },
+  "QAMCQAQAXXX": {
+   "address": "P.O. Box 3212",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "27638CCN3VO5C1FBE839",
+   "name": "شركة قطر لصناعة الالمنيوم"
+  },
+  "QANQQAQAXXX": {
+   "address": "East Industrial Road",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "25490074EFRBM1MC1K04",
+   "name": "Qatar Navigation"
+  },
+  "QAQGQAQAXXX": {
+   "address": "Palm Tower A, Building No. 19",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "276376SDRVXREI1OYG60",
+   "name": "QatarEnergy LNG"
+  },
+  "QCSDQAQ2XXX": {
+   "address": "Emadi Financial Square",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763V41F24BFUPE7US80",
+   "name": "QATAR CENTRAL SECURITIES DEPOSITORY"
+  },
+  "QFIBQAQAXXX": {
+   "address": "4th Floor",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2549007VUS0NAK9M9E91",
+   "name": "Lesha Bank LLC (Public)"
+  },
+  "QIDBQAQAXXX": {
+   "address": "QDB Building, Building No.2",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2763VMZBX2UXKHWXC219",
+   "name": "QATAR DEVELOPMENT BANK"
+  },
+  "QIIBQAQAXXX": {
+   "address": "Qiib Building No. 66",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "2549007SZGKT5N5ND952",
+   "name": "QATAR INTERNATIONAL ISLAMIC BANK"
+  },
+  "QISBQAQAXXX": {
+   "address": "Qatar Islamic Bank Building",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900CFGPXJI71OHT95",
+   "name": "QATAR ISLAMIC BANK (Q.P.S.C.)"
+  },
+  "QMAGQAQAXXX": {
+   "address": "ABDULLA BIN JASSIM STREET",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "254900PMALKJRL1YGQ18",
+   "name": "QATAR CENTRAL BANK"
+  },
+  "QNBAQAQAXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "QNBFQAQ1XXX": {
+   "address": "BUILDING 53, ZONE NUMBER 55, STREET NUMBER 115",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300AFN2MVLA0JPI98",
+   "name": "شركة كيو أن بي للخدمات المالية"
+  },
+  "QPQPQAQAXXX": {
+   "address": "ص.ب 3212",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900QTESJKJ3P87J26",
+   "name": "قطر للطاقة"
+  },
+  "QPTLQAQAXXX": {
+   "address": "QatarEnergy HQ Tower 7, Street No. 951, Zone 63",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "9845006AC7F8090DDB79",
+   "name": "قطر للطاقة للتجارة ذ.م.م"
+  },
+  "SCBLQAQXXXX": {
+   "address": "Doha Tower, Building No.15, Floor No.17",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "276345HYMX591FE8F735",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "TVBAQAQAXXX": {
+   "address": "Finanskent Mahallesi, Finans Caddesi No:40/1 Kat:34 Ümraniye/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000KAIHOLSQKQ9858",
+   "name": "TÜRKİYE VAKIFLAR BANKASI TÜRK ANONİM ORTAKLIĞI"
+  },
+  "UNILQAQAXXX": {
+   "address": "United Bank Limited, Building No. 1",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "27632G6O0L6ZF8M2Y992",
+   "name": "UNITED BANK LIMITED"
+  }
+ },
+ "country": "QA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

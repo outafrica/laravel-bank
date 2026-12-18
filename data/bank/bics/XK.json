@@ -1,0 +1,77 @@
+{
+ "bics": {
+  "BPBXXKPRXXX": {
+   "address": "Rruga Ukshin Hoti, 128",
+   "city": "Prishtinë",
+   "country": "XK",
+   "lei": "529900TEE93ULQTYVX28",
+   "name": "Banka Për Biznes SH.A."
+  },
+  "CBRKXKPRXXX": {
+   "address": "GARIBALDI NO 33",
+   "city": "PRISTINA",
+   "country": "XK",
+   "lei": "549300AWR7IRCHK46J98",
+   "name": "CENTRAL BANK OF THE REPUBLIC OF KOSOVO"
+  },
+  "EKOMXKPRXXX": {
+   "address": "Nëna Terezë Square",
+   "city": "Prishtina",
+   "country": "XK",
+   "lei": "52990028CUMXE8UW4875",
+   "name": "Banka Ekonomike SH.A."
+  },
+  "MBKOXKPRXXX": {
+   "address": "Rr. Xhorxh Bush, Nr.26",
+   "city": "Prishtinë",
+   "country": "XK",
+   "lei": "5299005769HMQTYGDN91",
+   "name": "ProCredit Bank SH.A."
+  },
+  "NCBAXKPRXXX": {
+   "address": "Str. Ukshin Hoti",
+   "city": "Prishtine",
+   "country": "XK",
+   "lei": "254900GWHNU4K0SCU751",
+   "name": "Banka Kombëtare Tregtare Kosovë SH.A."
+  },
+  "NLPRXKPRXXX": {
+   "address": "\"Ukshin Hoti\" Str. Nr. 124",
+   "city": "Prishtinë",
+   "country": "XK",
+   "lei": "485100004FEO5ULFDP03",
+   "name": "\" NLB Banka \" SH.A."
+  },
+  "PHHAXKPRXXX": {
+   "address": "Kompleksi LubjanaKalabri, Blloku A1, Lam: A1 2,, Nr.2",
+   "city": "Prishtine",
+   "country": "XK",
+   "lei": "894500D5XCHAXZ7JHW71",
+   "name": "PriBank Sh.A."
+  },
+  "RBKOXKPRXXX": {
+   "address": "Rruga Robert Doll, Nr.99",
+   "city": "Prishtina",
+   "country": "XK",
+   "lei": "529900JNC22YEO7Z1Y98",
+   "name": "Raiffeisen Bank Kosovo J.S.C. SH.A."
+  },
+  "TCZBXKPRXXX": {
+   "address": "FINANSKENT MAHALLESI, FINANS CADDESI 44/A",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800K5KTZFSUS8MR51",
+   "name": "TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"
+  },
+  "TEBKXKPRXXX": {
+   "address": "Zyra Qendrore Preoc p.n. KM 7 Magjistralja Prishtine-Ferizaj Graçanice",
+   "city": "Prishtina",
+   "country": "XK",
+   "lei": "789000H0R8QZTDJU1T75",
+   "name": "TEB SH A"
+  }
+ },
+ "country": "XK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

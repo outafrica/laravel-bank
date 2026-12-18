@@ -1,0 +1,154 @@
+{
+ "bics": {
+  "ANTLUYM1XXX": {
+   "address": "Guatemala 1075",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "549300AQ9JA86ILNE554",
+   "name": "ADMINISTRACION NACIONAL DE TELECOMUNICACIONES (ANTEL)"
+  },
+  "BBVAUYMMXXX": {
+   "address": "25 De Mayo 401",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900DQYZBJO6RP6D54",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA URUGUAY SOCIEDAD A"
+  },
+  "BLICUYMMXXX": {
+   "address": "BONAVITA LUIS 1266",
+   "city": "MONTEVIDEO",
+   "country": "UY",
+   "lei": "549300YRMVVWXO9A2F30",
+   "name": "BANCO BTG PACTUAL URUGUAY S.A."
+  },
+  "BROUUYMMXXX": {
+   "address": "Cerrito 351",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "579100IKDIDEFDDIH076",
+   "name": "BANCO DE LA REPUBLICA ORIENTAL DEL URUGUAY"
+  },
+  "BSCHUYMMXXX": {
+   "address": "Julio Herrara y Obes",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "549300T3TP2IYV4PHY98",
+   "name": "Banco Santander Sociedad Anonima"
+  },
+  "BSEMUYM1XXX": {
+   "address": "Mercedes 1051",
+   "city": "MONTEVIDEO",
+   "country": "UY",
+   "lei": "254900PSNKJJUTA92J51",
+   "name": "BANCO DE SEGUROS DEL ESTADO"
+  },
+  "CBCUUYMMXXX": {
+   "address": "Diagonal Fabini 777",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "549300DTMS39GZYBX161",
+   "name": "Banco Central del Uruguay"
+  },
+  "CFACUYMMXXX": {
+   "address": "ZABALA 1338",
+   "city": "MONTEVIDEO",
+   "country": "UY",
+   "lei": "254900A7R1ZPCYRB4A85",
+   "name": "BANCO BANDES URUGUAY S.A."
+  },
+  "CITIUYMMXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COMEUYMMXXX": {
+   "address": "Misiones 1399",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "54930020E6CBTX7HHT21",
+   "name": "SCOTIABANK URUGUAY S.A."
+  },
+  "DEUTUYM1XXX": {
+   "address": "Luis Alberto, de Herrera No.1248, Apto. 1902/1903",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "529900MTD4K18WPZFU73",
+   "name": "Deutsche Bank (Uruguay) Sociedad Anónima Institución Financiera Externa"
+  },
+  "IAFAUYM1XXX": {
+   "address": "Bulevar Artigas 1253",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900BMQPJ6UW1W1A04",
+   "name": "Integracion Afap S.A."
+  },
+  "ITAUUYMMXXX": {
+   "address": "Dr Luis Bonavita 1266",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "549300HU8OQS1VTVXN55",
+   "name": "Banco Itau Uruguay S.A."
+  },
+  "LSAVUYM1XXX": {
+   "address": "Ruta 8 Km 17.500. Zonamerica",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "2549003LGN967YNCUB62",
+   "name": "Latin Securities S.A. Agente de Valores."
+  },
+  "NACNUYMMXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  },
+  "PRBAUYMMXXX": {
+   "address": "Av. Dr. Luis Alberto De Herrera 1248",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900KHBHIHAOSPTM60",
+   "name": "Provincia Casa Financiera"
+  },
+  "RAFAUYM1XXX": {
+   "address": "18 de Julio 1883",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "2549000G31V20XVIQV72",
+   "name": "Republica AFAP S.A."
+  },
+  "SURIUYMMXXX": {
+   "address": "Rincon 530",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900YPIEKHPTLH5D83",
+   "name": "Banque Heritage (Uruguay) S.A."
+  },
+  "TPFSUYM1XXX": {
+   "address": "Ruta 8 KM 17500",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900NWUJKO9QOWUU48",
+   "name": "ONE618 SECURITIES AGENTE DE VALORES S.A."
+  },
+  "UAFAUYM1XXX": {
+   "address": "Solano Garcia 2581",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "254900GGXT4OALHGY415",
+   "name": "AFAP Itau SA"
+  },
+  "XMNTUYM1XXX": {
+   "address": "Misiones 1400",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "2549009M1XE833W1X637",
+   "name": "Bolsa de Valores de Montevideo S.A"
+  }
+ },
+ "country": "UY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

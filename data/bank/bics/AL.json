@@ -1,0 +1,126 @@
+{
+ "bics": {
+  "BATSALT1XXX": {
+   "address": "RRUGA E KAVAJES",
+   "city": "TIRANA",
+   "country": "AL",
+   "lei": "213800RGHPGY5SER3811",
+   "name": "BRITISH AMERICAN TOBACCO-ALBANIA"
+  },
+  "CDISALTRXXX": {
+   "address": "Vaso Pasha Street, No.8",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "254900XTT366OF9MUE20",
+   "name": "Banka Credins"
+  },
+  "EMPOALTRXXX": {
+   "address": "Rruga E Kavajes",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "254900FKQ6ASQA02US24",
+   "name": "BANKA AMERIKANE E INVESTIMEVE SHA"
+  },
+  "FEFAALTRXXX": {
+   "address": "Dritan Hoxha Street",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "5299000JX1L5XZUT3W05",
+   "name": "ProCredit Bank"
+  },
+  "FINVALTRXXX": {
+   "address": "Blvd. Deshmoret e Kombit, Twin Towers, Tower no.2, fl. 14/15",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "529900TCJ9K2BDH3TR75",
+   "name": "Banka e Parë e Investimeve-Albania"
+  },
+  "IUTEALT2XXX": {
+   "address": "Rruga ''Andon Zako Çajupi'', Ndërtesa 3, Hyrja 2, Kati 3",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "8945008EPP75057KWC85",
+   "name": "IutePay SHPK"
+  },
+  "JETLALTRXXX": {
+   "address": "Tirane Sheshi Italia",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "254900X7WCT5XEG7WV93",
+   "name": "Banka Jet Sh.A"
+  },
+  "NCBAALTXXXX": {
+   "address": "Rruga e Vilave",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "25490072VWO70SXBEI23",
+   "name": "BANKA KOMBETARE TREGTARE"
+  },
+  "PUPPALTRXXX": {
+   "address": "Tirane Bulevardi \"Bajram Curri\", Godina \"Down Town\", kt.8",
+   "city": "TIRANA",
+   "country": "AL",
+   "lei": "549300NO0KFB16R0X782",
+   "name": "BANKA OTP ALBANIA SHA"
+  },
+  "PYALALT2XXX": {
+   "address": "Nr. 2",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "2549006DTQ8LSJ1ZBS16",
+   "name": "Paysera Albania"
+  },
+  "RUBIALT2XXX": {
+   "address": "Rruga “Donika Kastrioti” Pll. Teknoprojekt, Kati 6, Nr.3",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "894500721L5ZIWFVJQ68",
+   "name": "Rubicon sh.a"
+  },
+  "SGSBALTXXXX": {
+   "address": "Rruga e Kavajes, Palllati.71, shk.1, ap.4",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "529900XTU9H3KES1B287",
+   "name": "RAIFFEISEN BANK SH.A"
+  },
+  "STANALTRXXX": {
+   "address": "SKANDERBEJ SQUARE 1",
+   "city": "TIRANA",
+   "country": "AL",
+   "lei": "254900Q0M8VD579VJA42",
+   "name": "Banka E Shqipërisë"
+  },
+  "TCZBALTRXXX": {
+   "address": "Rruga Sami Frasheri",
+   "city": "Tirana",
+   "country": "AL",
+   "lei": "2549000RZLKVL3JJV943",
+   "name": "T.C. Ziraat Bankası A.Ş."
+  },
+  "UFITALT2XXX": {
+   "address": "Rruga Ismail Qemali",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "894500PIFRJR3LAZXY43",
+   "name": "Union Financiar Tiranë"
+  },
+  "UNALALTRXXX": {
+   "address": "Bulevardi Zogu I, Rr. Sheshi Ferenc Nopçka, Nd. 5, H. 3, Njesia bashkiake Nr. 9",
+   "city": "Tirane",
+   "country": "AL",
+   "lei": "7890003QIXRTMBP63M41",
+   "name": "Union Bank sh.a"
+  },
+  "USALALTRXXX": {
+   "address": "TIRANE ISMAIL QEMALI 27",
+   "city": "TIRANA",
+   "country": "AL",
+   "lei": "54930009CCENXT9WTF32",
+   "name": "INTESA SANPAOLO BANK ALBANIA"
+  }
+ },
+ "country": "AL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

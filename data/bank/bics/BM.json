@@ -1,0 +1,301 @@
+{
+ "bics": {
+  "APUSBMH1XXX": {
+   "address": "Vallis Building, 4th Floor",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300XUI2AYZNEJ0Y70",
+   "name": "Apex Fund Services Ltd."
+  },
+  "ARNUBMHPXXX": {
+   "address": "Clarendon House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300J3KKX1PEJGDW36",
+   "name": "ARCH REINSURANCE LTD."
+  },
+  "ARRMBMH1XXX": {
+   "address": "Richmond House, 12 Par-la-Ville Road",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "T558DTCZ76WU46MG6W68",
+   "name": "Arrow Reinsurance Company, Limited"
+  },
+  "ASORBMHMXXX": {
+   "address": "C/O OCORIAN SERVICES (BERMUDA) LIMITED",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800DJV7WRJBE2II28",
+   "name": "ASCOT GROUP LIMITED"
+  },
+  "ATFNBMH1XXX": {
+   "address": "Sterling House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300RWEXG63FOZ6X90",
+   "name": "Atlantic Finance Company Limited (The)"
+  },
+  "AXSBBMHMXXX": {
+   "address": "106 Pitts Bay Road",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "ZWLMVGRO8HNAFT1TJ507",
+   "name": "AXIS SPECIALTY LIMITED"
+  },
+  "BBDABMHMXXX": {
+   "address": "6 FRONT STREET",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "0W1U67PTV5WY3WYWKD79",
+   "name": "HSBC BANK BERMUDA LIMITED"
+  },
+  "BCPNBMH1XXX": {
+   "address": "3rd Floor",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300N5SHPUHLUNQO46",
+   "name": "Bolton Capital Partners International Ltd."
+  },
+  "BEMABMHMXXX": {
+   "address": "BMA House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300D618WKAUGSFT35",
+   "name": "Bermuda Monetary Authority"
+  },
+  "BERTBMH1XXX": {
+   "address": "6 FRONT STREET",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800CWWS2B77LUJ848",
+   "name": "BERMUDA TRUST COMPANY LIMITED"
+  },
+  "BNTBBMHMXXX": {
+   "address": "65 FRONT STREET",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "549300V8RVM0EMTDPF28",
+   "name": "The Bank of N.T. Butterfield & Son Limited"
+  },
+  "BNTBBMHSXXX": {
+   "address": "ROSEBANK CENTRE",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800FMMB2ISWZBOH08",
+   "name": "BUTTERFIELD TRUST (BERMUDA) LIMITED"
+  },
+  "BOSRBMHMXXX": {
+   "address": "C/O Zobec Services Limited",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300TB5TLVU3CHO563",
+   "name": "BOSTON RE LTD."
+  },
+  "BPBKBMHMXXX": {
+   "address": "34 Bermudiana Road",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "11FPWBB1JSKFHLRO8E15",
+   "name": "BERMUDA COMMERCIAL BANK LIMITED"
+  },
+  "BPGTBMH1XXX": {
+   "address": "Clarendon House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300IE7Q45PYC8TW17",
+   "name": "BTG PACTUAL GLOBAL ASSET MANAGEMENT LIMITED"
+  },
+  "BRUBBMH2XXX": {
+   "address": "CUMBERLAND HOUSE, 7TH FLOOR",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800YPZ1GNQBD19507",
+   "name": "BRUMMER MULTI-STRATEGY 2XL (BERMUDA) LTD."
+  },
+  "CAGPBMHMXXX": {
+   "address": "Point House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300440YCV5SDV7N42",
+   "name": "Clarien Bank Limited"
+  },
+  "CAHBBMH1XXX": {
+   "address": "C/O CAREY OLSEN SERVICES BERMUDA LIMITED",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "54930020ZL9GSWZCE491",
+   "name": "Catalina Holdings (Bermuda) Ltd."
+  },
+  "CAHIBMH1XXX": {
+   "address": "c/-Conyers Corporate Services (Bermuda) Limited, Richmond House, 12 Par-la-Ville Road",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "529900VTUKQO25EO0415",
+   "name": "Castle Harbour Insurance Limited"
+  },
+  "CDPABMH1XXX": {
+   "address": "Clarendon House, 2 Church Street",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "YNC1ROWOECDOX6CEPL81",
+   "name": "GOLDMAN SACHS CREDIT PARTNERS L.P."
+  },
+  "CHCABMH1XXX": {
+   "address": "C/O ACUMEN LTD",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800YCDIODNYQ3KN91",
+   "name": "CHURCHILL CAPITAL LTD."
+  },
+  "CNVXBMHMXXX": {
+   "address": "Point House, 6th floor, 6 Front Street",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "8945004K4ROMJFAF0241",
+   "name": "Convex Group Limited"
+  },
+  "CTLYBMHMXXX": {
+   "address": "Clarendon House, 2 Church Street",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300SZ8U8ME4IGNQ69",
+   "name": "CATALYST RE INTERNATIONAL LTD."
+  },
+  "ERBEBMHHXXX": {
+   "address": "C/O Conyers Corporate Services (Bermuda) Ltd.",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "5493006FCSQV6DSP3856",
+   "name": "EVEREST REINSURANCE (BERMUDA), LTD."
+  },
+  "EVINBMHHXXX": {
+   "address": "C/O Conyers Corporate Services (Bermuda) Ltd.",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300DW3ESRIUZCYN11",
+   "name": "EVEREST INTERNATIONAL REINSURANCE, LTD."
+  },
+  "FLDIBMH2XXX": {
+   "address": "Pembroke Hall",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "5493007J6CQVVWPI6S12",
+   "name": "FIL Distributors"
+  },
+  "GSEMBMH1XXX": {
+   "address": "Clarendon House, 2 Church Street",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "S9W7RUFKHG4PSCEMDI15",
+   "name": "GS EQUITY MARKETS, L.P."
+  },
+  "HSILBMH1XXX": {
+   "address": "c/-Conyers Corporate Services (Bermuda) Limited, Richmond House, 12 Par-la-Ville Road",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "529900PZW400JXVKSM77",
+   "name": "Harrington Sound Insurance Limited"
+  },
+  "IVZLBMHHXXX": {
+   "address": "Victoria Place",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "ECPGFXU8A2SHKVVGJI15",
+   "name": "INVESCO LTD."
+  },
+  "KINTBMH1XXX": {
+   "address": "c/-Conyers Corporate Services (Bermuda) Limited, Richmond House, 12 Par-la-Ville Road,",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "5299009Q37JSLDYFDY84",
+   "name": "Kintore Investments Limited"
+  },
+  "MLRIBMHMXXX": {
+   "address": "C/O Codan Services Limited",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300WE3SVHHVQPZT91",
+   "name": "Merrill Lynch Reinsurance Solutions Ltd."
+  },
+  "MSRLBMHMXXX": {
+   "address": "Clarendon House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "254900EITEUWJBDAWB03",
+   "name": "Morgan Stanley Re Ltd."
+  },
+  "NEPHBMHMXXX": {
+   "address": "C/O CONYERS CORPORATE SERVICES (BERMUDA) LIMITED",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "549300PSKQMT6O8FR185",
+   "name": "NEPHILA CAPITAL LTD."
+  },
+  "NOSRBMHMXXX": {
+   "address": "C/O Conyers Corporate Services (Bermuda) Limited",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300VTR6EGLGTZLN45",
+   "name": "Nomura Securities (Bermuda) Ltd."
+  },
+  "ORIMBMH1XXX": {
+   "address": "Orbis House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "5493004ZJNK90H02D265",
+   "name": "ORBIS INVESTMENT MANAGEMENT LIMITED"
+  },
+  "ORMABMH1XXX": {
+   "address": "c/o IQ EQ Bermuda Limited, Williams House, 4th Floor, 20 Reid Street",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "529900O08QPM1M0BCC50",
+   "name": "ORACLE MANAGEMENT LIMITED"
+  },
+  "PRPFBMH1XXX": {
+   "address": "The Continental Building",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "254900LNEB2GQFQZTO83",
+   "name": "P.R.P. Performa Ltd."
+  },
+  "RRHLBMHLXXX": {
+   "address": "Renaissance House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "EK6GB9U3U58PDI411C94",
+   "name": "RENAISSANCERE HOLDINGS LTD."
+  },
+  "SBDABMH1XXX": {
+   "address": "2ND FLOOR",
+   "city": "PEMBROKE",
+   "country": "BM",
+   "lei": "549300JPMMI8T2PBJU34",
+   "name": "SCHRODERS (BERMUDA) LIMITED"
+  },
+  "SOIHBMHMXXX": {
+   "address": "Waterloo House",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "54930073OSJENOG1DL54",
+   "name": "Sompo International Holdings Ltd."
+  },
+  "SWREBMH1XXX": {
+   "address": "MYTHENQUAI 60",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300WZRVQERM819Z90",
+   "name": "SCHWEIZERISCHE RÜCKVERSICHERUNGS-GESELLSCHAFT AG"
+  },
+  "UFADBMH1XXX": {
+   "address": "WILLIAMS HOUSE, 4TH FLOOR, 20 REID STREET",
+   "city": "HAMILTON",
+   "country": "BM",
+   "lei": "213800MYDO8WUITPGO40",
+   "name": "UFG ADVISORS LIMITED"
+  }
+ },
+ "country": "BM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

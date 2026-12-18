@@ -1,0 +1,112 @@
+{
+ "bics": {
+  "AZAMZMLUXXX": {
+   "address": "PLOT NO. 746, CORNER CHURCH/NASSER ROADS",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "254900BZ21W737LXAI57",
+   "name": "ACCESS BANK (ZAMBIA) LIMITED"
+  },
+  "BARCZMLXXXX": {
+   "address": "Stand No. 4643 and 4644",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "213800O9L2G7HXZTRN43",
+   "name": "Absa Bank Zambia PLC"
+  },
+  "BAZAZMLUXXX": {
+   "address": "Bank Square",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "2549001MFDXXJB4IQU56",
+   "name": "Bank of Zambia"
+  },
+  "BKCHZMLUXXX": {
+   "address": "PLOT NUMBER 8361 AMANDRA HOUSE",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "213800DIEMENQXV8TT12",
+   "name": "BANK OF CHINA (ZAMBIA) LIMITED"
+  },
+  "CITIZMLUXXX": {
+   "address": "4646, Addis Ababa Roundabout, Corner Chikwa and Naser Roads",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "549300EGEGS2CVNRJJ82",
+   "name": "CITIBANK ZAMBIA LIMITED"
+  },
+  "ECOCZMLUXXX": {
+   "address": "22768 Thabo Mbeki Road",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "254900CAXXRRYSB3RG10",
+   "name": "ECOBANK (ZAMBIA) LIMITED"
+  },
+  "FIRNZMLXXXX": {
+   "address": "Acacia Office Park",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "2549002SWSGB0VPO1R33",
+   "name": "First National Bank Zambia Limited"
+  },
+  "FRCGZMLUXXX": {
+   "address": "PLOT NO. 4604, KWACHA PENSION HOUSE, GROUND FLOOR",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "213800DLWE4JIVICBM62",
+   "name": "FIRST CAPITAL BANK LIMITED"
+  },
+  "INZAZMLXXXX": {
+   "address": "PLOT NO. 1213 AND 1214, CORNER GREAT EAST AND ADDIS ABABA DRIVE, NDO HOUSE",
+   "city": "RHODESPARK",
+   "country": "ZM",
+   "lei": "8945002U8D2K0Q0PE553",
+   "name": "INDO-ZAMBIA BANK LIMITED"
+  },
+  "PSNIZML1XXX": {
+   "address": "1ST FLOOR PANGAEA OFFICE PARK, GREAT EAST ROAD",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "213800CUU4DWKKD7DU66",
+   "name": "PANGAEA SECURITIES LIMITED"
+  },
+  "RMIEZML2XXX": {
+   "address": "PLOT 017, FAIRVIEW ROAD",
+   "city": "MONZE",
+   "country": "BZ",
+   "lei": "894500KB23LZ4PNPN205",
+   "name": "ROYAL MONZE INSTITUTE OF MEDICAL EVANGELISM LIMITED"
+  },
+  "SBICZMLXXXX": {
+   "address": "STANBIC HOUSE, PLOT NO.2375",
+   "city": "LONGACRES",
+   "country": "ZM",
+   "lei": "549300HF45VBQ8L4HF36",
+   "name": "STANBIC BANK ZAMBIA LIMITED"
+  },
+  "SCBLZMLXSSU": {
+   "address": "STAND NO. 4642",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "549300247QDZHDI30A83",
+   "name": "STANDARD CHARTERED BANK ZAMBIA PLC"
+  },
+  "SCBLZMLXXXX": {
+   "address": "STAND NO. 4642",
+   "city": "LUSAKA",
+   "country": "ZM",
+   "lei": "549300247QDZHDI30A83",
+   "name": "STANDARD CHARTERED BANK ZAMBIA PLC"
+  },
+  "ZNCOZMLUXXX": {
+   "address": "Head Office, Sapele Road/Cairo Road Chainda Place, Plot No. 2118/2119",
+   "city": "Lusaka",
+   "country": "ZM",
+   "lei": "984500B138C4T54A2B38",
+   "name": "ZAMBIA NATIONAL COMMERCIAL BANK PLC"
+  }
+ },
+ "country": "ZM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

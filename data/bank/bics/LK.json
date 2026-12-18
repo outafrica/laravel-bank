@@ -1,0 +1,294 @@
+{
+ "bics": {
+  "AMNALKLXXXX": {
+   "address": "No 353",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900JQZ022JIDBDT06",
+   "name": "Amana Bank"
+  },
+  "ARAVLKL1XXX": {
+   "address": "LEVEL 16, ONE GALLE FACE TOWER",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "5493008V41QSH2WT1264",
+   "name": "SOFTLOGIC STOCKBROKERS (PRIVATE) LIMITED"
+  },
+  "ASSPLKL1XXX": {
+   "address": "Lee Hedges Tower",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900HQ486DQUHO7A59",
+   "name": "Asia Securities (Private) Limited"
+  },
+  "BATSLKA1XXX": {
+   "address": "178 SRIMATH RAMANATHAN MAWATHA",
+   "city": "COLOMBO 15",
+   "country": "LK",
+   "lei": "213800US7R2ZZM3KKD52",
+   "name": "CEYLON TOBACCO COMPANY PLC"
+  },
+  "BCEYLKLXXXX": {
+   "address": "No.1, BOC Square",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900QP6R03LS83RQ52",
+   "name": "Bank of Ceylon"
+  },
+  "BKCHLKLXXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BMSVLKL1XXX": {
+   "address": "Level G",
+   "city": "Colombo 02",
+   "country": "LK",
+   "lei": "254900HM0XJ5SO4I8R71",
+   "name": "Bartleet Religare Securities (Private) Limited"
+  },
+  "BSAMLKLXXXX": {
+   "address": "110,SIR JAMES PEIRIS MAWATHA",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "549300SDWTIPBONK6Q93",
+   "name": "SAMPATH BANK PLC"
+  },
+  "CALDLKLXXXX": {
+   "address": "Level 05",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "2549000TD638BHKAAW68",
+   "name": "Capital Alliance PLC"
+  },
+  "CCEYLKLXXXX": {
+   "address": "21, Bristol Street",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900XV5B725ZG6RS07",
+   "name": "Commercial Bank of Ceylon PLC"
+  },
+  "CDSPLKLCXXX": {
+   "address": "04-01, West Block",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900LLQB8DWXTZIK06",
+   "name": "Central Depository Systems Private Limited"
+  },
+  "CGRBLKLXXXX": {
+   "address": "696, Galle Road",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900CX7873VX3ROK86",
+   "name": "Cargills Bank PLC"
+  },
+  "CITILKLXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "DEUTLKLXXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DFCCLKLXXXX": {
+   "address": "PO Box 1397",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900Z81OTX2VE3Z081",
+   "name": "DFCC Bank PLC"
+  },
+  "FCTLLKLXXXX": {
+   "address": "No 02",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900A80CKHQ8IZGI16",
+   "name": "First Capital Treasuries PLC"
+  },
+  "HABBLKLCXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "HBLILKLXXXX": {
+   "address": "479, T B Jayah Mawatha",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "2549005Q9UPJZP9QN894",
+   "name": "Hatton National Bank PLC"
+  },
+  "HNBSLKLXXXX": {
+   "address": "#53, 4th Floor",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900Z6ICRM1U99KW83",
+   "name": "Acuity Securities Limited"
+  },
+  "HSBCLKLXXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "IDIBLKLCXXX": {
+   "address": "254-260, AVVAI SHANMUGAN SALAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "5493008JR8FCVQ6FJL94",
+   "name": "INDIAN BANK"
+  },
+  "IOBALKLCXXX": {
+   "address": "762/763, IOB, ANNA SALAI,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800QFIPQ9AFX1CS84",
+   "name": "INDIAN OVERSEAS BANK"
+  },
+  "JKSPLKL1XXX": {
+   "address": "117 Sir Chittampalam A Gardiner Mawatha",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "2549000AMI28C7939111",
+   "name": "John Keells Stock Brokers (Pvt) Ltd"
+  },
+  "JSPLLKL1XXX": {
+   "address": "150 St Josephs Street",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900Z3X5148CZE7426",
+   "name": "JB Securities (Private) Ltd"
+  },
+  "LASPLKL1XXX": {
+   "address": "3rd Floor",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900SRAT7Z4PMECY34",
+   "name": "Lanka Securities (Private) Limited"
+  },
+  "LOFCLKLCXXX": {
+   "address": "100/1",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "254900Y4F3N6T2JLTN91",
+   "name": "LOLC FINANCE PLC"
+  },
+  "MUCBLKLCXXX": {
+   "address": "MCB Building",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "2549002SIFOER1TFOK04",
+   "name": "MCB Bank Limited"
+  },
+  "NDBSLKLXXXX": {
+   "address": "No. 40 Navam Mawatha",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900YKSWZSF5PW9587",
+   "name": "National Development Bank PLC"
+  },
+  "NLEPLKL2XXX": {
+   "address": "19/3 RAJAKEEYA MAWATHA",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "2138007C6HK7X4KY9567",
+   "name": "NATION LANKA EQUITIES (PVT) LIMITED"
+  },
+  "NSBALKLXXXX": {
+   "address": "No 255",
+   "city": "Colombo 03",
+   "country": "LK",
+   "lei": "254900GY09K4S0E0V864",
+   "name": "The National Savings Bank"
+  },
+  "NSBFLKLXXXX": {
+   "address": "400, Galle Road",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "25490041AK3KSFKB6O93",
+   "name": "N S B FUND N4ANAGEMENT COMPANY LIMITED"
+  },
+  "NTBCLKLXXXX": {
+   "address": "NO 242",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "254900RQK4OX9R988S15",
+   "name": "NATIONS TRUST BANK PLC"
+  },
+  "PABSLKLXXXX": {
+   "address": "450",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "2549009RT8EBKOTFOV58",
+   "name": "Pan Asia Banking Corporation PLC"
+  },
+  "PBBELKLXXXX": {
+   "address": "27th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300L2RSQCVMOHGM20",
+   "name": "PUBLIC BANK BERHAD"
+  },
+  "PSBKLKLXXXX": {
+   "address": "No. 75, Sir Chittampalam A Garginer Mawatha",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900J768NZYO950M41",
+   "name": "People's Bank"
+  },
+  "SBINLKLXXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SCBLLKLXXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SEYBLKLXXXX": {
+   "address": "No 90",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900O7DOLZ5CJ31S96",
+   "name": "Seylan Bank PLC"
+  },
+  "UBCLLKLCXXX": {
+   "address": "NO 64",
+   "city": "COLOMBO",
+   "country": "LK",
+   "lei": "254900FIK9KIV5PBAJ44",
+   "name": "UNION BANK OF COLOMBO PLC"
+  },
+  "WTEYLKLXXXX": {
+   "address": "No.102/1",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900BR2OJZDLP4PY14",
+   "name": "Wealthtrust Securities Limited"
+  },
+  "XCOLLKL1XXX": {
+   "address": "04-01, West Block",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900204BE8ADEL0R94",
+   "name": "Colombo Stock Exchange"
+  }
+ },
+ "country": "LK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

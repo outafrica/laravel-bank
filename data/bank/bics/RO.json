@@ -1,0 +1,553 @@
+{
+ "bics": {
+  "ACTNRO21XXX": {
+   "address": "Str. NICOLAE IORGA, Nr. 2",
+   "city": "Brașov",
+   "country": "RO",
+   "lei": "254900SBCMWJN99WQB57",
+   "name": "ACTINVEST SA"
+  },
+  "BACXROBUXXX": {
+   "address": "SECTORUL 1, B-DUL EXPOZITIEI, NR. 1F, .",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "5493003BDYD5VPGUQS04",
+   "name": "UNICREDIT BANK S.A."
+  },
+  "BCRLROBUXXX": {
+   "address": "Șoseaua ORHIDEELOR",
+   "city": "BUCUREȘTI, SECTORUL 6",
+   "country": "RO",
+   "lei": "549300OAK5NVO4DQRI60",
+   "name": "BCR BANCA PENTRU LOCUINTE SA"
+  },
+  "BFERROBUXXX": {
+   "address": "Strada Popa Tatu 62A",
+   "city": "Bucureşti",
+   "country": "RO",
+   "lei": "529900HO7D9PZWCL4924",
+   "name": "TECHVENTURES BANK S.A."
+  },
+  "BIDRROBUXXX": {
+   "address": "Șoseaua PIPERA",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "787200RLKOCZDAR9QC91",
+   "name": "BANCA DE INVESTIȚII ȘI DEZVOLTARE S.A."
+  },
+  "BKCHROBUXXX": {
+   "address": "József nádor tér 7.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900L6M79Q98YVU182",
+   "name": "Bank of China (Közép-Kelet-Európa) Zártkörűen Működő Részvénytársaság"
+  },
+  "BLOMROBUXXX": {
+   "address": "B-dul UNIRII, Nr. 66, Bloc K3, Etaj S+P+M",
+   "city": "Bucuresti - Sectorul 3",
+   "country": "RO",
+   "lei": "315700Y6DVCKDWJ1EO95",
+   "name": "BANQUE BANORIENT FRANCE SA SUCURSALA ROMANIA"
+  },
+  "BNPAROBUXXX": {
+   "address": "1 BOULEVARD HAUSSMANN",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500VHT1ZNPVWOYF63",
+   "name": "BNP PARIBAS PERSONAL FINANCE"
+  },
+  "BPKOROBUXXX": {
+   "address": "WARSZAWA Świętokrzyska 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "P4GTT6GF1W40CVIMFR43",
+   "name": "POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA"
+  },
+  "BRDEROBUCAM": {
+   "address": "SECTORUL 1, B-DUL ION MIHALACHE, NR. 1-7",
+   "city": "BUCURESTI",
+   "country": "RO",
+   "lei": "5493008QRHH0XCLJ4238",
+   "name": "BRD - GROUPE SOCIETE GENERALE SA"
+  },
+  "BRDEROBUTIT": {
+   "address": "SECTORUL 1, B-DUL ION MIHALACHE, NR. 1-7",
+   "city": "BUCURESTI",
+   "country": "RO",
+   "lei": "5493008QRHH0XCLJ4238",
+   "name": "BRD - GROUPE SOCIETE GENERALE SA"
+  },
+  "BRDEROBUXXX": {
+   "address": "SECTORUL 1, B-DUL ION MIHALACHE, NR. 1-7",
+   "city": "BUCURESTI",
+   "country": "RO",
+   "lei": "5493008QRHH0XCLJ4238",
+   "name": "BRD - GROUPE SOCIETE GENERALE SA"
+  },
+  "BRELROBUXXX": {
+   "address": "Phoenix Tower 6-6A Calea Vitan",
+   "city": "Bucharest District 3",
+   "country": "RO",
+   "lei": "315700WKDD4ZSRL7HW38",
+   "name": "LIBRA INTERNET BANK SA"
+  },
+  "BRMAROBUXXX": {
+   "address": "BARBU DELAVRANCEA",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "635400F6HLXKXNJJX605",
+   "name": "EXIM BANCA ROMÂNEASCĂ S.A."
+  },
+  "BTRLRO22XXX": {
+   "address": "Calea Dorobantilor 30-36",
+   "city": "Cluj-Napoca",
+   "country": "RO",
+   "lei": "549300RG3H390KEL8896",
+   "name": "Banca Transilvania SA"
+  },
+  "BURMROB1XXX": {
+   "address": "BUZEȘTI",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "2594004XQ58NIEX1Y444",
+   "name": "BURSA ROMANA DE MARFURI (ROMANIAN COMMODITIES EXCHANGE) SA"
+  },
+  "CARPRO22XXX": {
+   "address": "Șoseaua PIPERA",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "54930034L83M3E7JWI25",
+   "name": "PATRIA BANK S.A."
+  },
+  "CBUHROBBXXX": {
+   "address": "Șoseaua NICOLAE TITULESCU",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "7872004WJCHXMMAD8Z48",
+   "name": "CCP.RO BUCHAREST S.A."
+  },
+  "CCBUROB1XXX": {
+   "address": "Bucharest 34-36 Carol I Blvd. 34-36",
+   "city": "Bucharest",
+   "country": "RO",
+   "lei": "2594005QE1H6XMJT7146",
+   "name": "CASA DE COMPENSARE BUCURESTI"
+  },
+  "CECEROBUXXX": {
+   "address": "13, CALEA VICTORIEI",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "2138008AVF4W7FMW8W87",
+   "name": "CEC BANK SA"
+  },
+  "CITIROBUXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "COIHROB1XXX": {
+   "address": "Sat Rosu",
+   "city": "Bucharest",
+   "country": "RO",
+   "lei": "2549006JPPHE1RTIHT82",
+   "name": "CONFIDENT INVEST BUCURESTI S.R.L"
+  },
+  "CRCOROBUXXX": {
+   "address": "Calea PLEVNEI",
+   "city": "BUCUREȘTI, SECTORUL 6",
+   "country": "RO",
+   "lei": "3157006K4C7PJT790450",
+   "name": "BANCA CENTRALA COOPERATISTA CREDITCOOP"
+  },
+  "CRNVRO21XXX": {
+   "address": "SIBIU MIHAI VITEAZU 5/-",
+   "city": "SIBIU",
+   "country": "RO",
+   "lei": "259400MA6ADUBVHECB66",
+   "name": "CARPATICA INVEST SA"
+  },
+  "CSRCRO21XXX": {
+   "address": "SIBIU P-ta Aurel Vlaicu 9-10",
+   "city": "SIBIU",
+   "country": "RO",
+   "lei": "2594005DWR6R7ULCFU68",
+   "name": "CASA ROMÂNĂ DE COMPENSATIE SA"
+  },
+  "DATNROBBXXX": {
+   "address": "Virtutii Road, Nr. 148, area E47",
+   "city": "Bucuresti-Sectorul 6",
+   "country": "RO",
+   "lei": "315700V12MDD9PTKU295",
+   "name": "Dante International SA"
+  },
+  "DECNROBUXXX": {
+   "address": "Șoseaua NICOLAE TITULESCU",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "254900LXHEVKYGERER05",
+   "name": "DEPOZITARUL CENTRAL SA"
+  },
+  "EASCROB1XXX": {
+   "address": "Calea VICTORIEI",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "315700CDZ89VFN4WVO13",
+   "name": "EASTERN SECURITIES S.R.L."
+  },
+  "EBPBROB2XXX": {
+   "address": "Șoseaua NICOLAE TITULESCU",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "7872000Y9LU4V02J2D27",
+   "name": "EBURY PARTNERS BELGIUM NV BRUXELLES - SUCURSALA BUCURESTI"
+  },
+  "EGNAROBXXXX": {
+   "address": "Str. EMANOIL PORUMBARU, Nr. 90-92",
+   "city": "BUCURESTI",
+   "country": "RO",
+   "lei": "54930017QGBKEZSPKH30",
+   "name": "VISTA BANK (ROMANIA) S.A."
+  },
+  "EQIVROB1XXX": {
+   "address": "Bucharest Manu Gheorghe 5",
+   "city": "Bucharest",
+   "country": "RO",
+   "lei": "2594008O0S30HMY1EO22",
+   "name": "Equity Invest SA"
+  },
+  "ESTIRO21XXX": {
+   "address": "REPUBLICII",
+   "city": "FOCȘANI",
+   "country": "RO",
+   "lei": "259400ZN0MA4RV4NUG44",
+   "name": "ESTINVEST SA"
+  },
+  "ETROROB1XXX": {
+   "address": "SECTOR 1",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "5493006WFB6Z15FP1X26",
+   "name": "NBG SECURITIES ROMANIA S.A."
+  },
+  "EURVROB1XXX": {
+   "address": "Lupeni",
+   "city": "Ploiesti",
+   "country": "RO",
+   "lei": "7872002MBZ79ABKIAH44",
+   "name": "Eurosavam SA"
+  },
+  "FIEFROB1XXX": {
+   "address": "Splaiul UNIRII",
+   "city": "BUCUREȘTI, SECTORUL 4",
+   "country": "RO",
+   "lei": "259400F1KB7593T7VN58",
+   "name": "PROGRESSIO S.A."
+  },
+  "FIUEROB1XXX": {
+   "address": "PETRE CREȚU",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "2549001EEHT5J258UH58",
+   "name": "FINACO SECURITIES SA"
+  },
+  "FLPYROB2XXX": {
+   "address": "STR. NICOLAE G. CARANFIL, NR. 71-73",
+   "city": "BUCURESTI",
+   "country": "RO",
+   "lei": "9845009EBBF9A38B1B51",
+   "name": "FILBO PAY S.A."
+  },
+  "FTSBROBUXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GOLIRO21XXX": {
+   "address": "TUDOR VLADIMIRESCU",
+   "city": "TÂRGU MUREȘ",
+   "country": "RO",
+   "lei": "259400Y388IR8OBWIR37",
+   "name": "GOLDRING SA"
+  },
+  "IETRROB1XXX": {
+   "address": "SECTORUL 1, STR. POVERNEI, NR. 15-17, ETAJ 2",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "5493006WOECPCPCXTH68",
+   "name": "IEBA TRUST SA"
+  },
+  "IFFNRO21XXX": {
+   "address": "DIMITRIE BOLINTINEANU",
+   "city": "ARAD",
+   "country": "RO",
+   "lei": "259400WHAQRDM192X083",
+   "name": "IFB FINWEST SA"
+  },
+  "INAORO21XXX": {
+   "address": "CĂLĂRAȘI",
+   "city": "CONSTANȚA",
+   "country": "RO",
+   "lei": "259400BJ4MKJCPLXLN98",
+   "name": "INTERFINBROK CORPORATION SA"
+  },
+  "INGBROBUXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INLNRO21XXX": {
+   "address": "REPUBLICII",
+   "city": "CLUJ-NAPOCA",
+   "country": "RO",
+   "lei": "254900WYVXRFOMZ94G07",
+   "name": "INTERDEALER CAPITAL INVEST SA"
+  },
+  "ITINROB1XXX": {
+   "address": "BUZEȘTI",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "259400XUQG8OT58F7B61",
+   "name": "INTERCAPITAL INVEST SA"
+  },
+  "ITTRROB1XXX": {
+   "address": "Aviator Mircea Zorileanu Street",
+   "city": "Bucuresti",
+   "country": "RO",
+   "lei": "254900DYSBI0RJ2M0E66",
+   "name": "INTERVAM SA"
+  },
+  "IVVIROB2XXX": {
+   "address": "MUNȚII TATRA",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "7872006YFPG7UBMW3813",
+   "name": "INVESTIMENTAL S.A."
+  },
+  "KSRSROB1XXX": {
+   "address": "Bulevardul DACIA",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "259400FCAUNEOH3SFZ61",
+   "name": "SWISS CAPITAL SA"
+  },
+  "MINDROBUXXX": {
+   "address": "Str. Stefan cel Mare 3, ground and 1st floor",
+   "city": "Bucuresti - Sectorul 1",
+   "country": "RO",
+   "lei": "315700BEHT3NJAG8RX82",
+   "name": "BANCA ROMANA DE CREDITE SI INVESTITII SA"
+  },
+  "MIROROBUXXX": {
+   "address": "BUZESTI, Nr. 62-64, Etaj 1,2,4",
+   "city": "Bucureşti",
+   "country": "RO",
+   "lei": "5299006OMGUYDLEXQ337",
+   "name": "ProCredit Bank S.A."
+  },
+  "MODLRO21XXX": {
+   "address": "Str. TIMISORII, Nr. 149-151",
+   "city": "Lugoj",
+   "country": "RO",
+   "lei": "529900VRQO1TOEIDV210",
+   "name": "MONDIAL SA"
+  },
+  "MUGIROB1XXX": {
+   "address": "Bulevardul MĂRĂȘEȘTI",
+   "city": "BUCUREȘTI, SECTORUL 4",
+   "country": "RO",
+   "lei": "315700SXP6SNUZUQB130",
+   "name": "MUNTENIA GLOBAL INVEST SA"
+  },
+  "NOIVRO21XXX": {
+   "address": "Str. Gheorghe Doja",
+   "city": "Satu Mare",
+   "country": "RO",
+   "lei": "254900J343T5Q6Y1P146",
+   "name": "NOVA INVEST SA"
+  },
+  "OLGIRO21XXX": {
+   "address": "STR DEZROBIRII, NR.124",
+   "city": "CRAIOVA",
+   "country": "RO",
+   "lei": "254900YM7TWBUNTJSK37",
+   "name": "SHARE INVEST S.A."
+  },
+  "OMVPROBBXXX": {
+   "address": "SECTORUL 1, STR. CORALILOR, NR. 22, (PETROM CITY)",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "549300UKYDM6L8HEPU79",
+   "name": "OMV PETROM SA"
+  },
+  "PATRROB1XXX": {
+   "address": "Șoseaua PIPERA",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "2138006FMU2AQDQRJN35",
+   "name": "PATRIA CREDIT INSTITUȚIE FINANCIARĂ NEBANCARĂ S.A."
+  },
+  "PORLROBUXXX": {
+   "address": "Șoseaua BUCUREȘTI NORD",
+   "city": "VOLUNTARI",
+   "country": "RO",
+   "lei": "529900XIGDAMPGRLP324",
+   "name": "CREDEX BANK S.A."
+  },
+  "PRTAROB1XXX": {
+   "address": "Str. Caloian Judetul 22",
+   "city": "Bucharest",
+   "country": "RO",
+   "lei": "254900UL9MTTWXIHTP61",
+   "name": "PRIME TRANSACTION SA"
+  },
+  "REVOROBBXXX": {
+   "address": "Bulevardul Ion Mihalache 15-17",
+   "city": "București",
+   "country": "RO",
+   "lei": "485100SLW15U3C7SUM31",
+   "name": "Revolut Bank UAB Vilnius, sucursala București"
+  },
+  "RNCBROBUXXX": {
+   "address": "Șoseaua ORHIDEELOR",
+   "city": "BUCUREȘTI, SECTORUL 6",
+   "country": "RO",
+   "lei": "549300ORLU6LN5YD8X90",
+   "name": "BANCA COMERCIALA ROMANA SA"
+  },
+  "ROECROB1XXX": {
+   "address": "Str. Stirbei Voda, Nr.63, corp A, Biroul nr.1",
+   "city": "Bucuresti",
+   "country": "RO",
+   "lei": "315700S2KLJSROY9WJ41",
+   "name": "ROMBELL SECURITIES SA"
+  },
+  "ROINROBUXXX": {
+   "address": "2ND DISTRICT",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "213800B6NFUNHBD4J569",
+   "name": "SALT BANK S.A."
+  },
+  "ROMCRO21XXX": {
+   "address": "Timisoara Mihai Viteazu 30B",
+   "city": "Timisoara",
+   "country": "RO",
+   "lei": "2594007WQYNVJHL57U42",
+   "name": "ROMCAPITAL SA"
+  },
+  "RZBRROBUXXX": {
+   "address": "NR. 246D, CLADIREA DE BIROURI FCC",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "549300RFKNCOX56F8591",
+   "name": "RAIFFEISEN BANK SA"
+  },
+  "SABMROB1XXX": {
+   "address": "43 SOSEAUA PIPERA, BUILDING A, 2ND FLOOR",
+   "city": "BUCURE?TI",
+   "country": "RO",
+   "lei": "2138001HYSJ92GY2E198",
+   "name": "URSUS BREWERIES SA"
+  },
+  "SECTRO21XXX": {
+   "address": "SECTORUL 1, SOS. BUCURESTI-PLOIESTI, NR. 172-176, CLADIREA A, ETAJ 5",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "549300SPT964B3GQGO31",
+   "name": "SAMSUNG ELECTRONICS ROMANIA SRL"
+  },
+  "SEEERO21XXX": {
+   "address": "FLOOR 2, BUILDING C-D, THE OFFICE BUSINESS CENTER",
+   "city": "CLUJ-NAPOCA",
+   "country": "RO",
+   "lei": "254900MNTIHWS1181H67",
+   "name": "BT CAPITAL PARTNERS S.A."
+  },
+  "SUGIRO21XXX": {
+   "address": "Str. Mihai Eminescu Nr. 11",
+   "city": "Pitesti",
+   "country": "RO",
+   "lei": "315700KPACX6NJ71L723",
+   "name": "Super Gold Invest SRL"
+  },
+  "TBIBROBUXXX": {
+   "address": "Strada PUŢUL LUI ZAMFIR, Nr. 8-12, Etaj 4",
+   "city": "Bucureşti Sectorul 1",
+   "country": "RO",
+   "lei": "529900N4WK17XH7RQ922",
+   "name": "TBI BANK EAD SOFIA - SUCURSALA BUCURESTI"
+  },
+  "TRPTRO21XXX": {
+   "address": "AUREL VLAICU",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "213800LVC4VFY12S3G49",
+   "name": "S.S.I.F. BLUE ROCK FINANCIAL SERVICES S.A."
+  },
+  "UGBIROBUXXX": {
+   "address": "Șos. FABRICA DE GLUCOZĂ",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "549300UZRCTIM0HREY46",
+   "name": "GARANTI BANK SA"
+  },
+  "USINRO21XXX": {
+   "address": "STR. STEFAN CEL MARE, BLOC 15",
+   "city": "ROMAN",
+   "country": "RO",
+   "lei": "549300W2B43DMVCWDS34",
+   "name": "ARCELORMITTAL TUBULAR PRODUCTS ROMAN SA"
+  },
+  "VANGROB1XXX": {
+   "address": "Bulevardul PIERRE DE COUBERTIN",
+   "city": "BUCUREȘTI, SECTORUL 2",
+   "country": "RO",
+   "lei": "259400JFR7QD2X5HXD67",
+   "name": "TRADEVILLE SA"
+  },
+  "VOLTRO21XXX": {
+   "address": "ROMUL",
+   "city": "CRAIOVA",
+   "country": "RO",
+   "lei": "25490079GAIMWKRLCC78",
+   "name": "VOLTINVEST SA"
+  },
+  "VPAYROB2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WBANRO22XXX": {
+   "address": "BUCHAREST 1ST DISTRICT, STR.NICOLAE TITULESCU NR.4-8, 6TH FLOOR",
+   "city": "BUCHAREST",
+   "country": "RO",
+   "lei": "549300CGLRBLXD8PLZ18",
+   "name": "BANCA COMERCIALA INTESA SANPAOLO ROMANIA S.A."
+  },
+  "WBROROB1XXX": {
+   "address": "BATISTEI",
+   "city": "Bucuresti",
+   "country": "RO",
+   "lei": "787200GQXUIQN5EKOR22",
+   "name": "W.B.S. ROMANIA SA"
+  },
+  "XBSEROB1XXX": {
+   "address": "Șoseaua NICOLAE TITULESCU",
+   "city": "BUCUREȘTI, SECTORUL 1",
+   "country": "RO",
+   "lei": "2549004BOCU15LMNDJ92",
+   "name": "Bursa de Valori Bucuresti SA"
+  }
+ },
+ "country": "RO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,1281 @@
+{
+ "bics": {
+  "AARBBEB1XXX": {
+   "address": "Paulinenstraße 15",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "lei": "EZKODONU5TYHW4PP1R34",
+   "name": "Aareal Bank AG"
+  },
+  "ABIXBEBBXXX": {
+   "address": "Grand-Place 1",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "5493008H3828EMEXB082",
+   "name": "ANHEUSER-BUSCH INBEV"
+  },
+  "ABNABE2AXXX": {
+   "address": "Gustav Mahlerlaan 10",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "BFXS5XCH7N0Y05NIXW11",
+   "name": "ABN AMRO Bank N.V."
+  },
+  "ADFNBE44XXX": {
+   "address": "Rue des Guillemins 129",
+   "city": "LIEGE",
+   "country": "BE",
+   "lei": "254900NLWUOF92G6HR65",
+   "name": "Meuse Finco"
+  },
+  "AEDFBEBBXXX": {
+   "address": "Belliardstraat 40, bus 11",
+   "city": "Etterbeek",
+   "country": "BE",
+   "lei": "529900DTKNXL0AXQFN28",
+   "name": "AEDIFICA"
+  },
+  "AGFGBEBBXXX": {
+   "address": "SEPTESTRAAT 27",
+   "city": "MORTSEL",
+   "country": "BE",
+   "lei": "549300IHBDUTUNQJJB79",
+   "name": "AGFA-GEVAERT"
+  },
+  "AROCBE22XXX": {
+   "address": "Wezestraat 61",
+   "city": "Ardooie",
+   "country": "BE",
+   "lei": "984500NDO61D9CCF7919",
+   "name": "ARDO FOODS"
+  },
+  "ARSPBE22XXX": {
+   "address": "BELGIËLEI 49-53",
+   "city": "ANTWERP",
+   "country": "BE",
+   "lei": "A6NZLYKYN1UV7VVGFX65",
+   "name": "ARGENTA SPAARBANK"
+  },
+  "ASUUBEB1XXX": {
+   "address": "Koningsstraat 151",
+   "city": "Sint-Joost-ten-Node",
+   "country": "BE",
+   "lei": "529900UVBCD39GT3X913",
+   "name": "P & V Verzekeringen"
+  },
+  "ATMNBE32XXX": {
+   "address": "De Kleetlaan 5 BC",
+   "city": "Machelen (Brab.)",
+   "country": "BE",
+   "lei": "9845000CB5G2C9L1EO43",
+   "name": "DEEL PAYMENTS EUROPE"
+  },
+  "ATWSBEBBXXX": {
+   "address": "Chaussée de Haecht 1442",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "549300TBZBNTFC84TH88",
+   "name": "WORLDLINE"
+  },
+  "AXBIBEBBXXX": {
+   "address": "PLACE DU TRÔNE 1",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "FLI3LAZGPQ82RIDEI291",
+   "name": "AXA BELGIUM"
+  },
+  "BARBBEBBXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCBEBBXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2G5BKIC2CB69PRJH1W31",
+   "name": "BARCLAYS EUROPE SE"
+  },
+  "BAUWBE21XXX": {
+   "address": "Bisschopstraat 70",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "5493007XVBTMKJK1BB51",
+   "name": "Van Bauwel en Co"
+  },
+  "BBRUBEBBXXX": {
+   "address": "AVENUE MARNIX 24",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "JLS56RAMYQZECFUF2G44",
+   "name": "ING BELGIUM"
+  },
+  "BBVABEBBXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCBSBE9LXXX": {
+   "address": "AALSTERSESTRAAT 122",
+   "city": "LEBBEKE",
+   "country": "BE",
+   "lei": "213800R1F1EJYM4ICO85",
+   "name": "BARRY CALLEBAUT SERVICES"
+  },
+  "BCDMBEBBXXX": {
+   "address": "49 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500LMCDZA0RTATI42",
+   "name": "BANQUE CHAABI DU MAROC"
+  },
+  "BCMCBEBBXXX": {
+   "address": "Rue D'Arlon 82",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "549300D5F1MMN8WX8D05",
+   "name": "Bancontact Payconiq Company"
+  },
+  "BEHLBE8WXXX": {
+   "address": "Deerlijkseweg 22",
+   "city": "Waregem",
+   "country": "BE",
+   "lei": "529900U5Q0OMQL09HK37",
+   "name": "BekaertDeslee Holding"
+  },
+  "BENPBEB2XXX": {
+   "address": "PLACE CHARLES ROGIER 11",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493006KHXBRQ33GGR66",
+   "name": "BELFIUS ASSET MANAGEMENT"
+  },
+  "BHBEBEB1XXX": {
+   "address": "Lubahnstr. 2",
+   "city": "Hameln",
+   "country": "DE",
+   "lei": "7D9EHZL14BBPJWTN6S08",
+   "name": "BHW Bausparkasse Aktiengesellschaft"
+  },
+  "BIOABE71XXX": {
+   "address": "Rue de la Terre à Briques 29 boîte E",
+   "city": "Marquain",
+   "country": "BE",
+   "lei": "9676005WYGKLVIDPYW04",
+   "name": "BIOPARTICIPATIONS"
+  },
+  "BKCHBEBBXXX": {
+   "address": "Boulevard du Regent 35",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "254900P3121UU0P2LK48",
+   "name": "BANK OF CHINA (EUROPE) SA"
+  },
+  "BKIDBE22XXX": {
+   "address": "Schupstraat 18",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "894500WW71AUXGUNAR71",
+   "name": "BANK OF INDIA"
+  },
+  "BLUXBEBBXXX": {
+   "address": "14, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "PSZXLEV07O5MHRRFCW56",
+   "name": "BANQUE DE LUXEMBOURG"
+  },
+  "BMPBBEBBXXX": {
+   "address": "SQUARE VICTORIA RÉGINA 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300U1YXDFKMDU7D20",
+   "name": "UNICREDIT NV/SA"
+  },
+  "BMTSBEBBXXX": {
+   "address": "RUE DES COLONIES",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800C8G8MWTRJAOJ67",
+   "name": "MTS ASSOCIATED MARKETS"
+  },
+  "BNAGBEBBXXX": {
+   "address": "Montoyerstraat 14",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "549300F0CVELHBU9A156",
+   "name": "BANQUE NAGELMACKERS"
+  },
+  "BNDDBE21XXX": {
+   "address": "TERNESSELEI 326",
+   "city": "WOMMELGEM",
+   "country": "BE",
+   "lei": "549300YHCJ80MZ6J9H33",
+   "name": "B&BT NV"
+  },
+  "BNPABEBSXXX": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "549300QM6V6MTI1RS734",
+   "name": "S.A. de Gestion, d'Investissements et de Participations (SAGIP)- N.V. voor Beheer, Investeringen en Deelnemingen (SAGIP)"
+  },
+  "BOALBE22XXX": {
+   "address": "SCHALIENHOEVEDREEF 20 BOX G",
+   "city": "MECHELEN",
+   "country": "BE",
+   "lei": "549300RK2ZTCKN0NA066",
+   "name": "BOREALIS FINANCIAL SERVICES"
+  },
+  "BOFABE3XXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "BOTKBEBXXXX": {
+   "address": "Strawinskylaan 1887",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500Q03K04L0479N30",
+   "name": "MUFG Bank (Europe) N.V."
+  },
+  "BPOTBEB1ISA": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "BPOTBEB1XXX": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "BSCHBEBBXXX": {
+   "address": "GULDENSPORENPARK 81",
+   "city": "MERELBEKE",
+   "country": "BE",
+   "lei": "5493000CH0ECGFCE1261",
+   "name": "OPEN BANK, S.A., SUCCURSALE EN BELGIQUE"
+  },
+  "BUKKBEB2XXX": {
+   "address": "Zonnebaan 9",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "7245008F10KM2UTPVD13",
+   "name": "Buckaroo B.V."
+  },
+  "BUNQBEB2XXX": {
+   "address": "Arnaud Fraiteurlaan 15-23",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "984500C863EFB7A40332",
+   "name": "Bunq B.V."
+  },
+  "BYBBBEBBXXX": {
+   "address": "BOULEVARD BISCHOFFSHEIM 1-8",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493008BATDQM2LE5Z97",
+   "name": "BYBLOS BANK EUROPE"
+  },
+  "CAFFBEB1XXX": {
+   "address": "63 Boulevard Haussmann",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "549300QHK2X9FP0ZOL02",
+   "name": "CATERPILLAR FINANCE FRANCE"
+  },
+  "CAFXBEB1XXX": {
+   "address": "BOÎTE 320",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300SDN7P7N854ID20",
+   "name": "SPM FUNDS"
+  },
+  "CARGBEBLXXX": {
+   "address": "BOULEVARD DE LAUZELLE 65",
+   "city": "OTTIGNIES-LOUVAIN-LA-NEUVE",
+   "country": "BE",
+   "lei": "213800H2V3R744RSI114",
+   "name": "CARFIN"
+  },
+  "CARTBEBBXXX": {
+   "address": "Culliganlaan 2F",
+   "city": "Machelen (Brab.)",
+   "country": "BE",
+   "lei": "529900V6FEYCZ17G0D37",
+   "name": "Carpenter Europe"
+  },
+  "CBPXBE99XXX": {
+   "address": "28 BOULEVARD DE KOCKELSCHEUER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300OZSHE4H5BFQA66",
+   "name": "Intesa Sanpaolo Wealth Management"
+  },
+  "CEINBEBBXXX": {
+   "address": "PLACE MARCEL BROODTHAERS 8",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "54930089N0CNBIO5PR40",
+   "name": "CELIO INTERNATIONAL"
+  },
+  "CEKVBE88XXX": {
+   "address": "Mannebeekstraat 33",
+   "city": "Waregem",
+   "country": "BE",
+   "lei": "549300EMW7AECU3N6X07",
+   "name": "BankB"
+  },
+  "CEPABEB2XXX": {
+   "address": "Avenue Louise 143",
+   "city": "Ixelles",
+   "country": "BE",
+   "lei": "699400O9NSUWZ0L99758",
+   "name": "CAISSE D'EPARGNE ET DE PREVOYANCE HAUTS DE FRANCE"
+  },
+  "CFFRBEB1XXX": {
+   "address": "182 AVENUE DE FRANCE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500EYG6U339D3TI84",
+   "name": "CREDIT FONCIER DE FRANCE"
+  },
+  "CHASBEBXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHASBEE1XXX": {
+   "address": "25 Bank Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "549300EJYMJS22ND8Y17",
+   "name": "J.P. MORGAN EUROPE LIMITED"
+  },
+  "CITIBEBXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CPCHBEBBXXX": {
+   "address": "Leonardo da Vincilaan 19",
+   "city": "Machelen (Brab.)",
+   "country": "BE",
+   "lei": "967600G9O6VMTCS8KI93",
+   "name": "CHEVRON PHILLIPS CHEMICALS INTERNATIONAL"
+  },
+  "CPHBBE75XXX": {
+   "address": "Rue Perdue(TOU) 7",
+   "city": "Tournai",
+   "country": "BE",
+   "lei": "549300GN1OZCOY5S7285",
+   "name": "BANQUE CPH"
+  },
+  "CREGBEBBXXX": {
+   "address": "AVENUE ALBERT 1ER 60",
+   "city": "NAMUR",
+   "country": "BE",
+   "lei": "DVCTKZJG5QM5XGM4TR05",
+   "name": "CBC BANQUE"
+  },
+  "CREOBEB1XXX": {
+   "address": "Weversstraat 6-10",
+   "city": "Asse",
+   "country": "BE",
+   "lei": "549300MJYKNCXK293D84",
+   "name": "Credimo"
+  },
+  "CRLYBEBBXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CTBKBEBXXXX": {
+   "address": "Koning Albert II-laan 2",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "529900GQWNQZIWLG8D46",
+   "name": "BEOBANK NV/SA"
+  },
+  "DCCEBE2ZXXX": {
+   "address": "Scheldedijk 30",
+   "city": "Beveren-Kruibeke-Zwijndrecht",
+   "country": "BE",
+   "lei": "549300580JH4R1U4HG86",
+   "name": "DEME Financial Services"
+  },
+  "DEGRBEBBXXX": {
+   "address": "RUE DE L'INDUSTRIE 44",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300NBLHT5Z7ZV1241",
+   "name": "BANK DEGROOF PETERCAM"
+  },
+  "DELEBE22XXX": {
+   "address": "Jan Van Rijswijcklaan 184",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "54930005DD2HH36LIR91",
+   "name": "DELEN PRIVATE BANK"
+  },
+  "DEUTBEBEXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DIGEBEB2XXX": {
+   "address": "Rue Emile Francqui 6",
+   "city": "Mont-Saint-Guibert",
+   "country": "BE",
+   "lei": "9845000A44AB9CA60605",
+   "name": "DIGITEAL"
+  },
+  "DLLUBE22XXX": {
+   "address": "Jan Van Rijswijcklaan 184",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "254900BWTIY50OK5QD02",
+   "name": "Delen Private Bank Luxembourg"
+  },
+  "DNIBBE21XXX": {
+   "address": "Carnegieplein 4",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "B64D6Y3LBJS4ANNPCU93",
+   "name": "NIBC Bank N.V."
+  },
+  "EBPBBEB1XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "ECFCBEBBXXX": {
+   "address": "Place du Champ de Mars 5",
+   "city": "Ixelles",
+   "country": "BE",
+   "lei": "549300ISVYA7FDZI6E62",
+   "name": "ECONOCOM FINANCE"
+  },
+  "EDFRBEB1XXX": {
+   "address": "Avenue Louise 143 boîte 4",
+   "city": "Ixelles",
+   "country": "BE",
+   "lei": "529900FV0MXF1JCD1951",
+   "name": "EDF INVESTISSEMENTS GROUPE"
+  },
+  "ELERBEB1XXX": {
+   "address": "Boulevard Simon Bolivar, 36",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "T0YOOBZO4L6YAD6SAV65",
+   "name": "ELECTRABEL"
+  },
+  "ELTBBEBBXXX": {
+   "address": "BOULEVARD DE L'EMPEREUR 20",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300A3EZXECDLW2V25",
+   "name": "ELIA TRANSMISSION BELGIUM"
+  },
+  "ENEIBEB1XXX": {
+   "address": "BOULEVARD SIMON BOLIVAR 34",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300Q67XT5N2SEWX61",
+   "name": "ENERGY EUROPE INVEST SCRL"
+  },
+  "ENIBBEBBXXX": {
+   "address": "RUE GUIMARD 1A 1A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300APOHPVL4YFCA77",
+   "name": "BANQUE ENI"
+  },
+  "ENXBBEB1XXX": {
+   "address": "Rue du Marquis 1 Boîte 1",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "5493007YLUF2KAS0TM17",
+   "name": "Euronext Brussels"
+  },
+  "EPBFBEBBXXX": {
+   "address": "Chaussée de La Hulpe 181",
+   "city": "Watermael-Boitsfort",
+   "country": "BE",
+   "lei": "6994001OJHXTSUW2X478",
+   "name": "EPBF"
+  },
+  "ESESBEBBXXX": {
+   "address": "BOULEVARD DU ROI ALBERT II 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300738RYMTWUC1O55",
+   "name": "CAISSE INTERPROFESSIONNELLE DE DÉPÔTS ET DE VIREMENTS DE TITRES - INTERPROFESSIONELE EFFECTENDEPOSITO- EN GIROKAS"
+  },
+  "ETEXBEBBXXX": {
+   "address": "Luchthaven Brussel Nationaal 1 K",
+   "city": "Zaventem",
+   "country": "BE",
+   "lei": "549300QEP36CTLK2U748",
+   "name": "ETEX"
+  },
+  "ETHVBE44XXX": {
+   "address": "Voie Gisèle Halimi 10",
+   "city": "Liège",
+   "country": "BE",
+   "lei": "549300WG3JO935L6QD56",
+   "name": "ETHIAS"
+  },
+  "EUALBEB1XXX": {
+   "address": "Cantersteen 47",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "9845004568C0BF4DBC15",
+   "name": "EUROP ASSISTANCE"
+  },
+  "EURBBE99XXX": {
+   "address": "Burgstraat 170",
+   "city": "Gent",
+   "country": "BE",
+   "lei": "5493007JPYB9SW6CSB23",
+   "name": "Europabank"
+  },
+  "FIMGBEBBXXX": {
+   "address": "MONTAGNE DU PARC 3",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "213800TGO9N7GT8SNO86",
+   "name": "BNP PARIBAS ASSET MANAGEMENT EUROPE, BELGIAN BRANCH"
+  },
+  "FINRBEB1XXX": {
+   "address": "RUE DES VÉTÉRINAIRES 42",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300K7RQWLX0DZGM20",
+   "name": "FINACOR & ASSOCIES SA/NV"
+  },
+  "FMMSBEB1XXX": {
+   "address": "BOULEVARD BAUDOUIN 29",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300Y3OAE55RU0KC48",
+   "name": "FIMASER"
+  },
+  "FORDBE21XXX": {
+   "address": "Arterial Road",
+   "city": "Basildon",
+   "country": "GB",
+   "lei": "TU5V87TL5Q0UV1EW4H93",
+   "name": "FCE BANK PLC"
+  },
+  "FPEBBEB2XXX": {
+   "address": "Rue Royale 144-146",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "8755001U3R83WPNI5Z08",
+   "name": "FINANCIERE DES PAIEMENTS ELECTRONIQUES"
+  },
+  "FRCSBEBBXXX": {
+   "address": "Avenue Louise 120",
+   "city": "Ixelles",
+   "country": "BE",
+   "lei": "549300YZCLLSGCTSC309",
+   "name": "FINANCIERE REMY COINTREAU SA/NV"
+  },
+  "FXBBBEBBXXX": {
+   "address": "Avenue Louise 489",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "549300CGF6CED54T4Y96",
+   "name": "IBANFIRST"
+  },
+  "GEBABEBB00A": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBB36A": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBALM": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBDBK": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBIPA": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBLDN": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBSSD": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GEBABEBBXXX": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GKCCBEBBXXX": {
+   "address": "KAREL ROGIERPLEIN 11",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "A5GWLFH3KM7YV2SFQL84",
+   "name": "BELFIUS BANQUE"
+  },
+  "GOCFBEB1XXX": {
+   "address": "Winderickxplein 3 bus 2",
+   "city": "Beersel",
+   "country": "BE",
+   "lei": "5493004ASPFEDNEY8V17",
+   "name": "GOLD-COMMODITIES -FOREX"
+  },
+  "HEBBBEB1XXX": {
+   "address": "Hermeslaan 1 A",
+   "city": "Machelen",
+   "country": "BE",
+   "lei": "5493002TTO3072KC6L60",
+   "name": "Hewlett Packard Enterprise Belgium"
+  },
+  "HOHRBE8KXXX": {
+   "address": "BEVERSESTEENWEG 576",
+   "city": "ROESELARE",
+   "country": "BE",
+   "lei": "549300FAK0S1P2U98B26",
+   "name": "HOUSE OF HR"
+  },
+  "HOMNBEB2XXX": {
+   "address": "CHAUSSEE DE TERVUREN 198A",
+   "city": "WATERLOO",
+   "country": "BE",
+   "lei": "549300QSDFLY87110W54",
+   "name": "Mastercard Transaction Services (Europe)"
+  },
+  "HSBCBEBBXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "ICBKBEBBXXX": {
+   "address": "81 Avenue Louise",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "254900ZKHJDL54RYBS45",
+   "name": "Industrial and Commercial Bank of China (EUROPE) S.A."
+  },
+  "IGORBEBBXXX": {
+   "address": "Rue Ravenstein 36",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "549300O4C6NBTT84ZT89",
+   "name": "IMAGOR S.A."
+  },
+  "IMMOBEBBXXX": {
+   "address": "Louizalaan 149",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "5493001HFS5CJC8CDV10",
+   "name": "SOCIETE GENERALE IMMOBEL"
+  },
+  "INGBBEB1XXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IRVTBEBBXXX": {
+   "address": "BOULEVARD ANSPACH 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "MMYX0N4ZEZ13Z4XCG897",
+   "name": "THE BANK OF NEW YORK MELLON"
+  },
+  "ISAEBEBBXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "ISAZBEB1XXX": {
+   "address": "Keizerinlaan 13-15",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "529900ULZO7S7JYJ9X64",
+   "name": "ISABEL"
+  },
+  "ISAZBEBBXXX": {
+   "address": "Keizerinlaan 13-15",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "529900ULZO7S7JYJ9X64",
+   "name": "ISABEL"
+  },
+  "ISSUBEB1XXX": {
+   "address": "Boulevard Emile Jacqmain 53",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "G05OZ4J4E05KDATL0J93",
+   "name": "AG INSURANCE"
+  },
+  "JCAEBE9AXXX": {
+   "address": "PAUL CHRISTIAENSTRAAT 1",
+   "city": "ASSENEDE",
+   "country": "BE",
+   "lei": "213800QROYZWHBKS7A94",
+   "name": "ADIENT BELGIUM"
+  },
+  "JNTLBE22XXX": {
+   "address": "Michel De Braeystraat 52",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "549300078H5WCPHYO041",
+   "name": "JNTL CONSUMER HEALTH GENERAL SERVICES"
+  },
+  "JOCIBEBBXXX": {
+   "address": "DE KLEETLAAN 7",
+   "city": "MACHELEN",
+   "country": "BE",
+   "lei": "2138002MOUW7MFTDEF84",
+   "name": "JOHNSON CONTROLS INTERNATIONAL"
+  },
+  "JOJOBE22XXX": {
+   "address": "Turnhoutseweg 30",
+   "city": "Beerse",
+   "country": "BE",
+   "lei": "549300YEC7519H8CBF72",
+   "name": "J.C. GENERAL SERVICES"
+  },
+  "JVBABE22XXX": {
+   "address": "Ledeganckkaai 7",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "549300Y3RTKH8O8DYY87",
+   "name": "BANK J.VAN BREDA & C°"
+  },
+  "KBCABEBBXXX": {
+   "address": "Havenlaan 2",
+   "city": "Sint-Jans-Molenbeek",
+   "country": "BE",
+   "lei": "549300HE8I5BAH78Z875",
+   "name": "KBC Asset Management"
+  },
+  "KBSEBEBBXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUSSEL",
+   "country": "BE",
+   "lei": "2138005SP78ELT822P61",
+   "name": "KBC SECURITIES"
+  },
+  "KREDBEBBXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KREFBE21XXX": {
+   "address": "VAN PUTLEI 18",
+   "city": "ANTWERP",
+   "country": "BE",
+   "lei": "213800XQMOI4VP63MX43",
+   "name": "KREFISERVICING"
+  },
+  "LABEBEBBXXX": {
+   "address": "Rue Royale, 97",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "549300AKYALVKKLSOF08",
+   "name": "LELEUX ASSOCIATED BROKERS"
+  },
+  "LEPSBEB1XXX": {
+   "address": "Rue Royale, 97",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "967600G4HHKLZE7XI087",
+   "name": "LELEUX PARTNERS"
+  },
+  "LGRIBEBBXXX": {
+   "address": "Naamsestraat 72-74",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "967600C5ZGDLHD5Z3458",
+   "name": "legris industries se"
+  },
+  "LOCYBEBBXXX": {
+   "address": "Louizalaan 81",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "5493002CVZ60P7CGHM46",
+   "name": "LOMBARD ODIER (EUROPE) S.A. - SUCCURSALE DE BELGIQUE"
+  },
+  "LOGCBE2TXXX": {
+   "address": "Kempenlaan 6",
+   "city": "Turnhout",
+   "country": "BE",
+   "lei": "875500XXJ06BHVDQL398",
+   "name": "Van Genechten Packaging International"
+  },
+  "LSTVBE21XXX": {
+   "address": "SCHILDERSSTRAAT 33",
+   "city": "ANTWERPEN",
+   "country": "BE",
+   "lei": "21380055O4MIP3XI7F44",
+   "name": "LEO STEVENS & CIE"
+  },
+  "MACSBE22XXX": {
+   "address": "CHAUSSEE DE TERVUREN 198A",
+   "city": "WATERLOO",
+   "country": "BE",
+   "lei": "RKISU8PSZM3XRHZTAV86",
+   "name": "MASTERCARD EUROPE"
+  },
+  "MBWMBEBBXXX": {
+   "address": "Sint-Lazaruslaan 4/10",
+   "city": "Sint-Joost-ten-Node",
+   "country": "BE",
+   "lei": "529900MATKY89NT0U738",
+   "name": "MeDirect Bank"
+  },
+  "MGTCBEBEXXX": {
+   "address": "KONING ALBERT II-LAAN 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300OZ46BRLZ8Y6F65",
+   "name": "EUROCLEAR BANK"
+  },
+  "MGTOBE44XXX": {
+   "address": "RUE ADOLPHE DUMONT SN",
+   "city": "CHAUDFONTAINE",
+   "country": "BE",
+   "lei": "5493004FKZI586397240",
+   "name": "MAGOTTEAUX INTERNATIONAL"
+  },
+  "MLLEBE92XXX": {
+   "address": "Nieuwewandeling 62",
+   "city": "Gent",
+   "country": "BE",
+   "lei": "984500O97CF1BV0AQC79",
+   "name": "Mollie bv"
+  },
+  "MMMVBEBBXXX": {
+   "address": "Troonstraat 130",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "549300ZKLIF7RP6EH823",
+   "name": "Tessenderlo Group"
+  },
+  "MPSNBE92XXX": {
+   "address": "Meersbloem-Melden 46",
+   "city": "Oudenaarde",
+   "country": "BE",
+   "lei": "984500139BA458DB5A06",
+   "name": "MOBILE PAYMENT SOLUTIONS"
+  },
+  "NATXBEB1XXX": {
+   "address": "51, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "AELIZRVUG3YVEFFUVL97",
+   "name": "Natixis Corporate and Investment Banking Luxembourg"
+  },
+  "NBBEBEBBXXX": {
+   "address": "DE BERLAIMONTLAAN 14",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "CGYP50QBGGR6NCHTSN68",
+   "name": "BANQUE NATIONALE DE BELGIQUE"
+  },
+  "NEXABEBBXXX": {
+   "address": "Alsembergsesteenweg 993 - B1",
+   "city": "Ukkel",
+   "country": "BE",
+   "lei": "529900SOO7BBDGGO2063",
+   "name": "NEXANS SERVICES"
+  },
+  "NICABEBBXXX": {
+   "address": "Sylvain Dupuislaan 251",
+   "city": "Anderlecht",
+   "country": "BE",
+   "lei": "549300DYPOFMXOR7XM56",
+   "name": "CRELAN"
+  },
+  "NLMKBE6LXXX": {
+   "address": "Rue des Rivaux, 2",
+   "city": "La Louviere",
+   "country": "BE",
+   "lei": "967600KK5XTB1998SN33",
+   "name": "NLMK Belgium Holdings"
+  },
+  "NTISBEBBXXX": {
+   "address": "Avenue Leopold III",
+   "city": "Schaerbeek",
+   "country": "BE",
+   "lei": "9845007EH7D6A9C76E35",
+   "name": "North Atlantic Treaty Organization - International Staff"
+  },
+  "OMEGBE9AXXX": {
+   "address": "Gaston Crommenlaan 6",
+   "city": "Gent",
+   "country": "BE",
+   "lei": "5493007OJ9DBG3DTWD16",
+   "name": "Perrigo Capital"
+  },
+  "OONXBEBBXXX": {
+   "address": "Louizalaan 231",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "875500929ML5DLN6AG72",
+   "name": "Equals Money Europe"
+  },
+  "OTCSBEB1XXX": {
+   "address": "JOSEPH STEVENSSTRAAT 7",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300PUTA9MBEMSLA89",
+   "name": "OPTION TRADING COMPANY NV"
+  },
+  "PANXBEB1XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PAUIBE22XXX": {
+   "address": "Brouwersvliet 29",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "699400KTFIHX45312S11",
+   "name": "HR Pay Solutions"
+  },
+  "PAYVBEB2XXX": {
+   "address": "Cantersteen 47",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "984500963B6J8B3A9D23",
+   "name": "PAYNOVATE"
+  },
+  "PECSBEBBXXX": {
+   "address": "RUE GUIMARD 18",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300K6T3J5QIB4B873",
+   "name": "DEGROOF PETERCAM ASSET MANAGEMENT"
+  },
+  "PIREBE61XXX": {
+   "address": "Boulevard Audent 29",
+   "city": "Charleroi",
+   "country": "BE",
+   "lei": "549300V0EXVJ7I5OY648",
+   "name": "PIRE ASSET MANAGEMENT"
+  },
+  "PRIBBEBBXXX": {
+   "address": "4, Rue Robert Stumper",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493009T9IBHZZKFR082",
+   "name": "EDMOND DE ROTHSCHILD (EUROPE)"
+  },
+  "PUILBEBBXXX": {
+   "address": "43 Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "KHCL65TP05J1HUW2D560",
+   "name": "QUINTET PRIVATE BANK (EUROPE) S.A."
+  },
+  "PURABEBDXXX": {
+   "address": "INDUSTRIALAAN 25",
+   "city": "DILBEEK",
+   "country": "BE",
+   "lei": "549300VMNVYC2SN1Y553",
+   "name": "PURATOS"
+  },
+  "QUATBE81XXX": {
+   "address": "Wortegemsesteenweg 9 bus 1",
+   "city": "Anzegem",
+   "country": "BE",
+   "lei": "9676005V2190RPP8VC29",
+   "name": "J. QUATANNENS en Co"
+  },
+  "QUFABEBBXXX": {
+   "address": "Boulevard du Roi Albert II 1",
+   "city": "Saint-Josse-ten-Noode",
+   "country": "BE",
+   "lei": "9845008960D1D3608527",
+   "name": "QUANTESSENCE FINANCIAL"
+  },
+  "RECLBEBBXXX": {
+   "address": "AVENUE DU BOURGET 42",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300R8K43AXHYP5M15",
+   "name": "RECTICEL"
+  },
+  "REVOBEB2XXX": {
+   "address": "Silver Square, de Meeûssquare 35",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "984500441D12E4051C92",
+   "name": "Revolut Bank UAB, bijkantoor in België"
+  },
+  "RTEABE33XXX": {
+   "address": "Industrielaan 6",
+   "city": "Ternat",
+   "country": "BE",
+   "lei": "5493007CO5W5OBFG7L21",
+   "name": "RETAIL ESTATES"
+  },
+  "SBINBE2XXXX": {
+   "address": "KORTE HERENTALSESTRAAT 3",
+   "city": "ANTWERP",
+   "country": "BE",
+   "lei": "549300P3DIW86LCFS227",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SIEABEBBXXX": {
+   "address": "Olympiadenlaan 2",
+   "city": "Evere",
+   "country": "BE",
+   "lei": "2138002GAQFVOOCXUQ35",
+   "name": "Société Internationale de Télécommunications Aéronautiques"
+  },
+  "SIVTBE99XXX": {
+   "address": "Skaldenstraat 1",
+   "city": "Gent",
+   "country": "BE",
+   "lei": "549300SD2DLJBBSOPU28",
+   "name": "SEA - INVEST"
+  },
+  "SMBCBEBBXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SOLVBEBBXXX": {
+   "address": "RUE DE RANSBEEK 310",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300MMVL80RTBP3O28",
+   "name": "SOLVAY"
+  },
+  "SRBEBEBWXXX": {
+   "address": "AUTOWEG 10",
+   "city": "MEISE",
+   "country": "BE",
+   "lei": "549300JW2HGF0IEGQ526",
+   "name": "SARENS BESTUUR"
+  },
+  "SWHQBEBBXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SWNBBEB2XXX": {
+   "address": "Rue des Colonies 11",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "254900NFFU9FQ3U1GE19",
+   "name": "Swan"
+  },
+  "TRBKBEB2XXX": {
+   "address": "c/o Regus, Rue des Colonies 11",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "3912004PAHUFHKPN7E76",
+   "name": "Trade Republic Bank GmbH, succursale de Belgique"
+  },
+  "TRGGBEB1XXX": {
+   "address": "BOULEVARD DU ROI ALBERT II 1, SAINT-JOSSE-TEN-NOODE",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300CBNW05DILT6870",
+   "name": "EUROCLEAR"
+  },
+  "TRIOBEBBXXX": {
+   "address": "Boudewijnlaan 31/5",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "89450081XFAV37VSL284",
+   "name": "TRIODOS BANK"
+  },
+  "TRWIBEB1XXX": {
+   "address": "Rue du Trône 100",
+   "city": "Ixelles",
+   "country": "BE",
+   "lei": "699400U6W3SV7TR4TM73",
+   "name": "Wise Europe"
+  },
+  "TSFGBEB1XXX": {
+   "address": "LOUIZALAAN 130A",
+   "city": "BRUSSEL",
+   "country": "BE",
+   "lei": "549300RKDRX166QXEE44",
+   "name": "TEXAF"
+  },
+  "UCBGBEBBXXX": {
+   "address": "ALLÉE DE LA RECHERCHE 60",
+   "city": "ANDERLECHT",
+   "country": "BE",
+   "lei": "21380029O1RSZIAVOR95",
+   "name": "UCB BIOPHARMA"
+  },
+  "UMSFBEBBXXX": {
+   "address": "Broekstraat 31",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "529900WRNCMQ0TS3UN31",
+   "name": "UMICORE FINANCIAL SERVICES"
+  },
+  "UTWBBEBBXXX": {
+   "address": "SQUARE DE MEEUS 38-40",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300UZW78KEHRUB928",
+   "name": "UNITED TAIWAN BANK"
+  },
+  "VAPEBE22XXX": {
+   "address": "Van Putlei 74-76",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "54930084TZJBK6D1AY92",
+   "name": "VAN DE PUT & CO Privaatbankiers"
+  },
+  "VDSPBE22XXX": {
+   "address": "Keizer Karelstraat 15",
+   "city": "Gent",
+   "country": "BE",
+   "lei": "54930060Q00W1SRIUI57",
+   "name": "vdk bank"
+  },
+  "VFCOBE2BXXX": {
+   "address": "BUILDING 2-4",
+   "city": "BORNEM",
+   "country": "BE",
+   "lei": "SGEF8ONDMNWWB3ZGX755",
+   "name": "VF EUROPE B.V.B.A."
+  },
+  "VGLABE21XXX": {
+   "address": "Kipdorp 43",
+   "city": "Antwerpen",
+   "country": "BE",
+   "lei": "5493002MTLPVPUO3WM97",
+   "name": "VAN GLABBEEK & CO"
+  },
+  "VOFBBEB1XXX": {
+   "address": "Louizalaan 143",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "5299009N3HETA1L3KS44",
+   "name": "VOLKSWAGEN FINANCE BELGIUM"
+  },
+  "VPAYBEB1XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VPSVBE9DXXX": {
+   "address": "OUDE BAAN (OUD) 120",
+   "city": "DENDERMONDE",
+   "country": "BE",
+   "lei": "549300J5X4E65PJHE355",
+   "name": "VPK SERVICES"
+  },
+  "VWAGBEBBXXX": {
+   "address": "Louizalaan 143",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "529900RAZGQHX0VFTK05",
+   "name": "VOLKSWAGEN INTERNATIONAL BELGIUM"
+  },
+  "WAFABEBBXXX": {
+   "address": "Boulevard Maurice Lemonnier 128",
+   "city": "Bruxelles",
+   "country": "BE",
+   "lei": "699400A7ZAPD96PFUX92",
+   "name": "Attijariwafa Bank Europe"
+  },
+  "WPPGBEBBXXX": {
+   "address": "Square Victoria Régina 1",
+   "city": "Saint-Josse-ten-Noode",
+   "country": "BE",
+   "lei": "549300RK0E9O6BRS0Q28",
+   "name": "WPP GROUP SERVICES"
+  },
+  "YAEUBE33XXX": {
+   "address": "BOSSTRAAT 52",
+   "city": "LUMMEN",
+   "country": "BE",
+   "lei": "2138001X3KFOKGCXHA98",
+   "name": "YAZAKI EUROPE MIDDLE EAST AFRICA"
+  },
+  "ZOETBEBBXXX": {
+   "address": "MERCURIUSSTRAAT 20",
+   "city": "ZAVENTEM",
+   "country": "BE",
+   "lei": "5493003LQ6SLNW0UK105",
+   "name": "ZOETIS TREASURY CENTER"
+  }
+ },
+ "country": "BE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

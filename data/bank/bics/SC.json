@@ -1,0 +1,49 @@
+{
+ "bics": {
+  "BARBSCSCXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCSCSCXXX": {
+   "address": "Independence Avenue",
+   "city": "Victoria",
+   "country": "SC",
+   "lei": "213800D7MNLOSCIW1Q04",
+   "name": "Absa Bank (Seychelles) Limited"
+  },
+  "BCEYSCSCXXX": {
+   "address": "No.1, BOC Square",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900QP6R03LS83RQ52",
+   "name": "Bank of Ceylon"
+  },
+  "NOVHSCSCXXX": {
+   "address": "NOUVOBANQ HOUSE",
+   "city": "VICTORIA",
+   "country": "SC",
+   "lei": "54930079FHVM86NV8I03",
+   "name": "SEYCHELLES INTERNATIONAL MERCANTILE BANKING CORPORATION LIMITED"
+  },
+  "SEDUSCS2XXX": {
+   "address": "COOPERATIVE HOUSE, PO BOX 342",
+   "city": "VICTORIA",
+   "country": "SC",
+   "lei": "213800UZRUTK6JGYQV57",
+   "name": "SEYCHELLES CREDIT UNION"
+  },
+  "SSCBSCSCXXX": {
+   "address": "Independence Avenue",
+   "city": "Victoria",
+   "country": "SC",
+   "lei": "254900T8VTP9P2A44O92",
+   "name": "Central Bank of Seychelles"
+  }
+ },
+ "country": "SC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

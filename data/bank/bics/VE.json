@@ -1,0 +1,112 @@
+{
+ "bics": {
+  "BAMRVECAXXX": {
+   "address": "Av. Andres Bello con calle Lago Edificio Mercantil",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "894500NZY1OIVAZKWE91",
+   "name": "Mercantil C.A. Banco Universal"
+  },
+  "BEHRVECAXXX": {
+   "address": "PASEO ENRIQUE ERASO, ENTRADA DE SAN ROMAN",
+   "city": "CARACAS",
+   "country": "VE",
+   "lei": "213800L3C6BPBRFK3S94",
+   "name": "BANPLUS BANCO UNIVERSAL, C.A."
+  },
+  "BEXTVECAXXX": {
+   "address": "Edif. Banco Exterior, Avenida Urdaneta",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "2549002HM95108F7P207",
+   "name": "Banco Exterior, C.A, Banco Universal"
+  },
+  "BMIGVECAXXX": {
+   "address": "Avenida Principal de La Castellana",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "254900YMXV4QE5B5DS69",
+   "name": "Bancamiga Banco Universal, C.A."
+  },
+  "BPROVECAXXX": {
+   "address": "Avenida Vollmer Con Avenida Este O",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "254900UCQZOWN6V1G486",
+   "name": "BANCO PROVINCIAL, S.A., BANCO UNIVERSAL"
+  },
+  "CAFCVECAXXX": {
+   "address": "Torre CAF",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "UKZ46SXGNYCZK0UOZE76",
+   "name": "Corporación Andina de Fomento"
+  },
+  "CARBVECAXXX": {
+   "address": "Ave. Francisco de Miranda",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "2549003PG287VLAXFD17",
+   "name": "Banco del Caribe C.A. Banco Universal"
+  },
+  "CCERVECAXXX": {
+   "address": "Avenida Francisco de Miranda",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "254900Q9M6XLT6NZY089",
+   "name": "Bancrecer, S.A. Banco Microfinanciero"
+  },
+  "CVVCVEA1XXX": {
+   "address": "AVENIDA SOROCAIMA, ENTRE AVENIDAS",
+   "city": "CARACAS",
+   "country": "VE",
+   "lei": "2549001FYPTVQFBJ2058",
+   "name": "C.V.V. CAJA VENEZOLANA DE VALORES, S.A."
+  },
+  "DSURVECPXXX": {
+   "address": "AVENIDA SAN JUAN BOSCO, CENTRO ALTAMIRA",
+   "city": "CARACAS",
+   "country": "VE",
+   "lei": "213800RX1KLNLPQLJ878",
+   "name": "DEL SUR BANCO UNIVERSAL, C.A."
+  },
+  "FIVVVECAXXX": {
+   "address": "University avenue, coners of Traposos to Colon",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "52990049IEUGB01L0409",
+   "name": "Banco de Desarrollo Economico y Social de Venezuela"
+  },
+  "NCRTVECAXXX": {
+   "address": "AV FRANCISCO DE MIRANDA",
+   "city": "CARACAS",
+   "country": "VE",
+   "lei": "21380044UHMK3CJ55U06",
+   "name": "BANCO NACIONAL DE CREDITO, C.A. BANCO UNIVERSAL"
+  },
+  "PVALVEC1XXX": {
+   "address": "Av Vollmer Con Av Este,",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "254900JEF9EB4EBAHX74",
+   "name": "PROVINCIAL DE VALORES CASA DE BOLSA C.A."
+  },
+  "UNIOVECAXXX": {
+   "address": "Avenida Principal de Bello Monte, entre calle Sorbona y calle Lincoln",
+   "city": "Baruta",
+   "country": "VE",
+   "lei": "984500AKA2F049X6J057",
+   "name": "BANESCO BANCO UNIVERSAL, C.A."
+  },
+  "VZCRVECAXXX": {
+   "address": "Ave Alameda Edif Venezolano De Credito",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "2549000VZJASQT1J2W80",
+   "name": "VENEZOLANO DE CREDITO, S.A. BANCO UNIVERSAL"
+  }
+ },
+ "country": "VE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

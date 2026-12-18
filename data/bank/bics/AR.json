@@ -1,0 +1,413 @@
+{
+ "bics": {
+  "ARGNARB1XXX": {
+   "address": "Avenida de las Industrias 3101",
+   "city": "General Pacheco",
+   "country": "AR",
+   "lei": "254900QFZP9B1RDKHX24",
+   "name": "Volkswagen Argentina S.A."
+  },
+  "BACHARBAXXX": {
+   "address": "102 GUEMES",
+   "city": "RESISTENCIA",
+   "country": "AR",
+   "lei": "579100KKDHBJGJFHH037",
+   "name": "NUEVO BANCO DEL CHACO SA"
+  },
+  "BAPIARBAXXX": {
+   "address": "347 SAN MARTIN",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100JKDHBGFDFGB035",
+   "name": "BANCO PIANO S A"
+  },
+  "BAVAARBAXXX": {
+   "address": "310 SARMIENTO",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100GKDCBHFFCHE067",
+   "name": "BANCO DE VALORES S A"
+  },
+  "BCIUARBAXXX": {
+   "address": "1 Tucuman",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100HKDECBHFCKH095",
+   "name": "BACS BANCO DE CREDITO Y SECURITIZACION S. A."
+  },
+  "BCOOARBAXXX": {
+   "address": "484 RECONQUISTA",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100BKDDEFFCCHB008",
+   "name": "BANCO CREDICOOP COOPERATIVO LTDO"
+  },
+  "BCORARBCXXX": {
+   "address": "1098 9 DE JULIO",
+   "city": "CORRIENTES",
+   "country": "AR",
+   "lei": "579100KKDGKKFCBKK036",
+   "name": "BANCO DE CORRIENTES SA"
+  },
+  "BCRAARBAXXX": {
+   "address": "Reconquista 266",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100KKDDKIFCBKB062",
+   "name": "BANCO CENTRAL DE LA REPUBLICA ARGENTINA"
+  },
+  "BERAARBAXXX": {
+   "address": "128 MONTE CASEROS",
+   "city": "PARANA",
+   "country": "AR",
+   "lei": "579100HDDFJBHJJKF073",
+   "name": "NUEVO BANCO DE ENTRE RIOS S.A."
+  },
+  "BFRPARBAXXX": {
+   "address": "111 Cordoba Av",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100KKDBKJFDKKD024",
+   "name": "BANCO BBVA ARGENTINA S.A."
+  },
+  "BFSAARBFXXX": {
+   "address": "102 AVDA 25 DE MAYO",
+   "city": "FORMOSA",
+   "country": "AR",
+   "lei": "579100BKDJDKGKHHF040",
+   "name": "BANCO DE FORMOSA S A"
+  },
+  "BFSUARB1XXX": {
+   "address": "700 SARMIENTO",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100IKDCJEFBFBE088",
+   "name": "BANCO FINANSUR S A"
+  },
+  "BHIPARBAXXX": {
+   "address": "RECONQUISTA 151",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100KKDKKHFCBKB005",
+   "name": "BANCO HIPOTECARIO SOCIEDAD ANONIMA"
+  },
+  "BICAARBSXXX": {
+   "address": "25 DE MAYO 1774",
+   "city": "SANTA FE",
+   "country": "AR",
+   "lei": "579100CKDCDDHJDBB087",
+   "name": "BANCO BICA SOCIEDAD ANONIMA"
+  },
+  "BICXARBAXXX": {
+   "address": "25 De Mayo",
+   "city": "Capital Federal",
+   "country": "AR",
+   "lei": "579100BKDKBIGDCFJ024",
+   "name": "Banco De Inversion Y Comercio Exterior Sociedad Anonima"
+  },
+  "BIINARBAXXX": {
+   "address": "547 BOUCHARD AV.",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100CKDEHBFHBCE008",
+   "name": "BANCO INTERFINANZAS S A"
+  },
+  "BJULARBCXXX": {
+   "address": "167 ITUZAINGO",
+   "city": "BARRIO CENTRO SUR",
+   "country": "AR",
+   "lei": "579100HKDCEBGGEFB045",
+   "name": "BANCO JULIO SA"
+  },
+  "BKCHARBAXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BMRDARBAXXX": {
+   "address": "821 TUCUMAN",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100EKDEEJFBIDH082",
+   "name": "BANCO MERIDIAN SOCIEDAD ANONIMA"
+  },
+  "BNPAARBAXXX": {
+   "address": "BOUCHARD AV. 547 PISO:26",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "5493006LDO0SSIO71873",
+   "name": "BNP PARIBAS SUCURSAL BUENOS AIRES"
+  },
+  "BOSUARBAXXX": {
+   "address": "MADERO EDUARDO AV. 1182",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100KKDKKIFEBKK040",
+   "name": "BANCO MACRO SOCIEDAD ANONIMA"
+  },
+  "BPCHARBAXXX": {
+   "address": "615 RIVADAVIA",
+   "city": "RAWSON",
+   "country": "AR",
+   "lei": "579100KKDJKJFKBKC002",
+   "name": "BANCO DEL CHUBUT S.A."
+  },
+  "BPNEARBAXXX": {
+   "address": "41 AVENIDA ARGENTINA",
+   "city": "NEUQUEN",
+   "country": "AR",
+   "lei": "579100KKDKKEFHBKE081",
+   "name": "BANCO PROVINCIA DEL NEUQUEN S.A."
+  },
+  "BPSCARBAXXX": {
+   "address": "812 Av. Pte. Dr. N. C. K",
+   "city": "Rio Gallegos",
+   "country": "AR",
+   "lei": "579100KKDIKKFBJKI028",
+   "name": "BANCO DE SANTA CRUZ SOCIEDAD ANONIMA"
+  },
+  "BPSFARBAXXX": {
+   "address": "TUCUMAN 2545 PISO:PB",
+   "city": "SANTA FE",
+   "country": "AR",
+   "lei": "579100CKDGEGGBDJC051",
+   "name": "NUEVO BANCO DE SANTA FE SA"
+  },
+  "BROUARBAXXX": {
+   "address": "Cerrito 351",
+   "city": "Montevideo",
+   "country": "UY",
+   "lei": "579100IKDIDEFDDIH076",
+   "name": "BANCO DE LA REPUBLICA ORIENTAL DEL URUGUAY"
+  },
+  "BSAEARBAXXX": {
+   "address": "83 ESMERALDA",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100EKDEGDFEHDC012",
+   "name": "BANCO SAENZ S A"
+  },
+  "BSCHARBAXXX": {
+   "address": "GARAY JUAN DE AV. 151",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "254900HVCNDRV3V50O70",
+   "name": "BANCO SANTANDER ARGENTINA SOCIEDAD ANONIMA"
+  },
+  "BSJUARBJXXX": {
+   "address": "85 AV IG DE LA ROZA OES",
+   "city": "SAN JUAN",
+   "country": "AR",
+   "lei": "579100KKDEKEFCKKJ033",
+   "name": "BANCO DE SAN JUAN S A"
+  },
+  "BSTIARBAXXX": {
+   "address": "1174 CORRIENTES AV.",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100EKDJJJHFGKK020",
+   "name": "BANCO DE SERVICIOS Y TRANSACCIONES S.A"
+  },
+  "BSUDARBAXXX": {
+   "address": "701 de Mayo Av.",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100KKDGKBFDKKG058",
+   "name": "BANCO PATAGONIA SOCIEDAD ANONIMA"
+  },
+  "BSUPARBAXXX": {
+   "address": "330 Reconquista",
+   "city": "Capital Federal",
+   "country": "AR",
+   "lei": "579100KDDBKHFJKKF050",
+   "name": "Banco Supervielle Sociedad Anonima"
+  },
+  "CHASARBAXXX": {
+   "address": "900 MADERO EDUARDO AV.",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100DKDJBEFDDIH020",
+   "name": "JPMORGAN CHASE BANK NATIONAL ASSOCIATION SUCURSAL BUENOS AIRES"
+  },
+  "CITIARBAXXX": {
+   "address": "502 MITRE BARTOLOME",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100KKDGKCFFKKF005",
+   "name": "CITIBANK N A"
+  },
+  "CLLUARBAXXX": {
+   "address": "350 PERON JUAN TTE.GRAL.",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100HKDEGJFIDBH049",
+   "name": "BANCO COLUMBIA SOCIEDAD ANONIMA"
+  },
+  "CMFBARBAXXX": {
+   "address": "GUEMES, MACACHA,BOULEVARD 150",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100GKDCGJFJBHE043",
+   "name": "BANCO CMF SOCIEDAD ANONIMA"
+  },
+  "CNIAARBRXXX": {
+   "address": "602 MITRE",
+   "city": "ROSARIO NORTE",
+   "country": "AR",
+   "lei": "579100EKDJBGHKJBF017",
+   "name": "BANCO COINAG S.A."
+  },
+  "CORDARBAXXX": {
+   "address": "166 SAN JERONIMO",
+   "city": "BARRIO CENTRO SUR",
+   "country": "AR",
+   "lei": "579100JKDFCGJFCJI017",
+   "name": "BANCO DE LA PROVINCIA DE CORDOBA SA"
+  },
+  "GABAARBAXXX": {
+   "address": "PERON JUAN TTE.GRAL. 430",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100KKDHKDFFKKB072",
+   "name": "BANCO DE GALICIA Y BUENOS AIRES S. A."
+  },
+  "ICBKARBAXXX": {
+   "address": "CECILIA BOULEVARD 355",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100JKDIEEHGEKH092",
+   "name": "Industrial and Commercial Bank of China (Argentina) S.A.U."
+  },
+  "MARIARBAXXX": {
+   "address": "SARMIENTO 500",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100GKDEEEFECBK004",
+   "name": "BANCO MARIVA S A"
+  },
+  "MCFAARBAXXX": {
+   "address": "356 SARMIENTO",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100CKDGKDFHDED047",
+   "name": "BANCO DE COMERCIO S.A."
+  },
+  "MCFIARBMXXX": {
+   "address": "1152 SAN MARTIN",
+   "city": "MENDOZA CIUDAD",
+   "country": "AR",
+   "lei": "579100BKDFDBFGIIF011",
+   "name": "MONTEMAR COMPAÑIA FINANCIERA S A"
+  },
+  "MLACARB1XXX": {
+   "address": "BUTTY ENRIQUE ING. 240 Piso:16",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300OKGXJCIPEF4722",
+   "name": "MOODY'S LOCAL AR AGENTE DE CALIFICACION DE RIESGO S.A."
+  },
+  "MUNRARBRXXX": {
+   "address": "730 SAN MARTIN",
+   "city": "ROSARIO NORTE",
+   "country": "AR",
+   "lei": "579100JDDIBBJJIJB095",
+   "name": "BANCO MUNICIPAL DE ROSARIO"
+  },
+  "NACNARBAXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  },
+  "NBIAARBAXXX": {
+   "address": "MAIPU 1210",
+   "city": "CIUDAD AUTONOMA DE BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100FKDJKFGJCIJ071",
+   "name": "BANCO INDUSTRIAL SOCIEDAD ANONIMA"
+  },
+  "PAMPARBAXXX": {
+   "address": "255 PELLEGRINI",
+   "city": "SANTA ROSA",
+   "country": "AR",
+   "lei": "579100KKDFKBFGBKC022",
+   "name": "BANCO DE LA PAMPA S.E.M."
+  },
+  "PRBAARBAXXX": {
+   "address": "Guanahani 580",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100JDDBCKJJEJC067",
+   "name": "Banco De La Provincia De Buenos Aires"
+  },
+  "QUILARBAXXX": {
+   "address": "660 SAENZ PENA R. PTE. AV",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "579100EKDKHBGIDKB011",
+   "name": "BANCO COMAFI SOCIEDAD ANONIMA"
+  },
+  "RAJRARB1XXX": {
+   "address": "Arenales 707",
+   "city": "Ciudad Autonoma Buenos Aires",
+   "country": "AR",
+   "lei": "254900KPOCSDW0EMJ708",
+   "name": "LATIN SECURITIES S. A."
+  },
+  "REAGARB1XXX": {
+   "address": "Hipólito Yrigoyen 250",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "549300KPBYGYF7HCHO27",
+   "name": "República Argentina"
+  },
+  "RIUAARBBXXX": {
+   "address": "RIVADAVIA Y SAN MART",
+   "city": "LA RIOJA",
+   "country": "AR",
+   "lei": "579100BKDDIDGJFHJ020",
+   "name": "BANCO RIOJA SOCIEDAD ANONIMA UNIPERSONAL"
+  },
+  "ROEBARB1XXX": {
+   "address": "275 ROSARIO DE SANTA FE",
+   "city": "BARRIO CENTRO SUR",
+   "country": "AR",
+   "lei": "579100FKDEGEFKBDK050",
+   "name": "BANCO ROELA SA"
+  },
+  "SLLOARBAXXX": {
+   "address": "51",
+   "city": "LA PLATA SUDESTE CAL",
+   "country": "AR",
+   "lei": "579100HKDFJGGKDHH084",
+   "name": "BANCO DEL SOL SA"
+  },
+  "SUEAARB2XXX": {
+   "address": "SAN MARTIN 836",
+   "city": "SAN MIGUEL DE TUCUMA",
+   "country": "AR",
+   "lei": "984500F0A1081CF1E476",
+   "name": "BANCO SUCREDITO REGIONAL S.A. U."
+  },
+  "TTFAARBAXXX": {
+   "address": "AV MAIPU 897",
+   "city": "USHUAIA",
+   "country": "AR",
+   "lei": "579100FKDHGIFBFHF056",
+   "name": "BANCO PROVINCIA DE TIERRA DEL FUEGO"
+  },
+  "VOIBARBAXXX": {
+   "address": "140 MOREAU DE JUSTO A.AV",
+   "city": "CAPITAL FEDERAL",
+   "country": "AR",
+   "lei": "579100GKDGHDFGEEB073",
+   "name": "BANCO VOII S A"
+  }
+ },
+ "country": "AR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

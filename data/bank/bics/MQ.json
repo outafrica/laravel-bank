@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "AGRIMQMXXXX": {
+   "address": "21 RUE CASE NEGRE",
+   "city": "LE LAMENTIN",
+   "country": "FR",
+   "lei": "969500SAHI7IJX8TRZ82",
+   "name": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DE LA MARTINIQUE ET DE LA GUYANE"
+  },
+  "BNPAMQMXXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GBHAMQMMXXX": {
+   "address": "ACAJOU",
+   "city": "LE LAMENTIN",
+   "country": "FR",
+   "lei": "969500IKCYISD083Y866",
+   "name": "GBH"
+  },
+  "SOGEMQM1XXX": {
+   "address": "103 RUE DE GRENELLE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500VFRBX1W3Y3XS80",
+   "name": "CCF"
+  }
+ },
+ "country": "MQ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

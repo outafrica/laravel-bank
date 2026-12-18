@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "AGRIGPGXXXX": {
+   "address": "PETIT PEROU",
+   "city": "LES ABYMES",
+   "country": "FR",
+   "lei": "969500NUI273XLGK9751",
+   "name": "CAISSE REGIONALE CREDIT AGRICOLE MUTUEL"
+  },
+  "CRMSGPG1XXX": {
+   "address": "4 RUE RENE RABAT",
+   "city": "BAIE-MAHAULT",
+   "country": "FR",
+   "lei": "9695009ITQ0V4Z6KEB87",
+   "name": "CREDIT MODERNE ANTILLES GUYANE"
+  },
+  "SGFAGPG1XXX": {
+   "address": "CENTRE COMMERCIAL LE PATIO",
+   "city": "LES ABYMES",
+   "country": "FR",
+   "lei": "969500Z952R1F82S1973",
+   "name": "SA DE GESTION ET DE FINANCEMENT"
+  }
+ },
+ "country": "GP",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

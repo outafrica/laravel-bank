@@ -1,0 +1,189 @@
+{
+ "bics": {
+  "ABNGGHACXXX": {
+   "address": "Opposite Accra Sports Stadium",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900YETXNVD14PJP08",
+   "name": "Access Bank (Ghana) PLC"
+  },
+  "ACCCGHACXXX": {
+   "address": "23 Independence Avenue",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900IVQC8DB1ZWD629",
+   "name": "Cal Bank Limited"
+  },
+  "AMMAGHACXXX": {
+   "address": "First Floor, Block A&B, The Octagon, Independence Avenue",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "8945008YPZDY62JUDQ49",
+   "name": "Bank of Africa Ghana Limited"
+  },
+  "BAGHGHACXXX": {
+   "address": "ONE THORPE ROAD, P. O. BOX GP2674",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "549300OT9KGY8WOEN952",
+   "name": "BANK OF GHANA"
+  },
+  "BARCGHACXXX": {
+   "address": "Barclays House",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "549300TZC0521ZIVTQ82",
+   "name": "Absa Bank Ghana Limited"
+  },
+  "CBGHGHACXXX": {
+   "address": "1st Floor Manet Tower 3",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900BVIR606SJ3BF87",
+   "name": "CONSOLIDATED BANK GHANA LIMITED"
+  },
+  "CHNCGHA1XXX": {
+   "address": "Suite 2, The Labone Office Park",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "2549002I5KBVC969P230",
+   "name": "Chapel Hill Denham Securities (Ghana) Limited"
+  },
+  "DABRGHA1XXX": {
+   "address": "HNO. 61 ADABRAKA",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "2549001LWA3Q0GEGBF30",
+   "name": "Databank Brokerage Limited"
+  },
+  "ECOCGHACXXX": {
+   "address": "2 Morocco Lane",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900ZQL1EV2DX00Q42",
+   "name": "Ecobank Ghana PLC"
+  },
+  "FAMCGHACXXX": {
+   "address": "ATLANTIC PLACE, NO.1 SEVENTH AVENUE RIDGE WEST",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "8945008ZHT0895TH8536",
+   "name": "FIRST ATLANTIC BANK LIMITED"
+  },
+  "FBLIGHACXXX": {
+   "address": "Ridge Tower, Accra, Ghana",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900IL95053VL8ZA36",
+   "name": "Fidelity Bank Ghana Limited"
+  },
+  "FIRNGHACXXX": {
+   "address": "6 FLOOR ACCRA FINANCIAL CENTRE",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "2138001OCJ42T73BY742",
+   "name": "FIRST NATIONAL BANK GHANA LIMITED"
+  },
+  "GHCBGHACXXX": {
+   "address": "GCB HEAD OFFICE BUILDING",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "213800JZWXRK3OU8H225",
+   "name": "GCB BANK PLC"
+  },
+  "GTBIGHACXXX": {
+   "address": "25A Castle Road",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900B98IY9M67QWM88",
+   "name": "Guaranty Trust Bank (Ghana) Limited"
+  },
+  "HFCAGHACXXX": {
+   "address": "Republic Court, No. 5, Block 3, Section 28, LIBERATION ROAD, NEAR RIDGE ROUNDABOUT",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "89450033B75AR5JRZR07",
+   "name": "Republic Bank (Ghana) PLC"
+  },
+  "ICGHGHA1XXX": {
+   "address": "House Number 2",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900WE6GNZB5R56G81",
+   "name": "IC SECURITIES (GHANA) LTD"
+  },
+  "MBGHGHACXXX": {
+   "address": "SSNIT EMPORIUM",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "2138009H8W7UDCV4AM62",
+   "name": "UNIVERSAL MERCHANT BANK LIMITED"
+  },
+  "OMBLGHACXXX": {
+   "address": "PLOT 16, ATLANTIC TOWER",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "213800M16PLHI57T7K69",
+   "name": "OMNIBSIC BANK GHANA LIMITED"
+  },
+  "SARSGHA1XXX": {
+   "address": "14th Floor",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900N2BXX4H0DDVP79",
+   "name": "Strategic African Securities Limited"
+  },
+  "SBICGHACXXX": {
+   "address": "STANBIC HEIGHTS, PLOT NO, 215",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "549300M3N5M3E5WDG321",
+   "name": "STANBIC BANK GHANA LIMITED"
+  },
+  "SCBLGHACXXX": {
+   "address": "PO BOX 768",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "549300WFGKTC3MGDCX95",
+   "name": "STANDARD CHARTERED BANK GHANA PLC"
+  },
+  "SECXGHA2XXX": {
+   "address": "AQUATEC PLACE, 222 SWANIKER STREET",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "894500E2KD0MDUJPN129",
+   "name": "SECONDSTAX LIMITED"
+  },
+  "SICGGHA1XXX": {
+   "address": "NO 67 & B SWITCHBACK ROAD, CANTONMENTS. PMB CT 314,CANTONMENTS",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "254900V55KQYUANMV008",
+   "name": "SIC BROKERAGE LIMITED"
+  },
+  "SRCMGHA2XXX": {
+   "address": "9 Carrot Avenue",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "549300TDW4KKERUMNM63",
+   "name": "Sarpong Capital Markets Limited"
+  },
+  "SSEBGHACXXX": {
+   "address": "2ND CRESCENT",
+   "city": "ACCRA",
+   "country": "GH",
+   "lei": "549300NPVBPYW8WKDV87",
+   "name": "SOCIETE GENERALE GHANA PLC"
+  },
+  "ZEBLGHACXXX": {
+   "address": "Zenith Heights",
+   "city": "Accra",
+   "country": "GH",
+   "lei": "254900BU9P21B0I60L56",
+   "name": "Zenith Bank (Ghana) Ltd"
+  }
+ },
+ "country": "GH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

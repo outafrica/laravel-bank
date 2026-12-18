@@ -1,0 +1,987 @@
+{
+ "bics": {
+  "ABMDTRI1XXX": {
+   "address": "REŞİT PAŞA MAH.ESKİ BÜYÜKDERE CAD.NO:8 KAT:10 SARIYER İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000UNLEODCST6JF75",
+   "name": "ING YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "ADABTRISXXX": {
+   "address": "BÜYÜKDERE CAD.NO.40 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000YCTDNZS1J5OW15",
+   "name": "DÜNYA KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "AFKBTRISXXX": {
+   "address": "İNKILAP MAH. SOKULLU CAD. TÜRKIYE FINANS NO: 6 İÇ KAPI NO: 3 ÜMRANİYE",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000DWLOUQNDCW8W61",
+   "name": "TÜRKİYE FİNANS KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "AKBKTRISXXX": {
+   "address": "Akbank T.A.Ş. Genel Müdürlüğü Sabancı Center 4. Levent- İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000TUMN63Z28TJ497",
+   "name": "AKBANK TÜRK ANONİM ŞİRKETİ"
+  },
+  "ALFBTRISXXX": {
+   "address": "Ayazağa Mah. Azerbaycan Cad. 2D Blok No: 3M/1 Sarıyer/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000RBJFEHLXLHAY60",
+   "name": "ALTERNATİFBANK ANONİM ŞİRKETİ"
+  },
+  "ALMDTRI1XXX": {
+   "address": "MAYA İŞ MERKEZI",
+   "city": "ŞIŞLI",
+   "country": "TR",
+   "lei": "549300UJQNY2XIBGWH08",
+   "name": "ALAN YATIRIM MENKUL DEĞERLER AŞ"
+  },
+  "ALMITRI1XXX": {
+   "address": "CUMHURIYET CADDESI NO 32",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "549300JTBUGNI7GO3P51",
+   "name": "ALTERNATIF YATIRIM ANONIM ŞIRKETI"
+  },
+  "ANDLTRISXXX": {
+   "address": "Yamanevler Mah.Toya Sok.No:3 Ümraniye/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000T2LRFLVASOPJ63",
+   "name": "ANADOLUBANK ANONİM ŞİRKETİ"
+  },
+  "ANEMTRI1XXX": {
+   "address": "KOZYATAĞI MAH.SARI KANARYA SOK.NO.14 K.2-5-6 KADIKÖY/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000YBW1GZ8EHB5L13",
+   "name": "VİENNALİFE EMEKLİLİK VE HAYAT ANONİM ŞİRKETİ"
+  },
+  "ANHETRI1XXX": {
+   "address": "LEVENT MAHALLESİ MELTEM SOKAK No:10 /16 _ Adres No: 2004162323 Ofis ve İşyeri BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000H90HAJLG4FCW58",
+   "name": "ANADOLU HAYAT EMEKLİLİK ANONİM ŞİRKETİ"
+  },
+  "ATUBTRISXXX": {
+   "address": "VALİKONAĞI CAD.NO.10 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000ZC7SXGQMFHO430",
+   "name": "ARAP TÜRK BANKASI ANONİM ŞİRKETİ"
+  },
+  "BAEETRI1XXX": {
+   "address": "KORU SOKAK NO 2 ZORLU CENTER TERASEVLER NO 61",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "54930068O811FEULZ160",
+   "name": "CREDIT SUISSE İSTANBUL MENKUL DEĞERLER A.Ş."
+  },
+  "BARCTRISXXX": {
+   "address": "ESENTEPE MAH. BÜYÜKDERE CAD. KANYON NO: 185 İÇ KAPI NO: 360 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000V8DK9AKRGB4C12",
+   "name": "BARCLAYS MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "BATSTRI1XXX": {
+   "address": "TOKAT-TURHAL YOLU 6.KM.",
+   "city": "Tokat Merkez",
+   "country": "TR",
+   "lei": "789000IZNNO3G9XRXV62",
+   "name": "BRİTİSH AMERİCAN TOBACCO TÜTÜN MAMÜLLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ TOKAT SİGARA FABRİKASI"
+  },
+  "BAUETRI1XXX": {
+   "address": "ABİDE-İ HÜRRİYET CAD. NO:211 BLACKOUT AVM OFİS C BLOK KAT:6 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000RA674YR3FM4O53",
+   "name": "BAŞKENT MENKUL DEĞERLER A.Ş."
+  },
+  "BCITTRISXXX": {
+   "address": "LEVENT MAH.MELTEM SOK.NO:10 İŞ KULELERİ KULE:2 KAT:21 BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000XDPJFDGEU86P31",
+   "name": "INTESA SANPAOLO SPA İTALYA İSTANBUL MERKEZ ŞUBESİ"
+  },
+  "BIMRTRI1XXX": {
+   "address": "MERDİVENKÖY MH. BORA SOK. NİDAKULE NO:1 KAT:17 KADIKÖY",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000Y7C77203JLL640",
+   "name": "BİZİM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "BKCHTRISXXX": {
+   "address": "4.LEVENT,ESENTEPE MH.BÜYÜKDERE CD.209/K:21 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FXOEXZUXZ8CV28",
+   "name": "BANK OF CHINA TURKEY ANONİM ŞİRKETİ"
+  },
+  "BMDGTRI1XXX": {
+   "address": "Esentepe Mah.Büyükdere Cad.Tekfen Tower No.209 K.17 Şişli",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890004KOVES3T55GW95",
+   "name": "DEUTSCHE SECURITIES MENKUL DEĞERLER A.Ş."
+  },
+  "BOHETRI2XXX": {
+   "address": "Levent Mah. Meltem Sok. İşbankası Kuleleri Blok No: 10 İç Kapı No:4 Beşiktaş/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000LM3SGG8XH9GQ22",
+   "name": "MOKA UNITED ÖDEME HİZMETLERİ VE ELEKTRONİK PARA KURULUŞU ANONİM ŞİRKETİ"
+  },
+  "BOTKTRISXXX": {
+   "address": "T.ÜSTÜ,F.S.MEHMET MH.POLİGON CD.BUYAKA 2 ST.N.8BK.20-21 ÜMRANİYE",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900029M5OOCV5YAY56",
+   "name": "MUFG BANK TURKEY ANONİM ŞİRKETİ"
+  },
+  "BPMRTRI1XXX": {
+   "address": "BÜYÜKDERE CAD. NO: 185 KALYON OFIS BLOĞU KAT: 13 LEVENT",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000PL91OK7JNOCJ35",
+   "name": "BGC PARTNERS MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "BPTRTRISXXX": {
+   "address": "Rüzgarlıbahçe Mah Kumlu Sok No:3 Kavacık Beykoz",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "5493005T5IEQ1ZPYVX36",
+   "name": "BANKPOZİTİF KREDİ VE KALKINMA BANKASI ANONİM ŞİRKETİ"
+  },
+  "BTFHTRISXXX": {
+   "address": "İnkılap Mah. , Dr. Adnan Büyükdeniz Caddesi, Albaraka Türk Sitesi 1. Blok, No:6 İç Kapı No:6 Ümraniye",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000EJPSW14F8KVG81",
+   "name": "Albaraka Türk Katılım Bankası Anonim Şirketi"
+  },
+  "BUMETRI1XXX": {
+   "address": "MASLAK MAH. MASLAK MEYDAN SK. VEKO GIZ PLAZA NO: 3 İÇ KAPI NO: 63 SARIYER / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000Z3DAZ1A86M5141",
+   "name": "GALATA MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "BYMDTRI2XXX": {
+   "address": "15 Temmuz Mah. Gülbahar Cad. No:43/8 34212 Güneşli - Bağcılar / İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890002F6JMM4B4IT968",
+   "name": "BULLS YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "CAYTTRISXXX": {
+   "address": "Esentepe Mah. Kore Şehitleri Cad. No:8/1 Şişli İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000HY231FVB3ZXK62",
+   "name": "AKTİF YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "CGIMTRI2XXX": {
+   "address": "EMNİYET EVLERİ MAH. ESKİ BÜYÜKDERE CAD. SAPPHIRE BLOK NO: 1/1 İÇ KAPI NO: 1B01",
+   "city": "KAĞITHANE",
+   "country": "TR",
+   "lei": "984500C93F14BDA86385",
+   "name": "CANDY GROUP INTERNATIONAL LTD. MERKEZİ DUBAİ TÜRKİYE İSTANBUL ŞUBESİ"
+  },
+  "CHASTRISXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITITRIXXXX": {
+   "address": "TEKFEN TOWER ESKİ BÜYÜKDERE CAD.NO.209",
+   "city": "ŞİŞLİ",
+   "country": "TR",
+   "lei": "CWZ8NZDH5SKY12Q4US31",
+   "name": "CİTİBANK ANONİM ŞİRKETİ"
+  },
+  "CLNDTRISXXX": {
+   "address": "ACIBADEM MAH. ÇEÇEN SK. A BLOK NO: 25A İÇ KAPI NO: 32 ÜSKÜDAR / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000IG00FJNWJEBR17",
+   "name": "COLENDİ BANK ANONİM ŞİRKETİ"
+  },
+  "DEFKTRI1XXX": {
+   "address": "Piyalepaşa Bulvarı Kastel iş merkezi B Blok Kat:3 Beyoğlu",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000AHIN8LYWT72N33",
+   "name": "DEVİR FAKTORİNG A.Ş."
+  },
+  "DEMDTRI1XXX": {
+   "address": "HARBİYE MAH.TEŞVİKİYE CAD.İKBAL İŞ MERKEZİ NO.17 KAT.6 ŞİŞLİ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000OH2V1L42NLWM37",
+   "name": "DELTA MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "DENITRISXXX": {
+   "address": "Büyükdere Cad. No:141",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "3RV7W250LTUQH12INJ88",
+   "name": "DENİZBANK ANONİM ŞİRKETİ"
+  },
+  "DEPYTRT1XXX": {
+   "address": "BÜYÜKDERE CAD NO:141 K:19 ESENTEPE",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000EEA3BZ232JDD19",
+   "name": "DENİZ PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "DEUTTRISXXX": {
+   "address": "Esentepe Mahallesi Büyükdere Caddesi Ferko Signature No. 175 / 149 Şişli İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000N5SE3LWDK7OI11",
+   "name": "DEUTSCHE BANK ANONİM ŞİRKETİ"
+  },
+  "DEYATRISXXX": {
+   "address": "ESENTEPE MAH. BÜYÜKDERE CAD. FERKO SIGNATURE BLOK NO: 175 İÇ KAPI NO: 165 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000QGIMN6IXXM5O66",
+   "name": "DESTEK YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "DSGHTRISXXX": {
+   "address": "BURHANİYE MAHALLESİ KISIKLI CADDESİ NO:65 ÜSKÜDAR",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000J24Q4JM3H6UX22",
+   "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "DUUSTRI1XXX": {
+   "address": "MASLAK MAH. AHİ EVRAN CAD. POLARIS PLAZA NO: 21 İÇ KAPI NO: 9 SARIYER / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890000CQSASR7KQSJ59",
+   "name": "ÜNLÜ MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "DYAKTRISXXX": {
+   "address": "MASLAK MAH. ESKİ BÜYÜKDERE CAD. NO: 1 İÇ KAPI NO: 3 SARIYER / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FA7NU8T4613202",
+   "name": "DİLER YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "DYULTRI1XXX": {
+   "address": "BÜYÜKDERE CAD.NO:141 ESENTEPE ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000PSQI0CXDZYQ530",
+   "name": "DENİZ YATIRIM MENKUL KIYMETLER ANONİM ŞİRKETİ"
+  },
+  "ECTVTRISXXX": {
+   "address": "Cumhuriyet Mah. Silahşör Cad. Yeniyol Sk. Bomonti Business Center No 8 Kat 14-16",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000PIVCRO9WA3SD86",
+   "name": "ECO Trade and Development Bank"
+  },
+  "EKISTRI1XXX": {
+   "address": "Reşitpaşa Mahallesi Eski Büyükdere Caddesi No:2/4 Sarıyer/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900078OONV3YYBQF70",
+   "name": "TFG İSTANBUL MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "EKSFTRI2XXX": {
+   "address": "Maslak Mahallesi Maslak Meydan Sokak Spring Giz Plaza No:5 B Blok Maslak - Sarıyer",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000IQ8DD8V8RY7282",
+   "name": "EKSPO FAKTORİNG ANONİM ŞİRKETİ"
+  },
+  "EMLATRISXXX": {
+   "address": "BARBAROS MAHALLESİ BEGONYA SK. ILLER BANKASI Apt. NO: 9 A ATAŞEHİR/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890008OJ9KDICW88X05",
+   "name": "TÜRKİYE EMLAK KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "ENASTRISXXX": {
+   "address": "ESENTEPE MAH. BÜYÜKDERE CAD. NO: 215 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890008Q3CT71FZ2QP75",
+   "name": "ENPARA BANK ANONİM ŞİRKETİ"
+  },
+  "ESIETRI1XXX": {
+   "address": "Buyukdere Cad. Kanyon Ofis Blogu No 185 F: 14",
+   "city": "Istanbul",
+   "country": "TR",
+   "lei": "52990090AU9DIA5A3P85",
+   "name": "Erste Securities Istanbul Menkul Degerler A.S."
+  },
+  "FBHLTRISXXX": {
+   "address": "ESENTEPE MH.BÜYÜKDERE CAD.NO:129 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000VTPKJYEVGSWM35",
+   "name": "FİBABANKA ANONİM ŞİRKETİ"
+  },
+  "FIPYTRI1XXX": {
+   "address": "ESENTEPE MAHALLESİ BÜYÜKDERE CAD. NO: 215/1 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000OXCZWOR0OAJO24",
+   "name": "QNB PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "FNNBTRISXXX": {
+   "address": "Esentepe Mahallesi Büyükdere Caddesi Kristal Kule Binası No:215 Şişli - İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000Q21SW842S9IJ58",
+   "name": "QNB BANK ANONİM ŞİRKETİ"
+  },
+  "FYMDTRI1XXX": {
+   "address": "Esentepe Mah.Büyükdere Cad. Kristal Kule Binası No:215 Kat 6-7 Şişli",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000VGVFLH43JQJL90",
+   "name": "QNB YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "GAPYTRI1XXX": {
+   "address": "NİSBETİYE MAH. BARBAROS BUL. ÇIFTÇI TOVVERS BLOK NO: 96/1 İÇ KAPI NO: 1041 BEŞİKTAŞ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000AH05LFDUEOZ713",
+   "name": "GARANTİ PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "GEISTRI1XXX": {
+   "address": "ALTAYÇEŞME MAH. ÇAMLI SK. PASCO PLAZA NO: 21 İÇ KAPI NO: 45 MALTEPE / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000PYS5D7W1GL7D06",
+   "name": "INVEO YATIRIM HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "GEMDTRI1XXX": {
+   "address": "ALTAYÇEŞME MAH. ÇAMLI SK. PASCO PLAZA NO: 21 İÇ KAPI NO: 45 MALTEPE / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000JRESRXCE83YQ90",
+   "name": "GEDİK YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "GLOHTRISXXX": {
+   "address": "MASLAK MAHALLESİ ESKİ BÜYÜKDERE CAD. NO: 7/65",
+   "city": "Istanbul",
+   "country": "TR",
+   "lei": "984500DEC50P97BB5B31",
+   "name": "GLOBAL ÖDEME HİZMETLERİ ANONİM ŞİRKETİ"
+  },
+  "GLOSTRI1XXX": {
+   "address": "Barbaros Mah. Ihlamur Bulvarı My New Work Ağaoğlu Plaza No:3 / 89 ATAŞEHİR",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000P45106EHRHB621",
+   "name": "GLOBAL MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "GOGYTRISXXX": {
+   "address": "ESENTEPE MAH.BÜYÜKDERE CAD.NO:127 B/17 ŞİŞLİ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000LV7F75LALJ3F52",
+   "name": "GOLDEN GLOBAL YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "GSDBTRISXXX": {
+   "address": "AYDINEVLER MAH.KAPTAN RIFAT SK.NO:3 KÜÇÜKYALI MALTEPE",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890003BO1XYIHQXIW71",
+   "name": "GSD YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "GYMKTRI1XXX": {
+   "address": "NİSPETİYE MAH.BARBAROS BULVARI ÇİFTÇİ TOVVERS NO:96/256",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000AUE4P4X1ROG904",
+   "name": "GARANTİ YATIRIM MENKUL KIYMETLER ANONİM ŞİRKETİ"
+  },
+  "HAMDTRI1XXX": {
+   "address": "NİDA KULE LEVENT İŞ MERKEZİ ESENTEPE MAH.HARMAN 1 SOKAK NO:7-9 KAT:3 ve KAT:12 ŞİŞLİ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000P2WJJ9BEC88Q82",
+   "name": "PHİLLİPCAPİTAL MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "HOHETRIIXXX": {
+   "address": "FULYA MAHALLESİ LİKÖR YANI SK. AKABE IS HANI Apt. NO: 1/13 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000G80D3JVJ2DW223",
+   "name": "PAYPORTER ÖDEME HİZMETLERİ VE ELEKTRONİK PARA ANONİM ŞİRKETİ"
+  },
+  "HSBCTRIXXXX": {
+   "address": "BÜYÜKDERE CAD. NO:128/D",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800KK1F4HFJA5Q612",
+   "name": "HSBC BANK ANONIM ŞIRKETI"
+  },
+  "HSBYTRISXXX": {
+   "address": "BÜYÜKDERE CAD. NO.128 D BLOK ESENTEPE SISLI",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800WT6QBIJNJDI483",
+   "name": "HSBC YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "HSPYTRI1XXX": {
+   "address": "BÜYÜKDERE CAD. NO.128 D BLOK ESENTEPE SISLI",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "2138009GJYEYRODQ3Q51",
+   "name": "HSBC PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "HTYBTRISXXX": {
+   "address": "ALTUNİZADE MAH. MAHİR İZ CAD. HAYAT HOLDING BLOK NO: 25 İÇ KAPI NO: 1 ÜSKÜDAR / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890001OT1O3F54ADE81",
+   "name": "HAYAT FİNANS KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "HYASTRISXXX": {
+   "address": "BARBAROS MAH. IHLAMUR BUL. NO: 3 İÇ KAPI NO: 199 ATAŞEHİR / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000TQIQDI7VLQF627",
+   "name": "HEDEF YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "ICBKTRISXXX": {
+   "address": "MASLAK MAH.DEREBOYU/2 CAD. NO.13 SARIYER/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000E0F702OZ6WTZ16",
+   "name": "ICBC TURKEY BANK ANONİM ŞİRKETİ"
+  },
+  "IKKBTRISXXX": {
+   "address": "BARBAROS MAH. BEGONYA SK. ALIVE TOWER NO: 7 İÇ KAPI NO: 98 ATAŞEHİR / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000P2EV3XQ5SX3448",
+   "name": "İKTİSAT KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "INGBTRISXXX": {
+   "address": "REŞİTPAŞA MAH.ESKİ BÜYÜKDERE CAD.N.8 SARIYER/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890001L64KNSIBT1H47",
+   "name": "ING BANK ANONİM ŞİRKETİ"
+  },
+  "INSRTRI1XXX": {
+   "address": "BARBAROS MAH. IHLAMUR BULV. NO:3 KAT:18 AĞAOĞLU MY NEWWORK 34746 ATAŞEHİR/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890000DV5OCQMEB9M91",
+   "name": "İNFO YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "ISBKTRISXXX": {
+   "address": "İŞ KULELERİ BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FIRX9MDN0KTM91",
+   "name": "TÜRKİYE İŞ BANKASI ANONİM ŞİRKETİ"
+  },
+  "ISISTRISXXX": {
+   "address": "LEVENT MAH.MELTEM SOK.İŞ KULELERİ KULE 2 KAT:13 N:10/14 BEŞİKTAŞ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890005YQXBTRIYDY554",
+   "name": "İŞ YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "ISMETRI1XXX": {
+   "address": "MASLAK MAHALLESİ ESKİ BÜYÜKDERE CAD. GÜNEY PLAZA Apt. NO: 13/9 SARIYER/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890007QWLWUJSNTBP22",
+   "name": "BURGAN YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "IYMDTRI1XXX": {
+   "address": "MASLAK MAHALLESİ BÜYÜKDERE CAD. NO: 255/802 SARIYER/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000A78TPDGREZSN84",
+   "name": "OSMANLI YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "KAHETRI1XXX": {
+   "address": "Allianz Tower,Küçükbakkalköy Mahallesi Kayışdağı Caddesi No: 1",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FO6JJW530ANZ83",
+   "name": "ALLİANZ HAYAT VE EMEKLİLİK ANONİM ŞİRKETİ"
+  },
+  "KHARTRISXXX": {
+   "address": "MERKEZ MAH.DEVELİ CAD.NO.14",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000DHCW601ZR2IT42",
+   "name": "KARADENİZ HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "KHNITRISXXX": {
+   "address": "RÜZGARLI BAHÇE ÖZALP ÇIKMAZI NO :10",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000YNWL2EFLXXME49",
+   "name": "KAZANCI HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "KOPYTRI1XXX": {
+   "address": "LEVENT MAH.CÖMERT SK.NO:1A İÇ K.NO:28 LEVENT / BEŞİKTAŞ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900088TBRSRLJFZO73",
+   "name": "YAPI KREDİ PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "KTEFTRISXXX": {
+   "address": "BÜYÜKDERE CAD.NO.129/1 ESENTEPE 80300 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "549300TB3JMG64GK6X59",
+   "name": "KUVEYT TÜRK KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "MEMETRI1XXX": {
+   "address": "FLOOR 3-4 , GUVEN SAZAK PLAZA A 13 SEHIT TEGMEN ALI YILMAZ STREET KAVACIK",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "549300R0ZX1E7MISH129",
+   "name": "MEKSA YATIRIM MENKUL DEGERLER ANONİM ŞİRKETİ"
+  },
+  "MEMGTRI1XXX": {
+   "address": "ESENTEPE MAHALLESİ HABERLER SOK NO:10 ŞİŞLİ-İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890004QRHDYT10CLI14",
+   "name": "ALNUS YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "MEYYTRISXXX": {
+   "address": "KANYON OFIS BLOGU",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "STSLBRI8PHD0YH5NDL06",
+   "name": "BANK OF AMERICA YATIRIM BANK ANONİM ŞİRKETİ"
+  },
+  "MKKCTRISXXX": {
+   "address": "REŞİTPAŞA MAHALLESİ BORSA İSTANBUL CADDESİ NO:4 EMİRGAN SARIYER / İSTANBUL",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "789000XLUXTY4KRN2E81",
+   "name": "MERKEZİ KAYIT KURULUŞU ANONİM ŞİRKETİ"
+  },
+  "MSMDTRISXXX": {
+   "address": "ESENTEPE BUYUKDERE CADDESI NO:171",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "549300VJZV93UIORC566",
+   "name": "MORGAN STANLEY MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "MYNSTRISXXX": {
+   "address": "ESENTEPE MAH. KIR GÜLÜ SK. METROCITY IS MERKEZI D BLOK NO: 4 İÇ KAPI NO: 29 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890001EMBM86WCUYK18",
+   "name": "MİSYON YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "NUROTRISXXX": {
+   "address": "MASLAK MAH. BÜYÜKDERE CAD. NUROL PLAZA NO: 255 İÇ KAPI NO: 1502 MASLAK / SARIYER",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FCI412SY8ENP13",
+   "name": "NUROL YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "ODEATRISXXX": {
+   "address": "Esentepe Mahallesi Büyükdere Cad. Levent 199 Apt. No:199/119 Şişli",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000HCYPPCYCSB9R43",
+   "name": "ODEA BANK ANONİM ŞİRKETİ"
+  },
+  "OEHATRI2XXX": {
+   "address": "ESENTEPE MAH. BÜYÜKDERE CAD. ASTORIA BLOK NO: 127 İÇ KAPI NO: 63 ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890003MDPTE8UNYR457",
+   "name": "A ÖDEME VE ELEKTRONİK PARA HİZMETLERİ ANONİM ŞİRKETİ"
+  },
+  "OYYMTRI1XXX": {
+   "address": "Ayazağa Mahallesi Kemerburgaz Caddesi Vadi İstanbul Park 7B Blok No:7C Kat:18 Sarıyer",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890006E6AYACJD3KM63",
+   "name": "OYAK YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "PAHATRISXXX": {
+   "address": "Sultan Selim Mahallesi,Hümeyra Sokak,PASHA Plaza No:2/7 Kagithane",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000LASBHYXXZ0UM63",
+   "name": "PASHA YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "PEOHTRI2XXX": {
+   "address": "MASLAK MAH. BİLİM SK. SUN PLAZA BLOK NO: 5A İÇ KAPI NO: 24 SARIYER / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000HPOQKCVDVAIY57",
+   "name": "PALADYUM ELEKTRONİK PARA VE ÖDEME HİZMETLERİ ANONİM ŞİRKETİ"
+  },
+  "POYETRI1XXX": {
+   "address": "İş Kuleleri Kule 1 Kat:7 4. Levent Beşiktaş",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FCGKBAHN2G1Q81",
+   "name": "İŞ PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "POYNTRI1XXX": {
+   "address": "SABANCI CENTER HAZİNE BİNASI KAT:1 4. LEVENT BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000EJIA9VE9VCSM88",
+   "name": "AK PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "RABOTRISXXX": {
+   "address": "ESENTEPE MAH.BÜYÜKDERE CAD. BAHAR SOK.NO:13 KAT:7/15-16 ŞİŞLİ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000HP5J3Q9Y80TF43",
+   "name": "HEPSİBANK ANONİM ŞİRKETİ"
+  },
+  "RDPTTRI1XXX": {
+   "address": "LEVAZIM MAH.KORU SOKAK NO:2 D:395 BEŞİKTAŞ İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000IHT4OP7968OL71",
+   "name": "ARCELORMİTTAL RZK ÇELİK SERVİS MERKEZİ SANAYİ VE TİCARET ANONİM ŞİRKETİ"
+  },
+  "ROHOTR22XXX": {
+   "address": "ÇANKAYA MAHALLESİ ATATÜRK BLV. NO: 144 /146 ÇANKAYA/ANKARA",
+   "city": "ANKARA",
+   "country": "TR",
+   "lei": "789000T9Y7SPZC5FXB27",
+   "name": "RÖNESANS HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "SCBLTRISXXX": {
+   "address": "BUYUKDERE CAD. YAPI KREDI PLAZA C BLOK, KAT 15",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "549300K8TJRAKK72RA49",
+   "name": "STANDARD CHARTERED YATIRIM BANKASI TÜRK ANONİM ŞİRKETİ"
+  },
+  "SECTTRI1XXX": {
+   "address": "DEFTERDAR MAHALLESI OTAKÇILAR CAD.",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "549300EXH4L47WFRGL93",
+   "name": "SAMSUNG ELECTRONICS ISTANBUL PAZARLAMA VE TİCARET LİMİTED ŞİRKETİ"
+  },
+  "SEKETR2AXXX": {
+   "address": "EMNİYET EVLERİ MAH.ESKİ BÜYÜKDERE CAD.NO.1/1A KAĞITHANE/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "549300WFSFBN7NQX3Q33",
+   "name": "ŞEKERBANK TÜRK ANONİM ŞİRKETİ"
+  },
+  "SOGETRISXXX": {
+   "address": "NİSPETİYE CAD.AKMERKEZ E-3 BL. KAT 10 BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890007OR8CO4CJUE245",
+   "name": "SOCIETE GENERALE(SA)(PARİS)MERKEZİ FRANSA İSTANBUL TÜRKİYE MERKEZ ŞUBESİ"
+  },
+  "SSCMTRISXXX": {
+   "address": "İÇMELER MAH. D-100 KARAYOLU CD. NO:44/A TUZLA",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000KWOK751Q6R8875",
+   "name": "TÜRKİYE ŞİŞE VE CAM FABRİKALARI ANONİM ŞİRKETİ"
+  },
+  "STMETRI1XXX": {
+   "address": "BÜYÜKDERE CAD.MAYA AKAR CENTER NO.100-102 KAT.26 ESENTEPE ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "549300CLOMV5SY0XDF59",
+   "name": "STRATEJİ MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "SYMDTRI1XXX": {
+   "address": "BÜYÜKDERE CAD. NO:171 METROCİTY A BLOK KAT:4-5 ESENTEPE ŞİŞLİ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000IVZ34WLES17O63",
+   "name": "ŞEKER YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "TAMRTRI1XXX": {
+   "address": "Nispetiye Caddesi Akmerkez B3 Blok Kat:9 Etiler / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890006RPP7KOZYBJ340",
+   "name": "TACİRLER YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "TBNKTRISXXX": {
+   "address": "19 MAYIS CAD.NO.7 ŞİŞLİ PLAZA A BLOK ŞİŞLİ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000I8N1I1FZ174898",
+   "name": "TURKLAND BANK ANONİM ŞİRKETİ"
+  },
+  "TCMBTR2AXXX": {
+   "address": "Anafartalar Mah. İstiklal Cad. No:10 Ulus",
+   "city": "ANKARA",
+   "country": "TR",
+   "lei": "789000B8K6KNUMHC1Y64",
+   "name": "TÜRKİYE CUMHURİYET MERKEZ BANKASI"
+  },
+  "TCZBTR2AXXX": {
+   "address": "FINANSKENT MAHALLESI, FINANS CADDESI 44/A",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800K5KTZFSUS8MR51",
+   "name": "TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"
+  },
+  "TEBUTRISXXX": {
+   "address": "TEB Kampüs C ve D Blok İnkılap Mah. Sokullu Cad. ÜMRANİYE No:7A - 7B İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "549300P1SLJZB82YLP69",
+   "name": "TÜRK EKONOMİ BANKASI ANONİM ŞİRKETİ"
+  },
+  "TEKFTRISXXX": {
+   "address": "Maslak Mah.Eski Büyükdere Cad.No:13 Sarıyer",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900002R7HQKQX0CS57",
+   "name": "BURGAN BANK ANONİM ŞİRKETİ"
+  },
+  "TEMDTRI1XXX": {
+   "address": "ESKİ BÜYÜKDERE CAD.NO:209 LEVENT",
+   "city": "ŞİŞLİ",
+   "country": "TR",
+   "lei": "5493000R4QN9LA8L4E66",
+   "name": "CİTİ MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "TEPYTRI1XXX": {
+   "address": "Gayrettepe mah. Yener sok. No:1 K:9 Gayrettepe- Besiktaş-Istanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900008R6GNC1ZZ6Z58",
+   "name": "TEB PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "TGBATRISXXX": {
+   "address": "Nispetiye Mah. Aytar Cad.No.2 Levent",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "5493002XSS7K7RHN1V37",
+   "name": "TURKIYE GARANTİ BANKASI ANONIM SIRKETI"
+  },
+  "TIKBTR2AXXX": {
+   "address": "İnkılap Mah. Dr. Adnan Büyükdeniz Cad. No:7B Ümraniye / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000JVRVYLAXGDWR11",
+   "name": "TÜRKİYE İHRACAT KREDİ BANKASI ANONİM ŞİRKETİ"
+  },
+  "TKBNTR2AXXX": {
+   "address": "İNKILAP MAHALLESİ DR. ADNAN BÜYÜKDENİZ CADDESİ NO:10 ÜMRANİYE",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000XDO1DH4T258176",
+   "name": "TÜRKİYE KALKINMA VE YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "TKNSTRISXXX": {
+   "address": "BURHANİYE MAH. NAGEHAN SK. B BLOK NO: 2B İÇ KAPI NO: 1 ÜSKÜDAR / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890005KEW9JX31H8R81",
+   "name": "T.O.M. KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "TMDGTRI1XXX": {
+   "address": "Maslak Mah. Eski Büyükdere Cad. Kapital Plaza No:17-19 İç Kapı No:5",
+   "city": "Sarıyer",
+   "country": "TR",
+   "lei": "529900WZQBZ6KA701930",
+   "name": "TERA YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "TRHBTR2AXXX": {
+   "address": "Finanskent Mahallesi Finans Caddesi No:42/1 Ümraniye, Istanbul, Türkiye",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900012HXPJ1YQGTH03",
+   "name": "TÜRKİYE HALK BANKASI ANONİM ŞİRKETİ"
+  },
+  "TSKBTRISXXX": {
+   "address": "MECLISI MEBUSAN CAD. NO: 81",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "549300MFCXK5HOOEWP84",
+   "name": "TÜRKİYE SINAİ KALKINMA BANKASI ANONİM ŞİRKETİ"
+  },
+  "TTANTRISXXX": {
+   "address": "Barbaros Mah. Mor Sümbül Sok. WBC İş Merkezi No:9 Ataşehir / İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000Z9WCGU7R6TSR10",
+   "name": "TÜRK TİCARET BANKASI ANONİM ŞİRKETİ"
+  },
+  "TUBATRISXXX": {
+   "address": "VALİKONAĞI CAD.NO.1 ŞİŞLİ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000E3IAHNJBSDW585",
+   "name": "TURKISH BANK ANONİM ŞİRKETİ"
+  },
+  "TUIFTRISXXX": {
+   "address": "Huzur Mah. Azerbaycan Cad. SKY Land B No:4 D:67-72 Sarıyer",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000QTP3K6FGV9VL81",
+   "name": "THE TURKIC INVESTMENT FUND"
+  },
+  "TVBATR2AXXX": {
+   "address": "Finanskent Mahallesi, Finans Caddesi No:40/1 Kat:34 Ümraniye/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000KAIHOLSQKQ9858",
+   "name": "TÜRKİYE VAKIFLAR BANKASI TÜRK ANONİM ORTAKLIĞI"
+  },
+  "TVSBTRISXXX": {
+   "address": "Reşitpaşa Mahallesi Borsa Caddesi No:4 Sarıyer",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "789000TVSB96MCOKSB52",
+   "name": "İstanbul Takas ve Saklama Bankası Anonim Şirketi"
+  },
+  "TYASTRISXXX": {
+   "address": "MASLAK MAH. ESKİ BÜYÜKDERE CAD. İZ PLAZA BLOK NO: 9 İÇ KAPI NO: 33 SARIYER / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000OS9LB25B2WHU53",
+   "name": "TERA YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "TYMDTRI1XXX": {
+   "address": "Esentepe Mah. Harman Sok. NO:5",
+   "city": "Istanbul",
+   "country": "TR",
+   "lei": "254900VOIQ91K9G5BY88",
+   "name": "IKON MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "TYMETRI1XXX": {
+   "address": "TEB KAMPÜS,D BLOK SARAY MAH. SOKULLU CAD.NO.7B ÜMRANİYE / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890009WQM4GB8NB8M31",
+   "name": "TEB YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "VAKFTRISXXX": {
+   "address": "SARAY MAHALLESİ DR. ADNAN BÜYÜKDENİZ CADDE No:10 /- _ Adres No: 3187315423 Ofis ve İşyeri ÜMRANİYE/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000WX4UDD5T9RLC80",
+   "name": "VAKIF KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "WMHTTRISXXX": {
+   "address": "15 TEMMUZ MAH.GÜLBAHAR CAD. NO.41 BAĞCILAR İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000XOCKTJCVLD8Z70",
+   "name": "LC WAİKİKİ MAĞAZACILIK HİZMETLERİ TİCARET ANONİM ŞİRKETİ"
+  },
+  "XISTTRI1XXX": {
+   "address": "Reşitpaşa Mahallesi Borsa İstanbul Caddesi No:4 Sarıyer",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890005BROHWAPA36140",
+   "name": "BORSA İSTANBUL ANONİM ŞİRKETİ"
+  },
+  "YAAITR22XXX": {
+   "address": "MANSUROĞLU MAH. ANKARA CAD. NO: 81 İÇ KAPI NO: 152 BAYRAKLI / İZMİR",
+   "city": "İZMİR",
+   "country": "TR",
+   "lei": "789000H3M2XMH4WOA920",
+   "name": "Q YATIRIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "YAKETRI1XXX": {
+   "address": "Levent Büyükdere Caddesi Yapı Kredi A Blok",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890006STW44872PWZ62",
+   "name": "ALLIANZ YAŞAM VE EMEKLİLİK ANONİM ŞİRKETİ"
+  },
+  "YAMGTRI1XXX": {
+   "address": "Sabancı Center Kule 2 4. Levent Beşiktaş",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000ZSYXQD4Y7YRG72",
+   "name": "AK YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "YAORTRI1XXX": {
+   "address": "BÜYÜKDERE CAD. İŞ KULELERİ KULE-1, KAT.5 , LEVENT / BEŞİKTAŞ",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000S2WG64G3D6NG40",
+   "name": "İŞ YATIRIM ORTAKLIĞI ANONİM ŞİRKETİ"
+  },
+  "YAPITRISXXX": {
+   "address": "LEVENT MAH. ÇAMLIK CAD. YAPI KREDI GENEL MUDURLUGU NO: 1/1 İÇ KAPI NO: 1 BEŞİKTAŞ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "B85ZYWEZ5IZCZ2WNIO12",
+   "name": "YAPI VE KREDİ BANKASI ANONİM ŞİRKETİ"
+  },
+  "YFMDTRI1XXX": {
+   "address": "ÖMER AVNİ MAH.MECLİSİ MEBUSAN CAD.NO:81 K:1 FINDIKLI BEYOĞLU İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000DLAX7MJ1WIJU47",
+   "name": "YATIRIM FİNANSMAN MENKUL DEĞERLER ANONİM ŞİRKETİ"
+  },
+  "YLDMTRISXXX": {
+   "address": "ATA MAHALLESİ SANAYİ CAD. NO:6 GEMLİK GÜBRE TESİSLERİ GEMLİK/BURSA",
+   "city": "BURSA",
+   "country": "TR",
+   "lei": "7890005UZG6WYWODU175",
+   "name": "YILDIRIM HOLDİNG ANONİM ŞİRKETİ"
+  },
+  "ZDBATRISXXX": {
+   "address": "FİNANSKENT MAH. FİNANS CAD. B BLOK NO: 44B İÇ KAPI NO: 8 ÜMRANİYE / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "7890008Q8F3DD3G16830",
+   "name": "ZİRAAT DİNAMİK BANKA ANONİM ŞİRKETİ"
+  },
+  "ZIPYTRI1XXX": {
+   "address": "FİNANSKENT MAHALLESİ, FİNANS CADDESİ, B BLOK NO:44B İÇ KAPI NO:13 ÜMRANİYE/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000YCVUE3G1B00067",
+   "name": "ZİRAAT PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ"
+  },
+  "ZKBATRISXXX": {
+   "address": "hobyar eminönü mh. hayri Efendi cad. Bahçekapı 12 fatih",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000BUS1GG1SPR6W16",
+   "name": "ZİRAAT KATILIM BANKASI ANONİM ŞİRKETİ"
+  },
+  "ZOHLTRISXXX": {
+   "address": "LEVENT 199 BÜYÜKDERE CAD. NO.199 ŞİŞLİ İSTANBUL",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "789000Z4GMB7TTMI9N45",
+   "name": "ZORLU HOLDİNG ANONİM ŞİRKETİ"
+  }
+ },
+ "country": "TR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

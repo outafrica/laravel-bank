@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BIYIKNN1XXX": {
+   "address": "A. L. Evelyn Ltd Building, Suite 1, Main Street",
+   "city": "Charlestown",
+   "country": "KN",
+   "lei": "63540074IUMPLH51H760",
+   "name": "BIRDIE YAS INSURANCE LTD"
+  },
+  "ECCBKNSKXXX": {
+   "address": "Bird Rock",
+   "city": "Basseterre",
+   "country": "KN",
+   "lei": "549300JQ26UYYI7I7C72",
+   "name": "Eastern Caribbean Central Bank"
+  }
+ },
+ "country": "KN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

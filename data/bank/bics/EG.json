@@ -1,0 +1,371 @@
+{
+ "bics": {
+  "ABDIEGCAXXX": {
+   "address": "9A ROSTOM STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "549300FMPETKV5WPMW57",
+   "name": "ABU DHABI ISLAMIC BANK - EGYPT"
+  },
+  "ABRKEGCAXXX": {
+   "address": "PLOT 29 ROAD 90,NEW CAIRO FIFTH SETTLEMENT",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "213800O6ACOQMPIVGQ80",
+   "name": "ALBARAKA BANK EGYPT SAE"
+  },
+  "AFXMEGCAXXX": {
+   "address": "72B EL-MAAHAD EL-ESHTERAKY STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "21380068LJCDYA42GJ76",
+   "name": "AFRICAN EXPORT - IMPORT BANK"
+  },
+  "AGRIEGCXXXX": {
+   "address": "PLOTS 9-13",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "549300EP6V6LBXH4SE65",
+   "name": "CREDIT AGRICOLE EGYPT S.A.E"
+  },
+  "AINBEGCAXXX": {
+   "address": "Cairo-Sky Building",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "549300QSSBTJGX05TF19",
+   "name": "BANK NXT"
+  },
+  "ARABEGCXXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ARAIEGCXXXX": {
+   "address": "5 Al-Saray Al Koubra Square",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900KNEQNIQTV1JP37",
+   "name": "Arab African International Bank"
+  },
+  "ARIBEGCXXXX": {
+   "address": "35 Abdel Khalek Tharwat St",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900N5N78OM3HFI984",
+   "name": "Arab International Bank"
+  },
+  "ARLBEGCAXXX": {
+   "address": "78 GAMEAT EL-DOWAL EL-ARABIA STREET",
+   "city": "MOHANDESSIN",
+   "country": "EG",
+   "lei": "5493001AEI4H4PH47870",
+   "name": "EGYPTIAN ARAB LAND BANK"
+  },
+  "ARQAEGCAXXX": {
+   "address": "LEVEL 6",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138008ILOS84VKZRL98",
+   "name": "ARQAAM SECURITIES BROKERAGE S.A.E"
+  },
+  "BCAIEGCXXXX": {
+   "address": "6 Dr. Mostafa Abu Zahra",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900IL3RVSAX1N3V73",
+   "name": "Banque Du Caire"
+  },
+  "BCBIEGCXXXX": {
+   "address": "Star Capital",
+   "city": "Nasr City",
+   "country": "EG",
+   "lei": "6354005QDAVSCECXHV75",
+   "name": "Attijariwafa Bank, Egypt (S.A.E)"
+  },
+  "BELTEGCAXXX": {
+   "address": "1st Floor, Administrative Building No. 1 Block 2 Eastown Compound",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "2549006SNAUNGKOGKZ83",
+   "name": "Beltone Securities Brokerage"
+  },
+  "BMISEGCXXXX": {
+   "address": "151 Mohamed Farid st",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "549300ZW0H9ORV7CWL52",
+   "name": "بنك مصر ش.م.م."
+  },
+  "CBEGEGCXXXX": {
+   "address": "54 EL-GOMHOREYA STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "QPLH1J8M7Y52YWI9GF53",
+   "name": "CENTRAL BANK OF EGYPT"
+  },
+  "CHASEGC1XXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CIBEEGCXXXX": {
+   "address": "21/23 CHARLES DE GAULLE STREET",
+   "city": "GIZA",
+   "country": "EG",
+   "lei": "213800FIIXJAMEVRIH48",
+   "name": "COMMERCIAL INTERNATIONAL BANK- EGYPT"
+  },
+  "CIBOEGCXXXX": {
+   "address": "GALLERIA 40, WEST TOWER",
+   "city": "GIZA",
+   "country": "EG",
+   "lei": "5493001RCMR6FSEMMJ87",
+   "name": "COMMERCIAL INTERNATIONAL BROKERAGE COMPANY"
+  },
+  "CITIEGCXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CRCSEGCAXXX": {
+   "address": "LATIN AMERICA ST. 4",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "5493003SQ0CGTLQGJN87",
+   "name": "CAIRO CAPITAL SECURITIES"
+  },
+  "DEIBEGCXXXX": {
+   "address": "81 NINETY STREET CITY CENTER",
+   "city": "NEW CAIRO",
+   "country": "EG",
+   "lei": "54930007LW1U82NUVI07",
+   "name": ".بنك بيت التمويل الكويتي (مصر) ش.م.م"
+  },
+  "DIBBEGCAXXX": {
+   "address": "2 ABDEL QADER HAMZA STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "213800L24E4CGKC8DD35",
+   "name": "INDUSTRIAL DEVELOPMENT BANK"
+  },
+  "EAABEGCXXXX": {
+   "address": "Plot B39",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900BT718FM6EA9G29",
+   "name": "Arab Banking Corporation - Egypt S.A.E."
+  },
+  "EBBKEGCXXXX": {
+   "address": "306 CORNICHE EL NIL",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138001Q77JDLESS4Y50",
+   "name": "بنك اتش اس بى سى مصر\" شركة مساهمة مصرية"
+  },
+  "EBILEGCXXXX": {
+   "address": "85 BANKS AREA - 90 STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "213800KNCOJ85KBUZ591",
+   "name": "EMIRATES NATIONAL BANK OF DUBAI (S.A.E)"
+  },
+  "ECBAEGCAXXX": {
+   "address": "Smart Village",
+   "city": "Giza",
+   "country": "EG",
+   "lei": "254900KZ1HSLCH4F2E74",
+   "name": "Al Ahli Bank of Kuwait - Egypt S.A.E."
+  },
+  "EFGHEGCAXXX": {
+   "address": "Building No. 129",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "558600U9YMGSR4KAHP73",
+   "name": "EFG Hermes International Securities Brokerage S.A.E"
+  },
+  "EGFGEGC1XXX": {
+   "address": "Building No. 129",
+   "city": "Egypt",
+   "country": "EG",
+   "lei": "5586005JYFTUMPVGE837",
+   "name": "EFG Holding S.A.E"
+  },
+  "EGGBEGCAXXX": {
+   "address": "45 El-Teseen El-Shamaly Street",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900L5RSG2OTU3X650",
+   "name": "Egyptian Gulf Bank SAE"
+  },
+  "ELSWEGCAXXX": {
+   "address": "Plot No. 13C03 - Cairo Festival City, 5th Settlement, New Cairo",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "5299005BDEN01BARSB46",
+   "name": "السويدي اليكتريك ش.م.م"
+  },
+  "ETHNEGCAXXX": {
+   "address": "86 EOLOU STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "5UMCZOEYKCVFAW8ZLO05",
+   "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε."
+  },
+  "EXDEEGCXXXX": {
+   "address": "78 EL TESEEN ROAD, 5TH DISTRICT",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "213800S4ISEZPDMALS29",
+   "name": "EXPORT DEVELOPMENT BANK OF EGYPT"
+  },
+  "FIEGEGCXXXX": {
+   "address": "3-26 JULY STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "549300GDVJ4IYOMUZP32",
+   "name": "FAISAL ISLAMIC BANK OF EGYPT"
+  },
+  "HCBREGC1XXX": {
+   "address": "34 & 36 GAZERAT EL-ARAB STREET",
+   "city": "EL MOHANDESIN",
+   "country": "EG",
+   "lei": "213800XH6HEB4LKU4F15",
+   "name": "HC BROKERAGE (S.A.E)"
+  },
+  "HCESEGC1XXX": {
+   "address": "306 CORNICHE EL NIL",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138009NJZSZQPYO8W25",
+   "name": "اتش اس بى سى سكيورتيز ايجيبت"
+  },
+  "HDBKEGCAXXX": {
+   "address": "26 EL-KOROUM STREET",
+   "city": "GIZA",
+   "country": "EG",
+   "lei": "549300XLJO7AQJ4IZZ93",
+   "name": "HOUSING AND DEVELOPMENT BANK S.A.E"
+  },
+  "MCSDEGCAXXX": {
+   "address": "70 ELGOMHORYA ST., DOWNTOWN",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138008VUMLNNMQ2W368",
+   "name": "MISR FOR CENTRAL CLEARING, DEPOSITORY & REGISTRY"
+  },
+  "MIDBEGCXXXX": {
+   "address": "THE NILE TOWER",
+   "city": "GIZA",
+   "country": "EG",
+   "lei": "549300M1ZY1QHN0L4Q22",
+   "name": "ميدبنك ش.م.م"
+  },
+  "MSHQEGCAXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "NAEEEGC1XXX": {
+   "address": "Smart Village - Building B16- Phase 1, Km 28 Cairo Alexandria Desert Road",
+   "city": "Giza",
+   "country": "EG",
+   "lei": "254900R5WMHXRPJ9H694",
+   "name": "Naeem Brokerage Egypt"
+  },
+  "NBEGEGCXXXX": {
+   "address": "NATIONAL BANK OF EGYPT TOWER",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138001QZGOK42KGQM03",
+   "name": "NATIONAL BANK OF EGYPT"
+  },
+  "NBOMEGCXXXX": {
+   "address": "PO BOX 751",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300D3B4GI1CT73Z02",
+   "name": "NATIONAL BANK OF OMAN"
+  },
+  "PHAREGCAXXX": {
+   "address": "7 Abu El Feda Street",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "2549004X4BLL0JIZ9R33",
+   "name": "AL Ahly Pharos Securities Brokerage"
+  },
+  "QNBAEGCXXXX": {
+   "address": "4 Talat Harb Street",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900TYI01M6U9J5L49",
+   "name": "Qatar National Bank S.A.E."
+  },
+  "SBNKEGCXXXX": {
+   "address": "56 Gameat",
+   "city": "Giza",
+   "country": "EG",
+   "lei": "549300UFRYUJFIZFHO82",
+   "name": "Societe Arabe Internationale De Banque"
+  },
+  "SCBLEGCAXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SECTEG21XXX": {
+   "address": "KOM ABU RADI INDUSTRIAL ZONE",
+   "city": "BENI SUEF",
+   "country": "EG",
+   "lei": "5493006GE4E3VPH2FZ02",
+   "name": "سامسونج الكترونيكس مصر ش.م.م"
+  },
+  "SSRBEGA1XXX": {
+   "address": "37 GAMEAT EL DOWAL EL ARABEYA STREET MOHANDESSIN",
+   "city": "GIZA",
+   "country": "EG",
+   "lei": "549300PYICCVCQR1U511",
+   "name": "SIGMA SECURITIES BROKERAGE"
+  },
+  "SUCAEGCXXXX": {
+   "address": "VILLA NO. 127 AL TERAA STREET",
+   "city": "ISMAILIA",
+   "country": "EG",
+   "lei": "549300L2TJKMRAVJCZ02",
+   "name": "SUEZ CANAL BANK SAE"
+  },
+  "TAEIEGC2XXX": {
+   "address": "Blocks Number (3,4) - First Floor",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "8945004CQE4S2NW60K22",
+   "name": "Target for Trading Securities"
+  },
+  "UBOEEGCXXXX": {
+   "address": "106 KASR AL AINI STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "549300Y5YXLUQPJWVE34",
+   "name": "THE UNITED BANK"
+  },
+  "WABAEGCXXXX": {
+   "address": "PLOT NO.155,CITY CENTER,FIRST SECTOR,5 TH SETTLEMENT",
+   "city": "NEW CAIRO",
+   "country": "EG",
+   "lei": "549300SO6THYI3S78O95",
+   "name": "NATIONAL BANK OF KUWAIT - EGYPT (NBK)"
+  }
+ },
+ "country": "EG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

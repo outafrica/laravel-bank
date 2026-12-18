@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "BAPRNIMAXXX": {
+   "address": "Centro Corporativo Banpro",
+   "city": "Managua",
+   "country": "NI",
+   "lei": "254900YY4H6ZAAKG3X82",
+   "name": "Banco de la Producción, S.A."
+  },
+  "BCIENIM1XXX": {
+   "address": "Boulevard Suyapa",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "549300OLDAMXBPSHIC05",
+   "name": "Banco Centroamericano de Integración Económica"
+  },
+  "BUNONIMAXXX": {
+   "address": "Rotonda El Guegueense",
+   "city": "Managua",
+   "country": "NI",
+   "lei": "549300V1W1Z43VU1Q688",
+   "name": "BANCO FICOHSA NICARAGUA S.A"
+  },
+  "PRCBNIMAXXX": {
+   "address": "Pista Jean Paul Genie, Club Terraza, 200m al Este",
+   "city": "Managua",
+   "country": "NI",
+   "lei": "529900PZZEGMY5Q19119",
+   "name": "Banco ProCredit S.A."
+  }
+ },
+ "country": "NI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "ABMGMGMGXXX": {
+   "address": "Building C2",
+   "city": "Antananarivo",
+   "country": "MG",
+   "lei": "254900B1TF2LPYRA6J54",
+   "name": "AccèsBanque Madagascar SA - CA"
+  },
+  "AMDAMGM2XXX": {
+   "address": "120 Rainandriamampandry Street",
+   "city": "Antananarivo",
+   "country": "MG",
+   "lei": "254900R1V61IGBAHBH58",
+   "name": "ACEP Madagascar S.A"
+  },
+  "BFAVMGMGXXX": {
+   "address": "BP 196",
+   "city": "ANTANANARIVO",
+   "country": "MG",
+   "lei": "549300D8RGUM42PP7Q90",
+   "name": "BRED MADAGASIKARA BANQUE POPULAIRE"
+  },
+  "BMOIMGMGXXX": {
+   "address": "Antaninarenina",
+   "city": "Antananarivo",
+   "country": "MG",
+   "lei": "2549003DOMXEZEEIW508",
+   "name": "Banque Malgache de l'Océan Indien"
+  },
+  "CLMDMGMGXXX": {
+   "address": "74- Rue Du 26 Juin 1960",
+   "city": "Antananarivo",
+   "country": "MG",
+   "lei": "2549005YJE8QL5UJBK65",
+   "name": "BNI Madagascar"
+  },
+  "PGMPMGM2XXX": {
+   "address": "Lot II J1/AA",
+   "city": "Morarano Alarobia",
+   "country": "MG",
+   "lei": "2549003610VD03OOHP39",
+   "name": "PREMIERE AGENCE DE MICROFINANCE PAMF"
+  },
+  "REPUMGMGXXX": {
+   "address": "LALANA REVOLISIONA SOSSIALISTA ANTANINARENINA 101",
+   "city": "ANTANANARIVO",
+   "country": "MG",
+   "lei": "549300QQLTWEVIMUPV13",
+   "name": "CENTRAL BANK OF MADAGASCAR"
+  }
+ },
+ "country": "MG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

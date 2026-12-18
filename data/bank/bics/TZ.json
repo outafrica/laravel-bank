@@ -1,0 +1,154 @@
+{
+ "bics": {
+  "ACTZTZTZXXX": {
+   "address": "PLOT 16, BLOCK 45A",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "21380017BQK1NEOEXR43",
+   "name": "ACCESSBANK TANZANIA LTD"
+  },
+  "AFDETZT1XXX": {
+   "address": "4 Nile Avenue, EADB Building",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "894500E3HXI81E315894",
+   "name": "East African Development Bank"
+  },
+  "AMNNTZTZXXX": {
+   "address": "P.O. BOX 9771",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "558600UQSR3TWPBFD068",
+   "name": "AMANA BANK LIMITED"
+  },
+  "AZANTZTZXXX": {
+   "address": "Simu 2000, Sam Nujoma, 2005/5/1, C, 20",
+   "city": "Ubungo",
+   "country": "TZ",
+   "lei": "984500095BTD58BCG789",
+   "name": "AZANIA BANK PUBLIC LIMITED COMPANY"
+  },
+  "BARBTZTZXXX": {
+   "address": "Plot 149/32",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900AL6569W32B3G27",
+   "name": "Bank of Baroda (Tanzania) Limited"
+  },
+  "BARCTZTZXXX": {
+   "address": "P.O. BOX 5137",
+   "city": "Dar es Salaam",
+   "country": "TZ",
+   "lei": "549300SW5ZJ2N5OFL161",
+   "name": "Absa Bank Tanzania Limited"
+  },
+  "BKIDTZTZXXX": {
+   "address": "46/26, 75/27, 0",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "254900RQ7YTUPOVOEY14",
+   "name": "BANK OF INDIA (TANZANIA) LIMITED"
+  },
+  "BOKETZT2XXX": {
+   "address": "727/11, 11, Rita Tower, Simu, Makunganya",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "98450099707B9CD3F786",
+   "name": "BOK FINANCE LIMITED"
+  },
+  "CBAFTZTZXXX": {
+   "address": "AMANI PLACE",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "254900DU2EQQGS74A377",
+   "name": "NCBA BANK TANZANIA LIMITED"
+  },
+  "CITITZTZXXX": {
+   "address": "Toure Drive, 1962",
+   "city": "Kinondoni",
+   "country": "TZ",
+   "lei": "5493004HMNJUKQSVVN34",
+   "name": "CITIBANK TANZANIA LIMITED"
+  },
+  "CORUTZTZXXX": {
+   "address": "Ilala CBD, Upanga Mashariki",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900IWUTXQS2786187",
+   "name": "CRDB BANK PUBLIC LIMITED COMPANY"
+  },
+  "DTKETZTZXXX": {
+   "address": "DTB Centre, 991 Kahama Road",
+   "city": "Kinondoni",
+   "country": "TZ",
+   "lei": "25490016YP1CA2DWO768",
+   "name": "DIAMOND TRUST BANK TANZANIA PUBLIC LIMITED COMPANY."
+  },
+  "EUAFTZTZXXX": {
+   "address": "DEVELOPMENT HOUSE",
+   "city": "Dar es Salaam",
+   "country": "TZ",
+   "lei": "549300GNC7CO2W8SMF50",
+   "name": "BANK OF AFRICA TANZANIA LIMITED"
+  },
+  "EXTNTZTZXXX": {
+   "address": "Ilala CBD, Kivukoni",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900H3WNNKN2MYBQ18",
+   "name": "EXIM BANK (TANZANIA) LIMITED"
+  },
+  "IMBLTZTZXXX": {
+   "address": "P.O. BOX 1509",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "213800K6OBHUHJVDO783",
+   "name": "I&M BANK (T) LIMITED"
+  },
+  "NLCBTZTXXXX": {
+   "address": "Dar Es Salaam",
+   "city": "Kisutu",
+   "country": "TZ",
+   "lei": "213800VIYJF4U5FLXU59",
+   "name": "National Bank of Commerce Limited"
+  },
+  "NMIBTZTZXXX": {
+   "address": "P.O. Box 9213",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900XNHTC5YQGNCH85",
+   "name": "NMB Bank Public Limited Company"
+  },
+  "ORSUTZT1XXX": {
+   "address": "Kibo, 8, 9, 12, 4th Floor, Golden Jubilee Towers",
+   "city": "Dar es Salaam",
+   "country": "TZ",
+   "lei": "2549002DS3XJ9UG3J088",
+   "name": "ORBIT SECURITIES COMPANY LIMITED"
+  },
+  "SBICTZTXXXX": {
+   "address": "Plot Number 99A",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900KTPAR5XL4FSN64",
+   "name": "STANBIC BANK TANZANIA LIMITED"
+  },
+  "SCBLTZTXXXX": {
+   "address": "LALA CBD, KIVUKONI",
+   "city": "DAR ES SALAAM",
+   "country": "TZ",
+   "lei": "549300RLNUU3GJS6MK84",
+   "name": "STANDARD CHARTERED BANK TANZANIA LIMITED"
+  },
+  "TANZTZTXXXX": {
+   "address": "2 Mirambo Street",
+   "city": "Dar Es Salaam",
+   "country": "TZ",
+   "lei": "254900CT4YQ6JKSEXB51",
+   "name": "Bank of Tanzania"
+  }
+ },
+ "country": "TZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

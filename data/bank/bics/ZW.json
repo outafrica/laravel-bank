@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "AGRZZWHAXXX": {
+   "address": "14-16 Nelson Mandela Avenue",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "894500SDRG6W9RA1KK34",
+   "name": "AFC Commercial Bank Limited"
+  },
+  "BARCZWHXXXX": {
+   "address": "FIRST CAPITAL HOUSE 13 BREACH ROAD",
+   "city": "HARARE",
+   "country": "ZW",
+   "lei": "213800V3EFO8FMJNPR06",
+   "name": "FIRST CAPITAL BANK LIMITED"
+  },
+  "ECOCZWHXXXX": {
+   "address": "Block 'A'",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "254900OS9SN27SUT8854",
+   "name": "ECOBANK ZIMBABWE LIMITED"
+  },
+  "EFSRZWH1XXX": {
+   "address": "26 Cork Road",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "254900PYHA0PUZBFSQ92",
+   "name": "EFE SECURITIES PRIVATE LIMITED"
+  },
+  "FBCPZWHAXXX": {
+   "address": "6th Floor FBC Centre, 45 Nelson Mandela Avenue",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "894500DLXTL5C1IZJR57",
+   "name": "FBC Bank Limited"
+  },
+  "IESPZWH2XXX": {
+   "address": "1st Floor, Block 2 Tendeseka Office Park",
+   "city": "Eastlea",
+   "country": "ZW",
+   "lei": "894500N5WN39MT59PW08",
+   "name": "Imara Edwards Securities (Private) Limited"
+  },
+  "LYSOZWH1XXX": {
+   "address": "129, KWAME NKRUMAH AVENUE",
+   "city": "HARARE",
+   "country": "ZW",
+   "lei": "213800M5DLL21LHGMS91",
+   "name": "LYNTON-EDWARDS STOCKBROKERS (PRIVATE) LTD"
+  },
+  "NMBLZWHXXXX": {
+   "address": "4TH FLOOR , UNITY COURT",
+   "city": "HARARE",
+   "country": "ZW",
+   "lei": "213800DM562SYIKV2W22",
+   "name": "NMB BANK LIMITED"
+  },
+  "SBICZWHXXXX": {
+   "address": "Stanbic Center",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "2549005HENFMYGRM9S10",
+   "name": "Stanbic Bank Zimbabwe Limited"
+  },
+  "SCBLZWHXXXX": {
+   "address": "AFRICA UNITY SQUARE BUILDING",
+   "city": "HARARE",
+   "country": "ZW",
+   "lei": "5493004GZFYOQ8YRNS98",
+   "name": "STANDARD CHARTERED BANK ZIMBABWE LIMITED"
+  },
+  "SEEVZWH1XXX": {
+   "address": "Block 3 Tunsgate Business Park",
+   "city": "Harare",
+   "country": "ZW",
+   "lei": "254900SQ519M7PEFJ148",
+   "name": "IH Securities (Private) Limited"
+  }
+ },
+ "country": "ZW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

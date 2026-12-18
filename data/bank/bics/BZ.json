@@ -1,0 +1,42 @@
+{
+ "bics": {
+  "CEBBBZBZXXX": {
+   "address": "PO BOX 852",
+   "city": "BELIZE CITY",
+   "country": "BZ",
+   "lei": "213800V9HH3WP51GWK07",
+   "name": "CENTRAL BANK OF BELIZE"
+  },
+  "CFADBZB1XXX": {
+   "address": "PO Box 644",
+   "city": "Belize City",
+   "country": "BZ",
+   "lei": "549300GD54M5D18LKU62",
+   "name": "Comfin, S.A."
+  },
+  "CHOIBZB1XXX": {
+   "address": "No. 1 Coney Drive",
+   "city": "Belize City",
+   "country": "BZ",
+   "lei": "549300ZAV8QQ3E3OVB85",
+   "name": "Choice Bank Ltd"
+  },
+  "FFBRBZB1XXX": {
+   "address": "New Horizon Building",
+   "city": "Belize City",
+   "country": "BZ",
+   "lei": "549300TYFZ43STXGE267",
+   "name": "Freedom Securities Trading Inc."
+  },
+  "ITREBZB1XXX": {
+   "address": "35 NEW ROAD",
+   "city": "BELIZE CITY",
+   "country": "BZ",
+   "lei": "213800EVYSBI2KAA8R59",
+   "name": "FX PULSE LTD"
+  }
+ },
+ "country": "BZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

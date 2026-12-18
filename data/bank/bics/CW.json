@@ -1,0 +1,119 @@
+{
+ "bics": {
+  "ALSDCWC1XXX": {
+   "address": "Pater Euwensweg 7",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "2549004L4LE44HR7SG24",
+   "name": "Algemene Spaar- en Kredietcoöperatie ACU"
+  },
+  "APCPCWC2XXX": {
+   "address": "De Ruyterkade 61",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "2549005Y5NQYW7Z1XE69",
+   "name": "APC Bank N.V."
+  },
+  "BPOCCWCUXXX": {
+   "address": "Kaya W.F.G. (Jombi) Mensing 14",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "254900OI2WLK5JWBHU45",
+   "name": "Banco Provincial Overseas N.V."
+  },
+  "BPROCWC1XXX": {
+   "address": "Avenida Vollmer Con Avenida Este O",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "254900UCQZOWN6V1G486",
+   "name": "BANCO PROVINCIAL, S.A., BANCO UNIVERSAL"
+  },
+  "CARACWCUXXX": {
+   "address": "Schottegatweg Oost 54-56",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "2549001TCLW32XNXL270",
+   "name": "Bancaribe Curaçao Bank N.V."
+  },
+  "CBCSCWCUXXX": {
+   "address": "SIMON BOLIVAR PLEIN 1",
+   "city": "WILLEMSTAD",
+   "country": "CW",
+   "lei": "213800LVQN54C5LIXE21",
+   "name": "CENTRAL BANK OF CURACAO AND ST. MAARTEN"
+  },
+  "CITCCWCUXXX": {
+   "address": "DE RUYTERKADE 62",
+   "city": "WILLEMSTAD",
+   "country": "CW",
+   "lei": "549300HEYP0HGEVT8L46",
+   "name": "CITCO BANKING CORPORATION N.V."
+  },
+  "EINBCWCUXXX": {
+   "address": "Kaya W.F.G. (Jombi) Mensing 14",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "549300K6KOPTARHG2C50",
+   "name": "Exprinter International Bank N.V."
+  },
+  "GPSOCWC2XXX": {
+   "address": "Scharlooweg 98",
+   "city": "Curaçao",
+   "country": "CW",
+   "lei": "98450009ZFEA94BEF502",
+   "name": "Girasol Payment Solutions B.V."
+  },
+  "IRPPCWCWXXX": {
+   "address": "Pos Cabai Office Park",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "5493002HL0I676L09Z56",
+   "name": "ADAMA Irvita N.V."
+  },
+  "MCBKCWCUXXX": {
+   "address": "Plaza Jojo Correa 2-4",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "254900BME9II98CIH982",
+   "name": "Maduro & Curiel's Bank N.V."
+  },
+  "MLIVCWC1XXX": {
+   "address": "Kaya W.F.G. (Jombi) Mensing 36",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "AHYI0DDQ2LCHPGHJC422",
+   "name": "Merrill Lynch International & Co. C.V."
+  },
+  "NCRTCWCAXXX": {
+   "address": "AV FRANCISCO DE MIRANDA",
+   "city": "CARACAS",
+   "country": "VE",
+   "lei": "21380044UHMK3CJ55U06",
+   "name": "BANCO NACIONAL DE CREDITO, C.A. BANCO UNIVERSAL"
+  },
+  "RBTTCWCUXXX": {
+   "address": "Kaya Flamboyan 1",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "54930037GWKAHR99K624",
+   "name": "RBC Royal Bank N.V."
+  },
+  "RIBKCWCUXXX": {
+   "address": "1 CAS CORAWEG",
+   "city": "WILLEMSTAD",
+   "country": "CW",
+   "lei": "213800NCX7MNTJMIK748",
+   "name": "REPUBLIC INTERNATIONAL BANK N.V."
+  },
+  "TOTLCWCUXXX": {
+   "address": "Pos Cabai Office Park Unit 21",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "254900VWX60UB3W1KU35",
+   "name": "Totalbank Curaçao N.V."
+  }
+ },
+ "country": "CW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

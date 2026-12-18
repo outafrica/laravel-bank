@@ -1,0 +1,1288 @@
+{
+ "bics": {
+  "AABAFI22XXX": {
+   "address": "PB 3",
+   "city": "MARIEHAMN",
+   "country": "FI",
+   "lei": "7437006WYM821IJ3MN73",
+   "name": "Ålandsbanken Abp"
+  },
+  "AHOJFIHHXXX": {
+   "address": "Keilaranta 18",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "743700UEY0YM039XN974",
+   "name": "Ahlstrom OYJ"
+  },
+  "ALMYFIHHXXX": {
+   "address": "Alvar Aallon katu 3 C",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700ILU1PL86IW3429",
+   "name": "Alma Media Oyj"
+  },
+  "ALPYFIH1XXX": {
+   "address": "Etelä Esplanadi 22 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437002ONTEZT59NA993",
+   "name": "Alexandria Group Oyj"
+  },
+  "APKEFIHHXXX": {
+   "address": "PL 1110",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "74370020ZOTVC5EOAA37",
+   "name": "Euroclear Nordics Oy"
+  },
+  "ASNGFIH1XXX": {
+   "address": "Aleksanterinkatu 19",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700V8NFLW66YKYD58",
+   "name": "eQ Varainhoito Oy"
+  },
+  "ATGOFIH1XXX": {
+   "address": "Unioninkatu 7 B 15",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700DJEQ2703U2S206",
+   "name": "Atine Group Oy"
+  },
+  "BAWCFI21XXX": {
+   "address": "PL 97",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700ULKFAAEA2N3D13",
+   "name": "Basware Oy"
+  },
+  "BEIDFIH1XXX": {
+   "address": "Unioninkatu 7 B 15",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700H6XVBKKRJLTE87",
+   "name": "Bergsta Oy Ab"
+  },
+  "BIGKFIH1XXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "BPFNFI22XXX": {
+   "address": "Lautatarhankatu 6",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "9845000D4T99137E9F08",
+   "name": "Enity Bank Group AB (publ), filial i Finland"
+  },
+  "BSUIFIHHXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CASFFIH1XXX": {
+   "address": "C/O Carnegie Investment Bank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900BR5NZNQZEVQ417",
+   "name": "DNB Carnegie Investment Bank AB"
+  },
+  "CBSNFI22XXX": {
+   "address": "Elverksgatan 10",
+   "city": "MARIEHAMN",
+   "country": "FI",
+   "lei": "74370083CQBNQ6Y15227",
+   "name": "Crosskey Banking Solutions Ab Ltd"
+  },
+  "CITIFIHXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CTECFIHHXXX": {
+   "address": "Itämerenkatu 25",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493002B0GOVF42KWX33",
+   "name": "Hiab Oyj"
+  },
+  "DABAFIHHXXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "MAES062Z21O4RZ2U7M96",
+   "name": "DANSKE BANK A/S"
+  },
+  "DAKOFIHHXXX": {
+   "address": "Televisiokatu 1",
+   "city": "DANSKE BANK",
+   "country": "FI",
+   "lei": "7437003G88EHT2TMK409",
+   "name": "Danske Kiinnitysluottopankki Oyj"
+  },
+  "DNBAFIHXXXX": {
+   "address": "Dronning Eufemias gate 30",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300GKFG0RYRRQ1414",
+   "name": "DNB BANK ASA"
+  },
+  "ELPAFIH1XXX": {
+   "address": "N/A",
+   "city": "OSOITE TUNTEMATON",
+   "country": "FI",
+   "lei": "7437003RYLZUWKEMYC43",
+   "name": "Aalto Pankkiiriliike Oy"
+  },
+  "EMPNFI2EXXX": {
+   "address": "Revontulentie 7",
+   "city": "ELO",
+   "country": "FI",
+   "lei": "549300XTMGRU0YGNX539",
+   "name": "Keskinäinen Työeläkevakuutusyhtiö Elo"
+  },
+  "ERNNFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493001HBXTU5EYFB358",
+   "name": "Erikoissijoitusrahasto Nordea Navigo"
+  },
+  "ESPRFIH1XXX": {
+   "address": "Storalanggatan 34 C",
+   "city": "Vaasa",
+   "country": "FI",
+   "lei": "74370036N6V3ZSUV2G35",
+   "name": "Estlander & Partners Ab"
+  },
+  "ESSEFIHXXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "EVSEFIHHXXX": {
+   "address": "Bulevardi 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700VK1NB8HRGTQH74",
+   "name": "Alisa Pankki Oyj"
+  },
+  "FIGYFIH1XXX": {
+   "address": "PL 1069",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700OL7LL80NGRLJ53",
+   "name": "Finlandia Group Oyj"
+  },
+  "FMAMFIH1XXX": {
+   "address": "Aleksanterinkatu 48 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700MFSFC8J382JO24",
+   "name": "S-Pankki Rahastoyhtiö Oy"
+  },
+  "FNARFI21XXX": {
+   "address": "TIETOTIE 9",
+   "city": "VANTAA",
+   "country": "FI",
+   "lei": "213800SB6EOB8SSK9W63",
+   "name": "FINNAIR OYJ"
+  },
+  "FOCTFIH1XXX": {
+   "address": "Aleksanterinkatu 50 A 7",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700QR9PKVFT2G9F37",
+   "name": "Forea Capital Oy"
+  },
+  "FRCPFIH1XXX": {
+   "address": "Pohjoisesplanadi 35 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700ZVUA69C6DUZR58",
+   "name": "Front Capital Oy"
+  },
+  "HANDFIHHXXX": {
+   "address": "C/O Svenska Handelsbanken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "NHBDILHZTYCNBV5UYZ31",
+   "name": "Svenska Handelsbanken AB"
+  },
+  "HCPRFIH1XXX": {
+   "address": "Pohjoisesplanadi 19",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437005EB3AAIY300356",
+   "name": "Helsinki Capital Partners Oy"
+  },
+  "HELSFIHHXXX": {
+   "address": "Arkadiagatan 4-6 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700GC62JLHFBUND16",
+   "name": "Aktia Bank Abp"
+  },
+  "HOLVFIHHXXX": {
+   "address": "KAIKUKATU 2 C",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "2549005IM0O4GMSQDJ13",
+   "name": "Holvi Payment Services Oy"
+  },
+  "IFPCFIH1XXX": {
+   "address": "C/O If Skadeförsäkring AB (publ)",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493000HIT9G4VHYFR25",
+   "name": "If Skadeförsäkring AB (publ)"
+  },
+  "IMPIFIH1XXX": {
+   "address": "Porkkalankatu 1",
+   "city": "Ilmarinen",
+   "country": "FI",
+   "lei": "549300TKX5J0BKJ3RZ21",
+   "name": "Keskinäinen Eläkevakuutusyhtiö Ilmarinen"
+  },
+  "INHAFIH1XXX": {
+   "address": "Uudenmaankatu 7 B 2",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700BL56SR11YN3J90",
+   "name": "IndexHelsinki Osakeyhtiö"
+  },
+  "ITELFIHHXXX": {
+   "address": "Teollisuuskatu 33",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437000I5X6LNQOW6U59",
+   "name": "Säästöpankkien Keskuspankki Suomi Oyj"
+  },
+  "IVPYFIH2XXX": {
+   "address": "Erottajankatu 15-17 lh. 308",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700P6ASTV3PQH0M13",
+   "name": "Ivy Pay Oy"
+  },
+  "JAADFIH1XXX": {
+   "address": "Ludviginkatu 6",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700V4PNGB51ZQOR76",
+   "name": "CapMan Wealth Oy"
+  },
+  "JPMLFIH2XXX": {
+   "address": "Taunustor 1 (TaunusTurm)",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "549300ZK53CNGEEI6A29",
+   "name": "J.P. Morgan SE"
+  },
+  "KALMFIHHXXX": {
+   "address": "Itämerenkatu 25",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "636700Z25ZQXLMZ3CY73",
+   "name": "Kalmar Oyj"
+  },
+  "KEMIFIH1XXX": {
+   "address": "PL 330",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "74370031Y7RK5H88CQ48",
+   "name": "Kemira Oyj"
+  },
+  "KEMIFIHHXXX": {
+   "address": "PL 330",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "74370031Y7RK5H88CQ48",
+   "name": "Kemira Oyj"
+  },
+  "KJKCFIH1XXX": {
+   "address": "Tehtaankatu 27-29 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700XTETEIES5OXT52",
+   "name": "KJK Capital Oy"
+  },
+  "KONEFI22XXX": {
+   "address": "KARTANONTIE 1",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "2138001CNF45JP5XZK38",
+   "name": "KONE OYJ"
+  },
+  "KPFFFI21XXX": {
+   "address": "Box 31066",
+   "city": "Malmö",
+   "country": "SE",
+   "lei": "5493004D82XDFVPWQJ91",
+   "name": "Ikano Bank AB (publ)"
+  },
+  "LAGOFIH1XXX": {
+   "address": "Yliopistonkatu 5",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700FT7RR16QEJGB82",
+   "name": "Lago Kapital Oy"
+  },
+  "LAMYFIH1XXX": {
+   "address": "Bulevardi 14 A 28",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437007NLGC1LF8UAF34",
+   "name": "Lamy Oy"
+  },
+  "LTAPFI22XXX": {
+   "address": "N/A",
+   "city": "LÄHITAPIOLA",
+   "country": "FI",
+   "lei": "7437003OW5SVDUKJKQ34",
+   "name": "LähiTapiola Varainhoito Oy"
+  },
+  "MCGGFI22XXX": {
+   "address": "Hallimestarinkatu 6",
+   "city": "Kaarina",
+   "country": "FI",
+   "lei": "5493006YTZRKKETCHJ42",
+   "name": "MacGregor Finland Oy"
+  },
+  "MGRPFI22XXX": {
+   "address": "PL 10",
+   "city": "METSÄ",
+   "country": "FI",
+   "lei": "743700FT29J4P1V9OG53",
+   "name": "Metsä Group Treasury Oy"
+  },
+  "MLIRFIH1XXX": {
+   "address": "PL 1221",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700CTALP9F3ZBBB71",
+   "name": "Mandatum Asset Management Oy"
+  },
+  "MOUTFIHHXXX": {
+   "address": "RAUHALANPUISTO 9",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "549300R0VN9C371W0E07",
+   "name": "METSO OYJ"
+  },
+  "NAGPFIH1XXX": {
+   "address": "Tuohikuja 11 B 7",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700YJWZF34F2HWM07",
+   "name": "PCM Holding Oy"
+  },
+  "NARYFIH2XXX": {
+   "address": "c/o Maria 01",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "636700DUYYYP1095T552",
+   "name": "Narvi Payments Oy Ab"
+  },
+  "NCBFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493003Q6Y1BFX0JUE45",
+   "name": "Sijoitusrahasto Nordea Corporate Bond"
+  },
+  "NDEAFIHHXXX": {
+   "address": "Hamnbanegatan 5",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "529900ODI3047E2LIV03",
+   "name": "Nordea Bank Abp"
+  },
+  "NEEFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300VM4HMDDMQKVE41",
+   "name": "Sijoitusrahasto Nordea Itä-Eurooppa"
+  },
+  "NEHYFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300E1MQ8IG1OUZO23",
+   "name": "Sijoitusrahasto Nordea Euro Yrityslaina Plus"
+  },
+  "NEIFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930043QB0YUUQ4UM32",
+   "name": "Sijoitusrahasto Nordea European Index Select"
+  },
+  "NEMEFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300VPEUBMIBRX1Y59",
+   "name": "Sijoitusrahasto Nordea Kehittyvät Osakemarkkinat"
+  },
+  "NEMTFIH1XXX": {
+   "address": "c/o Nordea Funds oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493007TZYZJRE6PKR62",
+   "name": "Sijoitusrahasto Nordea Euro Midi Korko"
+  },
+  "NFFNFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300IY1OLR4ILFDQ89",
+   "name": "Sijoitusrahasto Nora Four (NOK)"
+  },
+  "NFTKFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300UMER3VSPDXG095",
+   "name": "Sijoitusrahasto Nora Three (NOK)"
+  },
+  "NGBFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493004KN0VPUS35KM57",
+   "name": "Sijoitusrahasto Nordea Vastuullinen Tasapaino"
+  },
+  "NGDFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300PR3ETI85Y9Z253",
+   "name": "Sijoitusrahasto Nordea Maailma Osinko"
+  },
+  "NGEFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300DGV3UF00SS9O26",
+   "name": "Sijoitusrahasto Nordea Global Enhanced"
+  },
+  "NGGFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300DEN4ZLW33T4067",
+   "name": "Sijoitusrahasto Nordea Vastuullinen Kasvu"
+  },
+  "NGHYFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930077XBW3Y1KRFP97",
+   "name": "Sijoitusrahasto Nordea Yrityslaina Plus"
+  },
+  "NGIFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300C4TYC43F3PLR39",
+   "name": "Sijoitusrahasto Nordea Global Index Select"
+  },
+  "NIMFFIH1XXX": {
+   "address": "M 540",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300PHQH3Q74O5YT52",
+   "name": "Nordea Investment Management AB"
+  },
+  "NISUFIH1XXX": {
+   "address": "1 Angel Lane",
+   "city": "London",
+   "country": "GB",
+   "lei": "DGQCSV2PHVF7I2743539",
+   "name": "Nomura International PLC"
+  },
+  "NNAFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300KP5KVQJDR7WD41",
+   "name": "Sijoitusrahasto Nordea Pohjois-Amerikka Osinko"
+  },
+  "NNKFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493005ECUA2AOK5MT63",
+   "name": "Sijoitusrahasto Nordea Nordic IG Sustainable Stars – Mid Duration"
+  },
+  "NNSCFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300SO1LWCDV9C5D89",
+   "name": "Sijoitusrahasto Nordea Nordic Small Cap"
+  },
+  "NOAVFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300I9JG0JCJPKA680",
+   "name": "Sijoitusrahasto Nordea Säästö 30"
+  },
+  "NOEUFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930070IKWTBTWG2U46",
+   "name": "Sijoitusrahasto Nordea European Sustainable Stars"
+  },
+  "NOFUFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300MI2MQKPNCVIU88",
+   "name": "Sijoitusrahasto Nordea Finnish Transition"
+  },
+  "NOHFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930000I2TZWJBWLB23",
+   "name": "Sijoitusrahasto Nordea Kiina"
+  },
+  "NOHOFIH2XXX": {
+   "address": "Kaisaniemenkatu 6a",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "529900K08EYX3I3MTH59",
+   "name": "Nordea Henkivakuutus Suomi Oy"
+  },
+  "NOIFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300Q64X96MTIMYC33",
+   "name": "Sijoitusrahasto Nordea Intia"
+  },
+  "NOINFIHHXXX": {
+   "address": "FABIANINKATU 34",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "213800HYL1S7VAXG6Z48",
+   "name": "NORDIC INVESTMENT BANK"
+  },
+  "NOJFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930073UQYK5LTRL387",
+   "name": "Sijoitusrahasto Nordea Japani"
+  },
+  "NOLFFIH2XXX": {
+   "address": "Linnoitustie 4b",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "549300GEDGZ318BZNX82",
+   "name": "Northmill Bank AB, filial i Finland"
+  },
+  "NONEFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300FW1U413IRXDZ86",
+   "name": "Nordea Generationsfond Senior"
+  },
+  "NONFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300UC4ZJ2O8SGHF58",
+   "name": "Sijoitusrahasto Nordea Pohjoismaat"
+  },
+  "NONTFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "5493006ASBUNCXNLLE63",
+   "name": "Nordea Generationsfond 90-Tal"
+  },
+  "NOOAFI21XXX": {
+   "address": "Karakaari 7",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "549300A0JPRWG1KI7U06",
+   "name": "Nokia Oyj"
+  },
+  "NOOIFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300YWHX69BSKW5H49",
+   "name": "Nordea Obligationsfond"
+  },
+  "NOPRFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "54930034GVP7UFEELR68",
+   "name": "Nordea Private Banking Ränteportfölj"
+  },
+  "NOTPFIH1XXX": {
+   "address": "Energiakatu 4",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437006HU8M4YJP3WK67",
+   "name": "Afalon Investment Management Oy"
+  },
+  "NOVDFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300ZFLU7DNO5DIO68",
+   "name": "Nordea Avtalspensionsfond Midi"
+  },
+  "NOVGFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493001CINIQYHSI1P85",
+   "name": "Sijoitusrahasto Nordea Säästö 15"
+  },
+  "NOVVFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300I3SQGHOJ3O1P34",
+   "name": "Sijoitusrahasto Nordea Säästö 75"
+  },
+  "NOWFFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493000JFKWXSJ8BVE93",
+   "name": "Sijoitusrahasto Nordea Maailma"
+  },
+  "NOWSFIH1XXX": {
+   "address": "C/O Nordea Funds Ab, Svensk Filial",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "549300LSDJAZ2PO51K23",
+   "name": "Nordea Swedish Stars"
+  },
+  "NOYFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300DNLSOLVCAFQT35",
+   "name": "Sijoitusrahasto Nordea EUR Short-Term Corporate Sustainable Stars Bond"
+  },
+  "NPAAFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300DZX1DZIET57N80",
+   "name": "Sijoitusrahasto Nordea Premium Varainhoito Tasapaino"
+  },
+  "NPAGFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300WZLFZYU8CM1I97",
+   "name": "Sijoitusrahasto Nordea Premium Varainhoito Kasvu"
+  },
+  "NPANFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300PPZX37KVXJT751",
+   "name": "Sijoitusrahasto Nordea Premium Varainhoito Maltti"
+  },
+  "NPATFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "54930003DNU99LETNU10",
+   "name": "Sijoitusrahasto Nordea Premium Varainhoito Varovainen"
+  },
+  "NPEOFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493005UW6HUK6IPK402",
+   "name": "Sijoitusrahasto Nordea Equity Opportunities"
+  },
+  "NPFCFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493002WRE7NCMVYTS07",
+   "name": "Sijoitusrahasto Nordea Fixed Income Credit Opportunities"
+  },
+  "NPFFFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300IH6530YSK1ED94",
+   "name": "Sijoitusrahasto Nordea Finnish Enhanced"
+  },
+  "NPKPFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300VYS5QCUXWX7650",
+   "name": "PIaceringsfond Nordea Defensiv"
+  },
+  "NRFNFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300JDZ831FK78P830",
+   "name": "Sijoitusrahasto Nordea Venäjä"
+  },
+  "NRMEFI22XXX": {
+   "address": "AHMOLANTIE 6",
+   "city": "IISALMI",
+   "country": "FI",
+   "lei": "7437007JYG8UE75WH767",
+   "name": "Normet Oy"
+  },
+  "NSFIFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300QPSJY1NP48D415",
+   "name": "Sijoitusrahasto Nordea Stratega Korko"
+  },
+  "NSFNFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300A4FVYDIR1CLD35",
+   "name": "Sijoitusrahasto Nordea Säästö Korko"
+  },
+  "NSILFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493008X62OV3LG0EM72",
+   "name": "Sijoitusrahasto Nordea Sve Reaalikorko"
+  },
+  "NSISFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300SZVW17ROZPY480",
+   "name": "Sijoitusrahasto Nordea SEK Instituutiokorko"
+  },
+  "NSTEFI22XXX": {
+   "address": "Keilaranta 21",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "5493009GY1X8GQ66AM14",
+   "name": "Neste Oyj"
+  },
+  "OJFFFIH1XXX": {
+   "address": "Aleksanterinkatu 44",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700NDOKFSKZEMDX22",
+   "name": "Pareto Securities Ab"
+  },
+  "OKOYFIHHXXX": {
+   "address": "Gebhardinaukio 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300NQ588N7RWKBP98",
+   "name": "OP Yrityspankki Oyj"
+  },
+  "OMSAFI2SXXX": {
+   "address": "Valtakatu 32",
+   "city": "LAPPEENRANTA",
+   "country": "FI",
+   "lei": "743700LE1ECAPXC5UT18",
+   "name": "Oma Säästöpankki Oyj"
+  },
+  "OPUSFI2HXXX": {
+   "address": "Linnoitustie 6 B",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700DKRD8A1ZXOZ843",
+   "name": "Nomentia Oy"
+  },
+  "PASXFIH2XXX": {
+   "address": "Erottajankatu 1-3 A 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "894500234SFFNZXY8B56",
+   "name": "PaySaxas Oy"
+  },
+  "PLITFIH2XXX": {
+   "address": "Pohjoisesplanadi 19",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "98450068EE8F7D85B666",
+   "name": "Pliant Oy"
+  },
+  "PNFNFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300RO2URI2ASXSE39",
+   "name": "Placeringsfond Nordea Allokeringsfond"
+  },
+  "POAEFIH1XXX": {
+   "address": "PL 1068",
+   "city": "OP POHJOLA",
+   "country": "FI",
+   "lei": "549300FVFD5HBP6XE830",
+   "name": "OP Varainhoito Oy"
+  },
+  "POHGFIH1XXX": {
+   "address": "PL 308",
+   "city": "OP POHJOLA",
+   "country": "FI",
+   "lei": "7437003B5WFBOIEFY714",
+   "name": "OP Osuuskunta"
+  },
+  "POPFFI22XXX": {
+   "address": "Hevosenkenkä 3",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700RFAN8QA5JFA150",
+   "name": "Bonum Pankki Oyj"
+  },
+  "PPSIFI22XXX": {
+   "address": "Elimäenkatu 15",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "875500I1DKL1BN72EU77",
+   "name": "PPS EU S.A. - Suomen sivuliike"
+  },
+  "PSEUFI21XXX": {
+   "address": "Tuohikuja 11 B 7",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700ZS20QQOFZ82C93",
+   "name": "Investdeck Oy"
+  },
+  "PSFFFIH2XXX": {
+   "address": "PL 1107",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "9845003DD0EC84CT1507",
+   "name": "PayEx Sverige AB Filial i Finland"
+  },
+  "PYSAFI21XXX": {
+   "address": "Alinenkatu 26",
+   "city": "UUSIKAUPUNKI",
+   "country": "FI",
+   "lei": "743700F57EZ90VBZ4725",
+   "name": "Säästöpankki Kalanti-Pyhäranta"
+  },
+  "RAHTFIH1XXX": {
+   "address": "Aleksanterinkatu 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700GSPJMVLETJGU04",
+   "name": "UB Rahastoyhtiö Oy"
+  },
+  "RMRTFI22XXX": {
+   "address": "PL 37",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700CIR72J2LJZO637",
+   "name": "Ramirent Oy"
+  },
+  "RVINFIH1XXX": {
+   "address": "Aleksanterinkatu 48 B",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700V1V93Q6IDWF870",
+   "name": "Titanium Varainhoito Oy"
+  },
+  "SAHFFIH2XXX": {
+   "address": "Philip Heymans Alle 15",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "549300TL5406IC1XKD09",
+   "name": "SAXO BANK A/S"
+  },
+  "SAHOFIH1XXX": {
+   "address": "Fabianinkatu 21",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700UF3RL386WIDA22",
+   "name": "Sampo Oyj"
+  },
+  "SAHPFIH2XXX": {
+   "address": "PL 509",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700P5K21EQSEHZK26",
+   "name": "Suomen Asuntohypopankki Oy"
+  },
+  "SALKFI21XXX": {
+   "address": "Linnoitustie 9",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "9845005FC1Q3DND8BB12",
+   "name": "Oy Samlink Ab"
+  },
+  "SAOCFIH1XXX": {
+   "address": "Risto Rytin tie 33",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300SLV66NW0DI7312",
+   "name": "Santander Consumer Finance Oy"
+  },
+  "SAWSFIHHXXX": {
+   "address": "PL 45",
+   "city": "SANOMA",
+   "country": "FI",
+   "lei": "743700XJC24THUPK0S03",
+   "name": "Sanoma Oyj"
+  },
+  "SBANFIHHXXX": {
+   "address": "PL 77",
+   "city": "S-RYHMÄ",
+   "country": "FI",
+   "lei": "743700FTBNXAUN57RH30",
+   "name": "S-Pankki Oyj"
+  },
+  "SEOYFIH1XXX": {
+   "address": "Revontulenkuja 1",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "7437001I5RCFBLS7YS44",
+   "name": "Seligson & Co Rahastoyhtiö Oyj"
+  },
+  "SHMSFIH1XXX": {
+   "address": "PL 509",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "5493009ZDBVG2CO1O689",
+   "name": "Suomen Hypoteekkiyhdistys"
+  },
+  "SIOFFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300R305XY4DOBR818",
+   "name": "Sijoitusrahasto Nora Five (SEK)"
+  },
+  "SNDAFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300XLK5NQHFUIEW27",
+   "name": "Sijoitusrahasto Nordea Discretionary Asset Allocation"
+  },
+  "SNDCFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493009TEPL28V893I38",
+   "name": "Sijoitusrahasto Nordea Discretionary Corporate Credit"
+  },
+  "SNDGFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493002Q1EQY8D66II27",
+   "name": "Sijoitusrahasto Nordea Discretionary Global Equity"
+  },
+  "SNDSFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300E5MKML6Z5U0690",
+   "name": "Sijoitusrahasto Nordea Discretionary Swedish Equity"
+  },
+  "SNFAFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300ZTUCZZT7MPZX36",
+   "name": "Sijoitusrahasto Nora Four Master"
+  },
+  "SNFMFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300QR1LCUY2E97607",
+   "name": "Sijoitusrahasto Nora Five Master"
+  },
+  "SNFNFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493000ZTSPIDSJE0Q50",
+   "name": "Sijoitusrahasto Nordea Nordic IG Sustainable Stars - Low Duration"
+  },
+  "SNFSFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300UNLSUNQ23QTV81",
+   "name": "Sijoitusrahasto Nora Four (SEK)"
+  },
+  "SNNMFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300W7839USWFU3D94",
+   "name": "Sijoitusrahasto Nordea North American Enhanced"
+  },
+  "SNPEFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493001BVGL3VI093S92",
+   "name": "Sijoitusrahasto Nordea Global Equity Allocation"
+  },
+  "SNTAFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "5493003JKFQWB8YKNI14",
+   "name": "Sijoitusrahasto Nora Two Master"
+  },
+  "SNTEFIH1XXX": {
+   "address": "C/O Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300CSXNCXQ6HTLA05",
+   "name": "Sijoitusrahasto Nora Two (SEK)"
+  },
+  "SNTMFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300M8EHEO6W5JZ872",
+   "name": "Sijoitusrahasto Nora Three Master"
+  },
+  "SNTSFIH1XXX": {
+   "address": "c/o Nordea Funds Oy",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300JFZMTJ6K65TJ25",
+   "name": "Sijoitusrahasto Nora Three (SEK)"
+  },
+  "SOLTFIH1XXX": {
+   "address": "Kansakoulukuja 1",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700UDHXI5ARTSLV41",
+   "name": "FA Solutions Oy"
+  },
+  "SPFBFIHHXXX": {
+   "address": "PL 160/ HALLINTOPALVELUTOIMISTO",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437007ALEZNCJGTGA67",
+   "name": "Suomen Pankki"
+  },
+  "SPHTFIH1XXX": {
+   "address": "Teollisuuskatu 33",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437002T0ITGC543II13",
+   "name": "Sp-Rahastoyhtiö Oy"
+  },
+  "SUOMFIHHXXX": {
+   "address": "Keilaranta 13 A",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "743700Z1BNFYR9PRDF52",
+   "name": "Suominen Oyj"
+  },
+  "SVEAFIH2XXX": {
+   "address": "Evenemangsgatan 31",
+   "city": "Solna",
+   "country": "SE",
+   "lei": "54930034HWW2QC4U7Z48",
+   "name": "Svea Bank AB"
+  },
+  "SWEDFIHHXXX": {
+   "address": "C/O Swedbank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "M312WZV08Y7LYUC71685",
+   "name": "Swedbank AB"
+  },
+  "TAALFIHHXXX": {
+   "address": "Kasarmikatu 21 B",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700LSJBDD7TMLAD92",
+   "name": "Taaleri Oyj"
+  },
+  "TICOFIHHXXX": {
+   "address": "Keilalahdentie 2-4",
+   "city": "Espoo",
+   "country": "FI",
+   "lei": "549300EW2KM4KROKQV31",
+   "name": "Tieto Oyj"
+  },
+  "TIRHFIH1XXX": {
+   "address": "Aleksanterinkatu 48 B",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700K6T9C5SQQZQE10",
+   "name": "Titanium Rahastoyhtiö Oy"
+  },
+  "TRMFFIH2XXX": {
+   "address": "Erottajankatu 2",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700C98OUASIWZL610",
+   "name": "Trumo Finance Oy"
+  },
+  "TRYEFIH2XXX": {
+   "address": "Konepajankuja 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "9845009O2KD768AE9708",
+   "name": "TrueLayer (Ireland) Limited, Suomen sivuliike"
+  },
+  "TUSAFI21XXX": {
+   "address": "Hämeenkatu 14",
+   "city": "HYVINKÄÄ",
+   "country": "FI",
+   "lei": "743700N0C638JU69E472",
+   "name": "Lammin Säästöpankki"
+  },
+  "TYOTFIH1XXX": {
+   "address": "PL 113",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437002N0BQXM1JQUP81",
+   "name": "Työllisyysrahasto"
+  },
+  "ULKOFIH1XXX": {
+   "address": "Aleksanterinkatu 44",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700I7JWCTWVVCNZ30",
+   "name": "Umo Capital Oy"
+  },
+  "UMIVFIH1XXX": {
+   "address": "Aleksanterinkatu 44",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700J7OZLVAKNR3X30",
+   "name": "Umo Invest Oy"
+  },
+  "UNOMFIH1XXX": {
+   "address": "Aleksanterinkatu 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "7437002849CUIJZR0H57",
+   "name": "UB Omaisuudenhoito Oy"
+  },
+  "UPMKFIHHXXX": {
+   "address": "ALVAR AALLON KATU 1",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "213800EC6PW5VU4J9U64",
+   "name": "UPM-KYMMENE OYJ"
+  },
+  "VARIFIH1XXX": {
+   "address": "Pohjoisesplanadi 33 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700J7PVLJYMHEIU11",
+   "name": "B10 Varainhoito Oy"
+  },
+  "VATSFIH1XXX": {
+   "address": "Rantatie 59",
+   "city": "TUUSULA",
+   "country": "FI",
+   "lei": "743700M09LGKJ67YJD28",
+   "name": "Varainhallinta Tresor Oy"
+  },
+  "VEPFFI21XXX": {
+   "address": "PB 133",
+   "city": "TURKU",
+   "country": "FI",
+   "lei": "743700V68U1BNBFM7Z73",
+   "name": "Pensionsförsäkringsaktiebolaget Veritas"
+  },
+  "VESSFIH1XXX": {
+   "address": "Unioninkatu 7 B 15",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700YSEKH6JZJQ4912",
+   "name": "Vessilä Oy Ab"
+  },
+  "VIRAFIH1XXX": {
+   "address": "Unioninkatu 7 B 15",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700T1H62C3DYTJ138",
+   "name": "Virala Oy Ab"
+  },
+  "VISVFIH1XXX": {
+   "address": "Kalevankatu 12",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700ESAMI6Y3HTH335",
+   "name": "VISIO Varainhoito Oy"
+  },
+  "VLMTFIHHXXX": {
+   "address": "KEILASATAMA 5",
+   "city": "ESPOO",
+   "country": "FI",
+   "lei": "213800D9O7FUQDH83V62",
+   "name": "VALMET OYJ"
+  },
+  "VPAYFIH2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WAMOFIH2XXX": {
+   "address": "Lapinlahdenkatu 16",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "391200FR71FCF9R5RB31",
+   "name": "Wamo Solutions Oy"
+  },
+  "WIANFIH1XXX": {
+   "address": "Mannerheimintie 18 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700OKKV0A8JVAK593",
+   "name": "WIP Asset Management Oy"
+  },
+  "WRTCFIHHXXX": {
+   "address": "PL 1834",
+   "city": "WÄRTSILÄ",
+   "country": "FI",
+   "lei": "743700G7A9J1PHM3X223",
+   "name": "Wärtsilä Oyj Abp"
+  },
+  "XFOMFIH1XXX": {
+   "address": "PL 361",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700GL1SILVNP2WO05",
+   "name": "Nasdaq Nordic Oy"
+  }
+ },
+ "country": "FI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

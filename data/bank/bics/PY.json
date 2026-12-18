@@ -1,0 +1,112 @@
+{
+ "bics": {
+  "AMAMPYPAXXX": {
+   "address": "AVENIDA AVIADORES DEL CHACO",
+   "city": "ASUNCION",
+   "country": "PY",
+   "lei": "254900S0Q6RG1ZEATJ36",
+   "name": "BANCO BASA SA"
+  },
+  "BCNAPYPAXXX": {
+   "address": "Mcal. López 3233 esquina General Garay",
+   "city": "Asunción",
+   "country": "PY",
+   "lei": "8945005Q0D60A6FCEM55",
+   "name": "BANCO CONTINENTAL SA EMISORA DE CAPITAL ABIERTO"
+  },
+  "BCOPPYPAXXX": {
+   "address": "AVENIDA MARISCAL LOPEZ NR. 3811",
+   "city": "ASUNCION",
+   "country": "PY",
+   "lei": "254900EDNBCD85A3SY83",
+   "name": "BANCO PARA LA COMERCIALIZACION Y LA PRODUCCION S.A."
+  },
+  "BCPAPYPXXXX": {
+   "address": "Federacion Rusa Y Augusto Roa Bastos",
+   "city": "Asuncion",
+   "country": "PY",
+   "lei": "254900SH39YZTZPSDH68",
+   "name": "Banco Central Del Paraguay"
+  },
+  "BGNBPYPXXXX": {
+   "address": "Avenida Mariscal Lopez",
+   "city": "Asuncion",
+   "country": "PY",
+   "lei": "254900WQGYVGGS3DTR30",
+   "name": "BANCO GNB PARAGUAY S.A.E.C.A."
+  },
+  "BNITPYPAXXX": {
+   "address": "QUESADA ESQ. TTE",
+   "city": "ASUNCION",
+   "country": "PY",
+   "lei": "549300EXVD8D65PY5W81",
+   "name": "BANCO ATLAS S.A."
+  },
+  "BRASPYPXXXX": {
+   "address": "Q SAUN QUADRA 5 BLOCO B TORRE I, II, III",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "QE0Q0253K88YAGNPE356",
+   "name": "BANCO DO BRASIL SA"
+  },
+  "BSUDPYPXXXX": {
+   "address": "Independencia Nacional y",
+   "city": "Cerro Cora",
+   "country": "PY",
+   "lei": "2549006DVXEOF1JIKY44",
+   "name": "SUDAMERIS BANK S.A.E.C.A."
+  },
+  "CITIPYP1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COMAPYPAXXX": {
+   "address": "AVDA SANTA TERESA 3088 ESQUINA CONCEJAL",
+   "city": "ASUNCION",
+   "country": "PY",
+   "lei": "98450099V56Z7DB78D05",
+   "name": "UENO BANK SOCIEDAD ANÓNIMA"
+  },
+  "FAMIPYPAXXX": {
+   "address": "JEJUI ESQUINA CHILE",
+   "city": "ASUNCION",
+   "country": "PY",
+   "lei": "254900X3FUA1EK64CI64",
+   "name": "Banco Familiar SAECA"
+  },
+  "MPCLPYP2XXX": {
+   "address": "Av. Aviadores Del Chaco",
+   "city": "Asuncion",
+   "country": "PY",
+   "lei": "254900FV41WTCVAPFB37",
+   "name": "Millenia Capital Casa De Bolsa Sociedad Anonima"
+  },
+  "NACNPYPAXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  },
+  "UBBRPYPXXXX": {
+   "address": "Avda. Santa Teresa esquina Herminio Maldonado",
+   "city": "Asuncion",
+   "country": "PY",
+   "lei": "254900KAP5SULBKUWF77",
+   "name": "Banco Itau Paraguay S.A."
+  },
+  "ZETAPYPAXXX": {
+   "address": "No. 857 Mariscal Lopez Av.",
+   "city": "Asuncion",
+   "country": "PY",
+   "lei": "254900NKAW4GEAZYEY03",
+   "name": "Zeta Banco SAECA"
+  }
+ },
+ "country": "PY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

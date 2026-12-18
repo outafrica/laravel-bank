@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "BBOLECEG100": {
+   "address": "Junin 200 Panama",
+   "city": "Guayaquil",
+   "country": "EC",
+   "lei": "254900WSPPR3LTYF4B40",
+   "name": "Banco Bolivariano C.A."
+  },
+  "BBOLECEGXXX": {
+   "address": "Junin 200 Panama",
+   "city": "Guayaquil",
+   "country": "EC",
+   "lei": "254900WSPPR3LTYF4B40",
+   "name": "Banco Bolivariano C.A."
+  },
+  "BCENECEQXXX": {
+   "address": "AV.10 DE AGOSTON N11-409 Y BRICENO",
+   "city": "QUITO",
+   "country": "EC",
+   "lei": "984500D2D55A5DAZ8A48",
+   "name": "BANCO CENTRAL DEL ECUADOR"
+  },
+  "BINTECEQXXX": {
+   "address": "Av. Patria E4-21 Y 9 De Octubre",
+   "city": "Quito",
+   "country": "EC",
+   "lei": "549300XHJYFMEFOFGN31",
+   "name": "BANCO INTERNACIONAL S.A."
+  },
+  "CITIECE1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CODSECEQXXX": {
+   "address": "LADRON DE GUEVARA E13-408",
+   "city": "QUITO",
+   "country": "EC",
+   "lei": "9845003978B4FA0Z8839",
+   "name": "BANCO DESARROLLO DE LOS PUEBLOS S.A. CODESARROLLO"
+  },
+  "GUAYECEGXXX": {
+   "address": "Calles Pichincha No. 107 y Francisco de Paula Ycaza",
+   "city": "Guayaquil",
+   "country": "EC",
+   "lei": "5493009PK9GPDCGTV888",
+   "name": "Banco de Guayaquil S.A."
+  },
+  "PACIECEGXXX": {
+   "address": "Francisco de Paula Icaza 200 y Pichincha",
+   "city": "Guayaquil",
+   "country": "EC",
+   "lei": "254900B3KMPSZ5LDBR56",
+   "name": "BANCO DEL PACIFICO S.A."
+  },
+  "PICHECEQXXX": {
+   "address": "Avenida Amazonas 4560 Y Pereira",
+   "city": "Quito",
+   "country": "EC",
+   "lei": "549300CO09CR3FNOZ392",
+   "name": "Banco Pichincha C.A."
+  },
+  "PRCBECEQXXX": {
+   "address": "Av. Atahualpa y Amazonas, Esquina",
+   "city": "Quito",
+   "country": "EC",
+   "lei": "529900V7V6PQKM5WSQ15",
+   "name": "Banco ProCredit S.A."
+  },
+  "PRODECEQXXX": {
+   "address": "Las Bromelias",
+   "city": "Quito",
+   "country": "EC",
+   "lei": "254900ICAWY9ANMSRD19",
+   "name": "Banco De La Produccion S.A. Produbanco"
+  }
+ },
+ "country": "EC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

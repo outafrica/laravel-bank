@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "CIPMPMP1XXX": {
+   "address": "58 RUE MARECHAL FOCH",
+   "city": "SAINT-PIERRE",
+   "country": "PM",
+   "lei": "969500YGJPW5200OWK75",
+   "name": "CISPM"
+  }
+ },
+ "country": "PM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

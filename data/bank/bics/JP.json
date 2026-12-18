@@ -1,0 +1,2611 @@
+{
+ "bics": {
+  "ABOCJPJTXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ACAMJPJ1XXX": {
+   "address": "17階",
+   "city": "千代田区",
+   "country": "JP",
+   "lei": "549300EMSGWUIVBFC263",
+   "name": "アライアンスバーンスタインジャパン株式会社"
+  },
+  "ADOMJPJ1XXX": {
+   "address": "桜木町4-333-13",
+   "city": "埼玉県 さいたま市大宮区",
+   "country": "JP",
+   "lei": "3538009HFL7I647D7K73",
+   "name": "むさし証券株式会社"
+  },
+  "AEONJPJTXXX": {
+   "address": "神田錦町3丁目22番地",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "3538003AR6BUIRFDY820",
+   "name": "株式会社イオン銀行"
+  },
+  "AGRIJPJ1XXX": {
+   "address": "20TH FLOOR",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "549300T4TIA794YJ6U44",
+   "name": "アムンディ・ジャポン株式会社"
+  },
+  "AICHJPJNXXX": {
+   "address": "栄三丁目１４番１２号",
+   "city": "愛知県 名古屋市中区",
+   "country": "JP",
+   "lei": "353800ZI732QIENETJ94",
+   "name": "株式会社あいち銀行"
+  },
+  "AIGGJPJ1XXX": {
+   "address": "JA BUILDING, 3-1, OTEMACHI 1-CHOME",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "549300MBUKKK7VBYA149",
+   "name": "パインブリッジ・インベストメンツ株式会社"
+  },
+  "AIGJJPJTXXX": {
+   "address": "2-2-5, NIHONBASHI-HONCHO",
+   "city": "CHUO KU",
+   "country": "JP",
+   "lei": "549300O1HO5F5JL8T923",
+   "name": "FWD生命保険株式会社"
+  },
+  "AIZAJPJ1XXX": {
+   "address": "東新橋一丁目9番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538009IV9F0ZXPK5Z39",
+   "name": "アイザワ証券グループ株式会社"
+  },
+  "AKACJPJTXXX": {
+   "address": "有楽町一丁目１番２号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800GPI4Z3MGDGN142",
+   "name": "旭化成株式会社"
+  },
+  "AKITJPJTXXX": {
+   "address": "山王三丁目2番1号",
+   "city": "秋田県 秋田市",
+   "country": "JP",
+   "lei": "353800N5LZ62LYDUOK89",
+   "name": "株式会社 秋田銀行"
+  },
+  "AKSCJPJ1XXX": {
+   "address": "日本橋小網町17番10号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800JDYARJKERD6L48",
+   "name": "あかつき証券株式会社"
+  },
+  "ALSJJPJTXXX": {
+   "address": "新宿三新宿三井ビル井ビルディング2-1-1",
+   "city": "東京",
+   "country": "JP",
+   "lei": "549300DMF7YPC6N5PM27",
+   "name": "アフラック生命保険株式会社"
+  },
+  "AMASJPJZXXX": {
+   "address": "開明町３丁目３０番地",
+   "city": "兵庫県 尼崎市",
+   "country": "JP",
+   "lei": "35380006NB1068YZZ176",
+   "name": "尼崎信用金庫"
+  },
+  "ANDNJPJ1XXX": {
+   "address": "恵比寿1-28-1",
+   "city": "東京都 渋谷区",
+   "country": "JP",
+   "lei": "549300MYST2CHNAOZC34",
+   "name": "あいおいニッセイ同和損害保険株式会社"
+  },
+  "ANOOJPJ1XXX": {
+   "address": "3-23-21 NISHIKI",
+   "city": "NAGOYA",
+   "country": "JP",
+   "lei": "5493003CB4WXIDFSMW19",
+   "name": "ANDO SECURITIES CO. LTD"
+  },
+  "ANZBJPJXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "AOMBJPJTXXX": {
+   "address": "橋本一丁目９番３０号",
+   "city": "青森県 青森市",
+   "country": "JP",
+   "lei": "353800KRU459LH1EYM83",
+   "name": "株式会社 青森みちのく銀行"
+  },
+  "ASGHJPJTXXX": {
+   "address": "吾妻橋一丁目23番1号",
+   "city": "東京都 墨田区",
+   "country": "JP",
+   "lei": "353800KAJ02XNHLCJW79",
+   "name": "アサヒグループホールディングス株式会社"
+  },
+  "ASIKJPJTXXX": {
+   "address": "桜四丁目1番25号",
+   "city": "栃木県 宇都宮市",
+   "country": "JP",
+   "lei": "549300ALH3VBO0IE6H91",
+   "name": "株式会社足利銀行"
+  },
+  "ASKBJPJTXXX": {
+   "address": "台東二丁目８番２号",
+   "city": "東京都 台東区",
+   "country": "JP",
+   "lei": "353800OGICTEE0P4K420",
+   "name": "朝日信用金庫"
+  },
+  "AWABJPJTXXX": {
+   "address": "西船場町二丁目２４番地の１",
+   "city": "徳島県 徳島市",
+   "country": "JP",
+   "lei": "353800YH8XWV0XAHXR13",
+   "name": "株式会社 阿波銀行"
+  },
+  "AXIPJPJTXXX": {
+   "address": "NBF PLATINUM TOWER",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "213800T38ERVY7FN8L42",
+   "name": "アクサ生命保険株式会社。株式会社。"
+  },
+  "BAIWJPJTXXX": {
+   "address": "中央通一丁目２番３号",
+   "city": "岩手県 盛岡市",
+   "country": "JP",
+   "lei": "353800XFWTYT680L2359",
+   "name": "株式会社岩手銀行"
+  },
+  "BAMJJPJ1XXX": {
+   "address": "京橋エドグラン",
+   "city": "東京",
+   "country": "JP",
+   "lei": "549300IMX0KM56ICSH06",
+   "name": "ベアリングス・ジャパン株式会社"
+  },
+  "BANYJPJ1XXX": {
+   "address": "亀井町53番地",
+   "city": "兵庫県 姫路市",
+   "country": "JP",
+   "lei": "3538000ZMM6Z8W2DRW73",
+   "name": "播陽証券株式会社"
+  },
+  "BARCJPJ2XXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJPJ9XXX": {
+   "address": "10-1, ROPPONGI 6-CHOME",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "213800A9GT65GAES2V60",
+   "name": "バークレイズ証券株式会社"
+  },
+  "BBVAJPJTXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCITJPJTXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BIKEJPJSXXX": {
+   "address": "茶屋町18番14号",
+   "city": "大阪府 大阪市北区",
+   "country": "JP",
+   "lei": "353800XMVCFXD0623156",
+   "name": "株式会社池田泉州銀行"
+  },
+  "BIRDJPJZXXX": {
+   "address": "永楽温泉町171番地",
+   "city": "鳥取県 鳥取市",
+   "country": "JP",
+   "lei": "3538006OCSOZXT8VIP96",
+   "name": "株式会社鳥取銀行"
+  },
+  "BITFJPJ2XXX": {
+   "address": "赤坂九丁目７番１号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800JF7PYS866Y3X08",
+   "name": "株式会社 bitFlyer"
+  },
+  "BKCHJPJTXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDJPJTXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BKKBJPJTXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BKSGJPJTXXX": {
+   "address": "唐人２丁目７番２０号",
+   "city": "佐賀県 佐賀市",
+   "country": "JP",
+   "lei": "353800F5W4TG8U8OOA26",
+   "name": "株式会社佐賀銀行"
+  },
+  "BKTWJPJTXXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BLKSJPJ1XXX": {
+   "address": "千代田区丸の内１丁目８番３号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "549300YRZ2DC387FBW20",
+   "name": "ブラックロック・ジャパン株式会社"
+  },
+  "BNPAJPJ2XXX": {
+   "address": "GRANTOKYO NORTH TOWER",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "549300W1PKAHKJ86TC84",
+   "name": "BNPパリバ証券株式会社"
+  },
+  "BNPAJPJTXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFAJPJXXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOJPJPJTXXX": {
+   "address": "日本橋本石町2-1-1",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800717BLAHZMEXR15",
+   "name": "日本銀行"
+  },
+  "BOKFJPJZXXX": {
+   "address": "烏丸通松原上る薬師前町700番地",
+   "city": "京都府 京都市下京区",
+   "country": "JP",
+   "lei": "549300LRPVT8N6FNFC04",
+   "name": "株式会社 京都銀行"
+  },
+  "BOKIJPJZXXX": {
+   "address": "久茂地三丁目10番1号",
+   "city": "沖縄県 那覇市",
+   "country": "JP",
+   "lei": "549300SOC0BTU7MGMI13",
+   "name": "株式会社沖縄銀行"
+  },
+  "BOSSJPJTXXX": {
+   "address": "中央三丁目３番２０号",
+   "city": "宮城県 仙台市青葉区",
+   "country": "JP",
+   "lei": "549300U6CT3EHB9XS980",
+   "name": "株式会社七十七銀行"
+  },
+  "BOTKJPJTXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPIIJPJ1XXX": {
+   "address": "5th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JCSSHL03AXWG23",
+   "name": "BPI WEALTH HONG KONG LIMITED"
+  },
+  "BRASJPJTXXX": {
+   "address": "6-5,MARUNOUCHI 1-CHOME",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "254900UEIXT7K2WDN341",
+   "name": "BANCO DO BRASIL S.A. - TOKYO BRANCH"
+  },
+  "BSUIJPJTXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CCBCJPJTXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CHASJPJ9XXX": {
+   "address": "丸の内二丁目７番３号東京ビルディング",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5493006PWI2H6PX25403",
+   "name": "JPモルガン証券株式会社"
+  },
+  "CHASJPJTXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHASJPJZXXX": {
+   "address": "丸の内二丁目７番３号東京ビルディング",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "549300TNMIIYQ6ZC4520",
+   "name": "ＪＰモルガン・アセット・マネジメント株式会社"
+  },
+  "CHBAJPJTXXX": {
+   "address": "中央区千葉港1番2号",
+   "city": "千葉県 千葉市",
+   "country": "JP",
+   "lei": "FGJPAKKCTZVSKZXNBS63",
+   "name": "株式会社 千葉銀行"
+  },
+  "CHGKJPJZXXX": {
+   "address": "丸の内一丁目15番20号",
+   "city": "岡山県 岡山市北区",
+   "country": "JP",
+   "lei": "M2M9DTFX7VM34QT15B77",
+   "name": "株式会社中国銀行"
+  },
+  "CHIKJPJTXXX": {
+   "address": "美浜区幸町二丁目1番2号",
+   "city": "千葉県 千葉市",
+   "country": "JP",
+   "lei": "353800SQQ8B0KOKZ9Y27",
+   "name": "株式会社千葉興業銀行"
+  },
+  "CHPHJPJTXXX": {
+   "address": "北区浮間５丁目５番１号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "529900T9LAII161DCN95",
+   "name": "中外製薬株式会社"
+  },
+  "CHUSJPJ1XXX": {
+   "address": "中央2-5-1",
+   "city": "千葉県 千葉市中央区",
+   "country": "JP",
+   "lei": "3538000RUBUJN1MAB911",
+   "name": "ちばぎん証券株式会社"
+  },
+  "CITIJPJTXXX": {
+   "address": "SHIN-MARUNOUCHI BUILDING",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "DCQFH37O1JGEEWG3HN05",
+   "name": "CITIBANK, N.A., TOKYO BRANCH"
+  },
+  "CIWMJPJTXXX": {
+   "address": "MICHAEL MANSOOR BUILDING",
+   "city": "ST. MICHAEL",
+   "country": "BB",
+   "lei": "549300115QQ6603TJW15",
+   "name": "CIBC WORLD MARKETS (JAPAN) INC."
+  },
+  "CLEJJPJ1XXX": {
+   "address": "9-2, HIGASHI-SHIMBASHI 1- CHOME, 16/F",
+   "city": "MINATO-KU",
+   "country": "JP",
+   "lei": "353800X5IPPFD6V3IM19",
+   "name": "CITIC証券株式会社"
+  },
+  "COBAJPJXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COMMJPJTXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "COSSJPJTXXX": {
+   "address": "今橋1丁目8番12号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "5493008MX11GHEG2I105",
+   "name": "岩井コスモ証券株式会社"
+  },
+  "CPSTJPJ1XXX": {
+   "address": "内神田１丁目13-7",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800HCXZ5TK4NBGS75",
+   "name": "キャピタル・パートナーズ証券株式会社"
+  },
+  "CTBAJPJTXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTCBJPJTXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CTRLJPJTXXX": {
+   "address": "日本橋本石町三丁目３番１４号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800T4D974B8H4IX39",
+   "name": "セントラル短資株式会社"
+  },
+  "CTSSJPJ1XXX": {
+   "address": "日本橋室町四丁目4番10号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538002YA4Y27W9CE122",
+   "name": "セントラル東短証券株式会社"
+  },
+  "CZNBJPJTXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 26 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300XXMOJSIW8P4769",
+   "name": "(주) 국민은행"
+  },
+  "DAISJPJTXXX": {
+   "address": "東堀前通七番町1071-1",
+   "city": "新潟県 新潟市中央区",
+   "country": "JP",
+   "lei": "549300I9WRBRFYSQB633",
+   "name": "株式会社第四北越銀行"
+  },
+  "DAMLJPJAXXX": {
+   "address": "丸の内一丁目9番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "35380037AFGIKLSVYZ25",
+   "name": "大和アセットマネジメント株式会社"
+  },
+  "DBSSJPJTXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DEAMJPJTXXX": {
+   "address": "港区麻布台１丁目３番１号麻布台ヒルズ森ＪＰタワー",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "529900GOHDG5JKIJXT78",
+   "name": "ドイチェ・アセット・マネジメント株式会社"
+  },
+  "DEJAJPJ1XXX": {
+   "address": "大手町１丁目９番６号",
+   "city": "東京都千代田区",
+   "country": "JP",
+   "lei": "5493001HGBABMWFZUI25",
+   "name": "株式会社日本政策投資銀行"
+  },
+  "DEUTJPJTXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DFLIJPJ2XXX": {
+   "address": "西新橋一丁目1番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "549300FDWY4L9XYSIA19",
+   "name": "第一フロンティア生命保険株式会社"
+  },
+  "DIAMJPJ2XXX": {
+   "address": "丸の内1-8-2 鉃鋼ビルディング",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800W1OIEECTMQKP02",
+   "name": "アセットマネジメントOne株式会社"
+  },
+  "DIWAJPJTXXX": {
+   "address": "2-2-1 BINGOMACHI",
+   "city": "CHUO KU",
+   "country": "JP",
+   "lei": "549300RHQA2HXUOC5Z25",
+   "name": "株式会社りそな銀行"
+  },
+  "DLICJPJJXXX": {
+   "address": "有楽町1-13-1",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "3538001235ACEIORUV72",
+   "name": "第一生命保険株式会社"
+  },
+  "DNEXJPJTXXX": {
+   "address": "丸の内一丁目9番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800L044CZ23K1E646",
+   "name": "株式会社大和ネクスト銀行"
+  },
+  "DSBTJPJ1XXX": {
+   "address": "潮見二丁目9番15号",
+   "city": "東京都 江東区",
+   "country": "JP",
+   "lei": "353800GZR5JOZQ4IUJ92",
+   "name": "株式会社だいこう証券ビジネス"
+  },
+  "DWSCJPJTXXX": {
+   "address": "丸の内一丁目9番1号 グラントウキョウ ノースタワー",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300D405BPQ5DDVJ61",
+   "name": "大和証券株式会社"
+  },
+  "EBCPJPJTXXX": {
+   "address": "羽田旭町11-1",
+   "city": "東京都 大田区",
+   "country": "JP",
+   "lei": "353800UV8U3SOMCDTI49",
+   "name": "株式会社荏原製作所"
+  },
+  "ECRPJPJJXXX": {
+   "address": "大字伊那富6666番地",
+   "city": "長野県 上伊那郡辰野町",
+   "country": "JP",
+   "lei": "353800A5O903XMUUTH49",
+   "name": "株式会社エビデント"
+  },
+  "EISAJPJTXXX": {
+   "address": "小石川４丁目６番１０号",
+   "city": "東京都 文京区",
+   "country": "JP",
+   "lei": "353800HDEE0ZYEX4QV91",
+   "name": "エーザイ株式会社"
+  },
+  "ESUNJPJTXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "ETRSJPJ1XXX": {
+   "address": "六本木一丁目6番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800HGQDSZ7O253W40",
+   "name": "株式会社SBI証券"
+  },
+  "EXIKJPJ1XXX": {
+   "address": "서울특별시 영등포구 은행로 38 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300APVP4R32PI3Y06",
+   "name": "한국수출입은행"
+  },
+  "FBTYJPJXXXX": {
+   "address": "西町５番１号",
+   "city": "富山市",
+   "country": "JP",
+   "lei": "98450054D3B87A37C666",
+   "name": "株式会社富山第一銀行"
+  },
+  "FCBKJPJTXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FCTOJPJ1XXX": {
+   "address": "愛宕2-5-1",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800067BEKLMNPSZ16",
+   "name": "エービーエヌ・アムロ・クリアリング証券株式会社"
+  },
+  "FFAGJPJ2XXX": {
+   "address": "大手門一丁目8番3号",
+   "city": "福岡県 福岡市中央区",
+   "country": "JP",
+   "lei": "3538003C203058TUVP48",
+   "name": "FFG投信株式会社"
+  },
+  "FIDIJPJ1XXX": {
+   "address": "六本木7-7-7",
+   "city": "東京",
+   "country": "JP",
+   "lei": "5493007QBPOGWSVWLG75",
+   "name": "FILインベストメンツ株式会社"
+  },
+  "FKBKJPJTXXX": {
+   "address": "天神二丁目13番1号",
+   "city": "福岡県 福岡市中央区",
+   "country": "JP",
+   "lei": "549300X8PMHXCLWNCB66",
+   "name": "株式会社福岡銀行"
+  },
+  "FKSBJPJ1XXX": {
+   "address": "万世町２番５号",
+   "city": "福島市",
+   "country": "JP",
+   "lei": "9845009EA48BJ9E9F668",
+   "name": "株式会社福島銀行"
+  },
+  "FKUIJPJTXXX": {
+   "address": "順化一丁目1番1号",
+   "city": "福井県 福井市",
+   "country": "JP",
+   "lei": "353800LB5EI9ZB9ZL464",
+   "name": "株式会社福井銀行"
+  },
+  "FMLIJPJ1XXX": {
+   "address": "内幸町2-2-2",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300JDVRDBH680VF26",
+   "name": "富国生命保険相互会社"
+  },
+  "FPSEJPJ1XXX": {
+   "address": "丸の内二丁目7番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "3538002BDEFJLMRTVZ49",
+   "name": "株式会社ＦＰＧ証券"
+  },
+  "FRIPJPJ1XXX": {
+   "address": "3RD FLOOR, KOJIMACHI CRYSTAL CITY",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "213800SO27IQR1PYRC09",
+   "name": "フィッチ・レーティングス・ジャパン株式会社"
+  },
+  "FRUQJPJTXXX": {
+   "address": "佐山10717番地1",
+   "city": "山口県 山口市",
+   "country": "JP",
+   "lei": "353800ZCXKHDPY0N5218",
+   "name": "株式会社ファーストリテイリング"
+  },
+  "GAAIJPJ2XXX": {
+   "address": "日本橋室町四丁目４番１０号東短室町ビル",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "549300JOSXQ6OINW6U87",
+   "name": "StoneX証券株式会社"
+  },
+  "GACTJPJ1XXX": {
+   "address": "丸の内一丁目11番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800AKVQGZ0P8RUB73",
+   "name": "株式会社外為オンライン"
+  },
+  "GGCAJPJTXXX": {
+   "address": "丸の内一丁目5番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "JE4WFFEELMVPFZ0G1E77",
+   "name": "AGC株式会社"
+  },
+  "GLJAJPJ2XXX": {
+   "address": "永田町二丁目11番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800JZWQV9HRN3AD23",
+   "name": "Global X Japan株式会社"
+  },
+  "GMCSJPJ1XXX": {
+   "address": "道玄坂一丁目2番3号",
+   "city": "東京都 渋谷区",
+   "country": "JP",
+   "lei": "353800TE8K25G08MUC89",
+   "name": "GMOクリック証券株式会社"
+  },
+  "GOLDJPJXXXX": {
+   "address": "虎ノ門二丁目６番１号虎ノ門ヒルズステーションタワー",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5NGPZ37H6T4XS5MO5N09",
+   "name": "ゴールドマン・サックス証券株式会社"
+  },
+  "GPNNJPJTXXX": {
+   "address": "虎ノ門1-23-1",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800J6SONXX4RRDZ10",
+   "name": "年金積立金管理運用独立行政法人"
+  },
+  "GSCAJPJ1XXX": {
+   "address": "虎ノ門二丁目６番１号虎ノ門ヒルズステーションタワー",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "DP2LLK0GI8VQGPIH8M72",
+   "name": "ゴールドマン・サックス・クレディット・パートナーズ合同会社"
+  },
+  "GUMAJPJTXXX": {
+   "address": "元総社町194番地",
+   "city": "群馬県 前橋市",
+   "country": "JP",
+   "lei": "54930054A69VC4I5BP89",
+   "name": "株式会社 群馬銀行"
+  },
+  "HABKJPJTXXX": {
+   "address": "大字中御所字岡田178番地8",
+   "city": "長野県 長野市",
+   "country": "JP",
+   "lei": "FE70I3MHDCWOZWK19W48",
+   "name": "株式会社八十二長野銀行"
+  },
+  "HAELJPJNXXX": {
+   "address": "東桜2丁目2番地1",
+   "city": "名古屋",
+   "country": "JP",
+   "lei": "254900SW4T3ALWW3KI15",
+   "name": "萩原電気ホールディングス株式会社"
+  },
+  "HAMAJPJTXXX": {
+   "address": "みなとみらい3丁目1番1号",
+   "city": "神奈川県 横浜市西区",
+   "country": "JP",
+   "lei": "5493005DJ3JFDBOF7R79",
+   "name": "株式会社横浜銀行"
+  },
+  "HAPIJPJ1XXX": {
+   "address": "六本木３丁目２番1号 六本木グランドタワー８階",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800BPCISTIWLYQC43",
+   "name": "ホークスブリッジ・キャピタル株式会社"
+  },
+  "HICCJP22XXX": {
+   "address": "東新橋一丁目9番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "549300HJBGCOVO2MLG52",
+   "name": "株式会社レゾナック"
+  },
+  "HIGOJPJTXXX": {
+   "address": "練兵町１番地",
+   "city": "熊本県 熊本市中央区",
+   "country": "JP",
+   "lei": "549300960TB5ID0J6819",
+   "name": "株式会社肥後銀行"
+  },
+  "HIHCJPJTXXX": {
+   "address": "虎ノ門一丁目17番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800W8CVM6G32NTH93",
+   "name": "株式会社日立ハイテク"
+  },
+  "HIMEJPJTXXX": {
+   "address": "勝山町二丁目1番地",
+   "city": "愛媛県 松山市",
+   "country": "JP",
+   "lei": "353800KJ5DZRX27VPX36",
+   "name": "株式会社 愛媛銀行"
+  },
+  "HIROJPJTXXX": {
+   "address": "紙屋町１丁目３番８号",
+   "city": "広島県 広島市中区",
+   "country": "JP",
+   "lei": "54930051TFGW2KIXPU60",
+   "name": "株式会社広島銀行"
+  },
+  "HIRTJPJ1XXX": {
+   "address": "北浜１丁目１番２４号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "3538005H2M3ISZTZLE08",
+   "name": "広田証券株式会社"
+  },
+  "HITTJPJTXXX": {
+   "address": "京橋二丁目9番2号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800IUMQTDU9FI3I14",
+   "name": "ロジスティード株式会社"
+  },
+  "HKDBJPJTXXX": {
+   "address": "大通西四丁目1番地",
+   "city": "北海道 札幌市中央区",
+   "country": "JP",
+   "lei": "549300PKUFGFKKY0C917",
+   "name": "株式会社北海道銀行"
+  },
+  "HKOKJPJTXXX": {
+   "address": "広岡二丁目12番6号",
+   "city": "石川県 金沢市",
+   "country": "JP",
+   "lei": "549300KZ8RU11X0L9455",
+   "name": "株式会社北國銀行"
+  },
+  "HOKBJPJTXXX": {
+   "address": "中通三丁目1番41号",
+   "city": "秋田県 秋田市",
+   "country": "JP",
+   "lei": "3538004Q5VC9I3D8YD62",
+   "name": "株式会社北都銀行"
+  },
+  "HRSBJPJTXXX": {
+   "address": "胡町1番24号",
+   "city": "広島県 広島市中区",
+   "country": "JP",
+   "lei": "5493002FM02ROYU38I49",
+   "name": "株式会社もみじ銀行"
+  },
+  "HSBCJPJTXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSCOJPJ1XXX": {
+   "address": "恵比寿四丁目20番3号",
+   "city": "東京都 渋谷区",
+   "country": "JP",
+   "lei": "549300QL9Z6XV46RXT40",
+   "name": "Jトラストグローバル証券株式会社"
+  },
+  "HSINJPJKXXX": {
+   "address": "三宮町二丁目1番1号",
+   "city": "兵庫県 神戸市中央区",
+   "country": "JP",
+   "lei": "M87HG6JO2AFP5WQKJK94",
+   "name": "株式会社みなと銀行"
+  },
+  "HUJPJPJ2XXX": {
+   "address": "西新橋一丁目1番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800B0FPXQYIKEYA43",
+   "name": "ビットトレード株式会社"
+  },
+  "HVBKJPJTXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HYAKJPJTXXX": {
+   "address": "亀井町5番地の1",
+   "city": "香川県 高松市",
+   "country": "JP",
+   "lei": "5493009ZQOZS8JYRQN62",
+   "name": "株式会社百十四銀行"
+  },
+  "HYKGJPJTXXX": {
+   "address": "岩田21番27号",
+   "city": "三重県 津市",
+   "country": "JP",
+   "lei": "549300BYCCERC5EKUX15",
+   "name": "株式会社 百五銀行"
+  },
+  "IBJPJPJTXXX": {
+   "address": "HSBC BUILDING 11-1, NIHONBASHI 3-CHOME CHUO-KU",
+   "city": "TOKYA",
+   "country": "JP",
+   "lei": "2138009JF724N67UOX62",
+   "name": "HSBC証券株式会社"
+  },
+  "IBKOJPJTXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "ICBCJPJTXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKJPJTXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICHIJPJ1XXX": {
+   "address": "日本橋茅場町一丁目5番8号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800A8M3VE49QYFV53",
+   "name": "いちよし証券株式会社"
+  },
+  "ILICJPJ1XXX": {
+   "address": "渋谷二丁目２４番１２号",
+   "city": "東京都 渋谷区",
+   "country": "JP",
+   "lei": "549300Z97MFLU58LWK39",
+   "name": "エヌエヌ生命保険株式会社"
+  },
+  "IMAMJPJ1XXX": {
+   "address": "25, JIKKENMACHI",
+   "city": "KANAZAWA",
+   "country": "JP",
+   "lei": "549300RMRKQ2KZV1QZ55",
+   "name": "IMAMURA SECURITIES CO. LTD."
+  },
+  "INGBJPJTXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IRVTJPJTXXX": {
+   "address": "丸の内一丁目8番3号 丸の内トラストタワー本館",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800TXCIHC79NR4I31",
+   "name": "ニューヨークメロン信託銀行株式会社"
+  },
+  "IRVTJPJXXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "IYOBJPJTXXX": {
+   "address": "南堀端町1番地",
+   "city": "愛媛県 松山市",
+   "country": "JP",
+   "lei": "549300WDPFPR0TE6OX32",
+   "name": "株式会社 伊予銀行"
+  },
+  "JANEJPJTXXX": {
+   "address": "四谷1-6-1",
+   "city": "東京都 新宿区",
+   "country": "JP",
+   "lei": "35380095NSE6UXTJGX46",
+   "name": "PayPay銀行株式会社"
+  },
+  "JBTSJPJ1XXX": {
+   "address": "外神田一丁目18番13号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800MXEHWCAG5X1994",
+   "name": "日本相互証券株式会社"
+  },
+  "JCRAJPJ1XXX": {
+   "address": "銀座五丁目15番8号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "35380002378CEGMRVW86",
+   "name": "株式会社日本格付研究所"
+  },
+  "JICRJPJTXXX": {
+   "address": "日本橋一丁目19番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800TQLZU05I6U5T29",
+   "name": "auじぶん銀行株式会社"
+  },
+  "JJSDJPJTXXX": {
+   "address": "日本橋兜町7番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800FS52Z4ZWJFA734",
+   "name": "株式会社証券保管振替機構"
+  },
+  "JOYOJPJTXXX": {
+   "address": "南町２丁目５番５号",
+   "city": "茨城県 水戸市",
+   "country": "JP",
+   "lei": "549300GJDYJNN6MDVX74",
+   "name": "株式会社常陽銀行"
+  },
+  "JPMIJPJ1XXX": {
+   "address": "C/O THE CORPORATION TRUST COMPANY",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "549300W78QHV4XMM6K69",
+   "name": "J.P. MORGAN INVESTMENT MANAGEMENT INC."
+  },
+  "JPPSJPJKXXX": {
+   "address": "丸の内二丁目7番2号",
+   "city": "東京 千代田区",
+   "country": "JP",
+   "lei": "5493006JVO6N2HC2XZ76",
+   "name": "株式会社ゆうちょ銀行"
+  },
+  "JSBKJPJTXXX": {
+   "address": "西五反田七丁目２番３号",
+   "city": "東京都 品川区",
+   "country": "JP",
+   "lei": "353800M9FE5Q42ZFZ592",
+   "name": "城南信用金庫"
+  },
+  "JSCCJPJ1XXX": {
+   "address": "日本橋兜町2番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300JHM7D8P3TS4S86",
+   "name": "株式会社日本証券クリアリング機構"
+  },
+  "JSFTJPJ1XXX": {
+   "address": "日本橋茅場町一丁目2番10号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538000FYEWEUFDCS891",
+   "name": "日本証券金融株式会社"
+  },
+  "JSTCJPJ1XXX": {
+   "address": "日本橋茅場町一丁目2番4号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800F56I8Z01ANU962",
+   "name": "日証金信託銀行株式会社"
+  },
+  "JSTEJPJKXXX": {
+   "address": "本町四丁目１番８号",
+   "city": "埼玉県 川口市",
+   "country": "JP",
+   "lei": "353800EP9DO0DX6EQB02",
+   "name": "国立研究開発法人科学技術振興機構"
+  },
+  "JTSBJPJTXXX": {
+   "address": "晴海一丁目8番12号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300300IVF7LGDV529",
+   "name": "株式会社日本カストディ銀行"
+  },
+  "JUINJPJ1XXX": {
+   "address": "ROPPONGI HILLS MORI TOWER",
+   "city": "MINATO KU",
+   "country": "JP",
+   "lei": "LJ75NJJ4OTU9R5ABOJ82",
+   "name": "JUPITER INVESTMENT CO., LTD."
+  },
+  "JUROJPJTXXX": {
+   "address": "神田町8丁目26番地",
+   "city": "岐阜県 岐阜市",
+   "country": "JP",
+   "lei": "549300RFU3D1M30ZZA20",
+   "name": "株式会社十六銀行"
+  },
+  "KAFIJPJ1XXX": {
+   "address": "恵比寿南三丁目5番7号",
+   "city": "東京都 渋谷区",
+   "country": "JP",
+   "lei": "353800KA15Y0DCPWYY65",
+   "name": "株式会社カカクコム"
+  },
+  "KAGOJPJTXXX": {
+   "address": "金生町6番6号",
+   "city": "鹿児島県 鹿児島市",
+   "country": "JP",
+   "lei": "3538009CA3D9GDYHT632",
+   "name": "株式会社鹿児島銀行"
+  },
+  "KAOCJPJTXXX": {
+   "address": "日本橋茅場町一丁目１４番１０号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800HM38HFCB8RGL63",
+   "name": "花王株式会社"
+  },
+  "KASLJPJ1XXX": {
+   "address": "霞が関三丁目2番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "MB56QSRJ3E5ZE1TK5Y54",
+   "name": "三菱UFJ eスマート証券株式会社"
+  },
+  "KCHUJPJYXXX": {
+   "address": "四条通室町東入函谷鉾町91番地",
+   "city": "京都府 京都市下京区",
+   "country": "JP",
+   "lei": "3538005X0N5OCMRDRG42",
+   "name": "京都中央信用金庫"
+  },
+  "KEIBJPJTXXX": {
+   "address": "富士見一丁目11番11号",
+   "city": "千葉県 千葉市中央区",
+   "country": "JP",
+   "lei": "353800HBJ702X2J5OX58",
+   "name": "株式会社京葉銀行"
+  },
+  "KGBKJPJTXXX": {
+   "address": "中央二丁目11番7号",
+   "city": "茨城県 土浦市",
+   "country": "JP",
+   "lei": "353800EK5SV3OYOMZE38",
+   "name": "株式会社 筑波銀行"
+  },
+  "KGWBJPJZXXX": {
+   "address": "亀井町６番地１",
+   "city": "香川県 高松市",
+   "country": "JP",
+   "lei": "3538001EBAO7TFZ57641",
+   "name": "株式会社香川銀行"
+  },
+  "KHODJPJTXXX": {
+   "address": "港南2丁目15番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800WJOXK0TOOA3V48",
+   "name": "工機ホールディングス株式会社"
+  },
+  "KIMUJPJ1XXX": {
+   "address": "栄三丁目８番２１号",
+   "city": "愛知県 名古屋市中区",
+   "country": "JP",
+   "lei": "353800FD7Q2W1GCB0J95",
+   "name": "木村証券株式会社"
+  },
+  "KITQJPJZXXX": {
+   "address": "堺町一丁目１番１０号",
+   "city": "福岡県 北九州市小倉北区",
+   "country": "JP",
+   "lei": "353800Q28OVWJPF5B264",
+   "name": "株式会社北九州銀行"
+  },
+  "KIYOJPJTXXX": {
+   "address": "本町一丁目35番地",
+   "city": "和歌山県 和歌山市",
+   "country": "JP",
+   "lei": "3538002347FGLMNPVY63",
+   "name": "株式会社 紀陽銀行"
+  },
+  "KKSSJPJTXXX": {
+   "address": "大手町一丁目9番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "O7YCEUWQXFIO1CHULC69",
+   "name": "三菱UFJモルガン・スタンレー証券株式会社"
+  },
+  "KNPBJPJTXXX": {
+   "address": "中央通一丁目6番7号",
+   "city": "岩手県 盛岡市",
+   "country": "JP",
+   "lei": "353800BEJYJ7JD023D06",
+   "name": "株式会社北日本銀行"
+  },
+  "KOBEJPJ1XXX": {
+   "address": "東日本橋一丁目５番６号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800OE66NKUJ290P46",
+   "name": "インヴァスト証券株式会社"
+  },
+  "KODBJPJTXXX": {
+   "address": "서울특별시 영등포구 은행로 14 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300ML2LNRZUCS7149",
+   "name": "한국산업은행"
+  },
+  "KOEXJPJTXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KOTIJPJZXXX": {
+   "address": "堺町２番２４号",
+   "city": "高知県 高知市",
+   "country": "JP",
+   "lei": "353800WSG8UIHIZTGB65",
+   "name": "株式会社高知銀行"
+  },
+  "KUMAJPJZXXX": {
+   "address": "水前寺六丁目29番20号",
+   "city": "熊本県 熊本市中央区",
+   "country": "JP",
+   "lei": "353800JYZBMVKROL0815",
+   "name": "株式会社熊本銀行"
+  },
+  "KUSEJPJ1XXX": {
+   "address": "丸の内一丁目９番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800WRC7Y23PWFJG38",
+   "name": "株式会社大和証券グループ本社"
+  },
+  "KYOSJPJ1XXX": {
+   "address": "日本橋茅場町一丁目4番7号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800R99CTLN31DLI31",
+   "name": "極東証券株式会社"
+  },
+  "LIQJJPJ1XXX": {
+   "address": "AKASAKA GARDEN CITY 4F",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "213800Z4WYRFZW2Z7D58",
+   "name": "リクイドネット証券株式会社"
+  },
+  "LOCYJPJTXXX": {
+   "address": "六本木一丁目６番１号 泉ガーデンタワー",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800QWPB939JBLUV75",
+   "name": "ロンバー・オディエ信託株式会社"
+  },
+  "LTCBJPJTXXX": {
+   "address": "日本橋室町2-4-3",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300PZYOQ2NW83V760",
+   "name": "株式会社SBI新生銀行"
+  },
+  "MAESJPJ1XXX": {
+   "address": "天神二丁目13番1号",
+   "city": "福岡県 福岡市中央区",
+   "country": "JP",
+   "lei": "3538006N95P629C6IY54",
+   "name": "FFG証券株式会社"
+  },
+  "MAMJJPJ1XXX": {
+   "address": "丸の内トラストタワー北館",
+   "city": "千代田区",
+   "country": "JP",
+   "lei": "3538003C5RYKAWZ6KZ44",
+   "name": "マニュライフ・インベストメント・マネジメント株式会社"
+  },
+  "MARCJPJ1XXX": {
+   "address": "新栄町２丁目４番地",
+   "city": "愛知県 名古屋市中区",
+   "country": "JP",
+   "lei": "353800XL5285MWLZ3327",
+   "name": "丸八証券株式会社"
+  },
+  "MAREJPJ1XXX": {
+   "address": "大手通一丁目5番地5",
+   "city": "新潟県 長岡市",
+   "country": "JP",
+   "lei": "353800F11WBIRILDG382",
+   "name": "岡三にいがた証券株式会社"
+  },
+  "MARUJPJ1XXX": {
+   "address": "麹町三丁目３番６",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800JHV8QLA94CQ930",
+   "name": "丸三証券株式会社"
+  },
+  "MATEJPJ1XXX": {
+   "address": "麹町一丁目４番地",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "3538007PRKOSDN175V58",
+   "name": "松井証券株式会社"
+  },
+  "MBBTJPJTXXX": {
+   "address": "No. 30, Tacheng Street",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900930YMK9AXL9O17",
+   "name": "臺灣中小企業銀行股份有限公司"
+  },
+  "MBTCJPJTXXX": {
+   "address": "GT TOWER INTERNATIONAL, 6813 AYALA AVE.",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "549300SQYI82RVWFN715",
+   "name": "METROPOLITAN BANK & TRUST COMPANY"
+  },
+  "MCHCJPJTXXX": {
+   "address": "丸の内一丁目１番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800MG1UBKWYDESN89",
+   "name": "三菱ケミカル株式会社"
+  },
+  "MCOPJPJJXXX": {
+   "address": "MITSUBISHI SHOJI BUILDING",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "KVIPTY4PULAPGC1VVD26",
+   "name": "三菱商事株式会社"
+  },
+  "MEICJPJ1XXX": {
+   "address": "八丁堀二丁目２１番６号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800PQBY35O8R4WB60",
+   "name": "明和證券株式会社"
+  },
+  "MELNJPJTXXX": {
+   "address": "丸の内一丁目8番3号 丸の内トラストタワー本館",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800ML86IH6Q28W809",
+   "name": "BNYメロン・インベストメント・マネジメント・ジャパン株式会社"
+  },
+  "MENCJPJ1XXX": {
+   "address": "１ー３ 紀尾井著",
+   "city": "千代田区",
+   "country": "JP",
+   "lei": "5493001FZ7TZZKIBVB37",
+   "name": "メットライフ生命保険株式会社"
+  },
+  "MFCTJPJTXXX": {
+   "address": "西新宿3丁目20-2",
+   "city": "東京",
+   "country": "JP",
+   "lei": "54930079NS3ZYEYFIX90",
+   "name": "マニュライフ生命保険株式会社"
+  },
+  "MHCBJPJTXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MHSCJPJTXXX": {
+   "address": "大手町一丁目5番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300I6K0JHSVK8I066",
+   "name": "みずほ証券株式会社"
+  },
+  "MIEBJPJTXXX": {
+   "address": "西新地７番８号",
+   "city": "三重県 四日市市",
+   "country": "JP",
+   "lei": "353800S0LFSFW22VME09",
+   "name": "株式会社三十三銀行"
+  },
+  "MINPJPJ1XXX": {
+   "address": "山下町1番1号",
+   "city": "鹿児島県 鹿児島市",
+   "country": "JP",
+   "lei": "35380021FV8NVO7T9082",
+   "name": "株式会社南日本銀行"
+  },
+  "MISCJPJ2XXX": {
+   "address": "日本橋兜町3-11",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800EGG77PDFE4PS12",
+   "name": "三田証券株式会社"
+  },
+  "MISRJPJ1XXX": {
+   "address": "神田駿河台3-9",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493006KRZ0SJO41LZ83",
+   "name": "三井住友海上火災保険株式会社"
+  },
+  "MISSJPJ1XXX": {
+   "address": "京橋1丁目2番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538005CLCCUBUFB4R27",
+   "name": "リテラ・クレア証券株式会社"
+  },
+  "MITSJPJ1XXX": {
+   "address": "小石川一丁目1番1号",
+   "city": "東京都 文京区",
+   "country": "JP",
+   "lei": "353800D7Y06VGBGCRS38",
+   "name": "水戸証券株式会社"
+  },
+  "MITYJPJ1XXX": {
+   "address": "広島二丁目1番31号",
+   "city": "宮崎県 宮崎市",
+   "country": "JP",
+   "lei": "353800NES6NAY2UYNY12",
+   "name": "株式会社宮崎太陽銀行"
+  },
+  "MIYAJPJTXXX": {
+   "address": "橘通東四丁目3番5号",
+   "city": "宮崎県 宮崎市",
+   "country": "JP",
+   "lei": "353800S4OVI1UXARXE24",
+   "name": "株式会社 宮崎銀行"
+  },
+  "MLCOJPJTXXX": {
+   "address": "日本橋1-4-1",
+   "city": "cまたはライブラリ",
+   "country": "JP",
+   "lei": "I7E80LI4NVVT41W1WB02",
+   "name": "BofA証券株式会社"
+  },
+  "MNXIJPJ1XXX": {
+   "address": "赤坂1丁目12番32号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800B3BM0REJGFSE21",
+   "name": "マネックス証券株式会社"
+  },
+  "MOJAJPJ1XXX": {
+   "address": "2-5-1, ATAGO, 22F",
+   "city": "MINATO KU",
+   "country": "JP",
+   "lei": "549300H1O5NPX749PO27",
+   "name": "ムーディーズ・ジャパン株式会社"
+  },
+  "MRPTJPJ2XXX": {
+   "address": "大手町1-4-2",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800EBLAP362D1YG04",
+   "name": "丸紅ぺトロリアム株式会社"
+  },
+  "MSCGJPJXXXX": {
+   "address": "TOWER 20-3",
+   "city": "SHIBUYA-KU",
+   "country": "JP",
+   "lei": "549300ROVL6CLWTA6O38",
+   "name": "MORGAN STANLEY CAPITAL GROUP JAPAN CO., LTD."
+  },
+  "MSPIJPJ1XXX": {
+   "address": "八重洲一丁目３番７号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "35380002789BNOSUVZ11",
+   "name": "三井住友海上プライマリー生命保険株式会社"
+  },
+  "MSTKJPJXXXX": {
+   "address": "東京都千代田区大手町 1-9-7",
+   "city": "東京",
+   "country": "JP",
+   "lei": "549300OB5SQ53A8BTO30",
+   "name": "モルガン・スタンレーMUFG証券株式会社"
+  },
+  "MTBCJPJTXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "JBONEPAGQXF4QP29B387",
+   "name": "三菱UFJ信託銀行株式会社"
+  },
+  "MTBJJPJTXXX": {
+   "address": "赤坂一丁目8番1号 赤坂インターシティAIR",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "5493009GCYS5Q8HOI372",
+   "name": "日本マスタートラスト信託銀行株式会社"
+  },
+  "MUBKJPJTXXX": {
+   "address": "桜木町1丁目10番地8",
+   "city": "埼玉県 さいたま市大宮区",
+   "country": "JP",
+   "lei": "353800L8RJMVN2OOS612",
+   "name": "株式会社武蔵野銀行"
+  },
+  "MYAMJPJ1XXX": {
+   "address": "大手町2丁目3番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800GD80RTJMZKOZ86",
+   "name": "明治安田アセットマネジメント株式会社"
+  },
+  "MYLIJPJTXXX": {
+   "address": "丸の内二丁目１番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300SLU4LP6YMRLK07",
+   "name": "明治安田生命保険相互会社"
+  },
+  "NAGOJPJNXXX": {
+   "address": "錦三丁目19番17号",
+   "city": "愛知県 名古屋市中区",
+   "country": "JP",
+   "lei": "353800P9H4582TP8FA91",
+   "name": "株式会社 名古屋銀行"
+  },
+  "NAIEJPJ1XXX": {
+   "address": "中之島三丁目３番２３号",
+   "city": "大阪府 大阪市北区",
+   "country": "JP",
+   "lei": "549300Z6WNTSGE7Z5P13",
+   "name": "内藤証券株式会社"
+  },
+  "NAMJJPJTXXX": {
+   "address": "丸の内一丁目6番6号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800CTPLG5CX24GE14",
+   "name": "ニッセイアセットマネジメント株式会社"
+  },
+  "NAMKJPJTXXX": {
+   "address": "2-2-1, TOYOSU",
+   "city": "KOTO KU",
+   "country": "JP",
+   "lei": "549300LNIUIPKJOPIK90",
+   "name": "野村アセットマネジメント株式会社"
+  },
+  "NAMTJPJ1XXX": {
+   "address": "麻布台一丁目３番１号",
+   "city": "東京 港区",
+   "country": "JP",
+   "lei": "3538005OEGLF0BFHZG45",
+   "name": "アモーヴァ・アセットマネジメント株式会社"
+  },
+  "NANTJPJTXXX": {
+   "address": "大宮町四丁目297番地の2",
+   "city": "奈良県 奈良市",
+   "country": "JP",
+   "lei": "353800923E4YW3IDES52",
+   "name": "株式会社 南都銀行"
+  },
+  "NATAJPJTXXX": {
+   "address": "LEVEL 28, 395 BOURKE STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "F8SB4JFBSYQFRQEH3Z21",
+   "name": "NATIONAL AUSTRALIA BANK LIMITED"
+  },
+  "NATXJPJ2XXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NATXJPJTXXX": {
+   "address": "六本木一丁目4番5号 アークヒルズサウスタワー",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "549300JX7L6CKP0SZF78",
+   "name": "ナティクシス日本証券株式会社"
+  },
+  "NBPAJPJTXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NCBTJPJTXXX": {
+   "address": "麹町六丁目1番地1",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "X0XUGKC9FD2CYUQNC010",
+   "name": "株式会社あおぞら銀行"
+  },
+  "NCORJPJTXXX": {
+   "address": "芝五丁目7-1",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "5493000QYMPFRTEY4K28",
+   "name": "日本電気株式会社"
+  },
+  "NCTBJPJ1XXX": {
+   "address": "神田錦町二丁目2番地1",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800KATW3NT9UZ7C55",
+   "name": "農中信託銀行株式会社"
+  },
+  "NFPSJPJTXXX": {
+   "address": "大手町2-2-2",
+   "city": "千代田区",
+   "country": "JP",
+   "lei": "549300M710DSN29NN391",
+   "name": "野村フィナンシャルプロダクツ＆サービス株式会社"
+  },
+  "NIFCJPJTXXX": {
+   "address": "光の丘5-3",
+   "city": "神奈川県 横須賀市",
+   "country": "JP",
+   "lei": "353800JMDOH68J9I5140",
+   "name": "株式会社ニフコ"
+  },
+  "NIKEJPJ1XXX": {
+   "address": "21ST FLOOR SEA FORT SQUARE CENTER BUILDING",
+   "city": "SHINAGAWA KU",
+   "country": "JP",
+   "lei": "549300MOAYIHK7N7J350",
+   "name": "ナイキジャパン株式会社"
+  },
+  "NISIJPJTXXX": {
+   "address": "博多駅前3-1-1",
+   "city": "福岡県 博多区",
+   "country": "JP",
+   "lei": "549300675DNVI4KKFR53",
+   "name": "株式会社西日本シティ銀行"
+  },
+  "NISMJPJ1XXX": {
+   "address": "四条通高倉西入立売西町65番地",
+   "city": "京都府 京都市下京区",
+   "country": "JP",
+   "lei": "353800LENU106HRKV095",
+   "name": "西村証券株式会社"
+  },
+  "NISSJPJ1XXX": {
+   "address": "銀座六丁目１０番１号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538003X6PD3H4R2AY71",
+   "name": "日産証券株式会社"
+  },
+  "NJGLJPJ1XXX": {
+   "address": "7-9, AKASAKA 9-CHOME",
+   "city": "MINATO KU",
+   "country": "JP",
+   "lei": "549300MU1T4QMXOQV290",
+   "name": "ナイキジャパングループ"
+  },
+  "NKONJPJ1XXX": {
+   "address": "12-1",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "549300X7LIS9RFELXJ98",
+   "name": "NIKON CORPORATION"
+  },
+  "NKSCJPJTXXX": {
+   "address": "丸の内3-3-1",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300HIK4TTS0OCL437",
+   "name": "SMBC日興証券株式会社"
+  },
+  "NMRSJPJTXXX": {
+   "address": "日本橋1-13-1",
+   "city": "中央区",
+   "country": "JP",
+   "lei": "XPSKD1VTEQPKCHBEKQ95",
+   "name": "野村證券株式会社"
+  },
+  "NMTBJPJTXXX": {
+   "address": "大手町二丁目２番２号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493005EBZDOXNFCKY36",
+   "name": "野村信託銀行株式会社"
+  },
+  "NOCUJPJTXXX": {
+   "address": "大手町一丁目２番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493007VSMFZCPV1NB83",
+   "name": "農林中央金庫"
+  },
+  "NORPJPJPXXX": {
+   "address": "大通西3丁目7番地",
+   "city": "北海道 札幌市中央区",
+   "country": "JP",
+   "lei": "549300A1ZLTL4KX3DZ92",
+   "name": "株式会社北洋銀行"
+  },
+  "NOSCJPJ1XXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NSBLJPJTXXX": {
+   "address": "大手町一丁目１番１号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "PKVU22HMQQ0KHUAQDH05",
+   "name": "シティグループ証券株式会社"
+  },
+  "NSHPJPJTXXX": {
+   "address": "小山一丁目3番26号",
+   "city": "東京都 品川区",
+   "country": "JP",
+   "lei": "353800F1K6653B4VPY57",
+   "name": "日本酸素ホールディングス株式会社"
+  },
+  "NTSSJPJTXXX": {
+   "address": "六本木三丁目2番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800P95LC9U3FF6963",
+   "name": "株式会社ドコモSMTBネット銀行"
+  },
+  "NTTDJPJ1XXX": {
+   "address": "豊洲三丁目3番3号",
+   "city": "東京都 江東区",
+   "country": "JP",
+   "lei": "353800SZGJGSLJRRWB43",
+   "name": "株式会社NTTデータグループ"
+  },
+  "OCBCJPJTXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OGAKJPJTXXX": {
+   "address": "郭町三丁目９８番地",
+   "city": "岐阜県 大垣市",
+   "country": "JP",
+   "lei": "549300M5X5T6C27W3H96",
+   "name": "株式会社 大垣共立銀行"
+  },
+  "OITAJPJTXXX": {
+   "address": "府内町3丁目4番1号",
+   "city": "大分県 大分市",
+   "country": "JP",
+   "lei": "35380074A4QB6YEFB933",
+   "name": "株式会社 大分銀行"
+  },
+  "OJISJPJTXXX": {
+   "address": "荒川３丁目７９番７号",
+   "city": "東京都 荒川区",
+   "country": "JP",
+   "lei": "353800EP88I61WP03X17",
+   "name": "城北信用金庫"
+  },
+  "OKAOJPJ1XXX": {
+   "address": "3-9-7, GINZA",
+   "city": "CHUO-KU",
+   "country": "JP",
+   "lei": "549300PP49C5N6ZWR511",
+   "name": "OKASAN ONLINE SECURITIES CO. LTD."
+  },
+  "OKASJPJTXXX": {
+   "address": "日本橋室町二丁目2番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300LXI6NWKUI5QE87",
+   "name": "岡三証券株式会社"
+  },
+  "OKSBJPJZXXX": {
+   "address": "字元菅４１番地",
+   "city": "愛知県 岡崎市菅生町",
+   "country": "JP",
+   "lei": "3538005Z50RK2LDIAT14",
+   "name": "岡崎信用金庫"
+  },
+  "OLIOJPJ1XXX": {
+   "address": "大手町二丁目３番２号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800LOT3NIAL62T267",
+   "name": "オリックス生命保険株式会社"
+  },
+  "ORCRJPJ1XXX": {
+   "address": "芝三丁目２２番８号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538001CTYBEC3265A55",
+   "name": "オリックス銀行株式会社"
+  },
+  "OSABJPJSXXX": {
+   "address": "備後町二丁目２番１号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "549300CBUV5WUHFO8G75",
+   "name": "株式会社 関西みらい銀行"
+  },
+  "PANAJPJPXXX": {
+   "address": "1006 Kadoma",
+   "city": "Osaka",
+   "country": "JP",
+   "lei": "254900GE1G59KGWPHX32",
+   "name": "パナソニックホールディングス株式会社"
+  },
+  "PCBCJPJTXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PEFSJPJMXXX": {
+   "address": "芝公園二丁目4番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800K3SK5NZI3JPV03",
+   "name": "企業年金連合会"
+  },
+  "PGHQJPJTXXX": {
+   "address": "４ー４、 日本橋ー久松著、チュオーク",
+   "city": "東京",
+   "country": "JP",
+   "lei": "2549006T3HT0TI9IRV62",
+   "name": "ピジョン株式会社"
+  },
+  "PHSJJPJ1XXX": {
+   "address": "虎ノ門一丁目23番1号 虎ノ門ヒルズ 森タワー",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "549300MWLHCJ08DFDO25",
+   "name": "フィリップ・キャピタル証券株式会社"
+  },
+  "PICTJPJTXXX": {
+   "address": "丸の内二丁目6番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300EQEM5BAIV14J73",
+   "name": "ピクテ・ジャパン株式会社"
+  },
+  "PIMJJPJ1XXX": {
+   "address": "永田町二丁目13番10号 プルデンシャルタワー",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800X7JTY3BHOXB714",
+   "name": "PGIMジャパン株式会社"
+  },
+  "PNBMJPJTXXX": {
+   "address": "PNB Financial Center",
+   "city": "Pasay City",
+   "country": "PH",
+   "lei": "549300AFS0UU6SDK2K95",
+   "name": "Philippine National Bank"
+  },
+  "QBCPJPJTXXX": {
+   "address": "六本木三丁目2番1号 住友不動産六本木グランドタワー22階",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800EW2PC6AYS1SD41",
+   "name": "Queen Bee Capital 株式会社"
+  },
+  "RAERJPJ1XXX": {
+   "address": "南青山2丁目6-21",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "35380002356AEKORTZ43",
+   "name": "楽天証券株式会社"
+  },
+  "RAKMJPJ2XXX": {
+   "address": "南青山二丁目６番21号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538001DP9HVLR2WZB43",
+   "name": "楽天投信投資顧問株式会社"
+  },
+  "RAKTJPJTXXX": {
+   "address": "港南二丁目16番5号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538007HFAF2NOCBUE44",
+   "name": "楽天銀行株式会社"
+  },
+  "RAKUJPJ1XXX": {
+   "address": "玉川1丁目14番1号",
+   "city": "東京都 世田谷区",
+   "country": "JP",
+   "lei": "529900IMXUCQKUL1H943",
+   "name": "楽天グループ株式会社"
+  },
+  "RCRTJPJJXXX": {
+   "address": "丸の内一丁目9番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800R2LRSMVVC4I806",
+   "name": "株式会社リクルートホールディングス"
+  },
+  "REETJPJTXXX": {
+   "address": "豊洲三丁目２番24号",
+   "city": "東京都 江東区",
+   "country": "JP",
+   "lei": "5299000EPC47VJQOFB81",
+   "name": "ルネサスエレクトロニクス株式会社"
+  },
+  "RESGJP22XXX": {
+   "address": "木場一丁目5番65号",
+   "city": "東京都 江東区",
+   "country": "JP",
+   "lei": "353800HKCRMD6S0YWQ51",
+   "name": "りそなアセットマネジメント株式会社"
+  },
+  "RICOJPJTXXX": {
+   "address": "中馬込一丁目3番6号",
+   "city": "東京都 大田区",
+   "country": "JP",
+   "lei": "549300HFIB2GRUMDID72",
+   "name": "株式会社リコー"
+  },
+  "RIKBJPJTXXX": {
+   "address": "堤町通り1丁目2番26号",
+   "city": "富山県 富山市",
+   "country": "JP",
+   "lei": "549300H6TOJW23N9MZ20",
+   "name": "株式会社 北陸銀行"
+  },
+  "ROYCJPJTXXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "RYUBJPJZXXX": {
+   "address": "久茂地一丁目11番1号",
+   "city": "沖縄県 那覇市",
+   "country": "JP",
+   "lei": "353800OWJBJ7G9TXED62",
+   "name": "株式会社琉球銀行"
+  },
+  "SAIBJPJTXXX": {
+   "address": "7-4-1 TOKIWA",
+   "city": "SAITAMA",
+   "country": "JP",
+   "lei": "549300G6FJXXZCLA1068",
+   "name": "株式会社埼玉りそな銀行"
+  },
+  "SAIKJPJSXXX": {
+   "address": "住崎町2番27号",
+   "city": "山口県 周南市",
+   "country": "JP",
+   "lei": "3538008YVGI6GT9S7630",
+   "name": "株式会社西京銀行"
+  },
+  "SAUCJPJ1XXX": {
+   "address": "IZUMI GARDEN TOWER 36F, 1-6-1",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "353800AY50DDF5HB4N02",
+   "name": "サクソバンク証券株式会社"
+  },
+  "SBFDJPJTXXX": {
+   "address": "芝浦三丁目1番１号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "549300FONLMVK7YYYH41",
+   "name": "サントリー食品インターナショナル株式会社"
+  },
+  "SBFLJPJ1XXX": {
+   "address": "六本木一丁目6番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800XLTJYQIQJ6LW05",
+   "name": "SBI FXトレード株式会社"
+  },
+  "SBINJPJTXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBOSJPJXXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SCBLJPJTXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SECTJPJ1XXX": {
+   "address": "江南2-16-4",
+   "city": "東京",
+   "country": "JP",
+   "lei": "254900C9VYFEMF0Q5F86",
+   "name": "日本サムスン株式会社"
+  },
+  "SEDIJPJ1XXX": {
+   "address": "一番町二丁目１番１号",
+   "city": "宮城県 仙台市青葉区",
+   "country": "JP",
+   "lei": "353800AWFORX4D5I3067",
+   "name": "株式会社仙台銀行"
+  },
+  "SGBKJPJTXXX": {
+   "address": "魚町10番地",
+   "city": "島根県 松江市",
+   "country": "JP",
+   "lei": "353800I3C5900CEME762",
+   "name": "株式会社山陰合同銀行"
+  },
+  "SGNPJPJTXXX": {
+   "address": "PALACE BUILDING, 1-1-1 Marunouchi",
+   "city": "CHIYODA KU",
+   "country": "JP",
+   "lei": "549300DYR3K7LUB9DB77",
+   "name": "ソシエテ・ジェネラル証券株式会社"
+  },
+  "SHBKJPJXXXX": {
+   "address": "芝五丁目36番7号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538009K8C3JG0QEMR54",
+   "name": "株式会社ＳＢＪ銀行"
+  },
+  "SHIZJPJTXXX": {
+   "address": "呉服町一丁目１０番地",
+   "city": "静岡県 静岡市葵区",
+   "country": "JP",
+   "lei": "549300TJ1GRR4PX8GJ82",
+   "name": "株式会社静岡銀行"
+  },
+  "SHWAJPJTXXX": {
+   "address": "銅座町 1 番 11 号",
+   "city": "長崎県 長崎市",
+   "country": "JP",
+   "lei": "3538004U7MYQ0X8BYL49",
+   "name": "株式会社十八親和銀行"
+  },
+  "SIEGJPJ1XXX": {
+   "address": "新川1-8-8",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800RATFB1MH2OYK24",
+   "name": "リーディング証券株式会社"
+  },
+  "SIGAJPJTXXX": {
+   "address": "浜町１番３８号",
+   "city": "滋賀県 大津市",
+   "country": "JP",
+   "lei": "3538002NUIQ8JFEJNS94",
+   "name": "株式会社 滋賀銀行"
+  },
+  "SIKOJPJTXXX": {
+   "address": "南はりまや町一丁目1番1号",
+   "city": "高知県 高知市",
+   "country": "JP",
+   "lei": "353800WDXTE9PTGKDW46",
+   "name": "株式会社四国銀行"
+  },
+  "SJNIJPJ1XXX": {
+   "address": "西新宿一丁目２６番１号",
+   "city": "東京都 新宿区",
+   "country": "JP",
+   "lei": "549300IOFUQ8JIFJOY25",
+   "name": "損害保険ジャパン株式会社"
+  },
+  "SKAMJPJ1XXX": {
+   "address": "京橋三丁目8番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800W1XB9WA6ASS108",
+   "name": "しんきんアセットマネジメント投信株式会社"
+  },
+  "SKCKJPJTXXX": {
+   "address": "八重洲二丁目10番17号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300OSGFLYKC22SO39",
+   "name": "株式会社商工組合中央金庫"
+  },
+  "SKSCJPJ1XXX": {
+   "address": "京橋三丁目8番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538001V6XL8QGN5FL75",
+   "name": "しんきん証券株式会社"
+  },
+  "SLICJPJ1XXX": {
+   "address": "城見一丁目4番35号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "549300I5OQCDADQSPI57",
+   "name": "住友生命保険相互会社"
+  },
+  "SLIDJPJ1XXX": {
+   "address": "大手町一丁目9番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300K48PIZ6BU1KP31",
+   "name": "ソニー生命保険株式会社"
+  },
+  "SMAMJPJXXXX": {
+   "address": "虎ノ門１丁目１７番１号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "254900C25L1TSXU7JS68",
+   "name": "三井住友ＤＳアセットマネジメント株式会社"
+  },
+  "SMBCJPJTXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMTCJPJTXXX": {
+   "address": "丸の内一丁目３番２号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300FZMI927JVROY25",
+   "name": "株式会社SMBC信託銀行"
+  },
+  "SMTEJPJCXXX": {
+   "address": "芝公園一丁目1番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "3538002T9X578N5DLD64",
+   "name": "三井住友トラスト・アセットマネジメント株式会社"
+  },
+  "SMZGJPJTXXX": {
+   "address": "富士見町２番１号",
+   "city": "静岡県 静岡市清水区",
+   "country": "JP",
+   "lei": "353800MD2DR8TRCM8E40",
+   "name": "株式会社清水銀行"
+  },
+  "SNAIJPJTXXX": {
+   "address": "本町一丁目9番7号",
+   "city": "山形県 鶴岡市",
+   "country": "JP",
+   "lei": "353800DM9F9C7ZUNSL76",
+   "name": "株式会社荘内銀行"
+  },
+  "SNYBJPJTXXX": {
+   "address": "内幸町二丁目1番6号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300Y1YBBCABDDXF19",
+   "name": "ソニー銀行株式会社"
+  },
+  "SOLAJPJ1XXX": {
+   "address": "Am Hauptbahnhof 2",
+   "city": "Stuttgart",
+   "country": "DE",
+   "lei": "B81CK4ESI35472RHJ606",
+   "name": "Landesbank Baden-Württemberg"
+  },
+  "SPAXJPJTXXX": {
+   "address": "港南1丁目2番70号品川シーズンテラス",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800M6E79P33Q5RR92",
+   "name": "スパークス・アセット・マネジメント株式会社"
+  },
+  "SRFXJPJTXXX": {
+   "address": "通横町23番地",
+   "city": "静岡県 沼津市",
+   "country": "JP",
+   "lei": "3538003A9JIMKE5G3M02",
+   "name": "スルガ銀行株式会社"
+  },
+  "SSCHJPJ1XXX": {
+   "address": "MARUNOUCHI TRUST TOWER MAIN 21F, 8-3",
+   "city": "TOKYO",
+   "country": "JP",
+   "lei": "213800T997FAXTPC4D63",
+   "name": "シュローダー・インベストメント・マネジメント株式会社"
+  },
+  "SSGAJP21XXX": {
+   "address": "虎ノ門一丁目２３番１号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "549300ZYZ5URYZRO2293",
+   "name": "ステート・ストリート・グローバル・アドバイザーズ株式会社"
+  },
+  "SSTBJPJXXXX": {
+   "address": "虎ノ門一丁目２３番１号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "549300FYVZ9Q6HREFP74",
+   "name": "ステート・ストリート信託銀行株式会社"
+  },
+  "STBCJPJTXXX": {
+   "address": "丸の内一丁目4番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493006GGLR4BTEL8O61",
+   "name": "三井住友信託銀行株式会社"
+  },
+  "SYMCJPJ1XXX": {
+   "address": "中央区脇浜海岸通１丁目５番１号",
+   "city": "神戸市",
+   "country": "JP",
+   "lei": "5299001ZO4CKWACMZI55",
+   "name": "シスメックス株式会社"
+  },
+  "TACBJPJTXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TACHJPJ1XXX": {
+   "address": "日本橋茅場町一丁目13番14号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800U5U2U4OB50TP11",
+   "name": "立花証券株式会社"
+  },
+  "TAIKJPJTXXX": {
+   "address": "大手通一丁目５番地６",
+   "city": "新潟県 長岡市",
+   "country": "JP",
+   "lei": "3538003H3GIODN7ZSJ40",
+   "name": "株式会社 大光銀行"
+  },
+  "TAMAJPJTXXX": {
+   "address": "緑町3番地の4",
+   "city": "東京都 立川市",
+   "country": "JP",
+   "lei": "353800EJB7HTF2HNJ661",
+   "name": "多摩信用金庫"
+  },
+  "TDAMJPJ1XXX": {
+   "address": "芝5丁目36番7号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800ORDL8YY0MXGF22",
+   "name": "T&Dアセットマネジメント株式会社"
+  },
+  "TDOMJPJ1XXX": {
+   "address": "15FLR-66 ST Wellington W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "PT3QB789TSUIDF371261",
+   "name": "THE TORONTO-DOMINION BANK"
+  },
+  "TDSEJPJ1XXX": {
+   "address": "12th Floor",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493006RJSLS5DA4PD75",
+   "name": "TD SECURITIES INC./ VALEURS MOBILIERES TD INC."
+  },
+  "TFUHJPJ1XXX": {
+   "address": "日本橋室町四丁目４-10",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800035EGHISTVXZ22",
+   "name": "上田東短フォレックス株式会社"
+  },
+  "TIUDJPJ1XXX": {
+   "address": "室町４丁目４番１０号",
+   "city": "東京",
+   "country": "JP",
+   "lei": "21380058ERUIT9H53T71",
+   "name": "東短ＩＣＡＰ株式会社"
+  },
+  "TJLIJPJTXXX": {
+   "address": "東新橋一丁目5番2号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "5493008VBQD43X8QCS14",
+   "name": "大樹生命保険株式会社"
+  },
+  "TJMAJPJZXXX": {
+   "address": "千代田町1番5号",
+   "city": "兵庫県 豊岡市",
+   "country": "JP",
+   "lei": "353800KRPI3VUYQ0X324",
+   "name": "株式会社 但馬銀行"
+  },
+  "TKSBJPJZXXX": {
+   "address": "富田浜1丁目41番地",
+   "city": "徳島県 徳島市",
+   "country": "JP",
+   "lei": "353800SM5OCEKFHSAU42",
+   "name": "株式会社徳島大正銀行"
+  },
+  "TKTSJPJTXXX": {
+   "address": "日本橋室町四丁目4番10号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800JEM62NHI3X6082",
+   "name": "東京短資株式会社"
+  },
+  "TMAJJPJTXXX": {
+   "address": "丸の内1丁目8番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800V64A5E9V906S41",
+   "name": "東京海上アセットマネジメント株式会社"
+  },
+  "TMAMJPJ1XXX": {
+   "address": "東新橋一丁目9番1号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800AKL46K41TUXX33",
+   "name": "三菱ＵＦＪアセットマネジメント株式会社"
+  },
+  "TMNFJPJ1XXX": {
+   "address": "大手町二丁目6番4号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300OG26Q2SY5LIY84",
+   "name": "東京海上日動火災保険株式会社"
+  },
+  "TOHOJPJTXXX": {
+   "address": "大町３番２５号",
+   "city": "福島県 福島市",
+   "country": "JP",
+   "lei": "35380078ABDFHIKLTV03",
+   "name": "株式会社 東邦銀行"
+  },
+  "TOMAJPJZXXX": {
+   "address": "番町二丁目３番４号",
+   "city": "岡山県 岡山市北区",
+   "country": "JP",
+   "lei": "353800J2DTRHELYMU403",
+   "name": "株式会社 トマト銀行"
+  },
+  "TOMCJP22XXX": {
+   "address": "トヨタ町1番地",
+   "city": "愛知県 豊田市",
+   "country": "JP",
+   "lei": "5493006W3QUS5LMH6R84",
+   "name": "トヨタ自動車株式会社"
+  },
+  "TOMIJPJTXXX": {
+   "address": "南青山三丁目１０番４３号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800QYBG1NOZQFYL94",
+   "name": "株式会社きらぼし銀行"
+  },
+  "TOWAJPJTXXX": {
+   "address": "本町二丁目12番6号",
+   "city": "群馬県 前橋市",
+   "country": "JP",
+   "lei": "3538009WQM5M1AUS0I04",
+   "name": "株式会社 東和銀行"
+  },
+  "TOWSJPJ1XXX": {
+   "address": "大手町一丁目9番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "ZOMOLU8CGIZRYZ7PFU34",
+   "name": "三菱UFJ証券ホールディングス株式会社"
+  },
+  "TPBKJPJTXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TPCRJPJSXXX": {
+   "address": "中央区道修町３丁目２番１０号",
+   "city": "大阪市",
+   "country": "JP",
+   "lei": "529900ZIO33Q0U4T6Y32",
+   "name": "田辺ファーマ株式会社"
+  },
+  "TSBKJPJTXXX": {
+   "address": "赤坂二丁目３番５号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "5493005IUJMD4OXQYW12",
+   "name": "株式会社東京スター銀行"
+  },
+  "TSIBJPJTXXX": {
+   "address": "1ST FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300ZFPYDS135LU078",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "TSSTJPJTXXX": {
+   "address": "西新宿八丁目１７番１号",
+   "city": "東京都 新宿区",
+   "country": "JP",
+   "lei": "35380064HYEZXBQHDF07",
+   "name": "TISI株式会社"
+  },
+  "TTSEJPJTXXX": {
+   "address": "名駅四丁目7番1号",
+   "city": "愛知県 名古屋市中村区",
+   "country": "JP",
+   "lei": "549300L0QEAI5DYJ2U56",
+   "name": "東海東京証券株式会社"
+  },
+  "TYSCJPJ1XXX": {
+   "address": "八丁堀4-7-1",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "3538002OAY6GALI43509",
+   "name": "東洋証券株式会社"
+  },
+  "UACRJPJJXXX": {
+   "address": "三田3丁目5番19号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800GO7FBE4RSRH831",
+   "name": "株式会社UACJ"
+  },
+  "UBAFJPJXXXX": {
+   "address": "2 AVENUE GAMBETTA",
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "lei": "9695003L8X241KRTAG54",
+   "name": "UNION DE BANQUES ARABES ET FRANCAISES"
+  },
+  "UBSAJPJTXXX": {
+   "address": "大手町一丁目2番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800HIRXXAHQ1B6C11",
+   "name": "UBSアセット・マネジメント株式会社"
+  },
+  "UBSTJPJ3XXX": {
+   "address": "丸の内一丁目4-1",
+   "city": "東京",
+   "country": "JP",
+   "lei": "254900GY7QYQ85NMZS46",
+   "name": "UBS SuMi TRUSTウェルス・マネジメント株式会社"
+  },
+  "UBSWJPJ9XXX": {
+   "address": "大手町一丁目2番1号",
+   "city": "東京",
+   "country": "JP",
+   "lei": "54930090QR873H4M6D72",
+   "name": "UBS証券株式会社"
+  },
+  "UBSWJPJTXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UEDAJPJ1XXX": {
+   "address": "大字南長野字石堂南1277番地2",
+   "city": "長野県 長野市",
+   "country": "JP",
+   "lei": "353800P7E4O165Z6F128",
+   "name": "八十二証券株式会社"
+  },
+  "UOVBJPJTXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UTSSJPJ1XXX": {
+   "address": "立町1-20",
+   "city": "広島県 広島市中区",
+   "country": "JP",
+   "lei": "353800SZOBJFZB46AF51",
+   "name": "ウツミ屋証券株式会社"
+  },
+  "UYTCJPJTXXX": {
+   "address": "高麗橋二丁目4番2号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "353800SOCM6JZ9D0LB12",
+   "name": "上田八木短資株式会社"
+  },
+  "VIOCJPJ2XXX": {
+   "address": "有楽町一丁目13番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800JWELUH7PFDZJ74",
+   "name": "バーテックス・インベストメント・ソリューションズ株式会社"
+  },
+  "VTECJPJTXXX": {
+   "address": "港南二丁目１０番９号",
+   "city": "東京都 港区",
+   "country": "JP",
+   "lei": "353800609PNM9E4ZNY15",
+   "name": "株式会社レスター"
+  },
+  "XOSEJPJ1XXX": {
+   "address": "北浜1丁目8番16号",
+   "city": "大阪府 大阪市中央区",
+   "country": "JP",
+   "lei": "3538001249AILNPRUX57",
+   "name": "株式会社大阪取引所"
+  },
+  "XTFFJPJ1XXX": {
+   "address": "丸の内一丁目8番2号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "353800016BHKLPQSXY33",
+   "name": "株式会社東京金融取引所"
+  },
+  "XTKSJPJ1XXX": {
+   "address": "日本橋兜町2番1号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800279ADEFGKNTV65",
+   "name": "株式会社東京証券取引所"
+  },
+  "YAAEJPJ1XXX": {
+   "address": "日本橋兜町1番8号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800G6OZHXDM9YE277",
+   "name": "山和証券株式会社"
+  },
+  "YAMBJPJTXXX": {
+   "address": "七日町三丁目1番2号",
+   "city": "山形県 山形市",
+   "country": "JP",
+   "lei": "353800OXF3M14RULQG45",
+   "name": "株式会社山形銀行"
+  },
+  "YCHBJPJTXXX": {
+   "address": "丸の内一丁目20番8号",
+   "city": "山梨県 甲府市",
+   "country": "JP",
+   "lei": "353800DUD9B4IAIADJ68",
+   "name": "株式会社山梨中央銀行"
+  },
+  "YMBKJPJTXXX": {
+   "address": "竹崎町四丁目2番36号",
+   "city": "山口県 下関市",
+   "country": "JP",
+   "lei": "549300XG3NTPMSNKWD40",
+   "name": "株式会社山口銀行"
+  },
+  "YUTEJPJ1XXX": {
+   "address": "栄三丁目7番1号",
+   "city": "愛知県 名古屋市中区",
+   "country": "JP",
+   "lei": "3538002NF9JT4TG8SU72",
+   "name": "豊証券株式会社"
+  },
+  "ZENBJPJTXXX": {
+   "address": "八重洲1丁目3番7号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "549300V8G2QIKUZN3A81",
+   "name": "信金中央金庫"
+  },
+  "ZENKJPJJXXX": {
+   "address": "平河町二丁目7番9号JA共済ビル",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300QTTCJ72V42ZG09",
+   "name": "全国共済農業協同組合連合会"
+  },
+  "ZSFBJPJ1XXX": {
+   "address": "京橋一丁目９番５号",
+   "city": "東京都 中央区",
+   "country": "JP",
+   "lei": "353800SY6W6XTGS9HO92",
+   "name": "全国信用協同組合連合会"
+  }
+ },
+ "country": "JP",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

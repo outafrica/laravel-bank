@@ -1,0 +1,182 @@
+{
+ "bics": {
+  "ABBMMAMCXXX": {
+   "address": "ANGLE BD GHANDI ET BD BRAHIM ROUDANI",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "2549005R2IMV6INT3744",
+   "name": "AL BARID BANK"
+  },
+  "ARABMAMCXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "BCMAMAMCXXX": {
+   "address": "2, BOULEVARD MOULAY YOUSSEF",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "213800NKX83414QQZ664",
+   "name": "ATTIJARIWAFABANK"
+  },
+  "BCPOMAMCXXX": {
+   "address": "BP 10.622",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "54930083GPEJRQSDDR70",
+   "name": "BANQUE CENTRALE POPULAIRE"
+  },
+  "BKAMMAMRXXX": {
+   "address": "277, AVENUE MOHAMMED V",
+   "city": "RABAT",
+   "country": "MA",
+   "lei": "549300V063DQ03ISLT39",
+   "name": "BANK AL-MAGHRIB"
+  },
+  "BMCEMAMCXXX": {
+   "address": "140 AVENUE HASSAN II",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "21380047DNBRQ54F9W43",
+   "name": "BANK OF AFRICA"
+  },
+  "BMCIMAMCXXX": {
+   "address": "26 PLACE DES NATIONS-UNIES",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300GW1GZ75KNZYX18",
+   "name": "BANQUE MAROCAINE POUR LE COMMERCE ET L'INDUSTRIE"
+  },
+  "BSABMAMCXXX": {
+   "address": "Plaça de Sant Roc 20",
+   "city": "Sabadell",
+   "country": "ES",
+   "lei": "SI5RG2M0WQQLZCXKRM20",
+   "name": "BANCO DE SABADELL S.A."
+  },
+  "CAFGMAMCXXX": {
+   "address": "RUE IBNOU TOUFAIL 5 - 7",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300Y1FHNGHGQGPO75",
+   "name": "CFG BANK"
+  },
+  "CAIXMAMCXXX": {
+   "address": "179 BD D'ANFA",
+   "city": "Casablanca",
+   "country": "MA",
+   "lei": "984500D9E1R69BEIBB46",
+   "name": "CAIXABANK SA SUCCURSALE AU MAROC"
+  },
+  "CDMAMAMCXXX": {
+   "address": "201 BOULEVARD D'ANFA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "5493004Y0LYPAJW5JZ38",
+   "name": "CREDIT DU MAROC (STE)"
+  },
+  "CIHMMAMCXXX": {
+   "address": "187, AVENUE HASSAN II",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300DBX71GUJPS1965",
+   "name": "CREDIT IMMOBILIER ET HOTELIER"
+  },
+  "CITIMAMCXXX": {
+   "address": "Immeuble 1 Lot Attaoufik Zenith Millenium",
+   "city": "Casablanca",
+   "country": "MA",
+   "lei": "5493003FVWLMBFTISI11",
+   "name": "CITIBANK MAGHREB"
+  },
+  "CNCAMAMRXXX": {
+   "address": "PLACE DES ALAOUITES B.P 49",
+   "city": "RABAT",
+   "country": "MA",
+   "lei": "549300IXL0NHY6E5W175",
+   "name": "CREDIT AGRICOLE DU MAROC"
+  },
+  "MAVIMAM1XXX": {
+   "address": "Immeuble Zenith",
+   "city": "Casablanca",
+   "country": "MA",
+   "lei": "254900L8QTUCIKAOFO08",
+   "name": "Maroc Services Intermediation"
+  },
+  "RAMSMAMCXXX": {
+   "address": "SIEGE ROYAL AIR MAROC",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "5493000SE9Y0SL47VT18",
+   "name": "COMPAGNIE NATIONALE ROYAL AIR MAROC"
+  },
+  "RDGCMAMRXXX": {
+   "address": "Place Moulay El Hassan",
+   "city": "Rabat",
+   "country": "MA",
+   "lei": "2549009X896HBULSKL94",
+   "name": "CDG Capital"
+  },
+  "SECTMAM1XXX": {
+   "address": "LOTISSEMENT LA COLLINE 2 LOT 12 SIDI MAAROUF",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300FBU4ABGFXVF252",
+   "name": "SAMSUNG ELECTRONICS MAGHREB ARAB"
+  },
+  "SGMBMAMCCMI": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGMBMAMCFCM": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGMBMAMCPA1": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGMBMAMCSFS": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGMBMAMCTIT": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGMBMAMCXXX": {
+   "address": "55 BD ABDELMOUMEN CASA",
+   "city": "CASABLANCA",
+   "country": "MA",
+   "lei": "549300WHIMVBNIDQWK21",
+   "name": "SAHAM BANK"
+  },
+  "SGTGMAMCXXX": {
+   "address": "58 AVENUE MOHAMED V",
+   "city": "TANGIER",
+   "country": "MA",
+   "lei": "549300V62Q1L7B08KO22",
+   "name": "SOCIETE GENERALE OFFSHORE"
+  }
+ },
+ "country": "MA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

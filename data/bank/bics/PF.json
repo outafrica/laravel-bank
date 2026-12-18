@@ -1,0 +1,63 @@
+{
+ "bics": {
+  "BPOLPFTPXXX": {
+   "address": "355, BOULEVARD POMARE",
+   "city": "PAPEETE",
+   "country": "PF",
+   "lei": "549300LO6BJXOY8V8320",
+   "name": "BANQUE DE POLYNÉSIE"
+  },
+  "CDCGPFTPXXX": {
+   "address": "56 RUE DE LILLE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500Q2PFTTP0Y5QL44",
+   "name": "CAISSE DES DEPOTS ET CONSIGNATIONS"
+  },
+  "CEPAPFTPXXX": {
+   "address": "38 RUE FANCOIS CARDELLA",
+   "city": "PAPEETE",
+   "country": "PF",
+   "lei": "549300A4XP4SCZAQ4558",
+   "name": "BANQUE DE TAHITI SA"
+  },
+  "INDDPFT1XXX": {
+   "address": "164 RUE DE RIVOLI",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500SFMNPPQ97EO325",
+   "name": "INSTITUT D'EMISSION D'OUTRE-MER"
+  },
+  "OCFOPFT1XXX": {
+   "address": "63 Avenue du Maréchal Foch - Immeuble TORU",
+   "city": "PAPEETE",
+   "country": "PF",
+   "lei": "529900NSIJIWN5BQJT36",
+   "name": "OCEANIENNE DE FINANCEMENT"
+  },
+  "OFTPPFT1XXX": {
+   "address": "8 BD DE LA REINE POMARE IV",
+   "city": "PAPEETE",
+   "country": "PF",
+   "lei": "254900NOENMC0AR9IA48",
+   "name": "MARARA PAIEMENT"
+  },
+  "SOCBPFTXXXX": {
+   "address": "PO Box 130",
+   "city": "Papeete",
+   "country": "PF",
+   "lei": "549300M4RJ55T8T60N04",
+   "name": "Banque Socredo"
+  },
+  "SOGDPFT1XXX": {
+   "address": "BP 530",
+   "city": "PAPEETE",
+   "country": "PF",
+   "lei": "549300ZRL968ARU3DT19",
+   "name": "SOGELEASE BDP"
+  }
+ },
+ "country": "PF",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

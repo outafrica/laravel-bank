@@ -1,0 +1,175 @@
+{
+ "bics": {
+  "AFOAAOLUXXX": {
+   "address": "Ingombota Municipality",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900TKNJKPRBS9D757",
+   "name": "AFRICAN BANK OF OMAN, SA"
+  },
+  "BAIPAOLUXXX": {
+   "address": "RUA MAJOR KANHANGULO Nº34",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "549300QU4YNWBS829190",
+   "name": "BANCO ANGOLANO DE INVESTIMENTOS, S.A"
+  },
+  "BCCBAOLUXXX": {
+   "address": "BAIRRO DE TALATONA",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "549300M5D2V3B7MRCH98",
+   "name": "BANCO BIC, S.A."
+  },
+  "BCGAAOLUXXX": {
+   "address": "Avenida 4 De Fevereiro, 99",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900J36SH02JTELV94",
+   "name": "BANCO CAIXA GERAL ANGOLA, S.A."
+  },
+  "BCHUAOLUXXX": {
+   "address": "Avenida da Independencia",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "2549000EYFDTEOY4DB23",
+   "name": "BANCO COMMERCIAL DO HUAMBO, S.A."
+  },
+  "BCIDAOLUXXX": {
+   "address": "Avenida Dr. Antonio Agostinho Neto",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "25490015NV5N13SL7A73",
+   "name": "BANCO DE COMÉRCIO E INDÚSTRIA"
+  },
+  "BDAAAOLUXXX": {
+   "address": "Lote 4, Condominio Dolce Vitta",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "2549005AHDKYXTI3YE23",
+   "name": "BANCO DE DESENVOLVIMENTO DE ANGOLA"
+  },
+  "BESCAOLUXXX": {
+   "address": "AVENIDA LENINE, TORRES OCEANO,",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "549300TP70GP7J3FPI13",
+   "name": "BANCO ECONÓMICO, S.A."
+  },
+  "BFMXAOLUXXX": {
+   "address": "RUA AMILCAR CABRAL, Nº 58",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "213800KIJXN7BIRCF102",
+   "name": "BANCO DE FOMENTO ANGOLA, S.A."
+  },
+  "BIRVAOLUXXX": {
+   "address": "BELAS BUSINESS PARK",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "25490096PEYULAWR0I22",
+   "name": "BANCO DE INVESTIMENTO RURAL, SA"
+  },
+  "BKCHAOLUXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BNANAOLUXXX": {
+   "address": "AV. 4 DE FEVEREIRO N 151",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "5493006GKYOO70QSIM96",
+   "name": "BANCO NACIONAL DE ANGOLA"
+  },
+  "BNICAOLUXXX": {
+   "address": "RUA COMANDANTE CHE-GUEVARA",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "549300GCY00DCI8U3S02",
+   "name": "BNI - BANCO DE NEGÓCIOS INTERNACIONAL, S.A."
+  },
+  "BPCLAOLUXXX": {
+   "address": "Largo Saydi Mingas",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900SQWLFR0HNNRC82",
+   "name": "Banco De Poupança E Crédito, S.A."
+  },
+  "BRDKAOLUXXX": {
+   "address": "Av. Ho Chi Min",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900DZDVNHG6BFX358",
+   "name": "BANCO KEVE,S.A"
+  },
+  "BVBXAOLUXXX": {
+   "address": "Condomínio Cidade Financeira Rua do Centro de Convenções Via S8",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "87550087FOYKSYCQW125",
+   "name": "BANCO VALOR S.A."
+  },
+  "CDTSAOLUXXX": {
+   "address": "Avenida Nossa Senhora do Monte",
+   "city": "Lubango",
+   "country": "AO",
+   "lei": "254900BQK5UJXOJ6HZ47",
+   "name": "BCS - BANCO DE CRÉDITO DO SUL, SA."
+  },
+  "COMLAOLUXXX": {
+   "address": "EDIFICIO KILAMBA, R/C E",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "549300AF0TA187WGC581",
+   "name": "BANCO COMERCIAL ANGOLANO, S.A."
+  },
+  "FBCOAOLUXXX": {
+   "address": "Alamende Manuel Van-Dùnem No. 265, Sambizanga",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "529900DXYHF8K9JWWM81",
+   "name": "Finibanco Angola, S.A."
+  },
+  "PRTLAOLUXXX": {
+   "address": "CIDADE FINANCEIRA",
+   "city": "LUANDA",
+   "country": "AO",
+   "lei": "213800JDA8GXK9UN7Z19",
+   "name": "BANCO MILLENNIUM ATLANTICO"
+  },
+  "PUADAOLUXXX": {
+   "address": "AVENIDA JULIUS NYERERE",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "549300NT3PLD3ZTLM664",
+   "name": "BANCO MAIS S.A."
+  },
+  "SBICAOLUXXX": {
+   "address": "Inara Business Park & Gardens",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900REK2UXEY6LWA93",
+   "name": "STANDARD BANK DE ANGOLA, S.A."
+  },
+  "SOLOAOLUXXX": {
+   "address": "Rua Lourenço Mendes da Conceição, n.° 7",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "8755002ST2Q191ME4W74",
+   "name": "BANCO SOL, S.A."
+  },
+  "YETUAOLUXXX": {
+   "address": "Alameda Manuel Van-Dunem, No.318",
+   "city": "Luanda",
+   "country": "AO",
+   "lei": "254900GWSJRD83J6FF09",
+   "name": "Banco Yetu, SA"
+  }
+ },
+ "country": "AO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

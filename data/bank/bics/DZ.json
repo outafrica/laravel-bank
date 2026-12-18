@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "ARABDZALXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "BALGDZALXXX": {
+   "address": "IMMEUBLE JOLY. 38 AVENUE FRANKLIN ROOSEVELET",
+   "city": "ALGIERS",
+   "country": "DZ",
+   "lei": "549300KAEVZKDQHG7R87",
+   "name": "BANQUE D'ALGERIE"
+  },
+  "BEXADZALXXX": {
+   "address": "11 Boulvard Colonel Amirouche",
+   "city": "Algiers",
+   "country": "DZ",
+   "lei": "254900K9Y78MO2WNOP22",
+   "name": "Banque Extérieure d'Algérie"
+  },
+  "BNPADZALXXX": {
+   "address": "LOT1 N°I.03, QUARTIER D'AFFAIRE D'ALGER",
+   "city": "BAB EZZOUAR - ALGER",
+   "country": "DZ",
+   "lei": "2138009IVDK5K9E6X944",
+   "name": "BNP PARIBAS EL DJAZAÏR"
+  },
+  "CITIDZALXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "SOGEDZALXXX": {
+   "address": "RESIDENCE EL KARMA 16105 GUE DE CONSTANTINE",
+   "city": "ALGIERS",
+   "country": "DZ",
+   "lei": "5493002XQ4RI0KBY2J28",
+   "name": "SOCIÉTÉ GÉNÉRALE ALGÉRIE"
+  },
+  "TCZBDZALXXX": {
+   "address": "FINANSKENT MAHALLESI, FINANS CADDESI 44/A",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800K5KTZFSUS8MR51",
+   "name": "TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"
+  }
+ },
+ "country": "DZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

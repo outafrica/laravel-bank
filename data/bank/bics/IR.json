@@ -1,0 +1,42 @@
+{
+ "bics": {
+  "BTEJIRT1XXX": {
+   "address": "NO. 130, TALEGHANI AVENUE",
+   "city": "TEHERAN",
+   "country": "IR",
+   "lei": "5493007MJ3BLX55XSZ63",
+   "name": "TEJARAT BANK"
+  },
+  "EIHBIRT1XXX": {
+   "address": "Depenau 2",
+   "city": "Hamburg",
+   "country": "DE",
+   "lei": "39120020BBOSP6DZUC29",
+   "name": "Europäisch-Iranische Handelsbank Aktiengesellschaft"
+  },
+  "MELIIRT1XXX": {
+   "address": "FERDOWSI AVE N 140",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "549300DK3GGPVDIPPV39",
+   "name": "BANK MELLI IRAN"
+  },
+  "SABCIRTHXXX": {
+   "address": "1005-GF, SAMAN TOWER, NO. 0",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "5493004165TIYDN15T27",
+   "name": "بانک سامان"
+  },
+  "SEPBIRT1XXX": {
+   "address": "7, AFRIGHA HIGHWAY",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "5493008Z30ZS378SB107",
+   "name": "BANK SEPAH"
+  }
+ },
+ "country": "IR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

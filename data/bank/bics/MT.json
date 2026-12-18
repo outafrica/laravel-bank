@@ -1,0 +1,588 @@
+{
+ "bics": {
+  "AFSMMTM1XXX": {
+   "address": "Level 1, Blue Harbour Business Centre",
+   "city": "Ta'Xbiex",
+   "country": "MT",
+   "lei": "894500S6O5QL2YJJW154",
+   "name": "Amicorp Fund Services Malta Limited"
+  },
+  "AGRKMTMTXXX": {
+   "address": "BLOCK 3 LEVEL 0 TRIDENT PARK MDINA ROAD ZONE 2",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800BJFRCI88UOLL93",
+   "name": "LIDION BANK P.L.C."
+  },
+  "AKBKMTMTXXX": {
+   "address": "SIXTH FLOOR PORTOMASO BUSINESS TOWER",
+   "city": "ST JULİANS",
+   "country": "MT",
+   "lei": "789000CG96X4JAW7NP35",
+   "name": "AKBANK TURK ANONIM SIRKETI MALTA BRANCH"
+  },
+  "ANFVMTMMXXX": {
+   "address": "Phoenix Business Centre Old Railway Track",
+   "city": "SANTA VENERA",
+   "country": "MT",
+   "lei": "213800ZESLEC74IL4Y76",
+   "name": "ANDARIA FINANCIAL SERVICES LIMITED"
+  },
+  "APAHMTMTXXX": {
+   "address": "171, Old Bakery Street",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "984500SB75F058462A12",
+   "name": "Alpha FX Europe Limited"
+  },
+  "APAYMTMTXXX": {
+   "address": "Q3 LEVEL 4, ZONE 1 QUAD CENTRAL",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "5493000BW1W4ZMGW5I85",
+   "name": "TRUST PAYMENTS (MALTA) LIMITED"
+  },
+  "APSBMTMTXXX": {
+   "address": "APS CENTRE",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800A1O379I6DMCU10",
+   "name": "APS BANK P.L.C."
+  },
+  "AUFCMTM1XXX": {
+   "address": "EWROPA BUSINESS CENTRE",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800GWWTP8ACT1TT41",
+   "name": "AQA UCITS Funds SICAV plc"
+  },
+  "AXERMTM1XXX": {
+   "address": "AXERIA BUSINESS CENTRE, 380, LEVEL 2, CANON ROAD",
+   "city": "Santa Venera",
+   "country": "MT",
+   "lei": "529900NKJS9RRJ1DL451",
+   "name": "Axeria Re Limited"
+  },
+  "BLLGMTMBXXX": {
+   "address": "FINO BUILDINGS LEVEL 3 ZONE 4 CENTRAL BUSINESS DISTRICT",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800JIIAH1SISZM676",
+   "name": "BALLINGER EUROPE LIMITED"
+  },
+  "BLLGMTMTXXX": {
+   "address": "FINO BUILDINGS LEVEL 3 ZONE 4 CENTRAL BUSINESS DISTRICT",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "2138005PQVSNKBZ2AX62",
+   "name": "BALLINGER MARKETS LTD."
+  },
+  "BNIFMTMTXXX": {
+   "address": "LEVEL 2, 203",
+   "city": "GZIRA",
+   "country": "MT",
+   "lei": "549300TEJKOLFN65KR76",
+   "name": "BNF BANK PLC"
+  },
+  "CARDMTMMXXX": {
+   "address": "Γεωργίου Γρίβα Διγενή, 125",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "213800BBR4OZKCP8GC80",
+   "name": "UNLIMIT EU LTD"
+  },
+  "CCUHMTMTXXX": {
+   "address": "EWROPA BUSINESS CENTRE",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "391200JN2V0ATIUTT988",
+   "name": "MONEYBASE LIMITED"
+  },
+  "CFNEMTMBXXX": {
+   "address": "QUAD CENTRAL Q3 LEVEL 1 OFFICE 5",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "98450063EEC6067E8016",
+   "name": "CREDYBL FINANCE LIMITED"
+  },
+  "CFTEMTM1XXX": {
+   "address": "122/123, PANGEA, LEVEL 5",
+   "city": "ST. JULIANS",
+   "country": "MT",
+   "lei": "213800JNOUJLZ7CCCM63",
+   "name": "OPENPAYD FINANCIAL SERVICES MALTA LIMITED"
+  },
+  "CITCMTMTXXX": {
+   "address": "LEVEL 2 WEST, MERCURY TOWER, THE EXCHANGE FINANCIAL AND BUSINESS CENTRE,",
+   "city": "ST JULIANS",
+   "country": "MT",
+   "lei": "549300SRZN1EMF77YK89",
+   "name": "CITCO CUSTODY LIMITED"
+  },
+  "CPSCMTM1XXX": {
+   "address": "QUAD CENTRAL, Q3 LEVEL 9",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "549300MEQ74A1GXKO751",
+   "name": "A3E EM High Yield Fund"
+  },
+  "CRXBMTMTXXX": {
+   "address": "80, 'PALAZZO HOMEDES'",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "213800181YOLRJFDJF94",
+   "name": "SHIFT4 LIMITED"
+  },
+  "CTBEMTM1XXX": {
+   "address": "LEVEL 3, STRAND TOWERS",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "213800EUDXECGWMKKR98",
+   "name": "COMMBANK EUROPE LIMITED"
+  },
+  "CURPMTM1XXX": {
+   "address": "Finance House, Princess Elizabeth Street",
+   "city": "Ta'Xbiex",
+   "country": "MT",
+   "lei": "529900QM18G4LM0T5Q56",
+   "name": "CURMI & PARTNERS LTD"
+  },
+  "DBINMTM1XXX": {
+   "address": "VERDALA BUSINESS CENTRE, LEVEL 1",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "549300S05FTPELT4JK26",
+   "name": "D.B.R. INVESTMENTS LIMITED"
+  },
+  "DOAEMTM1XXX": {
+   "address": "LEVEL 1, 4, SAPPERS STREET",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "549300SJY0U9SL3YWC09",
+   "name": "INVESTORS EUROPE (MALTA) LIMITED"
+  },
+  "ECMBMTMTXXX": {
+   "address": "THE ADELAIDE, 230/231",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "5493006Z4NTMNDDBGL49",
+   "name": "ECCM BANK PLC"
+  },
+  "EDMBMTM2XXX": {
+   "address": "Quad Central, Q3 Level 9, TRIQ L ESPORTATURI ZONE 1, Central Business District, Mriehel",
+   "city": "Birkirkarra",
+   "country": "MT",
+   "lei": "984500497A78CEQ61A46",
+   "name": "EUROPEAN DEPOSITARY BANK SA - MALTA BRANCH"
+  },
+  "EISIMTM1XXX": {
+   "address": "259, ST. PAUL'S STREET",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "213800GFV8ECIZWMM670",
+   "name": "EIGER SICAV P.L.C."
+  },
+  "EUFVMTM1XXX": {
+   "address": "175, RUE D'ARGENS",
+   "city": "MSIDA",
+   "country": "MT",
+   "lei": "21380091POGUW6TA4G79",
+   "name": "EUROCHANGE FINANCIAL SERVICES LIMITED"
+  },
+  "EXAEMTM1XXX": {
+   "address": "PORTOMASO TOWER ANNEX",
+   "city": "ST. JULIAN'S",
+   "country": "MT",
+   "lei": "635400MMGYK7HLRQGV31",
+   "name": "XNT Ltd."
+  },
+  "FBHLMTMTXXX": {
+   "address": "TRIDENT PARK, NOTABILE GARDENS",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "2138009LRPGXL479W190",
+   "name": "NEXENT BANK N.V. MALTA BRANCH"
+  },
+  "FCMFMTMTXXX": {
+   "address": "SUITE 3",
+   "city": "SWATAR",
+   "country": "MT",
+   "lei": "213800ZOI1EW481WPV90",
+   "name": "FCM BANK LIMITED"
+  },
+  "FEMAMTMAXXX": {
+   "address": "ST BUSINESS CENTRE, 120",
+   "city": "GZIRA",
+   "country": "MT",
+   "lei": "213800SGT5S6EKUW2987",
+   "name": "MULTITUDE BANK P.L.C."
+  },
+  "FFSMMTM1XXX": {
+   "address": "ALPINE HOUSE",
+   "city": "SAN GWANN",
+   "country": "MT",
+   "lei": "213800MOWH3Y1SFEGU61",
+   "name": "FEXSERV FINANCIAL SERVICES LTD"
+  },
+  "FIMBMTM3XXX": {
+   "address": "Mercury Tower, The Exchange Finance & Business Centre, Elia Zammit Street",
+   "city": "St. Julian's",
+   "country": "MT",
+   "lei": "529900Q2C3I7VCILLG45",
+   "name": "FIMBank p.l.c."
+  },
+  "FINDMTMTXXX": {
+   "address": "LEVEL 2C, CENTRIS BUSINESS GATEWAY II, TRIQ IS-SALIB TAL-IMRIEHEL",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "984500ECB3B8BSDD0D88",
+   "name": "FINDUCTIVE LTD"
+  },
+  "FTRMMTM1XXX": {
+   "address": "THE BASTIONS, OFFICE NO. 2, EMVIN CREMONA STREET",
+   "city": "FLORIANA",
+   "country": "MT",
+   "lei": "213800ROVK72CQLNN629",
+   "name": "FINCO TREASURY MANAGEMENT LTD"
+  },
+  "GSESMTMTXXX": {
+   "address": "171 Old Bakery Street",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "635400AODUJPLENRZ138",
+   "name": "Global Shares Execution Services Ltd"
+  },
+  "HFSIMTM1XXX": {
+   "address": "NU BIS CENTRE",
+   "city": "LIJA",
+   "country": "MT",
+   "lei": "213800H6EME21H2ZWX75",
+   "name": "HEKA FUNDS SICAV P.L.C."
+  },
+  "HSFMMTM1XXX": {
+   "address": "80, MILL STREET",
+   "city": "QORMI",
+   "country": "MT",
+   "lei": "213800K5ZFNCMMGZHN18",
+   "name": "HSBC GLOBAL ASSET MANAGEMENT (MALTA) LIMITED"
+  },
+  "ICDRMTMTXXX": {
+   "address": "Quad Central Q2 Level 10",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "984500679F3BEARE5E34",
+   "name": "Valletta Credit Finance Corporation Ltd."
+  },
+  "IESCMTM1XXX": {
+   "address": "152 Naxxar Road",
+   "city": "San Gwann",
+   "country": "MT",
+   "lei": "635400V5TGRESGMWZD36",
+   "name": "4 SQ INTERNATIONAL SCC LTD"
+  },
+  "IFSMMTM2XXX": {
+   "address": "IXARIS, PENTHOUSE SUITE 1",
+   "city": "San Ġwann",
+   "country": "MT",
+   "lei": "9845007BD1A206XDA694",
+   "name": "Nium Financial Services Malta Limited"
+  },
+  "IIGBMTMTXXX": {
+   "address": "LEVEL 20, PORTOMASO BUSINESS TOWER",
+   "city": "ST. JULIANS",
+   "country": "MT",
+   "lei": "549300KOORG6SN9LMO68",
+   "name": "IIG BANK (MALTA) LTD"
+  },
+  "IZOLMTMTXXX": {
+   "address": "4 MISRAH KASTILJA",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "2138003IGGAUDLPNC244",
+   "name": "IZOLA BANK P.L.C."
+  },
+  "JMFSMTM1XXX": {
+   "address": "67, FLAT 3",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "529900N7YYVZLTVTZ734",
+   "name": "JESMOND MIZZI FINANCIAL ADVISORS LIMITED"
+  },
+  "KOMNMTM2XXX": {
+   "address": "DRAGONARA BUSINESS CENTRE",
+   "city": "ST JULIAN'S",
+   "country": "MT",
+   "lei": "213800RZWDYDL7SD2C84",
+   "name": "KOALA MONEY LIMITED"
+  },
+  "LBMAMTMTXXX": {
+   "address": "Republic St 67",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "529900UIRB65OY6U4B21",
+   "name": "LOMBARD BANK MALTA P.L.C."
+  },
+  "MALTMTMTECM": {
+   "address": "Castille Place",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "5493002F1U5CO1UMKD70",
+   "name": "Central Bank of Malta"
+  },
+  "MALTMTMTGCP": {
+   "address": "Castille Place",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "5493002F1U5CO1UMKD70",
+   "name": "Central Bank of Malta"
+  },
+  "MALTMTMTXXX": {
+   "address": "Castille Place",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "5493002F1U5CO1UMKD70",
+   "name": "Central Bank of Malta"
+  },
+  "MBLIMTM2XXX": {
+   "address": "171",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "98450000CD61BXFD9F86",
+   "name": "Money Blink Limited"
+  },
+  "MBWMMTMT010": {
+   "address": "THE CENTRE \"TIGNE\" POINT",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "529900SYUCFQHI3JZQ05",
+   "name": "MEDIRECT BANK (MALTA) PLC"
+  },
+  "MBWMMTMTXXX": {
+   "address": "THE CENTRE \"TIGNE\" POINT",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "529900SYUCFQHI3JZQ05",
+   "name": "MEDIRECT BANK (MALTA) PLC"
+  },
+  "MFCBMTMSXXX": {
+   "address": "Level 13, Q2, Quad Central, Triq L’Esportaturi, Central Business District",
+   "city": "Birkirkara",
+   "country": "MT",
+   "lei": "5299000F1CGJQ8NAXQ58",
+   "name": "MERKANTI BANK LIMITED"
+  },
+  "MFMAMTM2XXX": {
+   "address": "LEVEL 3 (SUITE 2507), TOWER BUSINESS CENTRE, TOWER STREET",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "875500O89XEGXL2C9G71",
+   "name": "MIFINITY MALTA LIMITED"
+  },
+  "MIPYMTM1XXX": {
+   "address": "CENTRAL BUSINESS CENTER, LEVEL 2, SUITE 1",
+   "city": "ZEBBUG",
+   "country": "MT",
+   "lei": "213800BNHI3MXUAWD672",
+   "name": "MISTRAL PAY LTD"
+  },
+  "MLLKMTM2XXX": {
+   "address": "Villa Malitah, Mediterranean Street",
+   "city": "San Giljan",
+   "country": "MT",
+   "lei": "63670068KFN19CMA8549",
+   "name": "Mellifera Kartiera Limited"
+  },
+  "MMEBMTMTXXX": {
+   "address": "116, ARCHBISHOP STREET",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "549300X34UUBDEUL1Z91",
+   "name": "HSBC BANK MALTA P.L.C."
+  },
+  "MSFVMTM1XXX": {
+   "address": "Block B Suite 2. 178 Skyway Offices Marina Street",
+   "city": "Pieta",
+   "country": "MT",
+   "lei": "485100ISV9O9H7JLWG89",
+   "name": "Ceevo Financial Services (Malta) Limited"
+  },
+  "MZNSMTM1XXX": {
+   "address": "63, MZ HOUSE",
+   "city": "RABAT",
+   "country": "MT",
+   "lei": "213800E7XTJZ88BL6P73",
+   "name": "M.Z. INVESTMENT SERVICES LIMITED"
+  },
+  "PABYMTM2XXX": {
+   "address": "VAULT 14, LEVEL 2",
+   "city": "VALLETTA WATERFRONT , FLORIANA",
+   "country": "MT",
+   "lei": "984500FJ90Z94B589885",
+   "name": "PAYBYPAGO LIMITED"
+  },
+  "PAPYMTMTXXX": {
+   "address": "31 SLIEMA ROAD",
+   "city": "Gzira",
+   "country": "MT",
+   "lei": "549300AOLMEKXO0DSU51",
+   "name": "PAPAYA LTD"
+  },
+  "PAUUMTM1XXX": {
+   "address": "Ardent Business Centre, No. 4, Triq L-Oratorju",
+   "city": "Naxxar",
+   "country": "MT",
+   "lei": "391200WRNHYFTZKLY568",
+   "name": "FINXP LIMITED"
+  },
+  "PYMXMTMTXXX": {
+   "address": "THE CENTRE, LEVEL 3, TIGNE POINT",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "213800LV3887OL9JK947",
+   "name": "FINANCE INCORPORATED LIMITED"
+  },
+  "RECVMTM1XXX": {
+   "address": "TG COMPLEX, SUITE 2, LEVEL 3",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800ZUCEFNYC1JAX11",
+   "name": "REDHEDGE SICAV P.L.C."
+  },
+  "RIFSMTM1XXX": {
+   "address": "AIRWAYS HOUSE, FOURTH FLOOR",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "213800YMKONSUSVXNM63",
+   "name": "RIZZO, FARRUGIA & CO (STOCKBROKERS) LTD"
+  },
+  "SBMTMTMTXXX": {
+   "address": "101, TOWNSQUARE, IX-XATT TA' QUI-SI-SANA",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "21380099RT73NFBYS559",
+   "name": "SPARKASSE BANK MALTA PUBLIC COMPANY LIMITED"
+  },
+  "SYPLMTM2XXX": {
+   "address": "Ruby Workspaces Office 3 Pendergardens",
+   "city": "San Giljan",
+   "country": "MT",
+   "lei": "984500640Z8ADE893D04",
+   "name": "SYSTEM PAY SERVICES (MALTA) LIMITED"
+  },
+  "TGAFMTM1XXX": {
+   "address": "EWROPA BUSINESS CENTRE",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "213800VVX3EXBZ82R105",
+   "name": "TGA FUNDS SICAV P.L.C."
+  },
+  "TGBAMTMTXXX": {
+   "address": "36 THE STRAND, STRAND TOWERS, FLOOR 4-5",
+   "city": "Sliema",
+   "country": "MT",
+   "lei": "789000KLRNUNKUCKO273",
+   "name": "Türkiye Garanti Bankası AS Malta Branch"
+  },
+  "TGBPMTMTXXX": {
+   "address": "Convera Avenue 77",
+   "city": "Birkirkara",
+   "country": "MT",
+   "lei": "549300FY5PQTSMJKWY35",
+   "name": "Convera Malta Financial Limited"
+  },
+  "TIMVMTM2XXX": {
+   "address": "171, Old Bakery Street",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "894500CA7HD5FT8EPD17",
+   "name": "Timberland Invest Ltd."
+  },
+  "TRPEMTMTXXX": {
+   "address": "The Watercourse, 3rd Floor, Zone 2",
+   "city": "Triq L-Imdina",
+   "country": "MT",
+   "lei": "549300ZBIG7CIR7IQM03",
+   "name": "TRUEVO PAYMENTS LTD"
+  },
+  "TRTEMTM1XXX": {
+   "address": "Valletta Buildings",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "2549006FYT191TKGWO59",
+   "name": "TRADEXEC (TEX) LTD"
+  },
+  "TRUMMTM2XXX": {
+   "address": "QUAD CENTRAL, Q3 LEVEL 3",
+   "city": "BIRKIRKARA",
+   "country": "MT",
+   "lei": "984500BD9ACB39C97131",
+   "name": "TRUMIA LIMITED"
+  },
+  "UNOGMTM1XXX": {
+   "address": "FLAT 12, FIRST FLOOR",
+   "city": "SLIEMA",
+   "country": "MT",
+   "lei": "9845009AM5BCE72DB278",
+   "name": "UNIONGOLDENPAY LTD."
+  },
+  "VAFMMTM1XXX": {
+   "address": "58, ZACHARY STREET",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "2138001GKM54HSYO4Q41",
+   "name": "BOV ASSET MANAGEMENT LIMITED"
+  },
+  "VAFRMTM1XXX": {
+   "address": "58, ZACHARY STREET",
+   "city": "VALLETTA",
+   "country": "MT",
+   "lei": "254900U1MLBYNMB86X51",
+   "name": "BOV FUND SERVICES LIMITED"
+  },
+  "VALLMTMTXXX": {
+   "address": "58, Zachary Street",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "529900RWC8ZYB066JF16",
+   "name": "BANK OF VALLETTA P.L.C."
+  },
+  "VOCBMTMTXXX": {
+   "address": "THE EMPORIUM",
+   "city": "MSIDA",
+   "country": "MT",
+   "lei": "213800DH6UHCSVBP7F78",
+   "name": "NOVUM BANK LIMITED"
+  },
+  "VPAYMTM2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WCORMTMQXXX": {
+   "address": "B2, 5",
+   "city": "Qormi",
+   "country": "MT",
+   "lei": "254900NX4137U7BJJS52",
+   "name": "Webcor Investments Limited"
+  },
+  "XAMAMTM2XXX": {
+   "address": "Tower Business Centre 2nd Floor Office 225",
+   "city": "SWATAR BIRKIRKARA",
+   "country": "MT",
+   "lei": "98450011CCH3F0EA7A14",
+   "name": "XACE MALTA LTD."
+  },
+  "XMALMTMTXXX": {
+   "address": "Garrison Chapel Castille Place",
+   "city": "Valletta",
+   "country": "MT",
+   "lei": "5299009CKES2S5E3YG94",
+   "name": "Malta Stock Exchange plc"
+  }
+ },
+ "country": "MT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

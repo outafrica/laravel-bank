@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "BACUSVSSXXX": {
+   "address": "Km 10.5 Carretera a Santa Tecla",
+   "city": "Santa Tecla",
+   "country": "SV",
+   "lei": "KNX7SDWKC6VPO07OOC32",
+   "name": "Banco Cuscatlan de El Salvador, S.A."
+  },
+  "BCIESVS1XXX": {
+   "address": "Boulevard Suyapa",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "549300OLDAMXBPSHIC05",
+   "name": "Banco Centroamericano de Integración Económica"
+  },
+  "BSALSVSSXXX": {
+   "address": "Edificio Centro Financiero Davivienda",
+   "city": "San Salvador",
+   "country": "SV",
+   "lei": "549300JWNE2R5KAL9F35",
+   "name": "Banco Davivienda Salvadoreño, S.A."
+  },
+  "CAGRSVSSXXX": {
+   "address": "BOULEVARD CONSTITUCION",
+   "city": "SAN SALVADOR",
+   "country": "SV",
+   "lei": "549300OOASP1I1T3D205",
+   "name": "Banco Agricola, S.A."
+  },
+  "CENRSVSSXXX": {
+   "address": "Alameda Juan Pablo II",
+   "city": "San Salvador",
+   "country": "SV",
+   "lei": "549300U9H74ZS6M90L15",
+   "name": "Banco Central de Reserva de El Salvador"
+  },
+  "CITISVS1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "PRCBSVSSXXX": {
+   "address": "Boulevard Constitucion y 1a. Calle Poniente numero 3538, Col. Escalon",
+   "city": "San Salvador",
+   "country": "SV",
+   "lei": "529900PU8N1WYQ63WV30",
+   "name": "Banco Atlántida El Salvador, S.A."
+  },
+  "SADYSVS2XXX": {
+   "address": "ALAMEDA ROOSEVELT Y 47 AVENIDA SUR, COLONIA FLOR BLANCA ND",
+   "city": "SAN SALVADOR",
+   "country": "SV",
+   "lei": "4469000001DN67GMOS18",
+   "name": "BANCO APOYO INTEGRAL, S.A."
+  },
+  "SHROSVS2XXX": {
+   "address": "75 AVE. NTE. Y 9A CALLE PTE. COL. ESCALON NO. 536",
+   "city": "San Salvador",
+   "country": "SV",
+   "lei": "4469000001EI9C13X491",
+   "name": "SOCIEDAD DE AHORRO Y CREDITO OPTIMA, S.A."
+  }
+ },
+ "country": "SV",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

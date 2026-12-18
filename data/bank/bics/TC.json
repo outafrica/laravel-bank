@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "BCBATCGPXXX": {
+   "address": "PO BOX 148, LEEWARD MARINA",
+   "city": "LEEWARD",
+   "country": "TC",
+   "lei": "213800CGBTEUT6NCVR66",
+   "name": "BRITISH CARIBBEAN BANK LIMITED"
+  },
+  "BIBTTCG1XXX": {
+   "address": "PO Box 209",
+   "city": "Providenciales",
+   "country": "TC",
+   "lei": "549300JZCEAE9IY7LR48",
+   "name": "Bordier Bank (TCI) Ltd."
+  },
+  "NOSCTCGPXXX": {
+   "address": "122 Blue Mountain Road",
+   "city": "Providenciales",
+   "country": "TC",
+   "lei": "549300530YFI9Z89LF66",
+   "name": "Scotiabank (Turks and Caicos) Ltd."
+  },
+  "TCBCTCGPXXX": {
+   "address": "C/O CT Management Ltd",
+   "city": "Cockburn Town",
+   "country": "TC",
+   "lei": "254900ER0HT9AN48NU13",
+   "name": "Turks and Caicos Banking Company Limited"
+  }
+ },
+ "country": "TC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

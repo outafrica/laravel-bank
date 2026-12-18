@@ -1,0 +1,42 @@
+{
+ "bics": {
+  "BCEYMVMVXXX": {
+   "address": "No.1, BOC Square",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900QP6R03LS83RQ52",
+   "name": "Bank of Ceylon"
+  },
+  "HABBMVMVXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "MCBLMVMVXXX": {
+   "address": "C/O MCB CENTRE",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "13250000000000000204",
+   "name": "THE MAURITIUS COMMERCIAL BANK LIMITED"
+  },
+  "MMAUMVMVXXX": {
+   "address": "Majeedhee Building",
+   "city": "Malé",
+   "country": "MV",
+   "lei": "254900N0SX0DAHSOHU20",
+   "name": "Maldives Monetary Authority"
+  },
+  "SBINMVMVXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  }
+ },
+ "country": "MV",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

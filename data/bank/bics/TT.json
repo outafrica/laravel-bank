@@ -1,0 +1,126 @@
+{
+ "bics": {
+  "ANBATTPSXXX": {
+   "address": "ANSA CENTRE",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "254900EWLSH9YRUZ8S04",
+   "name": "ANSA BANK LIMITED"
+  },
+  "ANFMTTP1XXX": {
+   "address": "ANSA CENTRE, 11 MARAVAL ROAD",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "213800BAYEA7JOSHFN56",
+   "name": "ANSA MERCHANT BANK LIMITED"
+  },
+  "CBTTTTPSXXX": {
+   "address": "P.O. Box 1250",
+   "city": "Port of Spain",
+   "country": "TT",
+   "lei": "HYBZ5SXKW67ICKUUWH81",
+   "name": "Central Bank of Trinidad and Tobago"
+  },
+  "CIMETTP1XXX": {
+   "address": "12 QUEEN'S PARK EAST",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300G13KP7NN0HZQ31",
+   "name": "CITICORP MERCHANT BANK LIMITED"
+  },
+  "CITITTPSXXX": {
+   "address": "12 QUEEN'S PARK EAST",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300W72VIS5XUH9H15",
+   "name": "CITIBANK (TRINIDAD & TOBAGO) LIMITED"
+  },
+  "CMMBTTP1XXX": {
+   "address": "17 WAINWRIGHT STREET",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300SG5DZIK7RNKC51",
+   "name": "FIRST CITIZENS INVESTMENT SERVICES LIMITED"
+  },
+  "DEBOTTP1XXX": {
+   "address": "56-58 Richmond Street",
+   "city": "Port of Spain",
+   "country": "TT",
+   "lei": "254900676S4DFFKF4K78",
+   "name": "Scotia Investments Trinidad and Tobago Limited"
+  },
+  "FCIBTTP2XXX": {
+   "address": "74 Long Circular Road",
+   "city": "Port Of Spain",
+   "country": "TT",
+   "lei": "549300MWZ8VY5QS62R66",
+   "name": "CIBC Caribbean Bank (Trinidad and Tobago) Limited"
+  },
+  "FCTATTP1XXX": {
+   "address": "Fourth and Fifth Floors",
+   "city": "Port of Spain",
+   "country": "TT",
+   "lei": "549300QIG7KWJUKQYP27",
+   "name": "FIRST CITIZENS DEPOSITORY SERVICES LIMITED"
+  },
+  "FCTTTTPSXXX": {
+   "address": "9 QUEENS PARK EAST",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300EHV0CCTOOQ8G17",
+   "name": "FIRST CITIZENS BANK LIMITED"
+  },
+  "JMMBTTPSXXX": {
+   "address": "DSM Plaza",
+   "city": "Chaguanas",
+   "country": "TT",
+   "lei": "254900BQYYPMVX35IJ81",
+   "name": "JMMB Bank (T&T) Limited"
+  },
+  "NOSCTTPSXXX": {
+   "address": "56-58 Richmond Street",
+   "city": "Port of Spain",
+   "country": "TT",
+   "lei": "5493007JTRG5SKG18524",
+   "name": "Scotiabank Trinidad And Tobago Limited"
+  },
+  "RBMETTP1XXX": {
+   "address": "ST. CLAIR PLACE",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "54930097L6MOM2SLNB45",
+   "name": "RBC MERCHANT BANK (CARIBBEAN) LIMITED"
+  },
+  "RBNKTTPXXXX": {
+   "address": "9-17 PARK STREET",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300VDBAZ9LXIKWZ18",
+   "name": "REPUBLIC BANK LIMITED"
+  },
+  "RBTTTTPXXXX": {
+   "address": "ST. CLAIR PLACE",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300RYQETUSJSQ8695",
+   "name": "RBC ROYAL BANK (TRINIDAD AND TOBAGO) LIMITED"
+  },
+  "TTCSTTP1XXX": {
+   "address": "10TH FLOOR NICHOLAS TOWERS",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "213800Q2SV4RFPY6WO79",
+   "name": "THE TRINIDAD AND TOBAGO CENTRAL DEPOSITORY LIMITED"
+  },
+  "WEITTTP1XXX": {
+   "address": "ST. CLAIR PLACE",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300QGBF42RMLOZV67",
+   "name": "WEST INDIES STOCKBROKERS LIMITED"
+  }
+ },
+ "country": "TT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,5663 @@
+{
+ "bics": {
+  "ABBCCHZHXXX": {
+   "address": "Affolternstrasse 44",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "5493003DNMEAO1DT3F51",
+   "name": "ABB Asea Brown Boveri Ltd"
+  },
+  "ABBCCHZZXXX": {
+   "address": "Affolternstrasse 44",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "54930003MWB3VEJXZE84",
+   "name": "ABB Capital AG"
+  },
+  "ABPGCH21XXX": {
+   "address": "Via da Surlej 15",
+   "city": "SILVAPLANA-SURLEJ",
+   "country": "CH",
+   "lei": "213800YZBOTFGE38UH93",
+   "name": "ABSOLUTE CAPITAL GROUP AG"
+  },
+  "ABSGCHGGXXX": {
+   "address": "place de la Fusterie 3 bis",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5299003O1XGBX95Y6O90",
+   "name": "Arya Banque Privée SA"
+  },
+  "ABSOCH22XXX": {
+   "address": "Amthausquai 21",
+   "city": "Olten",
+   "country": "CH",
+   "lei": "529900IP04I4173GZB60",
+   "name": "Alternative Bank Schweiz AG"
+  },
+  "ACNRCHGGXXX": {
+   "address": "rue du Rhône 86",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "50670075D5AFEA95W925",
+   "name": "AGRO COMPANIES INTERNATIONAL SA"
+  },
+  "ACRGCH22XXX": {
+   "address": "Marktplatz 1",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "529900IZCCVJYG35IU24",
+   "name": "acrevis Bank AG"
+  },
+  "ADCOCHBBXXX": {
+   "address": "PETER MERIAN-STR. 90",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300EX8ERL6I4EZ886",
+   "name": "ASCENSIA DIABETES CARE HOLDINGS AG"
+  },
+  "ADDACHGGXXX": {
+   "address": "Rue Michel-SERVET 12",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5493001G44K1DK0E2G86",
+   "name": "Addax Energy SA"
+  },
+  "ADECCH2GXXX": {
+   "address": "Bellerivestrasse 30",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "NI14Y5UMU60O7JE9P611",
+   "name": "Adecco Group AG"
+  },
+  "ADMGCHZZXXX": {
+   "address": "Talstrasse 11",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "967600ZPOVVYU8ZHBO06",
+   "name": "Schroders Capital Management (Switzerland) AG"
+  },
+  "AEKTCH22XXX": {
+   "address": "Hofstettenstrasse 2",
+   "city": "Thun",
+   "country": "CH",
+   "lei": "529900125Z6C67CRGO98",
+   "name": "AEK BANK 1826 Genossenschaft"
+  },
+  "AEXTCHZZXXX": {
+   "address": "Talacker 35",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067004DO2LK4HAF7649",
+   "name": "Banque Algérienne du Commerce Extérieur SA"
+  },
+  "AFCLCHZZXXX": {
+   "address": "Othmarstrasse 8",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5493006UE0SG5J4SHT85",
+   "name": "Atlantic Forfaitierungs AG"
+  },
+  "AGHOCH22XXX": {
+   "address": "Via Porta Piazzetta 2",
+   "city": "Grono",
+   "country": "CH",
+   "lei": "5067008O1IMXG89HS880",
+   "name": "AGL-CEDAT MANAGEMENT SAGL"
+  },
+  "AGRICHGGXXX": {
+   "address": "QUAI GÉNÉRAL-GUISAN 4",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300D12H7JTV5GQM89",
+   "name": "CA INDOSUEZ (SWITZERLAND) SA"
+  },
+  "AGRICHGXXXX": {
+   "address": "ESPLANADE DE PONT-ROUGE 4-6",
+   "city": "LANCY",
+   "country": "CH",
+   "lei": "549300YS0Y8HCSHTHN07",
+   "name": "CRÉDIT AGRICOLE NEXT BANK (SUISSE) SA"
+  },
+  "AIKACH22XXX": {
+   "address": "Bankgasse 2",
+   "city": "Appenzell",
+   "country": "CH",
+   "lei": "529900SW9US5XB40Q114",
+   "name": "Appenzeller Kantonalbank"
+  },
+  "ALEOCHG1XXX": {
+   "address": "QUAI DES BERGUES 23",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300Z95GX7JTBPKW46",
+   "name": "ALTERNATIVE GESTION SA"
+  },
+  "AMISCH22XXX": {
+   "address": "Place de la Gare 4",
+   "city": "Chêne-Bourg",
+   "country": "CH",
+   "lei": "50670017D671R0YIR293",
+   "name": "MANTU GROUP SA"
+  },
+  "AMNICHZZXXX": {
+   "address": "SEESTRASSE 27",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "5493007KVRV2OKRXFA55",
+   "name": "MS AMLIN AG"
+  },
+  "ANMICH21XXX": {
+   "address": "Wiesenstrasse 15",
+   "city": "Schlieren",
+   "country": "CH",
+   "lei": "506700S40Q93RMLSU087",
+   "name": "Anlagestiftung der Migros-Pensionskasse"
+  },
+  "ANPRCH22XXX": {
+   "address": "Bellerivestrasse 17",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "2549009YPMR9VYICC362",
+   "name": "Banque Richelieu (Switzerland) Ltd"
+  },
+  "APGFCHZZXXX": {
+   "address": "BROWN-BOVERI-STRASSE 5",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "5493004B0DCVFZ08AO26",
+   "name": "HITACHI ENERGY FINANCE LTD"
+  },
+  "APHACH22XXX": {
+   "address": "RUE LOUIS-D'AFFRY 6",
+   "city": "FRIBOURG",
+   "country": "CH",
+   "lei": "549300RGTVDGJ2L9RV02",
+   "name": "ALCON PHARMACEUTICALS LTD"
+  },
+  "APNACHGGXXX": {
+   "address": "Quai du Seujet 18",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067008Z5Z6459F88Y55",
+   "name": "Alpian SA"
+  },
+  "APNTCHZZXXX": {
+   "address": "Feldeggstrasse 20",
+   "city": "Glattbrugg",
+   "country": "CH",
+   "lei": "5299008WKOJMDX1XVA49",
+   "name": "Angst+Pfister International AG"
+  },
+  "AQULCHZZXXX": {
+   "address": "Bahnhofstrasse 43",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900CREDQDVKB9VD30",
+   "name": "Aquila AG"
+  },
+  "ARBHCH22XXX": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Heerbrugg",
+   "country": "CH",
+   "lei": "529900LXW7OBGXHFNF31",
+   "name": "Alpha RHEINTAL Bank AG"
+  },
+  "ARBSCHZZXXX": {
+   "address": "PLACE DE LONGEMALLE 10-12",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300GJG1KI5NK5HG05",
+   "name": "ARAB BANK (SWITZERLAND) LTD."
+  },
+  "ARFECHG1XXX": {
+   "address": "RUE FERDINAND-HODLER 23",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300DR7J7VXW8NLE78",
+   "name": "ARCUS FINANCE SA"
+  },
+  "AUCPCHG1XXX": {
+   "address": "Boulevard Georges-Favon 8",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "50670002IG06X5T7S294",
+   "name": "AUTHENTIC CAPITAL SA"
+  },
+  "AUDSCHGGXXX": {
+   "address": "cours des Bastions 18",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5493007VSDNRS3YF2A48",
+   "name": "BANQUE AUDI (SUISSE) SA"
+  },
+  "AUTNCH22XXX": {
+   "address": "SCHLOSSTALSTRASSE 43",
+   "city": "WINTERTHUR",
+   "country": "CH",
+   "lei": "549300FL07XZC5MNXS47",
+   "name": "AUTONEUM HOLDING AG"
+  },
+  "AVRCCH2VXXX": {
+   "address": "CHEMIN JEAN-BAPTISTE VANDELLE 3",
+   "city": "VERSOIX",
+   "country": "CH",
+   "lei": "549300JNK4NQF55REI10",
+   "name": "AVERE COMMODITIES SA"
+  },
+  "AXIPCHZZXXX": {
+   "address": "General Guisan-Strasse 40",
+   "city": "Winterthur",
+   "country": "CH",
+   "lei": "529900VY3W1BDS55VX90",
+   "name": "AXA Versicherungen AG"
+  },
+  "AXPOCH22XXX": {
+   "address": "Parkstrasse 23",
+   "city": "Baden",
+   "country": "CH",
+   "lei": "529900NHAJN3W5HYMG07",
+   "name": "Axpo Holding AG"
+  },
+  "AXSGCH22XXX": {
+   "address": "Gartenstrasse 6",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "50670071PAU6135L9576",
+   "name": "AXENTE SWISS GmbH"
+  },
+  "BAAMCHBBXXX": {
+   "address": "Aeschengraben 21",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900SHVBIKIHX2IW79",
+   "name": "Helvetia Asset Management AG"
+  },
+  "BABRCHGGXXX": {
+   "address": "Rue du Rhône 112",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "213800DMBE34KEPM8B30",
+   "name": "Banque Eric Sturdza SA"
+  },
+  "BACECH22XXX": {
+   "address": "VIA DELLA POSTA 7",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "2138008R2E4S7263EI48",
+   "name": "BANCA DEL CERESIO SA"
+  },
+  "BAERCHZZXXX": {
+   "address": "Bahnhofstrasse 36",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "PNWU8O0BLT17BBV61Y18",
+   "name": "Bank Julius Bär & Co. AG"
+  },
+  "BAMRCHZZXXX": {
+   "address": "Kasernenstrasse 1",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "25490065C95TQEXI1M19",
+   "name": "Mercantil Bank (Schweiz) AG"
+  },
+  "BANTCH22XXX": {
+   "address": "Claridenstrasse 35",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900JTLQYJB5BAWI66",
+   "name": "BANTLEON AG"
+  },
+  "BANTCHZ2XXX": {
+   "address": "Claridenstrasse 35",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067006TRRNX80741348",
+   "name": "BANTLEON Convertible Experts AG"
+  },
+  "BARCCHGGXXX": {
+   "address": "CHEMIN DE GRANGE-CANAL 18-20",
+   "city": "CHÊNE-BOUGERIES",
+   "country": "CH",
+   "lei": "9FOPMWYDO3HTZWH0BU41",
+   "name": "BARCLAYS BANK (SUISSE) SA"
+  },
+  "BASECH22XXX": {
+   "address": "Via Peri 5",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "549300DGSSI1ZTZUMT16",
+   "name": "BANCA DEL SEMPIONE SA"
+  },
+  "BAULCHZ1XXX": {
+   "address": "HARDTURMSTRASSE 181",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "213800H6AW8KQH23MS96",
+   "name": "BARRY CALLEBAUT SOURCING AG"
+  },
+  "BAUMCHBBXXX": {
+   "address": "St.Jakobs-Str. 46",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900G9CL7GFIII3T93",
+   "name": "Baumann & Cie KmG"
+  },
+  "BBRUCHGTXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "BBVACHZZXXX": {
+   "address": "Selnaustrasse 32/36",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "213800FKGFR7Q2ACLS83",
+   "name": "BBVA SA"
+  },
+  "BCGECHGGXXX": {
+   "address": "QUAI DE L'ILE 17",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300ZEFUWWFTP7BA50",
+   "name": "BANQUE CANTONALE DE GENÈVE"
+  },
+  "BCHGCHZ2XXX": {
+   "address": "Bahnhofstrasse 10",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5299003IBFEURLA1ZS39",
+   "name": "Bond Capital House GmbH"
+  },
+  "BCJUCH22XXX": {
+   "address": "RUE DE LA CHAUMONT 10",
+   "city": "PORRENTRUY",
+   "country": "CH",
+   "lei": "549300BLETICMY13WN65",
+   "name": "BANQUE CANTONALE DU JURA SA"
+  },
+  "BCLRCHBBXXX": {
+   "address": "Aeschenplatz 3",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "5493004H5I9OSHJVW663",
+   "name": "Bank Cler AG"
+  },
+  "BCNNCH22XXX": {
+   "address": "Place Pury",
+   "city": "Neuchâtel",
+   "country": "CH",
+   "lei": "549300UG41FOBD1ST065",
+   "name": "Banque cantonale neuchâteloise"
+  },
+  "BCRECH22XXX": {
+   "address": "VIA G. CATTORI 14",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "549300M6EXC9VGI8YR84",
+   "name": "BANCA CREDINVEST SA"
+  },
+  "BCVLCH2LXXX": {
+   "address": "Place Saint-François 14",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "K1MOBB3OPSBBQO554R76",
+   "name": "Banque Cantonale Vaudoise"
+  },
+  "BCVSCH2LXXX": {
+   "address": "RUE DES CÈDRES 8",
+   "city": "SION",
+   "country": "CH",
+   "lei": "549300YI34DX51LRGS71",
+   "name": "BANQUE CANTONALE DU VALAIS"
+  },
+  "BEBCCHG1XXX": {
+   "address": "Rue de la Corraterie 26",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "254900T3JUPRTYZELR60",
+   "name": "Berger, van Berchem & Cie SA"
+  },
+  "BEFRCH22XXX": {
+   "address": "BOULEVARD DE PÉROLLES 1",
+   "city": "FRIBOURG",
+   "country": "CH",
+   "lei": "5493008MSAGSTUCMKL66",
+   "name": "BANQUE CANTONALE DE FRIBOURG"
+  },
+  "BEGOCHZZXXX": {
+   "address": "Kreuzstrasse 5",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5299003C6LOOIE130N42",
+   "name": "BERGOS AG"
+  },
+  "BEHDCH22XXX": {
+   "address": "Brunnenbachstrasse 1",
+   "city": "Hinwil",
+   "country": "CH",
+   "lei": "506700339DLX749VEM23",
+   "name": "BELIMO Holding AG"
+  },
+  "BGIGCHG1XXX": {
+   "address": "PLACE DE LONGEMALLE, 1",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300FHGS1W8Y8Y9X51",
+   "name": "BBGI GROUP SA"
+  },
+  "BGPBCH22XXX": {
+   "address": "Piazza Riforma 3",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "506700BWO4E68RPC2N62",
+   "name": "BG (Suisse) Private Bank SA"
+  },
+  "BHFBCHZZXXX": {
+   "address": "Gartenstrasse 14",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900RLW2ND6M6F7864",
+   "name": "ODDO BHF (Schweiz) AG"
+  },
+  "BIBMCH22XXX": {
+   "address": "CHAMBLIOUX-PARC 12",
+   "city": "GRANGES-PACCOT",
+   "country": "CH",
+   "lei": "549300SNN0C8LGK00O69",
+   "name": "COMPAGNIE FINANCIÈRE MICHELIN SUISSE SA"
+  },
+  "BICFCHGGXXX": {
+   "address": "Boulevard du Théâtre 8",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5299000IACYGAU83DI17",
+   "name": "Banque Internationale de Commerce - BRED (Suisse) SA"
+  },
+  "BILSCHZZXXX": {
+   "address": "Bahnhofstrasse 20",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067004K5ZC7453APV33",
+   "name": "Banque Internationale à Luxembourg (Suisse) SA"
+  },
+  "BIRCCHGGXXX": {
+   "address": "Place de Saint-Gervais 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "213800VGFKO4K5IJUI20",
+   "name": "bridport & cie sa"
+  },
+  "BISBCHBBXXX": {
+   "address": "CENTRALBAHNPLATZ 2",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "UXIATLMNPCXXT5KR1S08",
+   "name": "BANK FÜR INTERNATIONALEN ZAHLUNGSAUSGLEICH"
+  },
+  "BJHSCHZZXXX": {
+   "address": "Talstrasse 11",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "1N66B6IZ3PPGHI6ZZQ73",
+   "name": "Schroder & Co Bank AG"
+  },
+  "BKBBCHBBXXX": {
+   "address": "Aeschenvorstadt 41",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "HV5W8PGLJ127N2SFSM23",
+   "name": "Basler Kantonalbank"
+  },
+  "BKCHCHGEXXX": {
+   "address": "Rue de la Tour-de-l'Ile 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700B3ZA956GIX6Q24",
+   "name": "Bank of China Limited, succursale de Genève"
+  },
+  "BLEMCHGGXXX": {
+   "address": "rue François-Bonivard 12",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "213800GK124AQ6HK8S42",
+   "name": "Banque du Léman SA"
+  },
+  "BLFLCH2PXXX": {
+   "address": "Schützenstrasse 6",
+   "city": "Pfäffikon, Freienbach",
+   "country": "CH",
+   "lei": "549300GLON6NCPMZSN90",
+   "name": "LGT Capital Partners AG"
+  },
+  "BLFLCHBBXXX": {
+   "address": "Lange Gasse 15",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "5493007X1V6FZD1ZPT38",
+   "name": "LGT Bank (Schweiz) AG"
+  },
+  "BLICCHGGXXX": {
+   "address": "QUAI DES BERGUES 9-17",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300LM7URE8RZR5X06",
+   "name": "HSBC PRIVATE BANK (SUISSE) SA"
+  },
+  "BLKBCH22XXX": {
+   "address": "Rheinstrasse 7",
+   "city": "Liestal",
+   "country": "CH",
+   "lei": "529900TPRILCY8WVKI23",
+   "name": "Basellandschaftliche Kantonalbank"
+  },
+  "BLOMCHGGXXX": {
+   "address": "rue Rodolphe-Toepffer 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5493006FFXSAIC08WD49",
+   "name": "BANQUE BANORIENT (SUISSE) SA"
+  },
+  "BLTDCHGGXXX": {
+   "address": "ROUTE DE FLORISSANT 13",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300PC872I5Y7SZX87",
+   "name": "BUNGE SA"
+  },
+  "BNCPCHZ2XXX": {
+   "address": "Talacker 35",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "254900WZR89AHD74EQ73",
+   "name": "B&I Capital AG"
+  },
+  "BOFACH2XXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "BOHOCH22XXX": {
+   "address": "Steinhauserstrasse 70",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "5067001959OEPG6X8016",
+   "name": "Bossard Holding AG"
+  },
+  "BONDCH21XXX": {
+   "address": "Avenue de l'Elysée 24",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "391200DMGAI5C0MDYA12",
+   "name": "Bondpartners S.A."
+  },
+  "BONHCH22XXX": {
+   "address": "Quai Ostervald 2",
+   "city": "Neuchâtel",
+   "country": "CH",
+   "lei": "54930055NXUYHMF5RH53",
+   "name": "Banque Bonhôte & Cie SA"
+  },
+  "BORDCHGGXXX": {
+   "address": "Rue Henriette-et-Jeanne-RATH 16",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "213800VCJUJI4KTRSJ25",
+   "name": "Bordier & Cie SCmA"
+  },
+  "BPCPCHGGXXX": {
+   "address": "rue de la Fontaine 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5493004507C8ZG6E5446",
+   "name": "Banque de Commerce et de Placements SA"
+  },
+  "BPGECHGGXXX": {
+   "address": "Bellariastrasse 23",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300DPGWBCL9GVL627",
+   "name": "Banque Havilland (Liechtenstein) AG, Vaduz, Zweigniederlassung Zürich"
+  },
+  "BPPBCHGGXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BPUUCHG1XXX": {
+   "address": "Chemin Bram-Van-Velde 13",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700912F4NV09ZAQ15",
+   "name": "BPI (Suisse) SA"
+  },
+  "BSCHCHGGXXX": {
+   "address": "Rue Ami-Levrier 5-7",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "254900B46DYPR5UMD829",
+   "name": "Banco Santander International SA"
+  },
+  "BSCTCH22XXX": {
+   "address": "Viale H. Guisan 5",
+   "city": "Bellinzona",
+   "country": "CH",
+   "lei": "549300QZ7S5YP8TTLG58",
+   "name": "Banca dello Stato del Cantone Ticino"
+  },
+  "BSSACHGGXXX": {
+   "address": "boulevard Emile-Jaques-Dalcroze 7",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900E1UM2KL94K1071",
+   "name": "CBH Compagnie Bancaire Helvétique SA"
+  },
+  "BSZHCHZZXXX": {
+   "address": "Fraumünsterstrasse 21",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067002ACFM51120D324",
+   "name": "Sparhafen Bank AG"
+  },
+  "BTVACH22XXX": {
+   "address": "Stadtforum 1",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "5299003ATVTQVPTW4735",
+   "name": "BTV Vier Länder Bank AG"
+  },
+  "BUHRCH22XXX": {
+   "address": "Gupfenstrasse 5",
+   "city": "Uzwil",
+   "country": "CH",
+   "lei": "529900FWCO3A8V31KT12",
+   "name": "Bühler AG"
+  },
+  "BZBKCH2WXXX": {
+   "address": "Egglirain 15",
+   "city": "Wilen b. Wollerau",
+   "country": "CH",
+   "lei": "529900ZCH5DN64IQKM88",
+   "name": "BZ Bank Aktiengesellschaft"
+  },
+  "CAGLCHGGXXX": {
+   "address": "CALLE CANTON CLAUDINO PITA, 2",
+   "city": "A CORUNA",
+   "country": "ES",
+   "lei": "54930056IRBXK0Q1FP96",
+   "name": "ABANCA CORPORACION BANCARIA, S.A."
+  },
+  "CAGYCH21XXX": {
+   "address": "Rue Saint-Jean 11",
+   "city": "Nyon",
+   "country": "CH",
+   "lei": "5493003170LOZ3HELV16",
+   "name": "Caisse d'Epargne de Nyon société coopérative"
+  },
+  "CBLUCH22XXX": {
+   "address": "Via Canova 16",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "8B4SQYKBT0O13V7EP290",
+   "name": "Cornèr Banca SA"
+  },
+  "CBSWCHZZXXX": {
+   "address": "Hardstrasse 201",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "4BVL95XIH9NNZF0YN485",
+   "name": "Citibank (Switzerland) AG"
+  },
+  "CCIECHGGXXX": {
+   "address": "RUE DU GENERAL-DUFOUR 3",
+   "city": "GENEVE",
+   "country": "CH",
+   "lei": "5493006CNBPJFU222A93",
+   "name": "HYPOSWISS PRIVATE BANK GENÈVE SA"
+  },
+  "CDDVCH21XXX": {
+   "address": "AVENUE PAUL-CERESOLE 3",
+   "city": "VEVEY",
+   "country": "CH",
+   "lei": "549300EU5WZ8E3ZA7Z86",
+   "name": "CAISSE D'EPARGNE RIVIERA, SOCIÉTÉ COOPÉRATIVE"
+  },
+  "CFPUCHZZXXX": {
+   "address": "Tessinerplatz 7",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900SGVHA0PXV6DF97",
+   "name": "Maverix Securities AG"
+  },
+  "CFRACH22XXX": {
+   "address": "GRAFENAUWEG 10",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "2138008E9R5T8EA11I22",
+   "name": "COFRA HOLDING AG"
+  },
+  "CGIICHGGXXX": {
+   "address": "PLACE DES BERGUES 3",
+   "city": "GENEVE",
+   "country": "CH",
+   "lei": "K594WS65VDU4L82KSC94",
+   "name": "Capital International Sàrl"
+  },
+  "CHASCHGXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CIALCHBBXXX": {
+   "address": "MARKTPLATZ 13",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300ZPZVBD2F8NKI18",
+   "name": "BANK CIC (SCHWEIZ) AG"
+  },
+  "CIMMCHGGXXX": {
+   "address": "rue Merle-d'Aubigné 16",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300UNX5JHOZM5B075",
+   "name": "CIM BANQUE SA"
+  },
+  "CIRVCHG1XXX": {
+   "address": "Rue Jean-Petitot 2",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700X7543M6728VS84",
+   "name": "City Trade & Investment SA"
+  },
+  "CITECHGGXXX": {
+   "address": "rue de la Cité 15-17",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300ZM4FQ8SO4GP364",
+   "name": "Cité Gestion SA"
+  },
+  "CITICHZZXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLLHCH22XXX": {
+   "address": "Bahnstrasse",
+   "city": "Oberkirch LU",
+   "country": "CH",
+   "lei": "5067000IPI8X0DOOM496",
+   "name": "Calida Holding AG"
+  },
+  "CLNACHBLXXX": {
+   "address": "Rothausstrasse 61",
+   "city": "Muttenz",
+   "country": "CH",
+   "lei": "529900VSEKBY7TMPP349",
+   "name": "Clariant AG"
+  },
+  "CLRXCHZZXXX": {
+   "address": "Hardturmstrasse 201",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5493000C6JWJSISPU377",
+   "name": "SIX x-clear AG"
+  },
+  "CMAECH21XXX": {
+   "address": "Via Massimiliano Magatti 6",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "529900YMF3V6FXSQ1830",
+   "name": "Compass Asset Management SA"
+  },
+  "CMBNCHZHXXX": {
+   "address": "Bändliweg 20",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300ZDHOETLAIVTE82",
+   "name": "Cembra Money Bank AG"
+  },
+  "CNLNCHBBXXX": {
+   "address": "Hardstrasse 1",
+   "city": "Pratteln",
+   "country": "CH",
+   "lei": "506700L65KM9R0X06H78",
+   "name": "Sudarshan Switzerland HLD1 AG"
+  },
+  "CNVACH21XXX": {
+   "address": "Avenue De Cour 41",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "2549004PCRVQJ5CDOF98",
+   "name": "VAUDOISE VIE, COMPAGNIE D'ASSURANCES SA"
+  },
+  "COBACHZHXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "CPCACHZ2XXX": {
+   "address": "UTOQUAI 55",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "213800TKTG69M7OKAT75",
+   "name": "CAPE CAPITAL AG"
+  },
+  "CPDSCH22XXX": {
+   "address": "Rue Du Leman 18c",
+   "city": "Martigny",
+   "country": "CH",
+   "lei": "254900OGR49L2TZ77I09",
+   "name": "La Compagnie D'Octodure Sàrl"
+  },
+  "CPFPCH21XXX": {
+   "address": "rue du Pont 23",
+   "city": "La Chaux-de-Fonds",
+   "country": "CH",
+   "lei": "506700T9G46DUDUDQ630",
+   "name": "Caisse de pensions de la fonction publique du canton de Neuchâtel"
+  },
+  "CRAMCHGGXXX": {
+   "address": "avenue de Miremont 22",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300PHH16L4ZYRUG95",
+   "name": "Banque Cramer & Cie SA"
+  },
+  "CXFSCHG2XXX": {
+   "address": "Rue de Chantepoulet 12",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700F67P3U04D7VN68",
+   "name": "Cash Xpress Financial Services Sàrl"
+  },
+  "DAALCHG1XXX": {
+   "address": "Rue du Mont-de-Sion 8",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "50670084317B78OCIC30",
+   "name": "NextGen Wealth Managers SA"
+  },
+  "DATMCH22XXX": {
+   "address": "VIA INDUSTRIA 16",
+   "city": "LAMONE",
+   "country": "CH",
+   "lei": "213800K1J1QM54ASLC31",
+   "name": "DATAMARS SA"
+  },
+  "DELECHG2XXX": {
+   "address": "Boulevard Helvétique 31",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "222100GKCWYUD7P32B38",
+   "name": "Delen (Suisse) SA"
+  },
+  "DEUTCHGGXXX": {
+   "address": "Place des Bergues 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900BXKPMXQTRE1V05",
+   "name": "Deutsche Bank (Suisse) SA"
+  },
+  "DEUTCHZZXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DIITCHG1XXX": {
+   "address": "Obersecki 1",
+   "city": "Walchwil",
+   "country": "CH",
+   "lei": "2138004NOGHLON9I7M94",
+   "name": "DIT SA en liquidation"
+  },
+  "DJFICHZ1XXX": {
+   "address": "Talstrasse 37",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067003VKBT52T1B0746",
+   "name": "DJE Finanz AG"
+  },
+  "DOMICHZZXXX": {
+   "address": "Bahnhofstrasse 4",
+   "city": "Schwyz",
+   "country": "CH",
+   "lei": "254900ZINNDE0MG0EL48",
+   "name": "Founders Bank AG"
+  },
+  "DPPTCHG1XXX": {
+   "address": "Rue de la Corraterie 12",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "254900TEPV9DK0BIIQ71",
+   "name": "de Pury Pictet Turrettini & Cie SA"
+  },
+  "DREYCHBBXXX": {
+   "address": "AESCHENVORSTADT 16",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300LZFW7A9ZU66W02",
+   "name": "DREYFUS SÖHNE & CIE. AKTIENGESELLSCHAFT, BANQUIERS"
+  },
+  "DUBACHGGXXX": {
+   "address": "route de Pré-Bois 20",
+   "city": "Cointrin",
+   "country": "CH",
+   "lei": "549300F3NXLZ70VTRJ09",
+   "name": "Dukascopy Bank SA"
+  },
+  "DUFRCHBBXXX": {
+   "address": "Brunngässlein 12",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "549300I08UA8SMJON743",
+   "name": "DUFRY INTERNATIONAL AG"
+  },
+  "EATLCH22XXX": {
+   "address": "AVENUE GUILLEMIN 16",
+   "city": "PULLY",
+   "country": "CH",
+   "lei": "QDKAGR3JUOYB2K885877",
+   "name": "ECOM AGROINDUSTRIAL CORP. LIMITED"
+  },
+  "EBPSCHZ2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EFGBCHGGXXX": {
+   "address": "QUAI DU SEUJET 24",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300VXOOO8QW48A309",
+   "name": "EFG BANK EUROPEAN FINANCIAL GROUP SA"
+  },
+  "EFGBCHZZXXX": {
+   "address": "BLEICHERWEG 8",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300TBS2M2ML45V909",
+   "name": "EFG BANK AG"
+  },
+  "EFGFCHZZXXX": {
+   "address": "Europaallee 39",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "ML61HP3A4MKTTA1ZB671",
+   "name": "Leonteq Securities AG"
+  },
+  "ELALCHGGXXX": {
+   "address": "RUE DU RHÔNE 67",
+   "city": "GENÈVE",
+   "country": "CH",
+   "lei": "213800Z3AIGG6K714R39",
+   "name": "ELEMENT ALPHA SA"
+  },
+  "EMOBCH22XXX": {
+   "address": "Heertjeslaan 6",
+   "city": "Delft",
+   "country": "NL",
+   "lei": "549300CNIK7LN7LMQM82",
+   "name": "ABB E-mobility B.V."
+  },
+  "ETHZCHZZXXX": {
+   "address": "Rämistrasse 101",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900JMU27SVQHZ3A79",
+   "name": "ETH Zürich"
+  },
+  "EUBACH22XXX": {
+   "address": "Via Serafino Balestra 17",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "213800INM3OFHF9QS122",
+   "name": "BANCA ZARATTINI & CO. SA"
+  },
+  "EUGRCH22XXX": {
+   "address": "BAARERSTRASSE 37",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "213800X66YAI8Y1TUN31",
+   "name": "EUROCHEM GROUP AG"
+  },
+  "EUOECH22XXX": {
+   "address": "Schochenmühlestrasse 6",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "50670029C9OFTU6NFN86",
+   "name": "UG Europe AG in Liquidation"
+  },
+  "EURACHBBXXX": {
+   "address": "MERET OPPENHEIM-PLATZ 1 C",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "4S66HJ5RNB5ZWG9YW219",
+   "name": "EUROFIMA EUROPEAN COMPANY FOR THE FINANCING OF RAILROAD ROLLING STOCK"
+  },
+  "EXSSCH21XXX": {
+   "address": "Hinterbergstrasse 20",
+   "city": "Steinhausen",
+   "country": "CH",
+   "lei": "506700EY3636RDMVOH56",
+   "name": "Expersoft Systems AG"
+  },
+  "EZPACH22XXX": {
+   "address": "Baarerstrasse 139",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900EVJZJ9AEQNVL04",
+   "name": "EZPADA AG"
+  },
+  "FAVSCHGAXXX": {
+   "address": "boulevard Georges-Favon 6",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300FHVWCQCQH3ZQ94",
+   "name": "compenswiss (Fonds de compensation AVS/AI/APG)"
+  },
+  "FBGSCHZZXXX": {
+   "address": "Börsenstrasse 16",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5299004UAIQGGCLBCB46",
+   "name": "Frankfurter Bankgesellschaft (Schweiz) AG"
+  },
+  "FFMOCH21XXX": {
+   "address": "Via Frasca 3",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "5067006F1F03L3RMXV34",
+   "name": "Fingroup Financial Management & Consulting SA"
+  },
+  "FIDHCHGGXXX": {
+   "address": "Rue François-DIDAY 6",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300OJYN6VFGGPE496",
+   "name": "Fidurhône SA"
+  },
+  "FIITCHZ1XXX": {
+   "address": "Kohlrainstrasse 10",
+   "city": "Küsnacht ZH",
+   "country": "CH",
+   "lei": "549300GLSRLI7IDE3Z66",
+   "name": "Finarbit AG"
+  },
+  "FISYCH21XXX": {
+   "address": "Route de Cery 4",
+   "city": "Prilly",
+   "country": "CH",
+   "lei": "506700ASYLR60EV4MT42",
+   "name": "Fondation interprofessionnelle sanitaire de prévoyance (FISP)"
+  },
+  "FLFNCHG2XXX": {
+   "address": "Quai du Mont-Blanc 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700C33SLZ876P2N71",
+   "name": "Fluid Finance SA, en liquidation"
+  },
+  "FNECCHG1XXX": {
+   "address": "rue XXXI-Décembre 40",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067007V6269EHOP3295",
+   "name": "1875 Finance SA"
+  },
+  "FNPICH22XXX": {
+   "address": "Inseliquai 12b",
+   "city": "Luzern",
+   "country": "CH",
+   "lei": "254900G566YEINUFAA75",
+   "name": "finpension AG"
+  },
+  "FNTCCH22XXX": {
+   "address": "CHEMIN DE LA VERGOGNAUSAZ 50",
+   "city": "SAINT-PREX",
+   "country": "CH",
+   "lei": "5493007B5MM5NYBK2C93",
+   "name": "FERRING INTERNATIONAL CENTER SA"
+  },
+  "FOFACH22XXX": {
+   "address": "Lindenstrasse 8",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "506700W1RQ958S2DY904",
+   "name": "Forbo Management SA"
+  },
+  "FOFGCHG1XXX": {
+   "address": "Rue du Rhône 65",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300DID0NOB8PKMT31",
+   "name": "The Forum Finance Group SA"
+  },
+  "FPNECH22XXX": {
+   "address": "AVENUE NESTLÉ 55",
+   "city": "VEVEY",
+   "country": "CH",
+   "lei": "54930012RHF944G10851",
+   "name": "FONDS DE PENSIONS NESTLE (FONDATION EDOUARD MULLER)"
+  },
+  "FRAHCH22XXX": {
+   "address": "Franke-Strasse 2",
+   "city": "Aarburg",
+   "country": "CH",
+   "lei": "529900G8ZNLPJ9275I26",
+   "name": "Franke Holding AG"
+  },
+  "FRGTCHG1XXX": {
+   "address": "place de l'Université 7",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "391200G1XXMAR7A2VU57",
+   "name": "Fransad Gestion SA"
+  },
+  "FSAACHZZXXX": {
+   "address": "Bellerivestrasse 241",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5493001TPBO79PWW0A70",
+   "name": "Fisch Asset Management AG"
+  },
+  "FSUICHGGXXX": {
+   "address": "Rue du Rhône 80",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900AK7KUKTAXLBD22",
+   "name": "Nexent Bank (Suisse) SA"
+  },
+  "FVLBCHZZXXX": {
+   "address": "Mittelstrasse 10",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5299003GOFAXS919XI60",
+   "name": "Van Lanschot Kempen (Schweiz) AG"
+  },
+  "GAGZCH21XXX": {
+   "address": "BAARERMATTSTRASSE 3",
+   "city": "BAAR",
+   "country": "CH",
+   "lei": "Q4ZWFZ2PKK979ZCHTR12",
+   "name": "GLENCORE AG"
+  },
+  "GALDCH2LXXX": {
+   "address": "Zählerweg 10",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "5299007209G2DGGIGR64",
+   "name": "Galderma SA"
+  },
+  "GAPECH22XXX": {
+   "address": "Buchserstrasse 1",
+   "city": "Aarau",
+   "country": "CH",
+   "lei": "894500IDLZN6AMWCJ624",
+   "name": "GastroSocial Pensionskasse"
+  },
+  "GAVACH22XXX": {
+   "address": "Chemin du Pommier 40",
+   "city": "Le Grand-Saconnex",
+   "country": "CH",
+   "lei": "506700840YN0K47G3W61",
+   "name": "GAVI Alliance"
+  },
+  "GBRICH22XXX": {
+   "address": "Schachenstrasse 77",
+   "city": "Jona",
+   "country": "CH",
+   "lei": "529900101F0Q7RVOTV05",
+   "name": "Geberit International AG"
+  },
+  "GCPSCHG1XXX": {
+   "address": "RUE DE LA CORRATERIE 5",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300DDT5O7UW8IQ492",
+   "name": "GARDA CAPITAL PARTNERS SÀRL"
+  },
+  "GDTGCHG1XXX": {
+   "address": "RUE DE LA TOUR-MAITRESSE 10",
+   "city": "GENÈVE",
+   "country": "CH",
+   "lei": "213800SKGJVPDHS7EU30",
+   "name": "GREENWICH DEALING TRADING GROUP SA"
+  },
+  "GEAPCH22XXX": {
+   "address": "Route de Monte Sano 11",
+   "city": "Crans-Montana",
+   "country": "CH",
+   "lei": "506700N9291WI2KBPR62",
+   "name": "GEOCIAN Capital SA"
+  },
+  "GEFICHG1XXX": {
+   "address": "Rue Verdaine 6",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700U6N1ID3ITH5D57",
+   "name": "Gefinor Finance SA"
+  },
+  "GEIRCH22XXX": {
+   "address": "Amsler-Laffon-Strasse 9",
+   "city": "Schaffhausen",
+   "country": "CH",
+   "lei": "529900CMRQYW4U1W2456",
+   "name": "Georg Fischer AG"
+  },
+  "GENOCHZZXXX": {
+   "address": "Bellerivestrasse 36",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900QSQ5VWHMCJ7D90",
+   "name": "DZ PRIVATBANK (Schweiz) AG"
+  },
+  "GEPTCHG1XXX": {
+   "address": "Rue du Village 48",
+   "city": "Champéry",
+   "country": "CH",
+   "lei": "549300KCJ26VBX5L8L53",
+   "name": "GVA Partners SA"
+  },
+  "GERNCHG1XXX": {
+   "address": "Avenue de Champel 24",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "50670089F1Y2UER37091",
+   "name": "Geremant SA"
+  },
+  "GIVACH2VXXX": {
+   "address": "CHEMIN DE LA PARFUMERIE 5",
+   "city": "VERNIER",
+   "country": "CH",
+   "lei": "2138002VSUCA8PMPE555",
+   "name": "GIVAUDAN INTERNATIONAL SA"
+  },
+  "GLAMCHZHXXX": {
+   "address": "Hardstrasse 201",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "I4FCMHK73SETXRML8V69",
+   "name": "GAM Investment Management (Switzerland) AG"
+  },
+  "GLBNCHZZXXX": {
+   "address": "Gartenstrasse 16",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "391200Q5BV0DACVUUA71",
+   "name": "Globalance Bank AG"
+  },
+  "GLENCH2ZXXX": {
+   "address": "BAARERMATTSTRASSE 3",
+   "city": "BAAR",
+   "country": "CH",
+   "lei": "213800PSSU2QXF1WLR89",
+   "name": "GLENCORE INTERNATIONAL AG"
+  },
+  "GLKBCH22XXX": {
+   "address": "Hauptstrasse 21",
+   "city": "Glarus",
+   "country": "CH",
+   "lei": "549300AY225QXN79YF87",
+   "name": "Glarner Kantonalbank"
+  },
+  "GLNNCHG1XXX": {
+   "address": "boulevard Emile-Jacques Dalcroze 2",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "8755003SPT7S4LRY8929",
+   "name": "GlobalView Investments SA"
+  },
+  "GLTSCH21XXX": {
+   "address": "Gewerbestrasse 19",
+   "city": "Unterägeri",
+   "country": "CH",
+   "lei": "506700P9HD74Q0N9SM04",
+   "name": "Global Trade Solutions AG in Liquidation"
+  },
+  "GMSACH21XXX": {
+   "address": "Quai De l'Ile 13",
+   "city": "Geneve",
+   "country": "CH",
+   "lei": "549300GK65M93DFOBG64",
+   "name": "Gerald Metals Sàrl"
+  },
+  "GOBOCH21XXX": {
+   "address": "CHEMIN DE PALLIN 6",
+   "city": "PULLY",
+   "country": "CH",
+   "lei": "2138002YRB54CNYA1E73",
+   "name": "GOTTEX BROKERS SA"
+  },
+  "GOLDCHZZXXX": {
+   "address": "Bahnhofstrasse 3",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "S81F8KH474EY7PUWI149",
+   "name": "Goldman Sachs Bank AG"
+  },
+  "GONECHGGXXX": {
+   "address": "Rue Bovy-Lysberg 11",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300B0NGKC6ZEITB72",
+   "name": "Gonet & Cie SA"
+  },
+  "GRAFCH22XXX": {
+   "address": "Spitalgasse 3",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900VI6GSRWXT95F86",
+   "name": "Privatbank Von Graffenried AG"
+  },
+  "GRFECH22XXX": {
+   "address": "Chemin de Burquenet 17",
+   "city": "Lutry",
+   "country": "CH",
+   "lei": "2138005FDK48ZZCM3K08",
+   "name": "Grammont Finance SA"
+  },
+  "GRKBCH22XXX": {
+   "address": "Grabenstrasse",
+   "city": "Chur",
+   "country": "CH",
+   "lei": "549300SGCEMX4ZIZ0E76",
+   "name": "Graubündner Kantonalbank"
+  },
+  "GRZCCH21XXX": {
+   "address": "GUBELSTRASSE 24",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "549300Q27GKJ40I3KD92",
+   "name": "GZC INVESTMENT MANAGEMENT AG"
+  },
+  "GUESCH22XXX": {
+   "address": "STRADA REGINA 44",
+   "city": "GENTILINO",
+   "country": "CH",
+   "lei": "549300X7F6TY02DR4085",
+   "name": "GUESS EUROPE SAGL"
+  },
+  "GUNVCHGGXXX": {
+   "address": "rue du Rhone 80-84",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "549300MM5G1GK3G7IH09",
+   "name": "Centalion SA"
+  },
+  "GUTZCHBBXXX": {
+   "address": "Kaufhausgasse 7",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "549300V8OJ53W3I8LU54",
+   "name": "E. Gutzwiller & Cie. Banquiers"
+  },
+  "HBNSCHZ1XXX": {
+   "address": "9 Portman Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "549300K7NH3086Y0SV98",
+   "name": "HBL BANK UK LIMITED"
+  },
+  "HBZUCHZZXXX": {
+   "address": "WEINBERGSTRASSE 59",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "2138004YBSJVUUIRA750",
+   "name": "HABIB BANK AG ZÜRICH"
+  },
+  "HDCTCHZ1XXX": {
+   "address": "HAUPTPLATZ 2",
+   "city": "RAPPERSWIL",
+   "country": "CH",
+   "lei": "2138007TNJ412N79RU03",
+   "name": "HARDCASTLE TRADING AG"
+  },
+  "HEILCHZ1XXX": {
+   "address": "route du Nant-d'Avril 150",
+   "city": "Meyrin",
+   "country": "CH",
+   "lei": "54930040DPIZKNKO5U07",
+   "name": "Hewlett-Packard International Sàrl"
+  },
+  "HELECHG1XXX": {
+   "address": "Freigutstrasse 12",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900JRCAFXJDUTVV71",
+   "name": "Baader Helvea AG"
+  },
+  "HELNCH22XXX": {
+   "address": "Dufourstrasse 40",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299007FNTNU3NBQPQ17",
+   "name": "Helvetia Schweizerische Versicherungsgesellschaft AG"
+  },
+  "HESGCHZ1XXX": {
+   "address": "Neue Winterthurerstrasse 99",
+   "city": "Wallisellen",
+   "country": "CH",
+   "lei": "549300RSJL5C0MWVZB39",
+   "name": "Hewlett-Packard (Schweiz) GmbH"
+  },
+  "HFTCCHGGXXX": {
+   "address": "route de Chêne 61",
+   "city": "Genève 6",
+   "country": "CH",
+   "lei": "5299003FGPNOV1C5M242",
+   "name": "BANQUE HERITAGE SA"
+  },
+  "HOTRCH22XXX": {
+   "address": "ZONE D'ACTIVITES LA PIECE 16",
+   "city": "ROLLE",
+   "country": "CH",
+   "lei": "5493007BTSLU62ZYAE45",
+   "name": "GARRETT MOTION SARL"
+  },
+  "HSBCCHZZXXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "HUPACH22XXX": {
+   "address": "via Manzoni 6",
+   "city": "Chiasso",
+   "country": "CH",
+   "lei": "5067001HIPZ9OS6XVS12",
+   "name": "Hupac SA"
+  },
+  "HYPLCH22XXX": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Lenzburg",
+   "country": "CH",
+   "lei": "529900K3915OW75BQR33",
+   "name": "Hypothekarbank Lenzburg AG"
+  },
+  "HYVECHZUXXX": {
+   "address": "Arabellastr. 12",
+   "city": "München",
+   "country": "DE",
+   "lei": "2ZCNRR8UK83OBTEK2170",
+   "name": "UniCredit Bank GmbH"
+  },
+  "ICBKCHZZXXX": {
+   "address": "Nüschelerstrasse 1",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067003UFPXS5VO59J21",
+   "name": "Industrial and Commercial Bank of China Limited, Peking, Zweigniederlassung Zürich"
+  },
+  "ICNNCH22XXX": {
+   "address": "ROTZBERGSTRASSE 1",
+   "city": "STANSSTAD",
+   "country": "CH",
+   "lei": "5299004OQ9G61V97H347",
+   "name": "BEKO INTERNATIONAL S.A."
+  },
+  "IFGECHZ1XXX": {
+   "address": "Nüschelerstrasse 30",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "506700525OEB6PPZO661",
+   "name": "Index Financial Services AG"
+  },
+  "IFITCHZ1XXX": {
+   "address": "Voltastrasse 61",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900PIGJHC2IVR7O08",
+   "name": "IFIT Institute For Innovative Trading AG"
+  },
+  "IGBKCHGGXXX": {
+   "address": "RUE DU RHONE 42",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "213800SY355LFLWB1517",
+   "name": "IG BANK S.A."
+  },
+  "IGCACH22XXX": {
+   "address": "Zürich Freigutstrasse 22",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "259400YVPJENN4N0UL82",
+   "name": "IGSON CAPITAL AG"
+  },
+  "IHZUCHZZXXX": {
+   "address": "Bleicherweg 18",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900K5U2R8FX5LN839",
+   "name": "PB IHAG AG"
+  },
+  "IIFPCH21XXX": {
+   "address": "CHEMIN DE LA CLERGÈRE 23",
+   "city": "PULLY",
+   "country": "CH",
+   "lei": "54930091L731COPSV208",
+   "name": "IFP INTERMONEY FINANCIAL PRODUCTS SA"
+  },
+  "IKESCH2PXXX": {
+   "address": "GRÜSSENWEG 15",
+   "city": "PRATTELN",
+   "country": "CH",
+   "lei": "549300RNE7OEAVHRPL02",
+   "name": "IKEA SUPPLY AG"
+  },
+  "INCOCHZZXXX": {
+   "address": "Wiesenstrasse 17",
+   "city": "Schlieren",
+   "country": "CH",
+   "lei": "529900V0KW3BY148IT37",
+   "name": "InCore Bank AG"
+  },
+  "INFTCH22XXX": {
+   "address": "GRAFENAUWEG 2",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "549300NTFI9SUJY6ZZ14",
+   "name": "INFRONT SPORTS & MEDIA AG"
+  },
+  "INFZCH22XXX": {
+   "address": "Baarerstrasse 18",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900QMMZA5CLAITR84",
+   "name": "Interhoerbiger Finanz AG"
+  },
+  "INHICH22XXX": {
+   "address": "BAHNHOFSTRASSE 15",
+   "city": "PFÄFFIKON",
+   "country": "CH",
+   "lei": "213800V7B2AQW2OQ8247",
+   "name": "INTEROGO HOLDING AG"
+  },
+  "INSECHZZXXX": {
+   "address": "BASLERSTRASSE 100",
+   "city": "OLTEN",
+   "country": "CH",
+   "lei": "549300A3XI3YWROC2J57",
+   "name": "SIX SIS AG"
+  },
+  "INZUCHZ1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "IOMICHGGXXX": {
+   "address": "17 ROUTE DES MORILLONS",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "213800ZOADXV69DW8Z91",
+   "name": "INTERNATIONAL ORGANIZATION FOR MIGRATION"
+  },
+  "IPTRCHG1XXX": {
+   "address": "Rue de l'Athénée 35",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "50670076JA82M95X2744",
+   "name": "Ipco Trading SA en liquidation"
+  },
+  "ISAECH2NXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "ITAUCHZZXXX": {
+   "address": "BLEICHERWEG 30",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "549300KJ10X71KOMA788",
+   "name": "BANCO ITAÚ (SUISSE) SA"
+  },
+  "IVESCHZZXXX": {
+   "address": "BAHNHOFSTRASSE 75",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "213800I4BU18JONP9V25",
+   "name": "INVESTEC BANK (SWITZERLAND) AG"
+  },
+  "IVGECHG1XXX": {
+   "address": "place des Philosophes 18",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067006CL788T896JG80",
+   "name": "Helvetic Investor Group SA"
+  },
+  "IVGOCH22XXX": {
+   "address": "Dr. Haasstrasse 25",
+   "city": "Muri Bei Bern",
+   "country": "CH",
+   "lei": "54930006FWDMPW82WJ91",
+   "name": "Investiera Group AG"
+  },
+  "JACRCHG2XXX": {
+   "address": "Rue Pierre-Fatio 15",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300LH3IWWTHU2LD07",
+   "name": "Jabre Capital Partners SA"
+  },
+  "JBBRCHZ1XXX": {
+   "address": "112 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "9695005EOZG9X8IRJD84",
+   "name": "KEPLER CHEUVREUX"
+  },
+  "JHOTCHZZXXX": {
+   "address": "HOTTINGERSTRASSE 21",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "549300P4PXJT26P1MU82",
+   "name": "HOTTINGER, GAULTIER & PARTNERS AG"
+  },
+  "JLSECHGGXXX": {
+   "address": "rue du Rhône 60",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "254900VRRJZ75A7KPI73",
+   "name": "JL Securities SA"
+  },
+  "JTISCHG2XXX": {
+   "address": "RUE KAZEM-RADJAVI 8",
+   "city": "GENEVE",
+   "country": "CH",
+   "lei": "5493005KSGBD51CD7K33",
+   "name": "JT INTERNATIONAL SA"
+  },
+  "JUGFCHZ1XXX": {
+   "address": "Böcklinstrasse 16",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067009P1FZ2518F1197",
+   "name": "All-In Finanz AG"
+  },
+  "KAGPCHZZXXX": {
+   "address": "Hohlstrasse 511",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5493003IFJJTOQXOVU82",
+   "name": "KA Group AG"
+  },
+  "KAMTCHZZXXX": {
+   "address": "Hofwisenstrasse 24",
+   "city": "Rümlang",
+   "country": "CH",
+   "lei": "50670051B3YT5T2M4748",
+   "name": "dormakaba International Holding AG"
+  },
+  "KBAGCH22XXX": {
+   "address": "Bahnhofplatz 1",
+   "city": "Aarau",
+   "country": "CH",
+   "lei": "HTQNUFL6OI5TZ7V7SI73",
+   "name": "Aargauische Kantonalbank"
+  },
+  "KBBECH22XXX": {
+   "address": "Bundesplatz 8",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "4T0J6O251JXNEB0VEZ08",
+   "name": "Berner Kantonalbank AG"
+  },
+  "KBSGCH22XXX": {
+   "address": "St. Leonhard-Strasse 25",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "549300GFRG6OK00RG957",
+   "name": "St.Galler Kantonalbank AG"
+  },
+  "KBSOCH22XXX": {
+   "address": "Amthausplatz 4",
+   "city": "Solothurn",
+   "country": "CH",
+   "lei": "506700ICIT04688X8153",
+   "name": "Baloise Bank AG"
+  },
+  "KBSZCH22XXX": {
+   "address": "Bahnhofstrasse 3",
+   "city": "Schwyz",
+   "country": "CH",
+   "lei": "5299001984Q1Q7RKL019",
+   "name": "Schwyzer Kantonalbank"
+  },
+  "KBTGCH22XXX": {
+   "address": "Bankplatz 1",
+   "city": "Weinfelden",
+   "country": "CH",
+   "lei": "529900F00S0DTFX1D404",
+   "name": "Thurgauer Kantonalbank"
+  },
+  "KBZGCH22XXX": {
+   "address": "Bahnhofstrasse 1",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900PVNQ0FQUKJQ049",
+   "name": "Zuger Kantonalbank"
+  },
+  "KEMACHG1XXX": {
+   "address": "Place de Longemalle 2",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700E102077OJ53397",
+   "name": "Keane, Mathez & Cie"
+  },
+  "KLARCH22XXX": {
+   "address": "Industriestrasse 24",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "5067005YN156V1P43334",
+   "name": "Bivial AG"
+  },
+  "KOAGCH22XXX": {
+   "address": "BAARERSTRASSE 18",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "549300ODOEJMCP77CP58",
+   "name": "KOLMAR GROUP AG"
+  },
+  "KSEHCHGGXXX": {
+   "address": "Place de Saint-Gervais 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "254900GYH7EFPAKU9315",
+   "name": "Kendra Securities House SA"
+  },
+  "KUDLCH22XXX": {
+   "address": "Route de Genève 22-24",
+   "city": "Cheseaux-Lausanne",
+   "country": "CH",
+   "lei": "549300FKTMFFJ0FCTP58",
+   "name": "Kudelski S.A."
+  },
+  "KUNICH21XXX": {
+   "address": "Dorfstrasse 50",
+   "city": "Schindellegi",
+   "country": "CH",
+   "lei": "529900Q0YED3805QXQ66",
+   "name": "Kühne + Nagel International AG"
+  },
+  "LAARCHZ1XXX": {
+   "address": "Seefeldstrasse 281",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "52990088UO57ZPHYJS63",
+   "name": "Lakefield Partners AG"
+  },
+  "LACGCHZ1XXX": {
+   "address": "Reinhardstrasse 18",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "549300BN6JV17P41VQ10",
+   "name": "lambda CAPITAL GROUP AG"
+  },
+  "LAFHCH22XXX": {
+   "address": "Grafenauweg 10",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900EHPFPYHV6IQO98",
+   "name": "Holcim AG"
+  },
+  "LDMSCHGGXXX": {
+   "address": "Rue de Lausanne 15",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "54930036FPZ4UAFGM952",
+   "name": "IXM SA"
+  },
+  "LDRCCHGEXXX": {
+   "address": "ROUTE DE L'AEROPORT 29",
+   "city": "LE GRAND-SACONNEX",
+   "country": "CH",
+   "lei": "NVFY7J3BRKK56Q11HF07",
+   "name": "LOUIS DREYFUS COMPANY SUISSE SA"
+  },
+  "LEFICHB1XXX": {
+   "address": "St.Alban-Vorstadt 72",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900OMXZ0MCTTU7M05",
+   "name": "Markant Finanz AG"
+  },
+  "LEHOCHGGXXX": {
+   "address": "Route du Nant-d'Avril 152",
+   "city": "Meyrin",
+   "country": "CH",
+   "lei": "5067008AF2B2C5O7TJ43",
+   "name": "LEM HOLDING SA"
+  },
+  "LFFSCHGGXXX": {
+   "address": "Rue du Rhône 86",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067007Z95Y866U23M93",
+   "name": "LF FINANCE (SUISSE) SA"
+  },
+  "LFWRCH22XXX": {
+   "address": "Salita ai Ronchi 3",
+   "city": "Bioggio",
+   "country": "CH",
+   "lei": "3912007JI0RIBIMVF014",
+   "name": "Lifeware SA"
+  },
+  "LGBWCH22XXX": {
+   "address": "Route de Lavaux 36",
+   "city": "Lutry",
+   "country": "CH",
+   "lei": "506700AF1GLJ14BY8F60",
+   "name": "Longbow Finance S.A."
+  },
+  "LIAOCHG1XXX": {
+   "address": "RUE DE LA CONFÉDÉRATION 15",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300UDVTUQRZAV7U33",
+   "name": "LIA OIL SA"
+  },
+  "LIEICH22XXX": {
+   "address": "Rue Hans-Liebherr 7",
+   "city": "Bulle",
+   "country": "CH",
+   "lei": "52990074N8ID7UPV7A95",
+   "name": "LIEBHERR-INTERNATIONAL AG"
+  },
+  "LINSCH23XXX": {
+   "address": "Zürcherstrasse 3",
+   "city": "Uznach",
+   "country": "CH",
+   "lei": "529900HVPKKKCF0Q2854",
+   "name": "LLB (Schweiz) AG"
+  },
+  "LITICHG1XXX": {
+   "address": "Rue Kazem-Radjavi 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "K80PJMCDA9MAE5C8IO91",
+   "name": "LITASCO SA"
+  },
+  "LOAMCHGGXXX": {
+   "address": "Parc Messidor 3",
+   "city": "Bellevue (Genève)",
+   "country": "CH",
+   "lei": "O1L57OXARD4ZXEUQ2H57",
+   "name": "Lombard Odier Asset Management (Switzerland) SA"
+  },
+  "LOCCCHGGXXX": {
+   "address": "Chemin du Pré-Fleuri 5",
+   "city": "Plan-les-Ouates",
+   "country": "CH",
+   "lei": "549300UIIWP57OK3D647",
+   "name": "L'Occitane International (Suisse) SA"
+  },
+  "LOCYCHGGXXX": {
+   "address": "Chemin Messidor 1",
+   "city": "Bellevue",
+   "country": "CH",
+   "lei": "4BY1ZWG5DYMF1HP5KL86",
+   "name": "Banque Lombard Odier & Cie SA"
+  },
+  "LOGNCH2BXXX": {
+   "address": "EPFL QUARTIER DE L'INNOVATION DANIEL BOREL INNOVATION CENTER",
+   "city": "LAUSANNE",
+   "country": "CH",
+   "lei": "5493000OKJPYJK21S863",
+   "name": "LOGITECH EUROPE S.A."
+  },
+  "LOGRCHBBXXX": {
+   "address": "MUNCHENSTEINERSTR. 38",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300EFW4H2TCZ71055",
+   "name": "LONZA GROUP AG"
+  },
+  "LUKBCH2260A": {
+   "address": "PILATUSSTRASSE 12",
+   "city": "LUZERN",
+   "country": "CH",
+   "lei": "549300C2XKS86VQDGV41",
+   "name": "LUZERNER KANTONALBANK AG"
+  },
+  "MAAFCHZ2XXX": {
+   "address": "Bellerivestrasse 36",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "25490062FTQ9WPTK8B78",
+   "name": "Marcuard Family Office AG"
+  },
+  "MAEBCHZZXXX": {
+   "address": "Dreikönigstrasse 6",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900FMZSRFHZA8OU51",
+   "name": "Maerki Baumann & Co. AG"
+  },
+  "MAHMCHG1XXX": {
+   "address": "rue de Contamines 16",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "2549002K86NU1W6NM465",
+   "name": "Alias Partners SA"
+  },
+  "MBMECHZZXXX": {
+   "address": "Alfred-Escher-Strasse 50",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067007TA856V222O122",
+   "name": "MBaer Merchant Bank AG in Liquidation"
+  },
+  "MDFDCHZ2XXX": {
+   "address": "Freigutstrasse 22",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "894500AM0CZIRK5EVE64",
+   "name": "MDF AG"
+  },
+  "MEDSCHGGXXX": {
+   "address": "Rue du Mont-Blanc 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "213800KDCV1AH1O9J481",
+   "name": "Banque Des Monts Blancs SA"
+  },
+  "MEGGCH21XXX": {
+   "address": "Via Greina 2",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "549300FOEW2Z6ZU6BG52",
+   "name": "Medigest SA"
+  },
+  "MERCCHGGXXX": {
+   "address": "Rue Du Rhone 50",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "549300G6ZUFBJVLAJQ46",
+   "name": "MERCURIA ENERGY TRADING SA"
+  },
+  "METACH22XXX": {
+   "address": "route des Perveuils 8",
+   "city": "Marin-Epagnier",
+   "country": "CH",
+   "lei": "5299005RDPYR0DNHDX66",
+   "name": "Metalor Technologies SA"
+  },
+  "MGANCHG1XXX": {
+   "address": "rue de Hesse 8-10",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "89450077FWKUOWJP0X50",
+   "name": "Necker Finance (Suisse) SA"
+  },
+  "MGBZCHZ1XXX": {
+   "address": "Limmatstrasse 152",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900K6JN1RFIK2RI18",
+   "name": "Migros-Genossenschafts-Bund"
+  },
+  "MGTCCHGGXXX": {
+   "address": "Rue du Rhône 35",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "VNJ8GUF91FD6KSMJCG78",
+   "name": "J.P. Morgan (Suisse) SA"
+  },
+  "MIAGCH22XXX": {
+   "address": "Neuhofstrasse 4",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "529900GNP55W205XC755",
+   "name": "Metro International AG"
+  },
+  "MIGRCHZZXXX": {
+   "address": "Seidengasse 12",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5493006R1UFP04UR9N08",
+   "name": "Migros Bank AG"
+  },
+  "MIRACHGGXXX": {
+   "address": "BOULEVARD GEORGES-FAVON 29",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300UNS0E0CCKL0C57",
+   "name": "MIRABAUD & CIE SA"
+  },
+  "MIRMCHGGXXX": {
+   "address": "Boulevard Georges-Favon 29",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "549300Y7Q2CB0KNL2Q81",
+   "name": "Mirabaud Asset Management (Suisse) SA"
+  },
+  "MKSGCHGGXXX": {
+   "address": "PROMENADE DE SAINT-ANTOINE 10",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "5493003LH8FCBKYN7Y95",
+   "name": "MKS PAMP SA"
+  },
+  "MOGRCH22XXX": {
+   "address": "Bahnhofplatz",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "984500A9054AJDD84A10",
+   "name": "MONETUM GROUP AG"
+  },
+  "MOMTCH22XXX": {
+   "address": "Via delle Scuole 3",
+   "city": "Paradiso",
+   "country": "CH",
+   "lei": "549300GZ04VJ5HQF0H36",
+   "name": "MOMentum Alternative Investments SA"
+  },
+  "MOUICH21XXX": {
+   "address": "6, VIA CROCICCHIO CORTOGNA",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "213800B5H2YBMFMFGX72",
+   "name": "MONDO TV (SUISSE) SA"
+  },
+  "MOWACH21XXX": {
+   "address": "C/O Treforma AG",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "549300Y988WIDPB40X32",
+   "name": "Move Wealth Management AG"
+  },
+  "MRFPCHZ2XXX": {
+   "address": "Fraumünsterstrasse 9",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "9676009KSNS3NIDP0C78",
+   "name": "MRB Fund Partners AG"
+  },
+  "MSRUCHGGXXX": {
+   "address": "Avenue Eugène-Pittard 16",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5299009UMQBGODWF2N24",
+   "name": "MSC Cruises SA"
+  },
+  "MSSACHZXXXX": {
+   "address": "C/O Morgan Stanley & Co. International Plc",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "0WWZ9WRSWZSADGTPNI62",
+   "name": "MORGAN STANLEY (SWITZERLAND) GmbH"
+  },
+  "MTITCHGGXXX": {
+   "address": "rue Vallin 2",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "254900XKOAA7EAPODB19",
+   "name": "Metinvest International SA"
+  },
+  "NBOKCHGGXXX": {
+   "address": "Rue de la Corraterie 5",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5299001AYX0JLMS7S118",
+   "name": "NBK Private Bank (Switzerland) Ltd"
+  },
+  "NBPSCHGGXXX": {
+   "address": "quai de l'Ile 5",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900I7UAQ5SFEG9F89",
+   "name": "FAB Private Bank (Suisse) SA"
+  },
+  "NBSZCHZZXXX": {
+   "address": "Kasernenstrasse 1",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300FPTTLE2R9UEE81",
+   "name": "Nomura Bank (Schweiz) AG"
+  },
+  "NEPICHZZXXX": {
+   "address": "Limmatquai 1",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900YD3IFRWUJF3H47",
+   "name": "NPB Neue Privat Bank AG"
+  },
+  "NESNCH22XXX": {
+   "address": "AVENUE NESTLE 55",
+   "city": "VEVEY",
+   "country": "CH",
+   "lei": "KY37LUS27QQX7BB93L28",
+   "name": "NESTLÉ S.A."
+  },
+  "NEXOCH22XXX": {
+   "address": "C/O SIBLA SERVICES AG",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "549300L6WP2S7MIBLO68",
+   "name": "NEXO AG"
+  },
+  "NIKACH22XXX": {
+   "address": "Stansstaderstrasse 54",
+   "city": "Stans",
+   "country": "CH",
+   "lei": "529900XFQMTTCJ16ZQ56",
+   "name": "Nidwaldner Kantonalbank"
+  },
+  "NOVACH2LXXX": {
+   "address": "Via Bagutti 5",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "506700ELH8574U90AC90",
+   "name": "Nova Marine Carriers SA"
+  },
+  "NOVRCHBHXXX": {
+   "address": "C/O NOVARTIS INTERNATIONAL AG",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "549300PEK0AU35HVR544",
+   "name": "NOVARTIS HOLDING AG"
+  },
+  "NOVRCHBSXXX": {
+   "address": "LICHTSTR. 35",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "5493007HIVTX6SY6XD66",
+   "name": "NOVARTIS AG"
+  },
+  "NSWSCHZZXXX": {
+   "address": "Aargauerstrasse 180",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "506700Z66VR8385N6067",
+   "name": "NOVUM SWISS AG"
+  },
+  "OBWKCH22XXX": {
+   "address": "Im Feld 2",
+   "city": "Sarnen",
+   "country": "CH",
+   "lei": "529900IO1HE7YSBR3K04",
+   "name": "Obwaldner Kantonalbank"
+  },
+  "OCGECHG1XXX": {
+   "address": "Rue De-Candolle 26",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "54930068X6M6KBRT7U62",
+   "name": "Octogone Gestion Sàrl"
+  },
+  "ODEOCH22XXX": {
+   "address": "Gotthardstrasse 12",
+   "city": "Altdorf UR",
+   "country": "CH",
+   "lei": "506700SVMTV3NE436S31",
+   "name": "Orascom Development Holding AG"
+  },
+  "OERLCH2PXXX": {
+   "address": "Churerstrasse 120",
+   "city": "Pfäffikon SZ",
+   "country": "CH",
+   "lei": "529900I8VLAZR2FJ0M10",
+   "name": "OC Oerlikon Corporation AG, Pfäffikon"
+  },
+  "OMYACH22XXX": {
+   "address": "Baslerstrasse 42",
+   "city": "Oftringen",
+   "country": "CH",
+   "lei": "5299002JRTT699WFOV74",
+   "name": "Omya (Schweiz) AG"
+  },
+  "OPALCH21XXX": {
+   "address": "Marktgasse 24",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "549300F6XBRD10B23N79",
+   "name": "OLZ AG"
+  },
+  "OPERCHG1XXX": {
+   "address": "Rue du Commerce 7",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900J1AYBOGXRW4094",
+   "name": "OPTIMA ENERGY SA"
+  },
+  "PARPCHZ1XXX": {
+   "address": "Förrlibuckstrasse 30",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "8945004OAFICRX75O180",
+   "name": "Parsumo Capital AG"
+  },
+  "PBPUCH22XXX": {
+   "address": "Eigerstrasse 57",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "UWW8KS1LHU1Y53BO4861",
+   "name": "Pensionskasse des Bundes PUBLICA"
+  },
+  "PCBCCHZZXXX": {
+   "address": "Beethovenstrasse 33",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067009OB12SSC1V7M85",
+   "name": "China Construction Bank Corporation, Beijing, Swiss Branch Zurich"
+  },
+  "PENACH21XXX": {
+   "address": "VIA ALLA SGUANCIA 5",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "549300FPHBZGFVXJJX45",
+   "name": "PENTAGRAM WEALTH MANAGEMENT SA"
+  },
+  "PGHNCH2BXXX": {
+   "address": "Unternehmer-Park 3",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "5493002GZU0LW5CRQP36",
+   "name": "Partners Group AG"
+  },
+  "PIAACHG1XXX": {
+   "address": "ROUTE DES ACACIAS 60",
+   "city": "CAROUGE",
+   "country": "CH",
+   "lei": "549300Z3V8FWSENAH224",
+   "name": "PICTET ASSET MANAGEMENT SA"
+  },
+  "PICLCHZ2XXX": {
+   "address": "Bleicherweg 5",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "506700W1594NM3K41G60",
+   "name": "Private Client Bank AG"
+  },
+  "PICTCHGGXXX": {
+   "address": "Route des Acacias 60",
+   "city": "Carouge",
+   "country": "CH",
+   "lei": "4LCYDN74UCFU5VPM4774",
+   "name": "Banque Pictet & Cie SA"
+  },
+  "PIGUCH22XXX": {
+   "address": "RUE DE LA PLAINE 18",
+   "city": "YVERDON-LES-BAINS",
+   "country": "CH",
+   "lei": "549300N8MWPYEJDPE198",
+   "name": "PIGUET GALLAND & CIE SA"
+  },
+  "PKBSCH22XXX": {
+   "address": "Via Serafino Balestra 1",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "549300ASUMKO167IRC55",
+   "name": "PKB PRIVATE BANK SA"
+  },
+  "PKNOCHBSXXX": {
+   "address": "C/O NOVARTIS AG",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "549300UOEL0DZMITVK57",
+   "name": "Pensionskasse Novartis 1"
+  },
+  "PLESCHZZXXX": {
+   "address": "Bellerivestrasse 45",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900T4ZD3BVDAVQ174",
+   "name": "ISP Securities AG"
+  },
+  "PMFMCH22XXX": {
+   "address": "Dammstrasse 23",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "549300RY2Y2HWOK4EV95",
+   "name": "PMG Investment Solutions AG"
+  },
+  "PMIFCH2LXXX": {
+   "address": "AVENUE DE RHODANIE 50",
+   "city": "LAUSANNE",
+   "country": "CH",
+   "lei": "549300E7O8O2L8JKIR08",
+   "name": "PHILIP MORRIS FINANCE SA"
+  },
+  "POFICHBEXXX": {
+   "address": "Mingerstrasse 20",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "5299000LHOLXRRD8L428",
+   "name": "PostFinance AG"
+  },
+  "POSOCH22XXX": {
+   "address": "VIA LUVINI 2A",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "YF5U1PMQND8LTA68GO19",
+   "name": "BANCA POPOLARE DI SONDRIO (SUISSE) SA"
+  },
+  "PRBECHZZXXX": {
+   "address": "MITTELSTRASSE 6",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "549300GOQKT1GAWYRL17",
+   "name": "PRIVATBANK BELLERIVE AG"
+  },
+  "PRIBCHGGXXX": {
+   "address": "Avenue de l'Etang 62 b",
+   "city": "Châtelaine",
+   "country": "CH",
+   "lei": "52990049YMGDGTAMFX97",
+   "name": "Edmond de Rothschild (Suisse) S.A."
+  },
+  "PSAICHGGXXX": {
+   "address": "AVENUE DE LA GARE DES EAUX-VIVES 28",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300DMIL591ZCRW370",
+   "name": "STELLANTIS INTERNATIONAL SA"
+  },
+  "QNBACHGGXXX": {
+   "address": "quai du Mont-Blanc 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067006J1EH9H59DWE73",
+   "name": "QNB (Suisse) SA"
+  },
+  "QUCICHG1XXX": {
+   "address": "Rue de Lausanne 20-bis",
+   "city": "Geneve",
+   "country": "CH",
+   "lei": "635400HPDQGIIPHGC409",
+   "name": "Quaero Capital S.A."
+  },
+  "RAHNCHZZXXX": {
+   "address": "Münstergasse 2",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "391200J4ZNC2CK0M1E29",
+   "name": "Rahn+Bodmer Co."
+  },
+  "RAIFCH21001": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22002": {
+   "address": "Route de Châtillon 8",
+   "city": "Courrendlin",
+   "country": "CH",
+   "lei": "529900KHTLSWNRIOUY16",
+   "name": "Banque Raiffeisen Région Delémont société coopérative"
+  },
+  "RAIFCH22004": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22005": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22015": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22027": {
+   "address": "Rue du Jura 37",
+   "city": "Porrentruy",
+   "country": "CH",
+   "lei": "5299004SJJEXKZ3FBF63",
+   "name": "Banque Raiffeisen Ajoie société coopérative"
+  },
+  "RAIFCH22037": {
+   "address": "Rue du 23-Juin 66",
+   "city": "Courtedoux",
+   "country": "CH",
+   "lei": "529900AYOF3KAQW4GL30",
+   "name": "Banque Raiffeisen Clos du Doubs et Haute-Ajoie société coopérative"
+  },
+  "RAIFCH22059": {
+   "address": "Rue de l'Hôpital 8",
+   "city": "Saignelégier",
+   "country": "CH",
+   "lei": "529900W53LQ1FYEFRB77",
+   "name": "Banque Raiffeisen Franches-Montagnes société coopérative"
+  },
+  "RAIFCH22073": {
+   "address": "Route Principale 51",
+   "city": "Vicques",
+   "country": "CH",
+   "lei": "529900RPIGAUTFKJXJ03",
+   "name": "Banque Raiffeisen du Val-Terbi société coopérative"
+  },
+  "RAIFCH22093": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22094": {
+   "address": "Bahnhofstrasse 7",
+   "city": "Biglen",
+   "country": "CH",
+   "lei": "52990058ZPV8T2KVSG97",
+   "name": "Raiffeisenbank Worblen-Emmental Genossenschaft"
+  },
+  "RAIFCH22097": {
+   "address": "Bahnhofstrasse 17",
+   "city": "Laufen",
+   "country": "CH",
+   "lei": "529900WQX78T4M4IDH24",
+   "name": "Raiffeisenbank Laufental-Thierstein Genossenschaft"
+  },
+  "RAIFCH22098": {
+   "address": "Postgasse",
+   "city": "Wattenwil",
+   "country": "CH",
+   "lei": "529900EKG2UY3JU7QU41",
+   "name": "Raiffeisenbank Gürbe Genossenschaft"
+  },
+  "RAIFCH22102": {
+   "address": "Route de Fribourg 4",
+   "city": "Belfaux",
+   "country": "CH",
+   "lei": "529900WPLUE3BJCXT551",
+   "name": "Banque Raiffeisen Sarine-Ouest société coopérative"
+  },
+  "RAIFCH22105": {
+   "address": "route de Montena 1",
+   "city": "Rossens FR",
+   "country": "CH",
+   "lei": "52990078IH9B9CMIN376",
+   "name": "Banque Raiffeisen Région Marly-Cousimbert société coopérative"
+  },
+  "RAIFCH22107": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22108": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22117": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22123": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22129": {
+   "address": "Rue de l'Ancien-Comté 27",
+   "city": "La Tour-de-Trême",
+   "country": "CH",
+   "lei": "5299008STTVULKGO3850",
+   "name": "Banque Raiffeisen Moléson société coopérative"
+  },
+  "RAIFCH22139": {
+   "address": "Vy-d'Avenches 1",
+   "city": "Domdidier",
+   "country": "CH",
+   "lei": "529900P8LLBPRZSRUW52",
+   "name": "Banque Raiffeisen Broye Vully Lacs société coopérative"
+  },
+  "RAIFCH22155": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22159": {
+   "address": "Route de Moncor 12",
+   "city": "Villars-sur-Glâne",
+   "country": "CH",
+   "lei": "529900H748GFNEI7LL52",
+   "name": "Banque Raiffeisen Fribourg-Ouest société coopérative"
+  },
+  "RAIFCH22181": {
+   "address": "Rue de Bernex 259 a",
+   "city": "Bernex",
+   "country": "CH",
+   "lei": "529900VQW35HRORQU072",
+   "name": "Banque Raiffeisen Région Genève Rhône société coopérative"
+  },
+  "RAIFCH22187": {
+   "address": "Avenue Krieg 15",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900CI37LWZNYU7425",
+   "name": "Banque Raiffeisen Genève Lac société coopérative"
+  },
+  "RAIFCH22210": {
+   "address": "Place Casa-Bamba 1",
+   "city": "Châtelaine",
+   "country": "CH",
+   "lei": "5299008FYP2U9IKRO448",
+   "name": "Banque Raiffeisen Villes et Vignobles genevois société coopérative"
+  },
+  "RAIFCH22237": {
+   "address": "avenue Léopold-Robert 11",
+   "city": "La Chaux-de-Fonds",
+   "country": "CH",
+   "lei": "52990017WA3IJ04V9Z88",
+   "name": "Banque Raiffeisen des Montagnes Neuchâteloises société coopérative"
+  },
+  "RAIFCH22241": {
+   "address": "rue Saint-Honoré 5",
+   "city": "Neuchâtel",
+   "country": "CH",
+   "lei": "529900JUN3QBHHNIJW57",
+   "name": "Banque Raiffeisen Neuchâtel et Vallées société coopérative"
+  },
+  "RAIFCH22257": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22272": {
+   "address": "Corso San Gottardo 54a",
+   "city": "Chiasso",
+   "country": "CH",
+   "lei": "529900LIDVSTT3WYWJ80",
+   "name": "Banca Raiffeisen del Basso Mendrisiotto società cooperativa"
+  },
+  "RAIFCH22280": {
+   "address": "Via San Gottardo 67",
+   "city": "Gordola",
+   "country": "CH",
+   "lei": "529900GUDZ0O5EOFQD12",
+   "name": "Banca Raiffeisen Piano di Magadino società cooperativa"
+  },
+  "RAIFCH22283": {
+   "address": "Via Grumo 31",
+   "city": "Gravesano",
+   "country": "CH",
+   "lei": "529900CSG4WIOIKR5658",
+   "name": "Banca Raiffeisen Vedeggio Cassarate società cooperativa"
+  },
+  "RAIFCH22287": {
+   "address": "Via Cantonale 85",
+   "city": "Melano",
+   "country": "CH",
+   "lei": "529900L9VBP5IH35IX05",
+   "name": "Banca Raiffeisen Basso Ceresio società cooperativa"
+  },
+  "RAIFCH22290": {
+   "address": "Via Asilo 3",
+   "city": "Morbio Inferiore",
+   "country": "CH",
+   "lei": "529900GT1PYT1FTZQA55",
+   "name": "Banca Raiffeisen Morbio-Vacallo società cooperativa"
+  },
+  "RAIFCH22296": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22313": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22315": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22317": {
+   "address": "Via Stazione 20",
+   "city": "Caslano",
+   "country": "CH",
+   "lei": "529900P12D34NQS2GK51",
+   "name": "Banca Raiffeisen del Malcantone società cooperativa"
+  },
+  "RAIFCH22322": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22324": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22333": {
+   "address": "Al Croséll 4",
+   "city": "Maggia",
+   "country": "CH",
+   "lei": "529900IW4E474ZKB2235",
+   "name": "Banca Raiffeisen Losone Pedemonte Vallemaggia società cooperativa"
+  },
+  "RAIFCH22340": {
+   "address": "Via G. Lavizzari 19a",
+   "city": "Mendrisio",
+   "country": "CH",
+   "lei": "529900MQPNMH3EIR0F17",
+   "name": "Banca Raiffeisen Mendrisio e Valle di Muggio società cooperativa"
+  },
+  "RAIFCH22344": {
+   "address": "Via della Posta 7",
+   "city": "Giubiasco",
+   "country": "CH",
+   "lei": "529900JZYXWINWOCRX71",
+   "name": "Banca Raiffeisen del Camoghè società cooperativa"
+  },
+  "RAIFCH22348": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22350": {
+   "address": "Via A. Giovannini 4",
+   "city": "Biasca",
+   "country": "CH",
+   "lei": "529900BM7ULGDR056P94",
+   "name": "Banca Raiffeisen Tre Valli società cooperativa"
+  },
+  "RAIFCH22362": {
+   "address": "Via San Gottardo 131",
+   "city": "Savosa",
+   "country": "CH",
+   "lei": "529900RCH95KAKHICN96",
+   "name": "Banca Raiffeisen Colline del Ceresio società cooperativa"
+  },
+  "RAIFCH22364": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22365": {
+   "address": "Via Boff 2",
+   "city": "Stabio",
+   "country": "CH",
+   "lei": "529900VBJ41FZN27MU75",
+   "name": "Banca Raiffeisen della Campagnadorna società cooperativa"
+  },
+  "RAIFCH22374": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22375": {
+   "address": "Via Pretorio 22",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "52990069X0DI53Z8X114",
+   "name": "Banca Raiffeisen Lugano società cooperativa"
+  },
+  "RAIFCH22379": {
+   "address": "Piazza Muraccio 6",
+   "city": "Locarno",
+   "country": "CH",
+   "lei": "529900MIY1H385T5NT69",
+   "name": "Banca Raiffeisen Locarno società cooperativa"
+  },
+  "RAIFCH22382": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22384": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22387": {
+   "address": "Via G. Jauch 1",
+   "city": "Bellinzona",
+   "country": "CH",
+   "lei": "529900PHUKVQ175AU732",
+   "name": "Banca Raiffeisen Bellinzonese e Visagno società cooperativa"
+  },
+  "RAIFCH22400": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22401": {
+   "address": "En Chamard 41C",
+   "city": "Montagny-Yverdon",
+   "country": "CH",
+   "lei": "529900CWK7OWSSG54M83",
+   "name": "Banque Raiffeisen Mont-Aubert Orbe société coopérative"
+  },
+  "RAIFCH22414": {
+   "address": "Place Victor Favre 1",
+   "city": "Assens",
+   "country": "CH",
+   "lei": "5299008NVCKBAPH0U033",
+   "name": "Banque Raiffeisen d'Assens société coopérative"
+  },
+  "RAIFCH22428": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22430": {
+   "address": "Rue Margencel 7",
+   "city": "Aigle",
+   "country": "CH",
+   "lei": "529900BB4UFYOGTVM252",
+   "name": "Banque Raiffeisen Alpes Riviera Chablais Vaudois société coopérative"
+  },
+  "RAIFCH22434": {
+   "address": "Route de Lausanne 1",
+   "city": "Echallens",
+   "country": "CH",
+   "lei": "529900O6XBWP88UJ3M51",
+   "name": "Banque Raiffeisen du Gros-de-Vaud société coopérative"
+  },
+  "RAIFCH22442": {
+   "address": "Avenue Alfred-Cortot 14",
+   "city": "Nyon",
+   "country": "CH",
+   "lei": "529900GAF29I7UYUNT53",
+   "name": "Banque Raiffeisen Nyon-La Vallée société coopérative"
+  },
+  "RAIFCH22445": {
+   "address": "Route de Bière 3",
+   "city": "Apples",
+   "country": "CH",
+   "lei": "529900JT1K2JUVU44D49",
+   "name": "Banque Raiffeisen du Mont-Tendre société coopérative"
+  },
+  "RAIFCH22451": {
+   "address": "Voie du Chariot 7",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "529900WCDXW6ORMC9W88",
+   "name": "Banque Raiffeisen Lausanne-Haute-Broye-Jorat société coopérative"
+  },
+  "RAIFCH22453": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22454": {
+   "address": "Chemin de Publoz 11",
+   "city": "Puidoux",
+   "country": "CH",
+   "lei": "529900A5GFIX3QXNM869",
+   "name": "Banque Raiffeisen de Lavaux société coopérative"
+  },
+  "RAIFCH22460": {
+   "address": "Place de la Gare 1",
+   "city": "Morges",
+   "country": "CH",
+   "lei": "529900HUQSCW24OZDD23",
+   "name": "Banque Raiffeisen Morges Venoge société coopérative"
+  },
+  "RAIFCH22472": {
+   "address": "Avenue de la Gare 4",
+   "city": "Yverdon-les-Bains",
+   "country": "CH",
+   "lei": "529900PPK04PDFB35688",
+   "name": "Banque Raiffeisen d'Yverdon-les-Bains société coopérative"
+  },
+  "RAIFCH22479": {
+   "address": "Route de Ménières",
+   "city": "Granges-Marnand",
+   "country": "CH",
+   "lei": "5299007PKESAPXOVNA27",
+   "name": "Banque Raiffeisen de la Broye société coopérative"
+  },
+  "RAIFCH22480": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22485": {
+   "address": "La Chomaz 8",
+   "city": "Gimel",
+   "country": "CH",
+   "lei": "5299001U6YCAXQ7KST31",
+   "name": "Banque Raiffeisen de Gimel société coopérative"
+  },
+  "RAIFCH22492": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22493": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22496": {
+   "address": "Bahnhofstrasse 13",
+   "city": "St. Niklaus VS",
+   "country": "CH",
+   "lei": "529900O1FRMDHOQF8244",
+   "name": "Raiffeisenbank Mischabel-Matterhorn Genossenschaft"
+  },
+  "RAIFCH22520": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22521": {
+   "address": "Bahnhofstrasse 49",
+   "city": "Gampel",
+   "country": "CH",
+   "lei": "529900YC1XOHNRP8TB35",
+   "name": "Raiffeisenbank Gampel-Raron Genossenschaft"
+  },
+  "RAIFCH22527": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Susten",
+   "country": "CH",
+   "lei": "529900QZRFTS54A89I90",
+   "name": "Raiffeisenbank Region Leuk Genossenschaft"
+  },
+  "RAIFCH22532": {
+   "address": "Kelchbachstrasse 18",
+   "city": "Naters",
+   "country": "CH",
+   "lei": "529900QA8LRJSQODSW05",
+   "name": "Raiffeisenbank Belalp-Simplon Genossenschaft"
+  },
+  "RAIFCH22538": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22539": {
+   "address": "Furkastrasse 469",
+   "city": "Reckingen VS",
+   "country": "CH",
+   "lei": "529900DQ271XWSWPKP75",
+   "name": "Raiffeisenbank Aletsch-Goms Genossenschaft"
+  },
+  "RAIFCH22553": {
+   "address": "Bahnhofstrasse 10",
+   "city": "Visp",
+   "country": "CH",
+   "lei": "529900GZJU7SG0T7MO64",
+   "name": "Raiffeisenbank Region Visp Genossenschaft"
+  },
+  "RAIFCH22572": {
+   "address": "Avenue de la Gare 6",
+   "city": "Sion",
+   "country": "CH",
+   "lei": "529900CN0B4G6LO8EH63",
+   "name": "Banque Raiffeisen Sion et Région société coopérative"
+  },
+  "RAIFCH22577": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22581": {
+   "address": "Route de Verbier 19",
+   "city": "Le Châble VS",
+   "country": "CH",
+   "lei": "529900WY34PNU1VXME49",
+   "name": "Banque Raiffeisen Entremont société coopérative"
+  },
+  "RAIFCH22584": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22585": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22588": {
+   "address": "Route du Léman 10",
+   "city": "Vionnaz",
+   "country": "CH",
+   "lei": "5299008VADQEZKX9U181",
+   "name": "Banque Raiffeisen du Haut-Léman société coopérative"
+  },
+  "RAIFCH22589": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22595": {
+   "address": "Rue de la Poste 4",
+   "city": "Fully",
+   "country": "CH",
+   "lei": "5299007DTHDCMCFF6432",
+   "name": "Banque Raiffeisen Martigny et Région, société coopérative"
+  },
+  "RAIFCH22598": {
+   "address": "Avenue du Château de la Cour 6",
+   "city": "Sierre",
+   "country": "CH",
+   "lei": "529900LDN1B63YXZ2666",
+   "name": "Banque Raiffeisen de Sierre & Région société coopérative"
+  },
+  "RAIFCH22599": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22602": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22606": {
+   "address": "Route du Chablais 11",
+   "city": "Massongex",
+   "country": "CH",
+   "lei": "529900369DAQRN3YQE15",
+   "name": "Banque Raiffeisen de Massongex/St-Maurice/Vérossaz société coopérative"
+  },
+  "RAIFCH22608": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22611": {
+   "address": "Avenue de la Gare 24",
+   "city": "Monthey 2",
+   "country": "CH",
+   "lei": "5299008EVCI7U83V4T33",
+   "name": "Banque Raiffeisen de Monthey société coopérative"
+  },
+  "RAIFCH22613": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22615": {
+   "address": "Rue de Tsanveulle 15",
+   "city": "Chermignon",
+   "country": "CH",
+   "lei": "529900ZIEWLN0KJ9QV53",
+   "name": "Banque Raiffeisen des Communes du Haut-Plateau société coopérative"
+  },
+  "RAIFCH22626": {
+   "address": "Place du Village 5",
+   "city": "Troistorrents",
+   "country": "CH",
+   "lei": "5299001IQFMXLWU5YO62",
+   "name": "Banque Raiffeisen Vallée d'Illiez société coopérative"
+  },
+  "RAIFCH22651": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22652": {
+   "address": "Hauptstrasse 18",
+   "city": "Kleindöttingen",
+   "country": "CH",
+   "lei": "529900VQSRRDOJR9JA82",
+   "name": "Raiffeisenbank Böttstein Genossenschaft"
+  },
+  "RAIFCH22666": {
+   "address": "Zürcherstrasse 64",
+   "city": "Dietikon",
+   "country": "CH",
+   "lei": "529900HLC05A6F8YSQ11",
+   "name": "Raiffeisenbank an der Limmat Genossenschaft"
+  },
+  "RAIFCH22670": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22683": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22690": {
+   "address": "Unterriedenstrasse 1",
+   "city": "Gebenstorf",
+   "country": "CH",
+   "lei": "5299008IQXYMC6J64Q34",
+   "name": "Raiffeisenbank Wasserschloss Genossenschaft"
+  },
+  "RAIFCH22691": {
+   "address": "Hauptstrasse 35",
+   "city": "Frick",
+   "country": "CH",
+   "lei": "529900GC279PTFAX4165",
+   "name": "Raiffeisenbank Regio Frick-Mettauertal Genossenschaft"
+  },
+  "RAIFCH22696": {
+   "address": "Mitteldorf 2",
+   "city": "Kaisten",
+   "country": "CH",
+   "lei": "52990085IGM7TC3DUE96",
+   "name": "Raiffeisenbank Regio Laufenburg Genossenschaft"
+  },
+  "RAIFCH22698": {
+   "address": "Kasinostrasse 37",
+   "city": "Aarau",
+   "country": "CH",
+   "lei": "52990032TC9WXUQRPJ21",
+   "name": "Raiffeisenbank Aarau-Lenzburg Genossenschaft"
+  },
+  "RAIFCH22704": {
+   "address": "Lenzburgerstrasse 38",
+   "city": "Mellingen",
+   "country": "CH",
+   "lei": "529900IMA27MUGR3CA61",
+   "name": "Raiffeisenbank Aare-Reuss Genossenschaft"
+  },
+  "RAIFCH22705": {
+   "address": "Rütistrasse 1",
+   "city": "Merenschwand",
+   "country": "CH",
+   "lei": "5299008X5NJ79LJLFY68",
+   "name": "Raiffeisenbank Reuss-Lindenberg Genossenschaft"
+  },
+  "RAIFCH22706": {
+   "address": "Bachstrasse 4",
+   "city": "Möhlin",
+   "country": "CH",
+   "lei": "5299002BXV65IANW9Q70",
+   "name": "Raiffeisenbank Möhlin Genossenschaft"
+  },
+  "RAIFCH22721": {
+   "address": "Vordere Hauptgasse 51",
+   "city": "Zofingen",
+   "country": "CH",
+   "lei": "5299006EZJ4XT4VCB159",
+   "name": "Raiffeisenbank Region Zofingen Genossenschaft"
+  },
+  "RAIFCH22723": {
+   "address": "Turnhallenstrasse 435",
+   "city": "Schlossrued",
+   "country": "CH",
+   "lei": "52990097TGGVUL4GVB85",
+   "name": "Raiffeisenbank Reitnau-Rued Genossenschaft"
+  },
+  "RAIFCH22728": {
+   "address": "Poststrasse 2",
+   "city": "Muri AG",
+   "country": "CH",
+   "lei": "52990009323ZYAU63G65",
+   "name": "Raiffeisenbank Oberfreiamt Genossenschaft"
+  },
+  "RAIFCH22736": {
+   "address": "Dorfplatz 2",
+   "city": "Villmergen",
+   "country": "CH",
+   "lei": "529900T5GD9JWWS53Y47",
+   "name": "Raiffeisenbank Villmergen Genossenschaft"
+  },
+  "RAIFCH22740": {
+   "address": "St. Bernhardstrasse 2",
+   "city": "Wettingen",
+   "country": "CH",
+   "lei": "529900NGFMC9OVWKS813",
+   "name": "Raiffeisenbank Lägern-Baregg Genossenschaft"
+  },
+  "RAIFCH22744": {
+   "address": "Stegmattweg 1",
+   "city": "Wohlen AG",
+   "country": "CH",
+   "lei": "529900QV63VB4E77OX11",
+   "name": "Raiffeisenbank Wohlen Genossenschaft"
+  },
+  "RAIFCH22746": {
+   "address": "Gartenstrasse 34",
+   "city": "Würenlingen",
+   "country": "CH",
+   "lei": "52990015MCF9LT51IO57",
+   "name": "Raiffeisenbank Siggenthal-Würenlingen Genossenschaft"
+  },
+  "RAIFCH22747": {
+   "address": "Schulstrasse 4",
+   "city": "Würenlos",
+   "country": "CH",
+   "lei": "529900KV004N8MV2PX77",
+   "name": "Raiffeisenbank Würenlos Genossenschaft"
+  },
+  "RAIFCH22748": {
+   "address": "Haldengasse 1",
+   "city": "Zeiningen",
+   "country": "CH",
+   "lei": "529900F0ZR8EIGLXAX14",
+   "name": "Raiffeisenbank Wegenstettertal Genossenschaft"
+  },
+  "RAIFCH22771": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22773": {
+   "address": "Rathausstrasse 58",
+   "city": "Liestal",
+   "country": "CH",
+   "lei": "529900V3443LQ0KERN67",
+   "name": "Raiffeisenbank Liestal-Oberbaselbiet Genossenschaft"
+  },
+  "RAIFCH22774": {
+   "address": "Mühlemattstrasse 22",
+   "city": "Oberwil BL",
+   "country": "CH",
+   "lei": "529900D3D86NG9V0CJ37",
+   "name": "Raiffeisenbank Leimental Genossenschaft"
+  },
+  "RAIFCH22775": {
+   "address": "Baslerstrasse 70",
+   "city": "Allschwil",
+   "country": "CH",
+   "lei": "529900LCF2X0MHUYJA68",
+   "name": "Raiffeisenbank Allschwil-Schönenbuch Genossenschaft"
+  },
+  "RAIFCH22776": {
+   "address": "Hauptstrasse 81",
+   "city": "Muttenz",
+   "country": "CH",
+   "lei": "529900E2254I019L5S49",
+   "name": "Raiffeisenbank Regio Muttenz Genossenschaft"
+  },
+  "RAIFCH22777": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22780": {
+   "address": "Hauptstrasse 9",
+   "city": "Reinach BL",
+   "country": "CH",
+   "lei": "529900DIUDXKFCCKTP45",
+   "name": "Raiffeisenbank Reinach BL Genossenschaft"
+  },
+  "RAIFCH22794": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22817": {
+   "address": "Höchhusweg 4",
+   "city": "Steffisburg",
+   "country": "CH",
+   "lei": "529900XJTYGNKWLV7N79",
+   "name": "Raiffeisenbank Steffisburg Genossenschaft"
+  },
+  "RAIFCH22819": {
+   "address": "Zentrum 32",
+   "city": "Urtenen-Schönbühl",
+   "country": "CH",
+   "lei": "5299006L0I7XW7C0Q965",
+   "name": "Raiffeisenbank Grauholz Genossenschaft"
+  },
+  "RAIFCH22820": {
+   "address": "Am Marktplatz 1",
+   "city": "Frutigen",
+   "country": "CH",
+   "lei": "529900LL47GBJFK02917",
+   "name": "Raiffeisenbank Frutigland Genossenschaft"
+  },
+  "RAIFCH22823": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22838": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22842": {
+   "address": "Untere Bönigstrasse 3",
+   "city": "Interlaken",
+   "country": "CH",
+   "lei": "529900QRHERKXOJ5WI83",
+   "name": "Raiffeisenbank Jungfrau Genossenschaft"
+  },
+  "RAIFCH22843": {
+   "address": "Hauptstrasse 1",
+   "city": "Meiringen",
+   "country": "CH",
+   "lei": "529900WW4PF3JKQX5U24",
+   "name": "Raiffeisenbank Region Haslital-Brienz Genossenschaft"
+  },
+  "RAIFCH22853": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22856": {
+   "address": "Farbgasse 6",
+   "city": "Zweisimmen",
+   "country": "CH",
+   "lei": "529900F0CYWPIP90YJ58",
+   "name": "Raiffeisenbank Obersimmental-Saanenland Genossenschaft"
+  },
+  "RAIFCH22860": {
+   "address": "Dorfstrasse 3",
+   "city": "Ueberstorf",
+   "country": "CH",
+   "lei": "529900FTU69N2EEKJK32",
+   "name": "Raiffeisenbank Schwarzwasser Genossenschaft"
+  },
+  "RAIFCH22862": {
+   "address": "Bahnhofplatz 11",
+   "city": "Biel/Bienne",
+   "country": "CH",
+   "lei": "5299001ROKX0XA9L1H61",
+   "name": "Raiffeisenbank Seeland Genossenschaft"
+  },
+  "RAIFCH22873": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22875": {
+   "address": "Dorfstrasse 1",
+   "city": "Langnau im Emmental",
+   "country": "CH",
+   "lei": "529900SK5AYHJFZQKH20",
+   "name": "Raiffeisenbank Emmental Genossenschaft"
+  },
+  "RAIFCH22894": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22895": {
+   "address": "Dorfplatz 7",
+   "city": "Giffers",
+   "country": "CH",
+   "lei": "529900Y5DHA3EM7RD806",
+   "name": "Raiffeisenbank Sense-Oberland Genossenschaft"
+  },
+  "RAIFCH22896": {
+   "address": "St. Germanstrasse 5",
+   "city": "Gurmels",
+   "country": "CH",
+   "lei": "529900RRQCP6WGRT4T52",
+   "name": "Raiffeisenbank See-Lac Genossenschaft"
+  },
+  "RAIFCH22899": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22904": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22911": {
+   "address": "Bahnhofstrasse 40",
+   "city": "Dulliken",
+   "country": "CH",
+   "lei": "529900WS7UKT8RTEJT89",
+   "name": "Raiffeisenbank Dulliken-Starrkirch Genossenschaft"
+  },
+  "RAIFCH22912": {
+   "address": "Kornhausplatz 2",
+   "city": "Egerkingen",
+   "country": "CH",
+   "lei": "529900A2BBP1BCK8WU09",
+   "name": "Raiffeisenbank Gäu-Bipperamt Genossenschaft"
+  },
+  "RAIFCH22914": {
+   "address": "Breitenstrasse 2",
+   "city": "Fulenbach",
+   "country": "CH",
+   "lei": "529900FKKQADPD8LP048",
+   "name": "Raiffeisenbank Aare-Langete Genossenschaft"
+  },
+  "RAIFCH22918": {
+   "address": "Hauptstrasse 34",
+   "city": "Erlinsbach SO",
+   "country": "CH",
+   "lei": "529900NYCNGMZLSOMI28",
+   "name": "Raiffeisenbank Mittelgösgen-Staffelegg Genossenschaft"
+  },
+  "RAIFCH22926": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22928": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22933": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22938": {
+   "address": "Hauptstrasse 37",
+   "city": "Derendingen",
+   "country": "CH",
+   "lei": "529900H3LHRG8T739372",
+   "name": "Raiffeisenbank Wasseramt-Buchsi Genossenschaft"
+  },
+  "RAIFCH22939": {
+   "address": "Amthausstrasse 12",
+   "city": "Dornach",
+   "country": "CH",
+   "lei": "52990025CA0Y9N8TBE79",
+   "name": "Raiffeisenbank Dornach Genossenschaft"
+  },
+  "RAIFCH22947": {
+   "address": "Eigasse 8",
+   "city": "Hägendorf",
+   "country": "CH",
+   "lei": "529900B32YNPNCSEZ676",
+   "name": "Raiffeisenbank Untergäu Genossenschaft"
+  },
+  "RAIFCH22954": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22955": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22962": {
+   "address": "Ramiswilerstrasse 1",
+   "city": "Mümliswil",
+   "country": "CH",
+   "lei": "529900OXU7NB8M9P0B93",
+   "name": "Raiffeisenbank Region Thal Genossenschaft"
+  },
+  "RAIFCH22964": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22965": {
+   "address": "Hauptstrasse 17",
+   "city": "Niedergösgen",
+   "country": "CH",
+   "lei": "52990098QNC9ADCV8065",
+   "name": "Raiffeisenbank am Eppenberg Genossenschaft"
+  },
+  "RAIFCH22968": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22970": {
+   "address": "Ringstrasse 15",
+   "city": "Olten",
+   "country": "CH",
+   "lei": "529900BCU4YPOGS8JT24",
+   "name": "Raiffeisenbank Olten Genossenschaft"
+  },
+  "RAIFCH22971": {
+   "address": "Bernstrasse 11",
+   "city": "Biberist",
+   "country": "CH",
+   "lei": "529900O6I1G6FIE9GQ51",
+   "name": "Raiffeisenbank Untere Emme Genossenschaft"
+  },
+  "RAIFCH22977": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22982": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22985": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22986": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22A11": {
+   "address": "Platz 7",
+   "city": "Herisau",
+   "country": "CH",
+   "lei": "529900UMPKT4YQYXM205",
+   "name": "Raiffeisenbank Appenzeller Hinterland Genossenschaft"
+  },
+  "RAIFCH22A12": {
+   "address": "Werdstrasse 1",
+   "city": "Heiden",
+   "country": "CH",
+   "lei": "529900WQ8ZG5WEHQYM58",
+   "name": "Raiffeisenbank Heiden Genossenschaft"
+  },
+  "RAIFCH22A23": {
+   "address": "Hauptgasse 41",
+   "city": "Appenzell",
+   "country": "CH",
+   "lei": "5299005YWCYAVHRUVU85",
+   "name": "Raiffeisenbank Appenzell Genossenschaft"
+  },
+  "RAIFCH22A45": {
+   "address": "Bahnhofplatz 6",
+   "city": "Chur",
+   "country": "CH",
+   "lei": "529900VF62C232AKCC26",
+   "name": "Raiffeisenbank Bündner Rheintal Genossenschaft"
+  },
+  "RAIFCH22A47": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22A48": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22A54": {
+   "address": "Strada di Magistri 10",
+   "city": "Roveredo GR",
+   "country": "CH",
+   "lei": "529900DKIKREKI9SKM17",
+   "name": "Banca Raiffeisen del Moesano società cooperativa"
+  },
+  "RAIFCH22A63": {
+   "address": "Italienische Strasse 54",
+   "city": "Cazis",
+   "country": "CH",
+   "lei": "5299000IRJBYT8E4DW61",
+   "name": "Raiffeisenbank Mittelbünden Genossenschaft"
+  },
+  "RAIFCH22A72": {
+   "address": "Via Cons 1",
+   "city": "Disentis/Mustér",
+   "country": "CH",
+   "lei": "529900ASXO892772VO63",
+   "name": "Raiffeisenbank Cadi Genossenschaft"
+  },
+  "RAIFCH22A73": {
+   "address": "Glennerstrasse 7",
+   "city": "Ilanz",
+   "country": "CH",
+   "lei": "529900YSOHVR3Z1CP554",
+   "name": "Raiffeisenbank Surselva Genossenschaft"
+  },
+  "RAIFCH22A84": {
+   "address": "Promenade 74",
+   "city": "Davos Platz",
+   "country": "CH",
+   "lei": "5299006WLI4ZCHNFUU92",
+   "name": "Raiffeisenbank Prättigau-Davos Genossenschaft"
+  },
+  "RAIFCH22B03": {
+   "address": "Via da Spultri 20",
+   "city": "Poschiavo",
+   "country": "CH",
+   "lei": "529900989YQOP1W8CE22",
+   "name": "Banca Raiffeisen Valposchiavo società cooperativa"
+  },
+  "RAIFCH22B44": {
+   "address": "Plaz 86",
+   "city": "Zernez",
+   "country": "CH",
+   "lei": "529900NAJLZZ83F10744",
+   "name": "Raiffeisenbank Engiadina Val Müstair Genossenschaft"
+  },
+  "RAIFCH22B64": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B65": {
+   "address": "Luzernerstrasse 4/6",
+   "city": "Kriens",
+   "country": "CH",
+   "lei": "529900KSDEHTJ04VX724",
+   "name": "Raiffeisenbank Pilatus Genossenschaft"
+  },
+  "RAIFCH22B68": {
+   "address": "Dorfstrasse 2",
+   "city": "Adligenswil",
+   "country": "CH",
+   "lei": "529900TSUSCBHXV4VV41",
+   "name": "Raiffeisenbank Adligenswil-Udligenswil-Meggen Genossenschaft"
+  },
+  "RAIFCH22B69": {
+   "address": "Bahnhofstrasse 12",
+   "city": "Hitzkirch",
+   "country": "CH",
+   "lei": "529900EKI0E4LYG19Z90",
+   "name": "Raiffeisenbank Hitzkirchertal Genossenschaft"
+  },
+  "RAIFCH22B70": {
+   "address": "Oberdorf",
+   "city": "Beromünster",
+   "country": "CH",
+   "lei": "529900FIVK2U50EHKL15",
+   "name": "Raiffeisenbank Beromünster Genossenschaft"
+  },
+  "RAIFCH22B77": {
+   "address": "Gerliswilstrasse 95",
+   "city": "Emmenbrücke",
+   "country": "CH",
+   "lei": "529900EM8OLV93GB4644",
+   "name": "Raiffeisenbank Emmen Genossenschaft"
+  },
+  "RAIFCH22B79": {
+   "address": "Hauptstrasse 113",
+   "city": "Escholzmatt",
+   "country": "CH",
+   "lei": "529900F7MEBNJHXUXY19",
+   "name": "Raiffeisenbank im Entlebuch Genossenschaft"
+  },
+  "RAIFCH22B83": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B84": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B86": {
+   "address": "Kantonsstrasse 104",
+   "city": "Horw",
+   "country": "CH",
+   "lei": "529900NYNG4GO6X3PW21",
+   "name": "Raiffeisenbank Horw Genossenschaft"
+  },
+  "RAIFCH22B87": {
+   "address": "Hauptstrasse 7",
+   "city": "Hochdorf",
+   "country": "CH",
+   "lei": "529900CIUKF6WFUALO72",
+   "name": "Raiffeisenbank Oberseetal Genossenschaft"
+  },
+  "RAIFCH22B90": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B91": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B92": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22B94": {
+   "address": "Unterdorfstrasse 4",
+   "city": "Menznau",
+   "country": "CH",
+   "lei": "529900N03V6IOH52MV83",
+   "name": "Raiffeisenbank Menznau-Wolhusen Genossenschaft"
+  },
+  "RAIFCH22B96": {
+   "address": "Zentrum Sagi",
+   "city": "Nottwil",
+   "country": "CH",
+   "lei": "5299009FY5JQAWH4HD60",
+   "name": "Raiffeisenbank Sempachersee-Rottal Süd Genossenschaft"
+  },
+  "RAIFCH22B97": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C03": {
+   "address": "Löwenstrasse 7",
+   "city": "Luzern",
+   "country": "CH",
+   "lei": "5299009L5X5B2HLVX155",
+   "name": "Raiffeisenbank Luzern Genossenschaft"
+  },
+  "RAIFCH22C04": {
+   "address": "Stationsstrasse 7",
+   "city": "Rothenburg",
+   "country": "CH",
+   "lei": "529900RHC33ZVZ4K9Y70",
+   "name": "Raiffeisenbank Rothenburg Genossenschaft"
+  },
+  "RAIFCH22C11": {
+   "address": "Mohrenplatz 10",
+   "city": "Willisau",
+   "country": "CH",
+   "lei": "529900GY35YT0CZ5O277",
+   "name": "Raiffeisenbank Luzerner Hinterland Genossenschaft"
+  },
+  "RAIFCH22C12": {
+   "address": "Dorf 7",
+   "city": "Ettiswil",
+   "country": "CH",
+   "lei": "529900OVO1Z1BQ0JKP38",
+   "name": "Raiffeisenbank Ettiswil Genossenschaft"
+  },
+  "RAIFCH22C14": {
+   "address": "Dorfchärn 2",
+   "city": "Schötz",
+   "country": "CH",
+   "lei": "529900RDUCAHKHIE2M45",
+   "name": "Raiffeisenbank Luzerner Landschaft Nordwest Genossenschaft"
+  },
+  "RAIFCH22C22": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C23": {
+   "address": "Riedenmatt 1",
+   "city": "Stans",
+   "country": "CH",
+   "lei": "529900MHEB2SUTNS2Z91",
+   "name": "Raiffeisenbank Nidwalden Genossenschaft"
+  },
+  "RAIFCH22C31": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C41": {
+   "address": "Sonnenbergstrasse 8",
+   "city": "Abtwil SG",
+   "country": "CH",
+   "lei": "529900FLUTABSTTCCV21",
+   "name": "Raiffeisenbank Regio St. Gallen West Genossenschaft"
+  },
+  "RAIFCH22C44": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C45": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C51": {
+   "address": "Bahnhofstrasse 50",
+   "city": "Buchs SG",
+   "country": "CH",
+   "lei": "529900X06DJVMOTYTV67",
+   "name": "Raiffeisenbank Werdenberg Genossenschaft"
+  },
+  "RAIFCH22C56": {
+   "address": "Dorfplatz 1",
+   "city": "Benken SG",
+   "country": "CH",
+   "lei": "5299008QJR92UO9FZV03",
+   "name": "Raiffeisenbank Benken Genossenschaft"
+  },
+  "RAIFCH22C59": {
+   "address": "St. Gallerstrasse 31",
+   "city": "Bernhardzell",
+   "country": "CH",
+   "lei": "529900IOWMV6XQ5N6Q06",
+   "name": "Raiffeisenbank Bernhardzell Genossenschaft"
+  },
+  "RAIFCH22C61": {
+   "address": "Landstrasse 13",
+   "city": "Bütschwil",
+   "country": "CH",
+   "lei": "529900EOG0W9141GU152",
+   "name": "Raiffeisenbank Regio Unteres Toggenburg & Neckertal Genossenschaft"
+  },
+  "RAIFCH22C62": {
+   "address": "Vordere Kirchstrasse 2",
+   "city": "Diepoldsau",
+   "country": "CH",
+   "lei": "529900HZ5VHYKIQMK613",
+   "name": "Raiffeisenbank Diepoldsau-Schmitter Genossenschaft"
+  },
+  "RAIFCH22C63": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C67": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C71": {
+   "address": "Herisauerstrasse 25",
+   "city": "Gossau SG",
+   "country": "CH",
+   "lei": "529900LEL524Q3XJSB10",
+   "name": "Raiffeisenbank Gossau-Andwil-Niederwil Genossenschaft"
+  },
+  "RAIFCH22C74": {
+   "address": "St. Gallerstrasse 51",
+   "city": "Jona",
+   "country": "CH",
+   "lei": "5299000RC3B74FWIDU87",
+   "name": "Raiffeisenbank Rapperswil-Jona Genossenschaft"
+  },
+  "RAIFCH22C75": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C80": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C81": {
+   "address": "Oberdorfstrasse 11",
+   "city": "Mels",
+   "country": "CH",
+   "lei": "529900ERN8DMYOOVCW64",
+   "name": "Raiffeisenbank Sarganserland Genossenschaft"
+  },
+  "RAIFCH22C84": {
+   "address": "Schulstrasse 1",
+   "city": "Mörschwil",
+   "country": "CH",
+   "lei": "529900B7OKIU8VAN9N20",
+   "name": "Raiffeisenbank Mörschwil Genossenschaft"
+  },
+  "RAIFCH22C87": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C89": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C91": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C94": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22C97": {
+   "address": "Churerstrasse 1",
+   "city": "Altstätten SG",
+   "country": "CH",
+   "lei": "529900K4LQIFPKSGMM56",
+   "name": "Raiffeisenbank Oberes Rheintal Genossenschaft"
+  },
+  "RAIFCH22C98": {
+   "address": "Rössligass 3",
+   "city": "Eschenbach SG",
+   "country": "CH",
+   "lei": "529900H4I2WXQDJN6510",
+   "name": "Raiffeisenbank am Ricken Genossenschaft"
+  },
+  "RAIFCH22CBX": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D01": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D02": {
+   "address": "Oberdorf 7",
+   "city": "Schänis",
+   "country": "CH",
+   "lei": "529900LK3QQKR7NZ7J10",
+   "name": "Raiffeisenbank Schänis-Amden Genossenschaft"
+  },
+  "RAIFCH22D03": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D04": {
+   "address": "Äugstisriet 7",
+   "city": "Sennwald",
+   "country": "CH",
+   "lei": "529900WWH924AZECW181",
+   "name": "Raiffeisenbank Sennwald Genossenschaft"
+  },
+  "RAIFCH22D07": {
+   "address": "St. Gallerstrasse 20",
+   "city": "Arbon",
+   "country": "CH",
+   "lei": "529900284XV61MNGXB55",
+   "name": "Raiffeisenbank Regio Arbon Genossenschaft"
+  },
+  "RAIFCH22D13": {
+   "address": "Arneggerstrasse 2",
+   "city": "Waldkirch",
+   "country": "CH",
+   "lei": "5299001LABJU1E23ZG77",
+   "name": "Raiffeisenbank Waldkirch Genossenschaft"
+  },
+  "RAIFCH22D14": {
+   "address": "Bahnhofstrasse 9",
+   "city": "Walenstadt",
+   "country": "CH",
+   "lei": "529900NE80XUPMMHO009",
+   "name": "Raiffeisenbank Walenstadt Genossenschaft"
+  },
+  "RAIFCH22D17": {
+   "address": "Poststrasse 27",
+   "city": "Wattwil",
+   "country": "CH",
+   "lei": "529900QBIXIU49PHCV19",
+   "name": "Raiffeisenbank Mittleres Toggenburg Genossenschaft"
+  },
+  "RAIFCH22D19": {
+   "address": "Poststrasse 1",
+   "city": "Widnau",
+   "country": "CH",
+   "lei": "529900KC6YHRIZ1DZQ19",
+   "name": "Raiffeisenbank Mittelrheintal Genossenschaft"
+  },
+  "RAIFCH22D20": {
+   "address": "Bronschhoferstrasse 11",
+   "city": "Wil SG 1",
+   "country": "CH",
+   "lei": "529900O5PZTPMCKSGK77",
+   "name": "Raiffeisenbank Wil und Umgebung Genossenschaft"
+  },
+  "RAIFCH22D22": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D23": {
+   "address": "Im Zentrum 1",
+   "city": "Wittenbach",
+   "country": "CH",
+   "lei": "529900T5DJ0RBWKOEN69",
+   "name": "Raiffeisenbank Wittenbach-Häggenschwil Genossenschaft"
+  },
+  "RAIFCH22D24": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D25": {
+   "address": "Magdenauerstrasse 1",
+   "city": "Flawil",
+   "country": "CH",
+   "lei": "529900OVGP59TX4WXV96",
+   "name": "Raiffeisenbank Flawil-Degersheim-Mogelsberg-Oberuzwil Genossenschaft"
+  },
+  "RAIFCH22D51": {
+   "address": "Postplatz 5",
+   "city": "Schwyz",
+   "country": "CH",
+   "lei": "529900F9QZ6J6QTGKG49",
+   "name": "Raiffeisenbank Rigi Genossenschaft"
+  },
+  "RAIFCH22D56": {
+   "address": "Churerstrasse 42",
+   "city": "Pfäffikon SZ",
+   "country": "CH",
+   "lei": "5299005O6BGX8UAPV308",
+   "name": "Raiffeisenbank Region linker Zürichsee Genossenschaft"
+  },
+  "RAIFCH22D58": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D60": {
+   "address": "Hauptstrasse 48",
+   "city": "Muotathal",
+   "country": "CH",
+   "lei": "529900CLL4PBK0A62Q47",
+   "name": "Raiffeisenbank Muotathal Genossenschaft"
+  },
+  "RAIFCH22D61": {
+   "address": "Hauptstrasse 19",
+   "city": "Einsiedeln",
+   "country": "CH",
+   "lei": "529900YD94E41RK1OQ40",
+   "name": "Raiffeisenbank Einsiedeln-Ybrig Genossenschaft"
+  },
+  "RAIFCH22D63": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D71": {
+   "address": "Bahnhofstrasse 14",
+   "city": "Altnau",
+   "country": "CH",
+   "lei": "52990061UDST3EH9OS85",
+   "name": "Raiffeisenbank Regio Altnau Genossenschaft"
+  },
+  "RAIFCH22D73": {
+   "address": "Kirchstrasse 13",
+   "city": "Amriswil",
+   "country": "CH",
+   "lei": "529900P1AMZOAE4L5Y83",
+   "name": "Raiffeisenbank Amriswil Bischofszell Genossenschaft"
+  },
+  "RAIFCH22D77": {
+   "address": "Gemeindeplatz 3",
+   "city": "Aadorf",
+   "country": "CH",
+   "lei": "529900VUW89004ZHON08",
+   "name": "Raiffeisenbank Aadorf Genossenschaft"
+  },
+  "RAIFCH22D78": {
+   "address": "Hauptstrasse 10",
+   "city": "Bichelsee",
+   "country": "CH",
+   "lei": "529900J72MSQ0EFT9U38",
+   "name": "Raiffeisenbank am Bichelsee Genossenschaft"
+  },
+  "RAIFCH22D79": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D80": {
+   "address": "Bahnhofstrasse 12",
+   "city": "Weinfelden",
+   "country": "CH",
+   "lei": "529900AP5AUVVGCEYT06",
+   "name": "Raiffeisenbank Mittelthurgau Genossenschaft"
+  },
+  "RAIFCH22D81": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22D82": {
+   "address": "Frauenfelderstrasse 4",
+   "city": "Eschenz",
+   "country": "CH",
+   "lei": "529900J1L42WID8DBF43",
+   "name": "Raiffeisenbank Untersee-Rhein Genossenschaft"
+  },
+  "RAIFCH22D84": {
+   "address": "Zürcherstrasse 162",
+   "city": "Frauenfeld",
+   "country": "CH",
+   "lei": "5299009C24ZQP9EOIL80",
+   "name": "Raiffeisenbank Frauenfeld Genossenschaft"
+  },
+  "RAIFCH22D98": {
+   "address": "Amriswilerstrasse 2a",
+   "city": "Neukirch (Egnach)",
+   "country": "CH",
+   "lei": "529900SSJZMR2ODDMS21",
+   "name": "Raiffeisenbank Neukirch-Romanshorn Genossenschaft"
+  },
+  "RAIFCH22E01": {
+   "address": "Hauptstrasse 35",
+   "city": "Pfyn",
+   "country": "CH",
+   "lei": "529900I9U5LLPP1JND91",
+   "name": "Raiffeisenbank Seerücken Genossenschaft"
+  },
+  "RAIFCH22E02": {
+   "address": "Wilerstrasse 4",
+   "city": "Sirnach",
+   "country": "CH",
+   "lei": "529900DP37MFZQ93O585",
+   "name": "Raiffeisenbank Regio Sirnach Genossenschaft"
+  },
+  "RAIFCH22E03": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E09": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E11": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E12": {
+   "address": "Hauptstrasse 67",
+   "city": "Tägerwilen",
+   "country": "CH",
+   "lei": "529900Z61CLEFCNWI039",
+   "name": "Raiffeisenbank Tägerwilen Genossenschaft"
+  },
+  "RAIFCH22E14": {
+   "address": "Hauptstrasse 10",
+   "city": "Tobel",
+   "country": "CH",
+   "lei": "52990061SQ78XUWKFC77",
+   "name": "Raiffeisenbank Münchwilen-Tobel Genossenschaft"
+  },
+  "RAIFCH22E31": {
+   "address": "Lehnplatz 20",
+   "city": "Altdorf UR",
+   "country": "CH",
+   "lei": "5299003A0V4Q2UNTWY33",
+   "name": "Raiffeisenbank Urnerland Genossenschaft"
+  },
+  "RAIFCH22E32": {
+   "address": "Klausenstrasse 146",
+   "city": "Bürglen UR",
+   "country": "CH",
+   "lei": "5299002TR6OB9NRI4Q93",
+   "name": "Raiffeisenbank Schächental Genossenschaft"
+  },
+  "RAIFCH22E52": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E54": {
+   "address": "Bahnhofplatz",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900U3LBQKEUD6P822",
+   "name": "Raiffeisenbank Zug Genossenschaft"
+  },
+  "RAIFCH22E55": {
+   "address": "Sinserstrasse 1",
+   "city": "Cham",
+   "country": "CH",
+   "lei": "529900TK9GJT86NPMO39",
+   "name": "Raiffeisenbank Cham-Steinhausen Genossenschaft"
+  },
+  "RAIFCH22E56": {
+   "address": "Luzernerstrasse 2",
+   "city": "Rotkreuz",
+   "country": "CH",
+   "lei": "5299007M3UFJHH2OCO76",
+   "name": "Raiffeisenbank Hünenberg-Risch Genossenschaft"
+  },
+  "RAIFCH22E57": {
+   "address": "Neudorfstrasse 4",
+   "city": "Menzingen",
+   "country": "CH",
+   "lei": "529900LWNE0LH1IWBR53",
+   "name": "Raiffeisenbank Menzingen-Neuheim Genossenschaft"
+  },
+  "RAIFCH22E59": {
+   "address": "Zugerstrasse 24",
+   "city": "Unterägeri",
+   "country": "CH",
+   "lei": "5299002NK7P7YMZH3W76",
+   "name": "Raiffeisenbank Region Ägerital-Sattel Genossenschaft"
+  },
+  "RAIFCH22E61": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E71": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Uster",
+   "country": "CH",
+   "lei": "529900CIUCVZH5QSZI20",
+   "name": "Raiffeisenbank Zürcher Oberland Genossenschaft"
+  },
+  "RAIFCH22E72": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22E74": {
+   "address": "Flughafenstrasse 1",
+   "city": "Kloten",
+   "country": "CH",
+   "lei": "529900LMEVDTB8H5V931",
+   "name": "Raiffeisenbank Zürich Flughafen Genossenschaft"
+  },
+  "RAIFCH22E75": {
+   "address": "Bahnhofstrasse 15",
+   "city": "Bülach",
+   "country": "CH",
+   "lei": "529900USAR2TBSAT3180",
+   "name": "Raiffeisenbank Züri-Unterland Genossenschaft"
+  },
+  "RAIFCH22E77": {
+   "address": "Bahnhofstrasse 1",
+   "city": "Wallisellen",
+   "country": "CH",
+   "lei": "52990005B605IAV7XH83",
+   "name": "Raiffeisenbank Region Glatt Genossenschaft"
+  },
+  "RAIFCH22E81": {
+   "address": "Bahnhofstrasse 20",
+   "city": "Männedorf",
+   "country": "CH",
+   "lei": "529900EFYA0CF8Y9DS61",
+   "name": "Raiffeisenbank rechter Zürichsee Genossenschaft"
+  },
+  "RAIFCH22E91": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22INV": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22RNL": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22STR": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH22XXX": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RAIFCH2BXXX": {
+   "address": "Raiffeisenplatz 4",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "5299006GIHQ1ELISCV48",
+   "name": "Raiffeisen Schweiz Genossenschaft"
+  },
+  "RBABCH22180": {
+   "address": "Grand-Rue 22",
+   "city": "Le Sentier",
+   "country": "CH",
+   "lei": "529900ZS7E16R40BLF78",
+   "name": "CREDIT MUTUEL DE LA VALLEE SA"
+  },
+  "RBABCH22182": {
+   "address": "Rue du Temple 2",
+   "city": "Cossonay-Ville",
+   "country": "CH",
+   "lei": "529900R2AIO0GH60QP03",
+   "name": "Caisse d'Epargne de Cossonay société coopérative"
+  },
+  "RBABCH22186": {
+   "address": "Mariahilfstrasse 4",
+   "city": "Tafers",
+   "country": "CH",
+   "lei": "529900OVH1ODIG17G394",
+   "name": "Sparkasse Sense"
+  },
+  "RBABCH22240": {
+   "address": "Grand-Rue 45",
+   "city": "Courtelary",
+   "country": "CH",
+   "lei": "5299005836HGV8BXL420",
+   "name": "Caisse d'Epargne Courtelary SA"
+  },
+  "RBABCH22313": {
+   "address": "Kirchgasse 2",
+   "city": "Sumiswald",
+   "country": "CH",
+   "lei": "529900B5FUWVY9HWTE49",
+   "name": "Bernerland Bank AG"
+  },
+  "RBABCH22342": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Saanen",
+   "country": "CH",
+   "lei": "529900J81YR2R3UHBO95",
+   "name": "SB Saanen Bank AG"
+  },
+  "RBABCH22363": {
+   "address": "Dorfplatz 5",
+   "city": "Münsingen",
+   "country": "CH",
+   "lei": "529900SFWVNNIY7CMA63",
+   "name": "Bank SLM AG"
+  },
+  "RBABCH22374": {
+   "address": "Grabenstrasse 7",
+   "city": "Riggisberg",
+   "country": "CH",
+   "lei": "5299001T71GMIEZTI763",
+   "name": "Spar+Leihkasse Riggisberg AG"
+  },
+  "RBABCH22387": {
+   "address": "Affolternstrasse 14",
+   "city": "Weier im Emmental",
+   "country": "CH",
+   "lei": "506700CMFC953407D254",
+   "name": "Ersparniskasse Affoltern i.E. AG"
+  },
+  "RBABCH22428": {
+   "address": "Baslerstrasse 1",
+   "city": "Oftringen",
+   "country": "CH",
+   "lei": "529900C94KAJZ8QNZS09",
+   "name": "Clientis Sparkasse Oftringen Genossenschaft"
+  },
+  "RBABCH22434": {
+   "address": "Goldgasse 11",
+   "city": "Balsthal",
+   "country": "CH",
+   "lei": "529900O04OQ6YRVVPS42",
+   "name": "Clientis Bank im Thal AG"
+  },
+  "RBABCH22450": {
+   "address": "Stadthausstrasse 1",
+   "city": "Huttwil",
+   "country": "CH",
+   "lei": "529900J6RQNQTDH33M50",
+   "name": "Bank Oberaargau AG"
+  },
+  "RBABCH22575": {
+   "address": "Hauptstrasse 10",
+   "city": "Küttigen",
+   "country": "CH",
+   "lei": "529900TQ8RXFBYQ88E40",
+   "name": "Clientis Bank Aareland AG"
+  },
+  "RBABCH22588": {
+   "address": "Dorfstrasse 476",
+   "city": "Kirchleerau",
+   "country": "CH",
+   "lei": "967600FPASDYXJM52J22",
+   "name": "Bank Leerau Genossenschaft"
+  },
+  "RBABCH22633": {
+   "address": "Herrengasse 23",
+   "city": "Schwyz",
+   "country": "CH",
+   "lei": "529900MHMTR8ADX7DQ44",
+   "name": "Sparkasse Schwyz AG"
+  },
+  "RBABCH22670": {
+   "address": "Hauptstrasse 32",
+   "city": "Schüpfheim",
+   "country": "CH",
+   "lei": "52990000WOFHKWWVIB68",
+   "name": "Clientis Entlebucher Bank AG"
+  },
+  "RBABCH22807": {
+   "address": "Bahnhofstrasse 25",
+   "city": "Schwanden GL",
+   "country": "CH",
+   "lei": "529900P4N3TTZSVJWB13",
+   "name": "GRB Glarner Regionalbank Genossenschaft"
+  },
+  "RBABCH22814": {
+   "address": "Zugerstrasse 18",
+   "city": "Wädenswil",
+   "country": "CH",
+   "lei": "529900WRQ60WJBKXJX23",
+   "name": "Sparcassa 1816 Genossenschaft"
+  },
+  "RBABCH22824": {
+   "address": "Seestrasse 87",
+   "city": "Horgen",
+   "country": "CH",
+   "lei": "967600VV519TK5MBYL72",
+   "name": "BANK ZIMMERBERG AG"
+  },
+  "RBABCH22830": {
+   "address": "Rämistrasse 23",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900P6SD81BMQ6A808",
+   "name": "Lienhardt & Partner Privatbank Zürich AG"
+  },
+  "RBABCH22835": {
+   "address": "Münsterplatz 34",
+   "city": "Schaffhausen",
+   "country": "CH",
+   "lei": "5299000S63ZHKNGGOW84",
+   "name": "Ersparniskasse Schaffhausen AG"
+  },
+  "RBABCH22850": {
+   "address": "Spitalstrasse 2",
+   "city": "Wetzikon ZH",
+   "country": "CH",
+   "lei": "529900YZYUFJCOV15I36",
+   "name": "Bank Avera Genossenschaft"
+  },
+  "RBABCH22858": {
+   "address": "Klettgauerplatz 3 - 5",
+   "city": "Neunkirch",
+   "country": "CH",
+   "lei": "529900RYUY2DYU3FTM44",
+   "name": "BS Bank Schaffhausen AG"
+  },
+  "RBABCH22866": {
+   "address": "Bahnhofstrasse 32",
+   "city": "Thayngen",
+   "country": "CH",
+   "lei": "506700VHN0FVT4579355",
+   "name": "Spar- und Leihkasse Thayngen AG"
+  },
+  "RBABCH22875": {
+   "address": "Hauptstrasse 12",
+   "city": "Oberstammheim",
+   "country": "CH",
+   "lei": "96760064ZSQE5N0MHY87",
+   "name": "Leihkasse Stammheim AG"
+  },
+  "RBABCH22877": {
+   "address": "Lindenplatz 3",
+   "city": "Elgg",
+   "country": "CH",
+   "lei": "967600QF1KZEW3U4WY37",
+   "name": "Zürcher Landbank AG"
+  },
+  "RBABCH22888": {
+   "address": "Bankstrasse 21",
+   "city": "Uster",
+   "country": "CH",
+   "lei": "529900A1GIT6MZSBXS42",
+   "name": "Bank BSU Genossenschaft"
+  },
+  "RBABCH22935": {
+   "address": "Wiesentalstrasse 7",
+   "city": "Oberuzwil",
+   "country": "CH",
+   "lei": "529900PL6XYQZVFROO14",
+   "name": "Clientis Bank Oberuzwil AG"
+  },
+  "RBABCH22955": {
+   "address": "Harfengrund 2",
+   "city": "Kirchberg",
+   "country": "CH",
+   "lei": "529900TGF8GKLPJB7Y92",
+   "name": "Clientis Bank Toggenburg AG"
+  },
+  "RBABCH22964": {
+   "address": "Mitteldorfstrasse 48",
+   "city": "Zuzwil SG",
+   "country": "CH",
+   "lei": "967600C6IMYXFOD6LS90",
+   "name": "Bank in Zuzwil AG"
+  },
+  "RBABCH22977": {
+   "address": "Kapplerstrasse 21",
+   "city": "Ebnat-Kappel",
+   "country": "CH",
+   "lei": "529900DT4QEW4WZ38J40",
+   "name": "Clientis Bank Thur Genossenschaft"
+  },
+  "RBABCH22980": {
+   "address": "Rorschacherstrasse 9",
+   "city": "Altstätten SG",
+   "country": "CH",
+   "lei": "529900I9H71FKUR6ZQ37",
+   "name": "Biene Bank im Rheintal Genossenschaft"
+  },
+  "RBABCH22BBO": {
+   "address": "Hauptstrasse 115",
+   "city": "Brienz BE",
+   "country": "CH",
+   "lei": "529900A9UJMU4U9UPI69",
+   "name": "BBO Bank Brienz Oberhasli AG"
+  },
+  "RBABCH22BGA": {
+   "address": "Bahnhofstrasse 2",
+   "city": "Schwarzenburg",
+   "country": "CH",
+   "lei": "529900LSDO2YMUQHJN26",
+   "name": "Bank Gantrisch Genossenschaft"
+  },
+  "RBABCH22BKT": {
+   "address": "Gotthardstrasse 14",
+   "city": "Thalwil",
+   "country": "CH",
+   "lei": "529900UTGB1QPBV0OJ50",
+   "name": "Bank Thalwil Genossenschaft"
+  },
+  "RBABCH22BSD": {
+   "address": "Bahnhofstrasse 29",
+   "city": "Dielsdorf",
+   "country": "CH",
+   "lei": "529900GBD2RL2336HW23",
+   "name": "Bezirks-Sparkasse Dielsdorf Genossenschaft"
+  },
+  "RBABCH22CLI": {
+   "address": "Gurtengasse 6",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "506700R257QJ4009Q870",
+   "name": "Clientis AG"
+  },
+  "RBABCH22DCB": {
+   "address": "Schauplatzgasse 21",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "5299002SVVSIGCJUJD10",
+   "name": "DC Bank AG"
+  },
+  "RBABCH22EEK": {
+   "address": "Amthausgasse 14",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900BA9BUPKAWQI988",
+   "name": "Bank EEK AG"
+  },
+  "RBABCH22EKI": {
+   "address": "Rosenstrasse 1",
+   "city": "Interlaken",
+   "country": "CH",
+   "lei": "529900LQFK49TAVH1K25",
+   "name": "Bank EKI Genossenschaft"
+  },
+  "RBABCH22EKR": {
+   "address": "Dorfstrasse 19",
+   "city": "Rüeggisberg",
+   "country": "CH",
+   "lei": "5299000IAR4QH77EHH75",
+   "name": "Ersparniskasse Rüeggisberg Genossenschaft"
+  },
+  "RBABCH22SLB": {
+   "address": "Hauptstrasse 4",
+   "city": "Lüterswil",
+   "country": "CH",
+   "lei": "529900KFLMXR1ZS11D33",
+   "name": "Spar- und Leihkasse Bucheggberg AG"
+  },
+  "RBABCH22VLH": {
+   "address": "Mattenstrasse 8",
+   "city": "Gümligen",
+   "country": "CH",
+   "lei": "529900W8P1FJ678QLL10",
+   "name": "Entris Banking AG"
+  },
+  "RBABCH22XXX": {
+   "address": "Mattenstrasse 8",
+   "city": "Gümligen",
+   "country": "CH",
+   "lei": "529900W8P1FJ678QLL10",
+   "name": "Entris Banking AG"
+  },
+  "RBOSCHZHXXX": {
+   "address": "LERCHENSTRASSE 18",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "213800FUO17YIR2VY530",
+   "name": "NATWEST SERVICES (SWITZERLAND) AG"
+  },
+  "REHVCH22XXX": {
+   "address": "Breichtenstrasse 2-4",
+   "city": "Muri b. Bern",
+   "country": "CH",
+   "lei": "5299005715LEN23XTE56",
+   "name": "REHAU Verwaltungszentrale AG"
+  },
+  "REICCH22XXX": {
+   "address": "Rütligasse 1",
+   "city": "Luzern",
+   "country": "CH",
+   "lei": "529900QRKPW5SUTHBY36",
+   "name": "Reichmuth & Co."
+  },
+  "REISCHZ1XXX": {
+   "address": "ZOLLSTRASSE 17",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "5493009U9WGUNLD67175",
+   "name": "RESPONSABILITY INVESTMENTS AG"
+  },
+  "RENLCHG1XXX": {
+   "address": "Rue du Général-DUFOUR 15",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067005N0Y41IH8A9552",
+   "name": "Renalco SA"
+  },
+  "RENOCH22XXX": {
+   "address": "Avenue de Rhodanie 48",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "5299009K1FINARYDEC72",
+   "name": "Renault Finance SA"
+  },
+  "REPWCH23XXX": {
+   "address": "na",
+   "city": "Brusio",
+   "country": "CH",
+   "lei": "5493006RFWWJFJNR9D16",
+   "name": "Repower AG"
+  },
+  "REYLCHGGXXX": {
+   "address": "Rue du Rhône 4",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300KRHG5GM7DXKE41",
+   "name": "Intesa Sanpaolo Wealth Management SA"
+  },
+  "RIEHCH22XXX": {
+   "address": "Klosterstrasse 20",
+   "city": "Winterthur",
+   "country": "CH",
+   "lei": "529900SNR4JQCSACBN29",
+   "name": "Rieter Holding AG"
+  },
+  "RIFZCH22XXX": {
+   "address": "Friedmattstrasse 5",
+   "city": "Reiden",
+   "country": "CH",
+   "lei": "529900NO0N0HVGMU8Q88",
+   "name": "Daliso Finanz AG"
+  },
+  "RISACH22XXX": {
+   "address": "ROUTE DES BICHES 10",
+   "city": "VILLARS-SUR-GLANE",
+   "country": "CH",
+   "lei": "549300X7ND28G0C7P676",
+   "name": "RICHEMONT INTERNATIONAL SA"
+  },
+  "RJAACHG1XXX": {
+   "address": "C/O CT CORPORATION SYSTEM",
+   "city": "PLANTATION",
+   "country": "US",
+   "lei": "U4ONQX15J3RO8XCKE979",
+   "name": "RAYMOND JAMES & ASSOCIATES, INC."
+  },
+  "RKBZCHZZXXX": {
+   "address": "Zollikerstrasse 183",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "52990002BY85ORK97W78",
+   "name": "GPB (Schweiz) AG"
+  },
+  "RMAMCHZ1XXX": {
+   "address": "Huobstrasse 3",
+   "city": "Pfaffikon",
+   "country": "CH",
+   "lei": "549300VS3YG3J725UB88",
+   "name": "Man Investments (CH) AG"
+  },
+  "RMCOCHBBXXX": {
+   "address": "Hirzbodenweg 103",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900XILOLX04BJAK32",
+   "name": "Remaco Asset Management AG"
+  },
+  "ROCHCHBBXXX": {
+   "address": "Grenzacherstr. 122",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "54930072MOPPCS6V6846",
+   "name": "Roche Finanz AG"
+  },
+  "ROCHCHBHXXX": {
+   "address": "Grenzacherstr. 124",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "549300U41AUUVOAAOB37",
+   "name": "Roche Holding AG"
+  },
+  "ROMSCHZ1XXX": {
+   "address": "Claridenstrasse 22",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "391200QE5GMRZIAJBX29",
+   "name": "Rossier, Mari & Associates AG"
+  },
+  "ROTACHZZXXX": {
+   "address": "Zollikerstrasse 181",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300ZQJQ5GQRDOBE68",
+   "name": "Rothschild & Co Bank AG"
+  },
+  "RSOSCH22XXX": {
+   "address": "Westbahnhofstrasse 11",
+   "city": "Solothurn",
+   "country": "CH",
+   "lei": "529900CR7KJ51NJM9U32",
+   "name": "Regiobank Solothurn AG"
+  },
+  "RUBLCHZ1XXX": {
+   "address": "Place des Bergues 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900BXKPMXQTRE1V05",
+   "name": "Deutsche Bank (Suisse) SA"
+  },
+  "SADZCHBBXXX": {
+   "address": "CENTRALBAHNSTRASSE 4",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300X7ELPSP81ATF17",
+   "name": "SANDOZ AG"
+  },
+  "SAHHCHZ2XXX": {
+   "address": "Bellerivestrasse 245",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "50670061H68LI9ZYF622",
+   "name": "SR Saphirstein AG"
+  },
+  "SARACHBBXXX": {
+   "address": "ELISABETHENSTR. 62",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "5493008LFIYZKT5TJ445",
+   "name": "BANK J. SAFRA SARASIN AG"
+  },
+  "SATNCHGEXXX": {
+   "address": "La Voie-Creuse 14",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "25490034N24IWYJ5YO77",
+   "name": "Santen SA"
+  },
+  "SAXOCHZHXXX": {
+   "address": "The Circle 38",
+   "city": "Kloten",
+   "country": "CH",
+   "lei": "529900EV6BXWNSFD7E06",
+   "name": "SAXO BANK (SCHWEIZ) AG"
+  },
+  "SAXYCH22XXX": {
+   "address": "Maneggstrasse 33",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "2549005V2JZJUOQENP39",
+   "name": "XY SA"
+  },
+  "SBBSCH22XXX": {
+   "address": "Hilfikerstrasse 1",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900L444MQCT0G8234",
+   "name": "Schweizerische Bundesbahnen SBB"
+  },
+  "SBHLCH22XXX": {
+   "address": "ROUTE DE FRIBOURG 5",
+   "city": "MARLY",
+   "country": "CH",
+   "lei": "549300EI5FYS66P5X709",
+   "name": "SBM HOLDING INC. S.A."
+  },
+  "SBPICH22XXX": {
+   "address": "Neuhofstrasse 22",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "506700N190A2ZO68OU44",
+   "name": "Swissblock Capital AG"
+  },
+  "SBTICH22XXX": {
+   "address": "Piazza Collegiata",
+   "city": "Bellinzona",
+   "country": "CH",
+   "lei": "549300HSWKGX7HDSBC31",
+   "name": "Società Bancaria Ticinese SA"
+  },
+  "SCOPCHBBXXX": {
+   "address": "Gartenstr. 56",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "52990023MBTKMWOODJ44",
+   "name": "Scobag Privatbank AG"
+  },
+  "SCRYCH22XXX": {
+   "address": "Kolinplatz 15",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "506700VOSO71M0RP3879",
+   "name": "AMINA Bank AG"
+  },
+  "SCVUCH22XXX": {
+   "address": "Route du Tabary 1",
+   "city": "Vernayaz",
+   "country": "CH",
+   "lei": "9845008145APB3369408",
+   "name": "SOS Cash & Value SA"
+  },
+  "SECTCHZ1XXX": {
+   "address": "GIESSHÜBELSTRASSE 30",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "549300HZL4BUX1HYKS61",
+   "name": "SAMSUNG ELECTRONICS SWITZERLAND GMBH"
+  },
+  "SEGECHG1XXX": {
+   "address": "Rue Pécolat 1",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700IA436L05KW1277",
+   "name": "Bruellan SA"
+  },
+  "SELVCHGGXXX": {
+   "address": "Rue du Grutli 4",
+   "city": "Geneva",
+   "country": "CH",
+   "lei": "254900NVFODGT85EPI26",
+   "name": "SELVI & Cie SA"
+  },
+  "SETSCHG1XXX": {
+   "address": "Via F. Pelli 13",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "213800QVGEFMX9PQ1679",
+   "name": "SECTRAM PARTNERS SA"
+  },
+  "SFASCHG2XXX": {
+   "address": "Rue Arnold Winkelried 6",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "5067008PC678QNYT3T13",
+   "name": "Swiss Finance Alliance SCM"
+  },
+  "SFBFCH22XXX": {
+   "address": "Seefeldstrasse 215",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "391200UYIQFHAXVCC621",
+   "name": "Helvetische Bank AG"
+  },
+  "SHKBCH2SXXX": {
+   "address": "Vorstadt 53",
+   "city": "Schaffhausen",
+   "country": "CH",
+   "lei": "529900CTGVH1O8WHQS63",
+   "name": "Schaffhauser Kantonalbank"
+  },
+  "SIHOCH22XXX": {
+   "address": "Untere Brühlstrasse 4",
+   "city": "Zofingen",
+   "country": "CH",
+   "lei": "506700J9QD6IF3937W06",
+   "name": "Siegfried Holding AG"
+  },
+  "SIRUCH21XXX": {
+   "address": "Bundesplatz 1",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900UZILI1AJ8OX456",
+   "name": "SIGNAL IDUNA Rückversicherungs AG"
+  },
+  "SITOCHZZXXX": {
+   "address": "Baarerstrasse 101",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "549300M249TNCC8WN963",
+   "name": "Starr International Company, Inc."
+  },
+  "SIWMCH21XXX": {
+   "address": "Via Franscini 30",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "254900VXU3DYMN6THR85",
+   "name": "Sinergia Wealth Management SA"
+  },
+  "SLAMCHZZXXX": {
+   "address": "General-Guisan-Quai 40",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "549300ABJLDZPUHJM092",
+   "name": "Swiss Life Asset Management AG"
+  },
+  "SLGUCH2MXXX": {
+   "address": "Dorfstrasse 19",
+   "city": "Mühlethurnen",
+   "country": "CH",
+   "lei": "5067006D30SR8W435160",
+   "name": "Spar + Leihkasse Gürbetal AG"
+  },
+  "SMSACH22XXX": {
+   "address": "Bundesgasse 35",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "391200JYV76KP0BMYB05",
+   "name": "Schweizerische Mobiliar Asset Management AG"
+  },
+  "SNBZCHZZXXX": {
+   "address": "Bundesplatz 1",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "LKAJX4ZOK2R6D9THVO59",
+   "name": "Schweizerische Nationalbank"
+  },
+  "SNDLCH22XXX": {
+   "address": "Seestrasse 55",
+   "city": "Hergiswil NW",
+   "country": "CH",
+   "lei": "5299007DRLI319H7Q933",
+   "name": "Schindler Holding AG"
+  },
+  "SONCCHZ2XXX": {
+   "address": "Seefeldstrasse 283",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "5067004CU3Z1N6IVI782",
+   "name": "SONECT AG"
+  },
+  "SONOCHZZXXX": {
+   "address": "Laubisrütistrasse 28",
+   "city": "Stäfa",
+   "country": "CH",
+   "lei": "529900LOBXKDNHDSBL87",
+   "name": "Sonova AG"
+  },
+  "SOSUCHGGXXX": {
+   "address": "route de l'Aéroport 29",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300IHXG0F2386L588",
+   "name": "Solevo Suisse SA"
+  },
+  "SOTDCHGGXXX": {
+   "address": "Rue du Rhône 40",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "549300LYNZDH07L9NG18",
+   "name": "SOCAR Trading SA"
+  },
+  "SOVRCH21XXX": {
+   "address": "HINTERBERGSTRASSE 16",
+   "city": "STEINHAUSEN",
+   "country": "CH",
+   "lei": "213800CS5FNII1SF4S30",
+   "name": "SOLEN VERSICHERUNGEN AG"
+  },
+  "SPOACH22XXX": {
+   "address": "Feldlistrasse 2",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "391200U6TZE68CJAXY77",
+   "name": "Sportradar AG"
+  },
+  "SRAGCHZ1XXX": {
+   "address": "Rigistrasse 60",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "254900G3QDJ3QB83GW94",
+   "name": "Swiss Rock Asset Management AG"
+  },
+  "SRAICH22XXX": {
+   "address": "Ernst-Stadler-Strasse 1",
+   "city": "Bussnang",
+   "country": "CH",
+   "lei": "506700781XDET0A89669",
+   "name": "Stadler Rail AG"
+  },
+  "SSAACHZ1XXX": {
+   "address": "Josefstrasse 218",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900GMYO986VEWIQ64",
+   "name": "Robeco Schweiz AG"
+  },
+  "SSBECHZZXXX": {
+   "address": "Hansastr. 29a",
+   "city": "München",
+   "country": "DE",
+   "lei": "ZMHGNT7ZPKZ3UFZ8EO46",
+   "name": "State Street Bank International GmbH"
+  },
+  "SSENCHG1XXX": {
+   "address": "Rue Albert-Gos 3",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700RDEU753B0G2604",
+   "name": "Sept Finance SA"
+  },
+  "STCWCHG1XXX": {
+   "address": "5 SQUARE DE L’ACADÉMIE",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "213800UIS63NQUVUIY40",
+   "name": "STANHOPE CAPITAL (SWITZERLAND) SA"
+  },
+  "STHOCHBBXXX": {
+   "address": "Peter Merian-Weg 12",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "50670046ML5FVIM60Z37",
+   "name": "Straumann Holding AG"
+  },
+  "SUAACH22XXX": {
+   "address": "FLUHMATTSTRASSE 1",
+   "city": "LUZERN",
+   "country": "CH",
+   "lei": "FXTQ4ZPKCKHOYH68QD94",
+   "name": "SUVA"
+  },
+  "SULICH22XXX": {
+   "address": "SPITALSTRASSE 5",
+   "city": "SCHAFFHAUSEN",
+   "country": "CH",
+   "lei": "549300HE1YLI2F7GWC55",
+   "name": "UNILEVER FINANCE INTERNATIONAL AG"
+  },
+  "SULZCHZZXXX": {
+   "address": "Neuwiesenstrasse 15",
+   "city": "Winterthur",
+   "country": "CH",
+   "lei": "529900NZ6MAST5IJF669",
+   "name": "Sulzer AG"
+  },
+  "SUVECH22XXX": {
+   "address": "FLUHMATTSTRASSE 1",
+   "city": "LUZERN",
+   "country": "CH",
+   "lei": "54930066YLDY7B37IL06",
+   "name": "PENSIONSKASSE SUVA"
+  },
+  "SWBTCH21XXX": {
+   "address": "Kramgasse 4",
+   "city": "Grosshöchstetten",
+   "country": "CH",
+   "lei": "506700OXMNP2C1EM7109",
+   "name": "Swiss Bankers Prepaid Services AG"
+  },
+  "SWCOCH21XXX": {
+   "address": "Alte Tiefenaustrasse 6",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "5493005SL9HHOXS3B739",
+   "name": "Swisscom AG"
+  },
+  "SWFPCH22XXX": {
+   "address": "SEEFELDSTRASSE 275",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "213800Y8V239PBU4SY21",
+   "name": "SWISS FINANCE & PROPERTY AG"
+  },
+  "SWGOCH21XXX": {
+   "address": "faubourg de l'Hôpital 3",
+   "city": "Neuchâtel",
+   "country": "CH",
+   "lei": "529900NTES2LEON1JZ55",
+   "name": "The Swatch Group AG"
+  },
+  "SWHCCHB1XXX": {
+   "address": "Schuztzengasse 3",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "254900ZSTA35MD5T8685",
+   "name": "Tell AG"
+  },
+  "SWIPCHZHXXX": {
+   "address": "Bahnhofstrasse 9",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "TKPE0FGSGCIV1TZ04B42",
+   "name": "Swisscanto Fondsleitung AG"
+  },
+  "SWQBCHZZXXX": {
+   "address": "Chemin de la Crétaux 33",
+   "city": "Gland",
+   "country": "CH",
+   "lei": "H6IQ3SWWWBLDBI06ZX04",
+   "name": "Swissquote Bank SA"
+  },
+  "SWRECHZHXXX": {
+   "address": "MYTHENQUAI 60",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300WZRVQERM819Z90",
+   "name": "SCHWEIZERISCHE RÜCKVERSICHERUNGS-GESELLSCHAFT AG"
+  },
+  "SYCOCHGGXXX": {
+   "address": "QUAI DES BERGUES 1",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "54930077IZ2P7FXZ1K36",
+   "name": "BANQUE SYZ SA"
+  },
+  "SYGNCHZZXXX": {
+   "address": "Uetlibergstrasse 134a",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "506700IE6GKPQ6387Y20",
+   "name": "Sygnum Bank AG"
+  },
+  "SYIMCHZ1XXX": {
+   "address": "Rämistrasse 50",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "506700203YVODYH59W27",
+   "name": "SG Value Partners AG"
+  },
+  "SYNGCHBBXXX": {
+   "address": "ROSENTALSTR. 67",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "549300EQETUY86IPEU37",
+   "name": "SYNGENTA CROP PROTECTION AG"
+  },
+  "TARSCHGGXXX": {
+   "address": "Place Ruth-BÖSIGER 6",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "506700HJTJ42L5IJDG59",
+   "name": "Taurus SA"
+  },
+  "TDISCH21XXX": {
+   "address": "Route Des Avouillons 30",
+   "city": "Nyon",
+   "country": "CH",
+   "lei": "54930086C2A28TTZ1J73",
+   "name": "TD SYNNEX International Sàrl"
+  },
+  "TEANCH2MXXX": {
+   "address": "Seestrasse 103",
+   "city": "Männedorf",
+   "country": "CH",
+   "lei": "5299002FA787L9H7J728",
+   "name": "Tecan Trading AG"
+  },
+  "TETRCH22XXX": {
+   "address": "RUE DES REMPARTS 2",
+   "city": "LUTRY",
+   "country": "CH",
+   "lei": "549300FQUWVUPJ3L1W28",
+   "name": "FREEMONT MANAGEMENT SA"
+  },
+  "TGFSCH22XXX": {
+   "address": "chemin du Pommier 40",
+   "city": "Le Grand-Saconnex",
+   "country": "CH",
+   "lei": "506700NMJ9C9FK4Y1116",
+   "name": "The Global Fund to fight Aids, Tuberculosis and Malaria (The Global Fund)"
+  },
+  "THEOCH26XXX": {
+   "address": "Weidenstrasse 27",
+   "city": "Münchenstein",
+   "country": "CH",
+   "lei": "5067007Z8P55CQZ20C27",
+   "name": "Primeo Holding AG"
+  },
+  "TIGRCH21XXX": {
+   "address": "BAHNHOFSTRASSE 32",
+   "city": "ZUG",
+   "country": "CH",
+   "lei": "549300XGLJDDSAC1Q092",
+   "name": "TIBERIUS GROUP AG"
+  },
+  "TKZHCHZZXXX": {
+   "address": "Hardturmstrasse 201",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "89450079FYPTZNU4JA50",
+   "name": "SIX Interbank Clearing AG"
+  },
+  "TMBECH22XXX": {
+   "address": "Gubelstrasse 28",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "549300KKMY8XC2HPZ142",
+   "name": "IBKR Financial Services AG"
+  },
+  "TMSRCHG2XXX": {
+   "address": "rue de Jargonnant 2",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "984500E3C6BE7CB4U738",
+   "name": "TMF Services SA"
+  },
+  "TRAPCHBBXXX": {
+   "address": "Rennweg 50",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900A182M0WP32TW63",
+   "name": "Trafina Privatbank AG"
+  },
+  "TRUWCHZ2XXX": {
+   "address": "Uetlibergstrasse 132",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "5067007WGG247L4J1W26",
+   "name": "True Wealth AG"
+  },
+  "TSSWCH22XXX": {
+   "address": "Bruggerstrasse 71a",
+   "city": "Baden",
+   "country": "CH",
+   "lei": "254900RO2EXRE4XB3450",
+   "name": "Accelleron Schweiz AG"
+  },
+  "TWCACHZ1XXX": {
+   "address": "DUFOURSTRASSE 101",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300Y647UICM1NQT21",
+   "name": "TWELVE CAPITAL AG"
+  },
+  "TXBZCHZZXXX": {
+   "address": "Gartenstrasse 24",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "213800ZYT9DTU1VP2I80",
+   "name": "TradeXBank AG"
+  },
+  "TYFICH22XXX": {
+   "address": "Alte Landstrasse 411",
+   "city": "Männedorf",
+   "country": "CH",
+   "lei": "5299006NMJJ9YM9AQC83",
+   "name": "Tyrolit Finanz AG"
+  },
+  "UBPGCHGGXXX": {
+   "address": "rue du Rhône 96-98",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "IPLPO8C7P68Q5FFRI280",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA"
+  },
+  "UBSACHZZXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "254900SFTV4L52IHCW98",
+   "name": "UBS Asset Management Switzerland AG"
+  },
+  "UBSBCHZZXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UBSFCHBSXXX": {
+   "address": "10 rue du Château d'Eau",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "HWIPDOTRM1EKRPKYKH81",
+   "name": "Northern Trust Global Services SE"
+  },
+  "UBSGCHZHXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "549300SZJ9VS8SGXAN81",
+   "name": "UBS Group AG"
+  },
+  "UBSWCHZH80A": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "549300WOIFUSNYH0FL22",
+   "name": "UBS Switzerland AG"
+  },
+  "UNCECH22XXX": {
+   "address": "VIALE STEFANO FRANSCINI 22",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "213800GLP1CKLW9KFM35",
+   "name": "AXION SWISS BANK SA"
+  },
+  "UNIGCHGGXXX": {
+   "address": "Avenue De Champel 8 C",
+   "city": "Geneve",
+   "country": "CH",
+   "lei": "549300MK2UTWNN8J3M25",
+   "name": "Unigestion SA"
+  },
+  "UNMOCH22XXX": {
+   "address": "Wankdorfallee 5",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "52990086IYOTUVPJDX88",
+   "name": "United Machining Solutions AG"
+  },
+  "URKNCH22XXX": {
+   "address": "Bahnhofplatz 1",
+   "city": "Altdorf UR",
+   "country": "CH",
+   "lei": "5299002ZG5ZSOLMPJ232",
+   "name": "Urner Kantonalbank"
+  },
+  "VABECH22XXX": {
+   "address": "Bundesplatz 4",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900Z7NMGN5XV0RV34",
+   "name": "Valiant Bank AG"
+  },
+  "VACCCHG1XXX": {
+   "address": "Rue de la Rotisserie 2",
+   "city": "Geneve",
+   "country": "CH",
+   "lei": "213800QCVQCX88M5U770",
+   "name": "Valcourt SA"
+  },
+  "VAGOCH22XXX": {
+   "address": "Rütistrasse 4",
+   "city": "Haag (Rheintal)",
+   "country": "CH",
+   "lei": "529900MVFK7NVALR7Y83",
+   "name": "VAT Group AG"
+  },
+  "VAROCH2CXXX": {
+   "address": "Neuhofstrasse 22",
+   "city": "Baar",
+   "country": "CH",
+   "lei": "529900QSWOTAE2U9SD25",
+   "name": "VAROPreem AG"
+  },
+  "VEDSCHZ1XXX": {
+   "address": "OBSTGARTENSTRASSE 21",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "213800JU3395ZLRVU510",
+   "name": "BVK PERSONALVORSORGE DES KANTONS ZÜRICH"
+  },
+  "VELCCHG1XXX": {
+   "address": "Lessingstrasse 7",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "52990069A4FYABF51K72",
+   "name": "Velcor S.A."
+  },
+  "VESOCHZ1XXX": {
+   "address": "Gotthardstrasse 43",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300FM29R281J1VG65",
+   "name": "Vontobel Asset Management AG"
+  },
+  "VGCDCH21XXX": {
+   "address": "Avenue De Cour 41",
+   "city": "Lausanne",
+   "country": "CH",
+   "lei": "2549002OD3DEYB277P44",
+   "name": "VAUDOISE GENERALE, Compagnie d'Assurances SA"
+  },
+  "VITOCHGGXXX": {
+   "address": "PLACE DES BERGUES 3",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "LRTJ90BDKWYUKQ3QY816",
+   "name": "VITOL SA"
+  },
+  "VNTSCHZ1XXX": {
+   "address": "c/o Bank Vontobel AG, Gotthardstrasse 43",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900H1TZG06HV09M60",
+   "name": "Vontobel Securities AG"
+  },
+  "VOCCCH21XXX": {
+   "address": "TECHNOPARKSTRASSE 7",
+   "city": "WINTERTHUR",
+   "country": "CH",
+   "lei": "213800PZEFVE6I1RUD20",
+   "name": "VOLCAFE LTD"
+  },
+  "VONTCHZZXXX": {
+   "address": "Gotthardstrasse 43",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300L7V4MGECYRM576",
+   "name": "Bank Vontobel AG"
+  },
+  "VPBVCHZHXXX": {
+   "address": "TALSTRASSE 59",
+   "city": "ZÜRICH",
+   "country": "CH",
+   "lei": "54930066YZFYEEPGIP56",
+   "name": "VP BANK (SCHWEIZ) AG"
+  },
+  "VRBPCH22XXX": {
+   "address": "VIA MAGATTI 6",
+   "city": "LUGANO",
+   "country": "CH",
+   "lei": "549300NVJV165GE8AO03",
+   "name": "BANCA ALETTI & C. (SUISSE) SA"
+  },
+  "VRLLCHZZXXX": {
+   "address": "Bleicherweg 37",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300V5PBGACQU9JJ14",
+   "name": "Bank von Roll AG"
+  },
+  "VSFACHZZXXX": {
+   "address": "Gotthardstrasse 43",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "67FTM1PK7URN4JC4C454",
+   "name": "Vontobel Swiss Financial Advisers AG"
+  },
+  "VZDBCHZZXXX": {
+   "address": "Innere Güterstrasse 2",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "529900AMV3KGGEHK5I37",
+   "name": "VZ Depotbank AG"
+  },
+  "WASGCHG1XXX": {
+   "address": "place Edouard-Claparède 5",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "529900E82RICN1FNUT53",
+   "name": "Wake Asset Management SA, en liquidation"
+  },
+  "WIRBCHBBXXX": {
+   "address": "Auberg 1",
+   "city": "Basel",
+   "country": "CH",
+   "lei": "529900IG807Z3E167J68",
+   "name": "WIR Bank Genossenschaft"
+  },
+  "WWOHCH22XXX": {
+   "address": "Weststrasse 1",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "254900LK37KP1J07ZT87",
+   "name": "Weatherford Worldwide Holdings GmbH"
+  },
+  "XBRNCH21XXX": {
+   "address": "c/o Kellerhals Carrard Bern KIG, Effingerstrasse 1",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900U9FZPJJDSUXJ89",
+   "name": "BX Swiss AG"
+  },
+  "XIDECHZ1XXX": {
+   "address": "Seestrasse 39",
+   "city": "Küsnacht",
+   "country": "CH",
+   "lei": "254900LXUJS4PKBGVC48",
+   "name": "2Xideas AG"
+  },
+  "XSWXCHZ1XXX": {
+   "address": "Hardturmstrasse 201",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "529900HQ12A6FGDMWA17",
+   "name": "SIX Swiss Exchange AG"
+  },
+  "YAPECHZ2XXX": {
+   "address": "Gartenstrasse 14",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "50670087OZBZ0N428066",
+   "name": "Yapeal AG"
+  },
+  "YLEMCH2SXXX": {
+   "address": "Bleicheplatz 6",
+   "city": "Schaffhausen",
+   "country": "CH",
+   "lei": "549300N7RP6SWOB8ZS11",
+   "name": "Xylem Europe GmbH"
+  },
+  "ZAPRCH22XXX": {
+   "address": "Schmiedenplatz 3",
+   "city": "Bern",
+   "country": "CH",
+   "lei": "529900O2GCD52W4VSR28",
+   "name": "Zähringer Privatbank AG"
+  },
+  "ZBONCH22XXX": {
+   "address": "Via Industria 13",
+   "city": "Cadempino",
+   "country": "CH",
+   "lei": "5067008XK5SGOC14HE59",
+   "name": "Zambon Switzerland Ltd"
+  },
+  "ZCDSCHZ1XXX": {
+   "address": "Mythenquai 2",
+   "city": "Zürich",
+   "country": "CH",
+   "lei": "549300RD4R1ZJBZBEK17",
+   "name": "Zürich Lebensversicherungs-Gesellschaft AG"
+  },
+  "ZKBKCHZZ80A": {
+   "address": "BAHNHOFSTRASSE 9",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "165GRDQ39W63PHVONY02",
+   "name": "ZÜRCHER KANTONALBANK"
+  },
+  "ZTTSCH2LXXX": {
+   "address": "Via Ferruccio Pelli 3",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "549300NN0FG2Y4MXF572",
+   "name": "LFG+ZEST SA"
+  },
+  "ZUFICH21XXX": {
+   "address": "Lüssiweg 47",
+   "city": "Zug",
+   "country": "CH",
+   "lei": "506700JY7255QI232E54",
+   "name": "Zugerberg Finanz AG"
+  },
+  "ZURICHZFXXX": {
+   "address": "3000b Parkway",
+   "city": "Fareham",
+   "country": "GB",
+   "lei": "9845003C5536G045FD83",
+   "name": "ZURICH INSURANCE COMPANY LTD"
+  }
+ },
+ "country": "CH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

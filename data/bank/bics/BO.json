@@ -1,0 +1,63 @@
+{
+ "bics": {
+  "BANIBOLXXXX": {
+   "address": "Av.16 de Julio",
+   "city": "La Paz",
+   "country": "BO",
+   "lei": "959800P47TRHU02BCG38",
+   "name": "Banco Bisa S.A."
+  },
+  "BCEBBOLPXXX": {
+   "address": "Calle Ayacucho Y Mercado",
+   "city": "La Paz",
+   "country": "BO",
+   "lei": "549300JP3R5ZCN3Y0W95",
+   "name": "Banco Central De Bolivia"
+  },
+  "BCPLBOLXXXX": {
+   "address": "Avenida AV. HERNANDO SILES #5555",
+   "city": "La Paz",
+   "country": "BO",
+   "lei": "549300WPOGGC3U5MLF87",
+   "name": "BANCO DE CREDITO DE BOLIVIA S.A."
+  },
+  "BNBOBOLXXXX": {
+   "address": "Spain Street N 90",
+   "city": "Sucre",
+   "country": "BO",
+   "lei": "2549001ZVMA0RHLTU649",
+   "name": "Banco Nacional de Bolivia S.A."
+  },
+  "BOEOBO22XXX": {
+   "address": "Ayacucho Street, #166",
+   "city": "Santa Cruz de la Sierra",
+   "country": "BO",
+   "lei": "984500E6N10CBF80LE25",
+   "name": "BANCO ECONOMICO S.A."
+  },
+  "GNDRBO22XXX": {
+   "address": "Calle BOLIVAR #99",
+   "city": "Santa Cruz de la Sierra",
+   "country": "BO",
+   "lei": "254900M01PH5W0D8OK92",
+   "name": "BANCO GANADERO S.A. \"BANGASA\""
+  },
+  "MERBBOLXXXX": {
+   "address": "Avenida Calle Ayacucho Esq. Mercado No 295",
+   "city": "La Paz",
+   "country": "BO",
+   "lei": "25490010IISQ8WULOA05",
+   "name": "BANCO MERCANTIL SANTA CRUZ S.A."
+  },
+  "NACNBOLPXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  }
+ },
+ "country": "BO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

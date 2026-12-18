@@ -1,0 +1,539 @@
+{
+ "bics": {
+  "ADKSTHB1XXX": {
+   "address": "132 อาคาร สินธร ทาวเวอร์ 3",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "2549004392OYOFHKGR40",
+   "name": "บริษัท หลักทรัพย์ พาย จำกัด (มหาชน)"
+  },
+  "ADSCTHB1XXX": {
+   "address": "942/81 CHANISSARA TOWER BUILDING 1 FL.",
+   "city": "Bang Rak, Bangkok",
+   "country": "TH",
+   "lei": "894500JPIDXHKZ0NM727",
+   "name": "Merchant Partners Securities Public Company Limited"
+  },
+  "APSOTH21XXX": {
+   "address": "ชั้น 3",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900YVPIGS9VDRZ124",
+   "name": "บริษัท หลักทรัพย์ เอเซีย พลัส จำกัด"
+  },
+  "AYITTHB1XXX": {
+   "address": "550 อาคาร กรุงศรีเพลินจิต ทาวเวอร์",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "254900D9ABGDJABFKF41",
+   "name": "บริษัท หลักทรัพย์ กรุงศรี จำกัด (มหาชน)"
+  },
+  "AYUDTHBKXXX": {
+   "address": "1222 RAMA III ROAD, BANG PHONGPHANG, YAN NAWA DISTRICT",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300I1B1U1HB4HRH77",
+   "name": "บริษัท ธนาคารกรุงศรีอยุธยา จำกัด (มหาชน)"
+  },
+  "BAABTHBKXXX": {
+   "address": "2346",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "254900B3TPIYK40V0G22",
+   "name": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร"
+  },
+  "BFSOTHB1XXX": {
+   "address": "98 Sathon Square Office",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "254900O3VGICUQDW9I76",
+   "name": "บริษัทหลักทรัพย์ อาร์เอชบี (ประเทศไทย) จำกัด (มหาชน)"
+  },
+  "BHOBTHBKXXX": {
+   "address": "762/763, IOB, ANNA SALAI,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800QFIPQ9AFX1CS84",
+   "name": "INDIAN OVERSEAS BANK"
+  },
+  "BKCHTHBKXXX": {
+   "address": "179/4 Bangkok City Tower, South Sathorn Rd.,",
+   "city": "Sathorn",
+   "country": "TH",
+   "lei": "254900JOXRGUHN8WOP18",
+   "name": "ธนาคารแห่งประเทศจีน (ไทย) จำกัดมหาชน"
+  },
+  "BKKBTHBKXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BNPATHBKXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFATH2XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOTHTHBKXXX": {
+   "address": "273 SAMSEN ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300HJD00HOXYCA262",
+   "name": "ธนาคารแห่งประเทศไทย"
+  },
+  "BSPOTHB1XXX": {
+   "address": "10, 12, 19, 23, 29-32/F อาคารสำนักงานสีลมคอมเพล็กซ์",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "254900INDXSG0H2LKW53",
+   "name": "บริษัท หลักทรัพย์ บัวหลวง จำกัด (มหาชน)"
+  },
+  "CANYTHB1XXX": {
+   "address": "191 Silom Complex Off.Bldg",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "254900QSTJO67GB9P120",
+   "name": "บริษัทหลักทรัพย์จัดการกองทุน บางกอกแคปปิตอล จำกัด"
+  },
+  "CAPETHB1XXX": {
+   "address": "15TH-17TH FLOOR",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930005RYUYNBKYMN61",
+   "name": "CAPITAL NOMURA SECURITIES PUBLIC COMPANY LIMITED"
+  },
+  "CHASTHBXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CISTTHB1XXX": {
+   "address": "399 อาคารอินเตอร์เชนจ์ 21 ชั้น 18 ถนนสุขุมวิท",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "B56X417LBD2Z4OSG0F76",
+   "name": "บริษัท หลักทรัพย์ ซิตี้คอร์ป (ประเทศไทย) จำกัด"
+  },
+  "CITITHBXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLSATHB1XXX": {
+   "address": "87 M.THAI TOWER",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "213800L3V7E61NDJ7150",
+   "name": "บริษัท หลักทรัพย์ ซิติก (ประเทศไทย) จำกัด"
+  },
+  "CSFBTHB1XXX": {
+   "address": "990 UPDUNRAHIM PLACE BUILDING FL.27",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300VOV9W4JT37H775",
+   "name": "บริษัท หลักทรัพย์ เครดิต สวิส (ประเทศไทย) จำกัด"
+  },
+  "DCBBTHBKXXX": {
+   "address": "ชั้น 15 และ ชั้น 18",
+   "city": "กรุงเทพ",
+   "country": "TH",
+   "lei": "254900QPUP63YC2E0Z47",
+   "name": "RHB Bank Berhad (Bangkok Branch)"
+  },
+  "DEPGTHB1XXX": {
+   "address": "25-27th Fl., S.J. Infinite One Business Complex",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "894500KCLJ3NIIYI6N88",
+   "name": "สถาบันคุ้มครองเงินฝาก"
+  },
+  "DEUTTHBKXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DMTHTHB1XXX": {
+   "address": "7/576 Moo 6, Mapyangphon Subdistrict, Pluak Daeng District",
+   "city": "Amphur Pluakdaeng",
+   "country": "TH",
+   "lei": "529900YLTOCU94X92W77",
+   "name": "บริษัท ดูคาติ มอเตอร์ (ประเทศไทย) จำกัด"
+  },
+  "EXTHTHBKXXX": {
+   "address": "EXIM BUILDING 1193 PHAHOLYOTHIN RD., PHAYATHAI",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300ITFBNFH0H6FK36",
+   "name": "ธนาคารเพื่อการส่งออกและนำเข้าแห่งประเทศไทย"
+  },
+  "FIEUTHB1XXX": {
+   "address": "48/45 TISCO Tower, 20th Floor, North Sathorn Rd., Silom, Bangrak",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "894500F4FY3HF9Q0LQ85",
+   "name": "Finansa Securities Limited"
+  },
+  "GOPFTHB1XXX": {
+   "address": "NO. 990 ABDULRAHIM PLACE",
+   "city": "BANGRAK",
+   "country": "TH",
+   "lei": "YMPRWNXSOB0OBFVWSR29",
+   "name": "กองทุนบำเหน็จบำนาญข้าราชการ"
+  },
+  "GSBATHBKXXX": {
+   "address": "470 ถนนพหลโยธิน",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900Y536N82SVGKH16",
+   "name": "ธนาคารออมสิน"
+  },
+  "HSBCTHBKXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "IBSTTHB1XXX": {
+   "address": "87/2 ชั้น 28 อาคารซีอาร์ซี ทาวเวอร์ ออลซีซั่นเพลส ถนนวิทยุ",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "549300B5SBS3MKZGEI22",
+   "name": "บริษัท หลักทรัพย์ แมคควอรี (ประเทศไทย) จำกัด"
+  },
+  "ICBKTHBKXXX": {
+   "address": "622 FL.11,12,13, THANON SUKHUMVIT EMPORIUM TOWER",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300AL8CESRCVHFX93",
+   "name": "บริษัท ธนาคารไอซีบีซี (ไทย) จำกัด (มหาชน)"
+  },
+  "JPSTTHB1XXX": {
+   "address": "548 อาคารวัน ซิตี้ เซ็นเตอร์ ชั้น",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "549300DW8IRT0GVC9N77",
+   "name": "บริษัท หลักทรัพย์ เจพีมอร์แกน (ประเทศไทย) จำกัด"
+  },
+  "KAMOTHB1XXX": {
+   "address": "400/22 KASIKORNBANK BUILDING",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493003HV4ICBEQYBO97",
+   "name": "บริษัท หลักทรัพย์จัดการกองทุน กสิกรไทย จำกัด"
+  },
+  "KASITHBKXXX": {
+   "address": "1 SOI RAT BURANA 27/1, RAT BURANA ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493004COSQ54937AW41",
+   "name": "บริษัท ธนาคารกสิกรไทย จำกัด (มหาชน)"
+  },
+  "KESATHB1XXX": {
+   "address": "ดิ ออฟฟิศเศส แอท เซ็นทรัลเวิลด์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "2549009823CRAOMMNR11",
+   "name": "บริษัท หลักทรัพย์ เมย์แบงก์ (ประเทศไทย) จำกัด (มหาชน)"
+  },
+  "KKPBTHBKXXX": {
+   "address": "209 อาคารเคเคพี ทาวเวอร์",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "254900UPQE3MNOEDXK30",
+   "name": "บริษัท ธนาคารเกียรตินาคินภัทร จำกัด (มหาชน)"
+  },
+  "KRTHTHBKXXX": {
+   "address": "35 SUKHUMVIT ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930007ZQMYCRFQGE36",
+   "name": "บริษัท ธนาคารกรุงไทย จำกัด (มหาชน)"
+  },
+  "KSPCTHB1XXX": {
+   "address": "400/22 KASIKORNBANK BUILDING FL.1,3,11 AND FL.19",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300F9LQ14EC8U4481",
+   "name": "บริษัท หลักทรัพย์ กสิกรไทย จำกัด (มหาชน)"
+  },
+  "LAHRTHB2XXX": {
+   "address": "1 อาคาร คิวเฮ้าส์ ลุมพินี",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900JE0SU9V2IISX83",
+   "name": "บริษัท ธนาคารแลนด์ แอนด์ เฮ้าส์ จำกัด (มหาชน)"
+  },
+  "MHCBTHBKXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "NASMTHB1XXX": {
+   "address": "444 MBK TOWER BUILDIND FL.14,18 AND 19 THANON PHAYA THAI",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300OBXZ84F1NNDY50",
+   "name": "THANACHART SECURITIES PUBLIC COMPANY LIMITED"
+  },
+  "NFSPTHB1XXX": {
+   "address": "444 M.B.K Tower Building, Floor 16-17, Phaythai Road",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "529900VNNYCFS81B3436",
+   "name": "บริษัท ทุนธนชาต จำกัด (มหาชน)"
+  },
+  "OCBCTHBKXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OUBKTHB1XXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "PANATHB1XXX": {
+   "address": "25 อาคารอัลม่าลิงค์ ชั้นที่ 10 ซอยชิดลม แขวงลุมพินี เขตปทุมวัน",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "98450091FF5587A01122",
+   "name": "บริษัท พานาโซนิค เทรชเชอรี่ เซ็นเตอร์ (ประเทศไทย) จำกัด"
+  },
+  "PHSUTHB1XXX": {
+   "address": "209 อาคารเคเคพี ทาวเวอร์ เอ",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "254900Q126MCOB8VHD74",
+   "name": "บริษัท หลักทรัพย์ เกียรตินาคินภัทร จำกัด (มหาชน)"
+  },
+  "PSSCTHB1XXX": {
+   "address": "188 อาคาร สปริง ทาวเวอร์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900ILN5IH9LLYV474",
+   "name": "บริษัท หลักทรัพย์ ไอร่า จำกัด (มหาชน)"
+  },
+  "PTPCTHB1XXX": {
+   "address": "555 VIBHAVADI RANGSIT ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300QOGMPTKB6W7G56",
+   "name": "บริษัท ปตท. จำกัด (มหาชน)"
+  },
+  "SAWATHB2XXX": {
+   "address": "75/78-79 โอเชี่ยนทาวเวอร์ 2",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900L9OS5FUPKLUS37",
+   "name": "บริษัท สวัสดีช้อป จำกัด"
+  },
+  "SCBLTHBXXXX": {
+   "address": "140 FLOOR 11,12,14 WIRELESS ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300O1LQYCQ7G1IM57",
+   "name": "บริษัท ธนาคารสแตนดาร์ดชาร์เตอร์ด (ไทย) จำกัด (มหาชน)"
+  },
+  "SCNTTHB1XXX": {
+   "address": "193/90 ชั้น 21 ต",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "2549006WUX6DYQEGZN20",
+   "name": "บริษัท ซัมซุง ซี แอนด์ ที (ประเทศไทย) จำกัด"
+  },
+  "SECTTHB15A0": {
+   "address": "313 หมู่ 1",
+   "city": "ชลบุรี",
+   "country": "TH",
+   "lei": "254900G1SKB4NP40RZ67",
+   "name": "บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด"
+  },
+  "SECTTHB1XXX": {
+   "address": "313 หมู่ 1",
+   "city": "ชลบุรี",
+   "country": "TH",
+   "lei": "254900G1SKB4NP40RZ67",
+   "name": "บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด"
+  },
+  "SECYTHB1XXX": {
+   "address": "87/2 ชั้น 33 ยูนิต 5บี",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "549300YCMKM63YU00T44",
+   "name": "บริษัท หลักทรัพย์ เมอร์ริล ลินช์ (ประเทศไทย) จำกัด"
+  },
+  "SEETTHB1XXX": {
+   "address": "130-132 อาคารสินธรทาวเวอร์ 2 ชั้น",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "254900PD012Q1YACSI26",
+   "name": "บริษัท หลักทรัพย์ ซีจีเอส อินเตอร์เนชั่นแนล (ประเทศไทย) จำกัด"
+  },
+  "SGTETHB2XXX": {
+   "address": "2126 อาคารกรมดิษฐ์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900S2ZZ2FOSBO5D47",
+   "name": "บริษัท โซนี่ โกลบอล เทรเชอรี เซอร์วิสเซส (ประเทศไทย) จำกัด"
+  },
+  "SICOTHBKXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "SMBCTHBKXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SSPOTHB1XXX": {
+   "address": "No.11, Q.House Sathorn Building, M, 10th Floor",
+   "city": "Bangkok",
+   "country": "TH",
+   "lei": "254900GLQDQSXAL9O583",
+   "name": "บริษัทหลักทรัพย์ แลนด์ แอนด์ เฮ้าส์ จำกัด (มหาชน)"
+  },
+  "SSTCTHB1XXX": {
+   "address": "เลขที่ 18 อาคาร 1",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "2549006B9FP5VOIKMB54",
+   "name": "บริษัท หลักทรัพย์ อินโนเวสท์ เอกซ์ จำกัด"
+  },
+  "STBCTHBKXXX": {
+   "address": "98 สาทรสแควร์ ออฟฟิศ ทาวเวอร์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900WLURVD0U0Q6T36",
+   "name": "บริษัท ธนาคาร ซูมิโตโม มิตซุย ทรัสต์ (ไทย) จำกัด (มหาชน)"
+  },
+  "SWPSTHB1XXX": {
+   "address": "195 วัน แบงค็อก ทาวเวอร์ 4 ชั้น",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "549300PNQH628DTH5332",
+   "name": "บริษัท หลักทรัพย์ ยูบีเอส (ประเทศไทย) จำกัด"
+  },
+  "SYSOTHB1XXX": {
+   "address": "999/9 ดิออฟฟิศเศส แอท เซ็นทรัลเวิลด์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "25490059PCT57U2F4E29",
+   "name": "บริษัท หลักทรัพย์ ฟินันเซีย ไซรัส จำกัด (มหาชน)"
+  },
+  "TCHCTHB1XXX": {
+   "address": "93 RATCHADAPHISEK ROAD,DIN DAENG",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493006L9QU2265UKZ88",
+   "name": "บริษัท สำนักหักบัญชี (ประเทศไทย) จำกัด"
+  },
+  "TFPCTHB1XXX": {
+   "address": "48/2 อาคารทิสโก้ทาวเวอร์ ชั้น 1",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "2549001V43WAUXY86V96",
+   "name": "ธนาคารทิสโก้ จำกัด (มหาชน)"
+  },
+  "TLIUTHB1XXX": {
+   "address": "123 THAI LIFE INSURANCE BUILDING 1",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300KV400XOCIS7Q68",
+   "name": "บริษัท ไทยประกันชีวิต จำกัด (มหาชน)"
+  },
+  "TMBKTHBKXXX": {
+   "address": "3000 PHAHON YOTHIN RD.",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300WKGLXEV3DB7I54",
+   "name": "บริษัท ธนาคารทหารไทยธนชาต จำกัด (มหาชน)"
+  },
+  "TSCCTHB1XXX": {
+   "address": "48/8 อาคารทิสโก้ทาวเวอร์ ชั้น 4",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "2549001O2KZSUFGORT17",
+   "name": "บริษัท หลักทรัพย์ ทิสโก้ จำกัด"
+  },
+  "TSDCTHBKXXX": {
+   "address": "93 ถนนรัชดาภิเษก แขวง",
+   "city": "กรุงเทมหานคร",
+   "country": "TH",
+   "lei": "254900IJQ6ZM0PD20H32",
+   "name": "บริษัท ศูนย์รับฝากหลักทรัพย์ (ประเทศไทย) จำกัด"
+  },
+  "UBOBTHBKXXX": {
+   "address": "44 ถนนหลังสวน",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "549300R0ZPYS6LVTM523",
+   "name": "ธนาคาร ซีไอเอ็มบี ไทย จำกัด (มหาชน)"
+  },
+  "UKHSTHB1XXX": {
+   "address": "130-132, ชั้น 2,3 อาคารสินทร ทาวเวอร์ 1",
+   "city": "กรุงเทพ",
+   "country": "TH",
+   "lei": "254900ORHYAAN964IP55",
+   "name": "บริษัทหลักทรัพย์ ยูโอบี เคย์เฮียน (ประเทศไทย)จำกัด (มหาชน"
+  },
+  "UOVBTHBKXXX": {
+   "address": "690 SUKHUMVIT ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300V1F773E1PK6553",
+   "name": "ชื่อนิติบุคคล : บริษัท ธนาคารยูโอบี จำกัด (มหาชน)"
+  },
+  "XBKKTHB1XXX": {
+   "address": "93 ถ.รัชดาภิเษก",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900R211PTUP8K9M82",
+   "name": "ตลาดหลักทรัพย์แห่งประเทศไทย"
+  },
+  "YSTCTHB1XXX": {
+   "address": "127 อาคารเกษร ทาวเวอร์ ชั้นที่ 14-16 ถนนราชดำริ",
+   "city": "กรุงเทพมหานคร",
+   "country": "TH",
+   "lei": "984500A694CA7AE01C86",
+   "name": "บริษัท หลักทรัพย์ หยวนต้า (ประเทศไทย) จำกัด"
+  },
+  "ZMSCTHB1XXX": {
+   "address": "287 อาคารลิเบอร์ตี้สแควร์",
+   "city": "กรุงเทพฯ",
+   "country": "TH",
+   "lei": "254900GHC3H680M1SJ91",
+   "name": "บริษัท หลักทรัพย์ กรุงไทย เอ็กซ์สปริง จำกัด"
+  }
+ },
+ "country": "TH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,1246 @@
+{
+ "bics": {
+  "AARPAEAAXXX": {
+   "address": "UNIT NO. 1",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800TZOFHTZTVVYX79",
+   "name": "MAREX CAPITAL (AD) LIMITED"
+  },
+  "ABDIAEADXXX": {
+   "address": "PO Box 313",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "5493006DOLY8O98XHD74",
+   "name": "Abu Dhabi Islamic Bank"
+  },
+  "ABINAEAAXXX": {
+   "address": "Sheikh Hamdan Bin Mohammed Street",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900DL7PC062J4GT47",
+   "name": "المصرف العربى للاستثمار والتجارة الخارجية"
+  },
+  "ABKKAEADXXX": {
+   "address": "Ahmad Al Jaber Street",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900PGVVLJTOEWLL80",
+   "name": "Al Ahli Bank of Kuwait (Kuwait Shareholding Co.)"
+  },
+  "ABOCAEADXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ADCBAEAAXXX": {
+   "address": "ABU DHABI COMMERCIAL BANK BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800RWVKKIRX1AUH58",
+   "name": "ABU DHABI COMMERCIAL BANK"
+  },
+  "ADCNAEAAXXX": {
+   "address": "SHEIKH ZAYED BIN SULTAN STREET (INTERSECTION WITH SHAKHBOUT BIN SULTAN STREET - 19TH STREET)",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "549300XK8N8JNBOMWY44",
+   "name": "ABU DHABI INVESTMENT COUNCIL COMPANY P.J.S.C."
+  },
+  "ADFDAEAAXXX": {
+   "address": "King Abdullah Bin Abdulaziz Al Saud Street",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900HWFO3EMT7QWZ80",
+   "name": "Abu Dhabi Fund For Development"
+  },
+  "ADGTAEAAXXX": {
+   "address": "Level 25, Al Sarab Tower, (Tower 2)",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900MIYOU2JLGPKO84",
+   "name": "ADNOC GLOBAL TRADING LTD"
+  },
+  "ADICAEAAXXX": {
+   "address": "CAPITAL TOWER",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "254900DUVMY1TVH5DM25",
+   "name": "Abu Dhabi Investment Company"
+  },
+  "ADINAEAAXXX": {
+   "address": "211 Corniche Street",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "J1Y4PL5OEWM2K0OMTW95",
+   "name": "Abu Dhabi Investment Authority"
+  },
+  "ADNCAEAAXXX": {
+   "address": "0, 25th Floor",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900OEH0FKCU205217",
+   "name": "ADNOC TRADING LTD"
+  },
+  "ADPOAEAAXXX": {
+   "address": "ABU DHABI PORTS BUILDING, P.O. BOX 54477",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800F5LEV1NQJ68T87",
+   "name": "شركة ابوظبي للمواني ش م ع"
+  },
+  "ADSEAEA1XXX": {
+   "address": "شركة الشخص الواحد ذ م م غرب 5 جزيرة",
+   "city": "ابوظبي",
+   "country": "AE",
+   "lei": "9845003C4Z41B8A83854",
+   "name": "سوق أبوظبي للأوراق المالية ش.م.ع."
+  },
+  "AEINAEADXXX": {
+   "address": "15th Floor, Festival Tower, Dubai Festival City, P.O. Box 5503",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "5299008NWVU6T9JK1P82",
+   "name": "Emirates Investment Bank P.J.S.C."
+  },
+  "AEPCAEAAXXX": {
+   "address": "غرب 34 ,مبنى",
+   "city": "أبوظبي",
+   "country": "AE",
+   "lei": "9845005FE96675DA7U80",
+   "name": "AL ETIHAD PAYMENTS COMPANY - SOLE PROPRIETORSHIP L.L.C."
+  },
+  "AGLIAEAAXXX": {
+   "address": "Unit No. 2403, 24th Floor, Tamouh Tower",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "25490000F44JLXQKGP81",
+   "name": "Ajeej Capital (AD) Limited"
+  },
+  "AHFZAEADXXX": {
+   "address": "ELOB Office No. E-64F-30",
+   "city": "Sharjah",
+   "country": "AE",
+   "lei": "254900XWT699WH39PY73",
+   "name": "ASTER DM HEALTHCARE FZC"
+  },
+  "AICRAEA2XXX": {
+   "address": "Dubai Silicon Oasis, DDP, IFZA Dubai Building A2",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "894500OR13T3GWKHGZ67",
+   "name": "APAC International Corporate Services FZCO"
+  },
+  "AIFPAEADXXX": {
+   "address": "18TH FLOOR, AL SAQR BUSINESS TOWER, SHEIKH ZAYED ROAD, TRADE CENTRE",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800O5XEN7FZPJWR75",
+   "name": "AAFAQ ISLAMIC FINANCE PSC"
+  },
+  "AJMNAEAJXXX": {
+   "address": "Mushreif Commercial",
+   "city": "Ajman",
+   "country": "AE",
+   "lei": "254900AI4SJIWRIO1C04",
+   "name": "AJMAN BANK /P. J. S. C"
+  },
+  "ALANAEAAXXX": {
+   "address": "LIWA STREET",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300O35MBB4IYFDZ17",
+   "name": "الانصاري للصرافة ذ م م"
+  },
+  "ALFHAEADXXX": {
+   "address": "Bur Dubai Umm Al Sheif",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900P7TTJPEK0A8S74",
+   "name": "بنك الفلاح المحدود (فرع دبى)"
+  },
+  "ALFXAEADXXX": {
+   "address": "701",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "25490029IZD59ASLZV41",
+   "name": "الفؤاد للصرافة"
+  },
+  "ALRSAEA1XXX": {
+   "address": "Sky Tower, Al Reem Island",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900BV890N73IRMJ15",
+   "name": "AL RAMZ CAPITAL L.L.C."
+  },
+  "AMMCAEADXXX": {
+   "address": "UNIT 1, 9/F, AL MAQAM TOWER",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800AC6WKTSLP9PM85",
+   "name": "ACM LIMITED"
+  },
+  "ANGTAEADXXX": {
+   "address": "AGTB, 30th Floor",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "25490027SAB0DJXC4I46",
+   "name": "Vision Bank Limited"
+  },
+  "APJJAEADXXX": {
+   "address": "Aldar Properties PJSC",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "98450048CD8AEF13B480",
+   "name": "الدار العقارية - ش م ع"
+  },
+  "ARABAEADXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ARAIAEADXXX": {
+   "address": "5 Al-Saray Al Koubra Square",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900KNEQNIQTV1JP37",
+   "name": "Arab African International Bank"
+  },
+  "ARMFAEAAXXX": {
+   "address": "ARAB MONETARY FUND BULlDING, CORNICHE STREET",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "549300WT3YR8YON1F749",
+   "name": "ARAB MONETARY FUND"
+  },
+  "ARQMAEADXXX": {
+   "address": "UNIT 2701, LEVEL 27, INDEX TOWER",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800RBM8VDZ3I3VP26",
+   "name": "ARQAAM CAPITAL LIMITED"
+  },
+  "ARQSAEA1XXX": {
+   "address": "OFFICE NO. OF0604",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800PTPUC2FVX4WI34",
+   "name": "أرقام سيكيوريتيز (ش.ذ.م.م)"
+  },
+  "ARTXAEA2XXX": {
+   "address": "Unit IH-00-01-06-OF-06, Level 6,IH-00-01-CP-05,",
+   "city": "Dubai International Financial Centre",
+   "country": "AE",
+   "lei": "984500D777AEM2J03719",
+   "name": "Argentex (DIFC) Ltd"
+  },
+  "ATFPAEADXXX": {
+   "address": "PO BOX 26799",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "549300TPNBKQ857MU463",
+   "name": "ARAB TRADE FINANCING PROGRAM"
+  },
+  "AUBBAEADXXX": {
+   "address": "1402 AL FATTAN CURRENCY HOUSE TOWER 2",
+   "city": "DIFC",
+   "country": "AE",
+   "lei": "213800OFPBAH4SVW7519",
+   "name": "AHLI UNITED BANK LIMITED"
+  },
+  "AUJNAEADXXX": {
+   "address": "Aujan Industries Factory",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900HPYKUDON43OB24",
+   "name": "Aujan Industries L.L.C."
+  },
+  "AXISAEADXXX": {
+   "address": "TRISHUL, 3RD FLOOR",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "549300HVNWMJPOFVNI41",
+   "name": "AXIS BANK LIMITED"
+  },
+  "AZDIAEA2XXX": {
+   "address": "Unit OT 15-31",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900PRJN3WXTTFXP45",
+   "name": "Azimut (DIFC) Limited"
+  },
+  "BARBAEADXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCAEADXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BBMEAEADXXX": {
+   "address": "UNIT 401, LEVEL 4",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300F99IL9YJDWH369",
+   "name": "HSBC BANK MIDDLE EAST LIMITED"
+  },
+  "BBVAAEAAXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCFCAEADXXX": {
+   "address": "Office 1002 Level 10",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900TYD5TO73MVEZ27",
+   "name": "The Ultima World (DIFC) Limited"
+  },
+  "BCITAEADXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BKCHAEADXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDAEADXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BLOMAEADXXX": {
+   "address": "SHOP S01- S03 - PRIME TOWER BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493005ZHVPXIYM46X73",
+   "name": "BANQUE BANORIENT FRANCE"
+  },
+  "BMISAEAAXXX": {
+   "address": "الشيخة فاطمة بنت مبارك, ابو ظبي - شارع خليفة - بناية / الشيخة فاطمة بنت مبارك أبوظبي",
+   "city": "ابو ظبي",
+   "country": "AE",
+   "lei": "8945003Y445U933OFM26",
+   "name": "بنك مصر"
+  },
+  "BNPAAEADXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOMLAEADXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "BOTKAEADXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BSUIAEADXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "BTWMAEADXXX": {
+   "address": "UNIT S1301 AND 1302, LEVEL 13, EMIRATES FINANCIAL TOWERS",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300VGCU4ELH3CYI66",
+   "name": "BTA FINANCE LIMITED"
+  },
+  "CACHAEA1XXX": {
+   "address": "112 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "9695005EOZG9X8IRJD84",
+   "name": "KEPLER CHEUVREUX"
+  },
+  "CBAUAEAAXXX": {
+   "address": "PO BOX 854",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "5493006P6LOOFH8TB150",
+   "name": "CENTRAL BANK OF THE UAE"
+  },
+  "CBDUAEADXXX": {
+   "address": "P O BOX 2668",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "2138002DQL2YD4S8HE87",
+   "name": "(بنك دبي التجاري (ش.م.ع"
+  },
+  "CEXHAEADXXX": {
+   "address": "محل رقم 1 ملك مها احمد عبدالله الموسى",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "2549007JTKROHF9RH015",
+   "name": "المدينة للصرافة"
+  },
+  "CHASAEABXXX": {
+   "address": "جزء من الطابق 9, الطابق 9",
+   "city": "أبو ظبي",
+   "country": "AE",
+   "lei": "9845007C9BCHPS759A22",
+   "name": "J.P. Morgan Middle East Limited"
+  },
+  "CIDAAEA1XXX": {
+   "address": "OT 19-32 Level 19",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "25490086QPEHYFGF8J74",
+   "name": "CIMD (DUBAI) LIMITED"
+  },
+  "CITIAEADXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLBIAEADXXX": {
+   "address": "CBI HEADQUARTER BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493004TMWF1VBO4YY91",
+   "name": "البنك التجاري الدولي ش . م. ع"
+  },
+  "CNRBAEADXXX": {
+   "address": "CANARA BANK, 112,",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "335800E4RH82Z8XC3C30",
+   "name": "CANARA BANK"
+  },
+  "COMMAEADXXX": {
+   "address": "Unit 02, Level 30, Currency Tower 2",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "984500C4F39MFEE54196",
+   "name": "Bank of Communications Co., Ltd."
+  },
+  "CTDTAEA1XXX": {
+   "address": "مكتب رقم TL-10",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "984500B4G3CCBFDBF965",
+   "name": "شركة دبي للإيداع ذات شخص واحد ش.ذ.م.م"
+  },
+  "CUBMAEAAXXX": {
+   "address": "C1, FLOOR 22, TAMOUH TOWER",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800SR5WQLNGICJ928",
+   "name": "المحدود (الشرق الأوسط) يونيون بنك كابيتال"
+  },
+  "DBFSAEAAXXX": {
+   "address": "OFFICE 4901, VISION TOWER",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "9845003AB4CB5A685845",
+   "name": "بي اتش ام كابيتال للخدمات المالية مساهمة خاصة"
+  },
+  "DBSSAEADXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DELXAEAAXXX": {
+   "address": "Shop No.11, Heirs of Masri Bin Sayyah Al Hamly Bldg,",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "894500JC966WXG56R684",
+   "name": "Delma Exchange"
+  },
+  "DEUTAEAAXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DIFXAEAAXXX": {
+   "address": "UNIT THE EXCHANGE - GV-00-11-08-OF-01-0",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800QL3V1PYPQMLU38",
+   "name": "NASDAQ DUBAI LIMITED"
+  },
+  "DNARAEA1XXX": {
+   "address": "محل رقم 6 ملك عيسى سلطان بالشالات",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "984500CPE9B0AC040677",
+   "name": "دينار للصرافة"
+  },
+  "DOHBAEADXXX": {
+   "address": "ALDAFNA STREET 61 - STREET 875",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300O5KAG21BMZ8N83",
+   "name": "DOHA BANK Q.P.S.C"
+  },
+  "DUIBAEADXXX": {
+   "address": "DEIRA",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493003E7YRAQY3JGW88",
+   "name": "بنك دبي الاسلامي (شركة مساهمة عامة)"
+  },
+  "EBILAEADXXX": {
+   "address": "PO BOX 777",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "54930029BCN8HF3B1286",
+   "name": "بنك المارات دبي الوطني (ش.م.ع)"
+  },
+  "EBPBAEA2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EFGHAEA1XXX": {
+   "address": "THE EXCHANGE - GV-00-11-03-OF-01-0",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "254900SSLQICR7BU9Q97",
+   "name": "EFG-HERMES UAE LIMITED"
+  },
+  "EFGHAEB1XXX": {
+   "address": "Office 106",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "558600RJ8WZXF5LG6S76",
+   "name": "EFG Hermes UAE LLC"
+  },
+  "EGAPAEAAXXX": {
+   "address": "Khalifa Industrial Zone",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900A6CRCZZ8DCFM85",
+   "name": "لامارات العالمية للألمنيوم ش.م.خ."
+  },
+  "EIIEAEA1XXX": {
+   "address": "M SQUARE BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300OSSB84L1IO3H73",
+   "name": "EMIRATES INDIA INTERNATIONAL EXCHANGE - LIMITED PARTNERSHIP CO. (HEAD OFFICE) (BRANCH)"
+  },
+  "EMDVAEADXXX": {
+   "address": "AL NAHYAN CAMP",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "5493002OSL5GLN4HID57",
+   "name": "مصرف الامارات للتنمية ش.م.ع"
+  },
+  "EMRGAEADXXX": {
+   "address": "Unit GD-PB-04-06-OF-03 , Level 6",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "98450098A080P9003602",
+   "name": "Ypsilon Capital (DIFC) Ltd"
+  },
+  "EQVNAEADXXX": {
+   "address": "Unit 905",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "984500V1D69DFCBADB37",
+   "name": "اكفيلنت للاستثمارات المحدودة"
+  },
+  "ETIHAEADXXX": {
+   "address": "Abu Dhabi International Airport, Crew Briefing Center, Next to Terminal 1",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "DF0BVHAOM8TIXBR3S960",
+   "name": "الاتحاد للطيران ش م ع"
+  },
+  "FEDXAEA1XXX": {
+   "address": "3rd Floor",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900KCCW058N3DQM63",
+   "name": "FEDERAL EXCHANGE"
+  },
+  "FEXEAEAAXXX": {
+   "address": "LIWA STREET HEIRS",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800B7TYG6ZC24PM32",
+   "name": "AL FARDAN EXCHANGE SOLE PROPRIETORSHIP L.L.C."
+  },
+  "FGFEAEA1XXX": {
+   "address": "ابو ظبي البطين بناية الشيخة فاطمة بنت مبارك",
+   "city": "ابو ظبي",
+   "country": "AE",
+   "lei": "2549006Q5GJXMB9XTT77",
+   "name": "الدوليه للاوراق الماليه ذ.م.م"
+  },
+  "FNMPAEADXXX": {
+   "address": "Unit 03",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "213800DU4C4T96IJZ896",
+   "name": "Frontier Investment Management Partners Ltd."
+  },
+  "GACGAEADXXX": {
+   "address": "Unit OT 18-35",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900OV413ZKSN2MR31",
+   "name": "GAC Group (Holdings) Limited"
+  },
+  "GCCEAEADXXX": {
+   "address": "محل 8 و 9 ملك عقارات الغرير - ديرة - الرقة",
+   "city": "ديرة",
+   "country": "AE",
+   "lei": "25490035DW7073N6TR69",
+   "name": "جي سي سي للصرافة"
+  },
+  "GCPDAEA2XXX": {
+   "address": "UNIT 516 LEVEL 5, INDEX TOWER",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800S3S8OOT4X7M727",
+   "name": "GC PARTNERS (DIFC) LIMITED"
+  },
+  "GDDFAEADXXX": {
+   "address": "H.H. RULER'S COURT",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300IY6A4IPIRLLX57",
+   "name": "DEPARTMENT OF FINANCE, GOVERNMENT OF DUBAI"
+  },
+  "GPSSAEADXXX": {
+   "address": "SECTOR WEST 58",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "549300K5IND0FIJ1BK85",
+   "name": "GENERAL PENSION AND SOCIAL SECURITY AUTHORITY"
+  },
+  "GSNDAEA1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "GULFAEAAXXX": {
+   "address": "AI-Dowali Building",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "558600JW2XPMLG97TV14",
+   "name": "Gulf International Bank B.S.C"
+  },
+  "HABBAEADXXX": {
+   "address": "Al Abbas Building, Mezzanine Floor, Khalid Bin Al-Waleed Road",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "984500A3UC3F2S9F0E03",
+   "name": "حبيب بنك المحدود"
+  },
+  "HBZUAEADXXX": {
+   "address": "WEINBERGSTRASSE 59",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "2138004YBSJVUUIRA750",
+   "name": "HABIB BANK AG ZÜRICH"
+  },
+  "HEXCAEAAXXX": {
+   "address": "SHARJAH- INDUSTRIAL NO 3/SHARJAH-BEHIND THIRD INDUSTRIAL STREET. SHOP NO. 10",
+   "city": "SHARJAH",
+   "country": "AE",
+   "lei": "213800CO8UC7MUUHRN52",
+   "name": "اندكس للصرافة ذ م م"
+  },
+  "HIAOAEA2XXX": {
+   "address": "1201, BB2, Jumeirah Lake Towers, Mazaya Business Avenue",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "984500C86AA08140DE68",
+   "name": "Hiram Ark Company Ltd."
+  },
+  "HLALAEAAXXX": {
+   "address": "AL ETIHAD AIRWAYS CENTRE",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800SX31RZAUG51A35",
+   "name": "مصرف الهلال ش م ع"
+  },
+  "HMEEAEA1XXX": {
+   "address": "OFFICE NO. 430",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800WPKYWLQ2N6W930",
+   "name": "اتش اس بي سي الشرق الاوسط للاوراق المالية ذ.م.م"
+  },
+  "HUAYAEA2XXX": {
+   "address": "15-116, 15, Al Khatem Tower",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "2549003Z4NU3WKD5BI37",
+   "name": "HUBPAY LIMITED"
+  },
+  "HVBKAEADXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "IBTFAEASXXX": {
+   "address": "Investbank Tower",
+   "city": "Sharjah",
+   "country": "AE",
+   "lei": "2549008NWGMA5O07OF79",
+   "name": "INVEST BANK P.S.C."
+  },
+  "ICBKAEAAXXX": {
+   "address": "طموح الريم 03: البناء",
+   "city": "أبو ظبي",
+   "country": "AE",
+   "lei": "254900CCAUHUJLUXFS53",
+   "name": "Industrial and Commercial Bank of China Limited - Abu Dhabi Branch"
+  },
+  "ICICAEADXXX": {
+   "address": "ICICI BANK TOWER, NEAR CHAKLI CIRCLE, OLD PADRA ROAD NA",
+   "city": "VADODARA",
+   "country": "IN",
+   "lei": "R7RX8ER1V4666J8D1I38",
+   "name": "ICICI BANK LIMITED"
+  },
+  "IDBQAEADXXX": {
+   "address": "Karrada - Hay Babil Dist. 929",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "2549001T72VRU0W37E62",
+   "name": "International Development Bank for Investment and Finance"
+  },
+  "IIICAEA1XXX": {
+   "address": "C/O Crystal Tourism Investments LLC",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "213800888AEKT9RLEP27",
+   "name": "الاتحاد الدولية للاستثمار - ذ م م"
+  },
+  "IPIOAEA1XXX": {
+   "address": "IPIC SQUARE, MUROOR (4TH) ROAD",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800JZBJ5AJWZ3N969",
+   "name": "شركة الإستثمارات البترولية الدولية (ايبيك)"
+  },
+  "IRIBAEADXXX": {
+   "address": "14 Ramadan Street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900ZJBMAJVDFOUA08",
+   "name": "IRAQI ISLAMIC BANK FOR INVESTMENT AND DEVELOPMENT"
+  },
+  "JANBAEAAXXX": {
+   "address": "Al Saman Tower",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "25490078DUP10LVF5E87",
+   "name": "Janata Bank PLC - Abu Dhabi"
+  },
+  "JOEXAEADXXX": {
+   "address": "SHOP NO. 06 RASHID ALI RASHID AL MAZROUEI - AL NAHDA TWO, DEIRA, AL NAHDA 1",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800V1TZ5IPI3X3417",
+   "name": "جويالوكاس للصرافة"
+  },
+  "KKBKAEADXXX": {
+   "address": "03, 11, Level 7, Currency Tower 2",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "984500R2B00E5EE0DC75",
+   "name": "Kotak Mahindra Bank Limited"
+  },
+  "KOEXAEADXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "LAEEAEAAXXX": {
+   "address": "Saif Bin Darwish Building",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900FYYH9UDG4NT140",
+   "name": "Lari Exchange"
+  },
+  "LIBLAEAAXXX": {
+   "address": "23RD FLOOR, AL SILA TOWER",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "549300IK95C59T7Z9K45",
+   "name": "BANQUE RICHELIEU GCC LIMITED"
+  },
+  "LICOAEADXXX": {
+   "address": "معرض رقم 1 ملك مؤسسة عيسى صالح القرق الخيرية ( برج القرق2 - رقة البطين",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "9845009DEE0AKB1DB991",
+   "name": "الخليجي (فرنسا) اس.ايه"
+  },
+  "LQDXAEAAXXX": {
+   "address": "Unit No 2104, Floor 21, Sky Tower, Shams Abu Dhabi",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "984500FF5C5B1CCE5096",
+   "name": "إل كيو دي إكس المحدودة"
+  },
+  "LREHAEADXXX": {
+   "address": "2405, 24",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900DCVT3654MQIF10",
+   "name": "LULU RETAIL HOLDINGS PLC"
+  },
+  "LULUAEADXXX": {
+   "address": "Level 9 Madinat Zayed Office Tower",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900SMCK0JLYIOLU08",
+   "name": "Lulu International Exchange L.L.C."
+  },
+  "LUNCAEADXXX": {
+   "address": "Unit No. 1, Floor 8, 9, 10, 11, 12, Al Maryah Tower",
+   "city": "Al Maryah Island",
+   "country": "AE",
+   "lei": "9845001M49FA7BRFDB37",
+   "name": "لونيت كابيتال ليمتد"
+  },
+  "MAFHAEADXXX": {
+   "address": "MAF Tower, Port Said, Deira",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "25490092BD1ODAYUIH40",
+   "name": "Majid Al Futtaim Holding (L.L.C.)"
+  },
+  "MBSHAEADXXX": {
+   "address": "Unit 303 , Level 3, Liberty House",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "558600WRQ9D1TGCZK230",
+   "name": "GTN Middle East Financial Services (DIFC) Limited"
+  },
+  "MEBLAEADXXX": {
+   "address": "P.O. Box 6564",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900JGNW4T9ZFM7N20",
+   "name": "Emirates Islamic Bank (PJSC)"
+  },
+  "MEDLAEADXXX": {
+   "address": "UNIT 408 , LEVEL 4, LIBERTY HOUSE",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800KB2H5HCMMC1L53",
+   "name": "BANKMED (DIFC BRANCH)"
+  },
+  "MELIAEA1XXX": {
+   "address": "FERDOWSI AVE N 140",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "549300DK3GGPVDIPPV39",
+   "name": "BANK MELLI IRAN"
+  },
+  "MFELAEA1XXX": {
+   "address": "شارع خليفة بن زايد - طابق 11",
+   "city": "أبو ظبي",
+   "country": "AE",
+   "lei": "254900TP85CDOUH9MT22",
+   "name": "MENA CORP FINANCIAL SERVICES L.L.C."
+  },
+  "MIRAAEADXXX": {
+   "address": "N2401 , N2402 , N2403 , N2404 , Level 24",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900I2QGPLM1QOQB23",
+   "name": "Mirabaud (Middle East) Limited"
+  },
+  "MLINAEA1XXX": {
+   "address": "2 King Edward Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "GGDZP1UYGU9STUHRDP48",
+   "name": "MERRILL LYNCH INTERNATIONAL"
+  },
+  "MNDMAEADXXX": {
+   "address": "4202 جميرا بزنس سنتر1 أرض رقم: جي ال تي- بي اتش1-جي 2 أي",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "9845006509CDC1559C61",
+   "name": "إم أيه آر آي إن تي ش.م.ح"
+  },
+  "MOLUAEA2XXX": {
+   "address": "OT 17-37",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900A2W8W77F7YCA74",
+   "name": "3S Money Club Limited"
+  },
+  "MUBDAEAAXXX": {
+   "address": "Muroor Street",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800GR9PMZV1HA6636",
+   "name": "MAMOURA DIVERSIFIED GLOBAL HOLDING P.J.S.C."
+  },
+  "MUCBAEADXXX": {
+   "address": "MCB Building",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "2549002SIFOER1TFOK04",
+   "name": "MCB Bank Limited"
+  },
+  "NATXAEADXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NBADAEAAXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBFUAEAFXXX": {
+   "address": "حمد بن عبدالله",
+   "city": "الفجيرة",
+   "country": "AE",
+   "lei": "6TIN7S7AEVZ717N6GQ95",
+   "name": "بنك الفجيرة الوطني"
+  },
+  "NBOBAEAAXXX": {
+   "address": "383 GOVERNMENT AVENUE",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "213800JKYNTCU1Y7VO14",
+   "name": "بنك البحرين الوطني ش.م.ب"
+  },
+  "NBOKAEADXXX": {
+   "address": "P.O. BOX NO. 95",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300NB7FE83IH6BW96",
+   "name": "بنك الكويت الوطني / مساهمة العامة"
+  },
+  "NBOMAEADXXX": {
+   "address": "PO BOX 751",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300D3B4GI1CT73Z02",
+   "name": "NATIONAL BANK OF OMAN"
+  },
+  "NBSHAEASXXX": {
+   "address": "PO Box 4",
+   "city": "Sharjah",
+   "country": "AE",
+   "lei": "254900ZQNTQPRR3WFS97",
+   "name": "Sharjah Islamic Bank"
+  },
+  "NPSCAEA2XXX": {
+   "address": "مكتب رقم 2703 ملك أس أر جي القابضة المحدودة - الصفوح الثانية",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "984500E4P65D4B43B745",
+   "name": "نيمكارد لخدمات الدفعيات ش.ذ.م.م"
+  },
+  "NRAKAEAKXXX": {
+   "address": "National Bank of Ras Al-Khaimah Bui",
+   "city": "Ras Al Khaimah",
+   "country": "AE",
+   "lei": "254900CDNPJRAT391Y16",
+   "name": "National Bank of Ras Al Khaimah P.S.C"
+  },
+  "NSHOAEA1XXX": {
+   "address": "Office 1003, Level 10, Boulevard Plaza Tower 2",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "2549008EAIN17AQLIQ54",
+   "name": "NAEEM SHARES & BONDS (L.L.C)"
+  },
+  "OECOAEADXXX": {
+   "address": "محل 6،7،8،9،10 ملك محمد و عبيد الملا - - ديرة - الرقة",
+   "city": "ديرة",
+   "country": "AE",
+   "lei": "55860027REKC9VDPNH94",
+   "name": "شركة الشرق للصرافة (ش . ذ. م. م)"
+  },
+  "PCBCAEADXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PCFIAEABXXX": {
+   "address": "Unit 110",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "2549008C2ZRAHD075O81",
+   "name": "Prometheus Capital Finance Limited"
+  },
+  "PUNBAEADXXX": {
+   "address": "CORPORATE OFFICE",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800LE3GBR6I412V82",
+   "name": "PUNJAB NATIONAL BANK"
+  },
+  "RAECAEADXXX": {
+   "address": "محل ملك رضا غلوم الانصاري - ديرة - الراس",
+   "city": "ديرة",
+   "country": "AE",
+   "lei": "549300LHRGMT4X7VHF05",
+   "name": "رضا الانصاري للصرافة ش.ذ.م.م"
+  },
+  "REYLAEADXXX": {
+   "address": "Unit C404",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "9845008C1B02CF604E06",
+   "name": "ريل فاينانس (ام إي أي) المحدودة"
+  },
+  "ROYCAEA1XXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "SAMBAEADXXX": {
+   "address": "Commercial tower in Downtown Dubai - UAE",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "558600E4C9MWY6TUVP22",
+   "name": "THE SAUDI NATIONAL BANK (DUBAI BRANCH)"
+  },
+  "SBINAEADXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SCBLAEADXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SECTAEA1XXX": {
+   "address": "OFFICE NO. FZJOA2111, JEBEL ALI FREE ZONE",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300S52TQRCUV2XY81",
+   "name": "سامسونج الخليج للإلكترونيات م.م.ح"
+  },
+  "SFBLAEA2XXX": {
+   "address": "502 Al Wahda Commercial (1) Tower",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "254900RUE3V1S5IPLA08",
+   "name": "SICO Financial Brokerage L.L.C."
+  },
+  "SHARAEASXXX": {
+   "address": "Floors (4th to 9th)",
+   "city": "Sharjah",
+   "country": "AE",
+   "lei": "635400NBMEM4UME2TO15",
+   "name": "Bank of Sharjah P.J.S.C."
+  },
+  "SHBKAEADXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SHCPAEADXXX": {
+   "address": "H Hotel",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900D60M5I1CGMIA09",
+   "name": "شعاع كابيتال ) ش.م.ع)"
+  },
+  "SHEXAEA1XXX": {
+   "address": "Second floor, Sharaf Building",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "8755009VHNC731K2SS80",
+   "name": "شرف للصرافة (ش.ذ.م.م"
+  },
+  "SLGRAEADXXX": {
+   "address": "15 Floor Sheikh Zayed Road",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900TZXXKW3K353070",
+   "name": "Select Group Limited"
+  },
+  "SMBCAEADXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMCCAEADXXX": {
+   "address": "UNIT NO: 1306-03, TIFFANY TOWERS",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "2138004NQFROVWSKHW82",
+   "name": "ME SOLARIS COMMODITIES FZCO"
+  },
+  "SOGEAEADXXX": {
+   "address": "Dubai International Financial Centre",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "2549005OIV9LCFP6UK59",
+   "name": "Societe Generale (DIFC Branch)"
+  },
+  "TCARAEADXXX": {
+   "address": "محل رقم 2 ملك محمد عبدالله محمد البدور",
+   "city": "دبي",
+   "country": "AE",
+   "lei": "213800WFDKVYRAARFL16",
+   "name": "الرستماني الدولية للصرافة ش.ذ.م.م"
+  },
+  "TCTLAEADXXX": {
+   "address": "SHARJAH MEDIA CITY",
+   "city": "SHARJAH",
+   "country": "AE",
+   "lei": "254900H02TH0SYWT3R22",
+   "name": "TRADE CAPITAL LLC"
+  },
+  "TVAZAEA2XXX": {
+   "address": "Al Shmookh Business Center",
+   "city": "UAQ Free Trade Zone",
+   "country": "AE",
+   "lei": "9845007EDA88EGE4CF42",
+   "name": "Trademore Value Capital FZE"
+  },
+  "UAEXAEAAXXX": {
+   "address": "BUILDING OF NASSER BIN ABDUL LATIF MEZZAINE",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300GRMW61KES0F661",
+   "name": "UAE EXCHANGE CENTRE LLC"
+  },
+  "UARBAEAAXXX": {
+   "address": "AL MAJAZ 1",
+   "city": "SHARJAH",
+   "country": "AE",
+   "lei": "254900MX6MPZTKMTS474",
+   "name": "UNITED ARAB BANK"
+  },
+  "UBINAEADXXX": {
+   "address": "UNION BANK BUILDING CENTRAL OFFICE 239 BACKBAY RECLAMATION POST BOX NO.93A NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493000P4HD6132SQ711",
+   "name": "UNION BANK OF INDIA"
+  },
+  "UECEAEADXXX": {
+   "address": "SHOP NO 8 & 7 KING ABDULLAH SAEED ON QAIZI",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800R2FLOQ3WX9D173",
+   "name": "مركز يونيفيرسال للصرافة"
+  },
+  "UMMQAEADXXX": {
+   "address": "NBQ BUILDING",
+   "city": "UMM AL QAIWAIN",
+   "country": "AE",
+   "lei": "254900R8SAORGL097H11",
+   "name": "NATIONAL BANK OF UMM AL QUWAIN PSC"
+  },
+  "UNILAEADXXX": {
+   "address": "13TH FLOOR, UBL BUILDING",
+   "city": "ISLAMABAD",
+   "country": "PK",
+   "lei": "25490030EXC4CQV3JH29",
+   "name": "UNITED BANK LIMITED"
+  },
+  "UNTRAEADXXX": {
+   "address": "C/O AL TAMIMI & COMPANY, ADVOCATES AND LEGAL CONSULTANTS",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800OAC3YGZ9O2P726",
+   "name": "UNATRAC HOLDING LIMITED"
+  },
+  "WDMEAEA1XXX": {
+   "address": "TWIN TOWERS",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "213800VQLSHHWOYKKZ33",
+   "name": "HSBC FINANCIAL SERVICES (MIDDLE EAST) LIMITED CO"
+  },
+  "WIOBAEADXXX": {
+   "address": "الخامس مركز الاتحاد للطيران الطابق",
+   "city": "أبو ظبي",
+   "country": "AE",
+   "lei": "984500641KXD0BF41033",
+   "name": "WIO BANK P.J.S.C."
+  },
+  "ZANDAEAAXXX": {
+   "address": "Building 6, 1st floor office 25",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "875500XSFC4DWYJXE848",
+   "name": "Zand Bank P.J.S.C."
+  },
+  "ZETDAEA1XXX": {
+   "address": "Office 26, Floor 3",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "635400AHZRXDIOJJOI26",
+   "name": "ZFP Equity Trading (Dubai) Limited"
+  }
+ },
+ "country": "AE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

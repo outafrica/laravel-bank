@@ -1,0 +1,119 @@
+{
+ "bics": {
+  "ABAAKHPPXXX": {
+   "address": "PHUM 4, BOENG KENG KANG MUOY, CHAMKAR MON",
+   "city": "PHNOM PENH",
+   "country": "KH",
+   "lei": "5493003OZ08PS8IJMR09",
+   "name": "ធនាគារ ចំកាត់."
+  },
+  "ACLBKHPPXXX": {
+   "address": "No. 61, Monivong Boulevard, Srah Chak, Doun Penh",
+   "city": "Phnom Penh",
+   "country": "KH",
+   "lei": "529900PQVCDBE6NA9O55",
+   "name": "ធនាគារ អេស៊ីលីដា ភីអិលស៊ី"
+  },
+  "BKCHKHPPXXX": {
+   "address": "14/F BANK OF CHINA TOWER, NO 1 GARDEN RD",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "KNPC1X7GHDZW8U2ZSF89",
+   "name": "BANK OF CHINA (HONG KONG) LIMITED"
+  },
+  "BKKBKHPPXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BREDKHP2XXX": {
+   "address": "លេខ 30 មហាវិថីព្រះនរោត្តម",
+   "city": "ភ្នំពេញ",
+   "country": "KH",
+   "lei": "254900QR8KCOLLDHYO43",
+   "name": "ធនាគារ BRED (កម្ពុជា) ភីអិលស៊ី"
+  },
+  "FCBKKHPPXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "HLBBKHPPXXX": {
+   "address": "??????? (????? ???)",
+   "city": ".",
+   "country": "KH",
+   "lei": "549300R2EX6BTYLO9246",
+   "name": "ធនាគារ (ខេមបូឌា) ភីអិលស៊ី"
+  },
+  "IBKOKHPPXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "ICBCKHPPXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKKHPPXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "KASIKHPPXXX": {
+   "address": "1 SOI RAT BURANA 27/1, RAT BURANA ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493004COSQ54937AW41",
+   "name": "บริษัท ธนาคารกสิกรไทย จำกัด (มหาชน)"
+  },
+  "MBBEKHPPXXX": {
+   "address": "៤៣ មហាវិថីព្រះនរោត្តម",
+   "city": "ភ្នំពេញ",
+   "country": "KH",
+   "lei": "25490084P914AA0V8D84",
+   "name": "ធនាគារ មេយប៊ែង (ខេមបូឌា) ភីអិលស៊ី"
+  },
+  "NCAMKHPPXXX": {
+   "address": "ឡូត៍លេខ៨៨ ផ្លូវលេខ១០២ កែងនឹងផ្លូវលេខ១៩ សង្កាត់វត្តភ្នំ ខណ្ឌដូនពេញ",
+   "city": "រាជធានីភ្នំពេញ",
+   "country": "KH",
+   "lei": "549300ITSSRJFIRUHM73",
+   "name": "ធនាគារជាតិនៃកម្ពុជា"
+  },
+  "TACBKHPPXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TCABKHPPXXX": {
+   "address": "20 KRAMUON SAR & CORNER",
+   "city": "PHNOM PENH",
+   "country": "KH",
+   "lei": "5493001V58884LQBXZ84",
+   "name": "ធនាគារ ម.ក"
+  },
+  "VBAAKHPPXXX": {
+   "address": "No. 02 Lang Ha Street, Giang Vo Ward",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "529900J6KK7GJME3RU07",
+   "name": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM"
+  }
+ },
+ "country": "KH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

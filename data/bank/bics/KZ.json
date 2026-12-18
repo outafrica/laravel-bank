@@ -1,0 +1,203 @@
+{
+ "bics": {
+  "ASIHKZ22XXX": {
+   "address": "55/19 Mangilik El",
+   "city": "Astana",
+   "country": "KZ",
+   "lei": "254900L6FRRJKZTLNY11",
+   "name": "Astana International Exchange Limited"
+  },
+  "ATYNKZKAXXX": {
+   "address": "109B Abay Ave",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "213800YHAR3DBH4BPS22",
+   "name": "Акционерное общество «Altyn Bank»"
+  },
+  "BKCHKZKAXXX": {
+   "address": "71B microdistrict Zhetysu-2",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "254900WZWXVBGZ02IE74",
+   "name": "Bank of China in Kazakhstan"
+  },
+  "BRLPKZ22XXX": {
+   "address": "55/22, Mangilik El",
+   "city": "Astana",
+   "country": "KZ",
+   "lei": "254900N230XO4Q8LE882",
+   "name": "Brillink Bank Corporation Limited"
+  },
+  "CASPKZKAXXX": {
+   "address": "154A",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "2549008W9QK6DLKQJ765",
+   "name": "Kaspi Bank JSC"
+  },
+  "CHASKZK1XXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIKZKAXXX": {
+   "address": "ул.Зенкова, дом 26/41",
+   "city": "Алма-Ата",
+   "country": "KZ",
+   "lei": "95XXGORQK31JZP82OG22",
+   "name": "Акционерное общество \"Ситибанк Казахстан\""
+  },
+  "DVKAKZKAXXX": {
+   "address": "N-R. PR. 15, BUILDING, 55A MANGILIK EL AVENUE, YESSIL DISTRICT",
+   "city": "ASTANA",
+   "country": "KZ",
+   "lei": "213800LCDPGJ1BI7KX98",
+   "name": "JSC DEVELOPMENT BANK OF KAZAKHSTAN"
+  },
+  "EABRKZKAXXX": {
+   "address": "220, Dostyk Avenue",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "253400Q2AQ3F58BLL187",
+   "name": "Евразийский банк развития"
+  },
+  "EURIKZKAXXX": {
+   "address": "Kunayev Str 56",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "25490040PDT9C3JZG295",
+   "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО ЕВРАЗИЙСКИЙ БАНК"
+  },
+  "HCSKKZKAXXX": {
+   "address": "Building 2A",
+   "city": "Astana",
+   "country": "KZ",
+   "lei": "25490025PQWUT9EOEB97",
+   "name": "акционерное общество \"Жилищный строительный сберегательный банк \"Отбасы банк\""
+  },
+  "HLALKZKZXXX": {
+   "address": "N.P. 13A",
+   "city": "ALMATY",
+   "country": "KZ",
+   "lei": "254900IO7901HIG0YG67",
+   "name": "Акционерное Общество \"Исламский Банк \"ADCB\""
+  },
+  "HSBKKZKXXXX": {
+   "address": "40, AL FARABI AVENUE",
+   "city": "ALMATY",
+   "country": "KZ",
+   "lei": "213800NYDTVQM4SDUD67",
+   "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НАРОДНЫЙ БАНК КАЗАХСТАНА\""
+  },
+  "ICBKKZKXXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "INLMKZKAXXX": {
+   "address": "1/1 Shashkina Street",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "2534009JTH2EJ2710B06",
+   "name": "\"Home Credit Bank\" АҚ (\"ForteBank\" АҚ ЕБ)"
+  },
+  "IRTYKZKAXXX": {
+   "address": "8/1 Dostyk street, Yessil district",
+   "city": "Astana",
+   "country": "KZ",
+   "lei": "529900TH5WJ6KE8N8Z35",
+   "name": "ForteBank Joint Stock Company"
+  },
+  "KCJBKZKXXXX": {
+   "address": "38, AL-FARABI AVE.",
+   "city": "ALMATY",
+   "country": "KZ",
+   "lei": "253400SLU3Z4KE4LLA03",
+   "name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"БАНК ЦЕНТРКРЕДИТ\""
+  },
+  "KINCKZKAXXX": {
+   "address": "площадь Республики, 15",
+   "city": "Алматы",
+   "country": "KZ",
+   "lei": "549300LIHOK7FE6D2888",
+   "name": "Акционерное общество \"Банк \"Bank RBK\""
+  },
+  "KJSCKZ22XXX": {
+   "address": "Building 37",
+   "city": "Astana",
+   "country": "KZ",
+   "lei": "25490016AUF2VKWH1B34",
+   "name": "Акционерное общество \"Казпочта\""
+  },
+  "MOKFKZKAXXX": {
+   "address": "60 Auezov Street",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "2549001EEW0UEFOMBS21",
+   "name": "Акционерное общество «Коммерческий Банк БиЭнКей»"
+  },
+  "NBRKKZKXXXX": {
+   "address": "Проспект Мангилик Ел, здание 57А",
+   "city": "город Нур-Султан",
+   "country": "KZ",
+   "lei": "5493001XNTPYS3WWQO58",
+   "name": "Республиканское государственное учреждение \"Национальный Банк Республики Казахстан\""
+  },
+  "NURSKZKXXXX": {
+   "address": "10B, Abay Avenue",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "254900QL6WV1PTWRC151",
+   "name": "Акционерное общество \"Нурбанк\""
+  },
+  "PCBCKZ2AXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "SENIKZKAXXX": {
+   "address": "279 Furmanov St.",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "254900STO941UXZP9816",
+   "name": "JSC Qazaq Banki"
+  },
+  "SHBKKZKAXXX": {
+   "address": "Dostyk Avenue, 38",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "2549003NP3IRAJGWV343",
+   "name": "Шинхан Банк Казахстан"
+  },
+  "TSESKZKAXXX": {
+   "address": "пр. Нұрсұлтан Назарбаев, д. 242",
+   "city": "город Алматы",
+   "country": "KZ",
+   "lei": "254900MQ4VY8TAZNR845",
+   "name": "Акционерное общество \"Alatau City Bank\""
+  },
+  "USINKZ21XXX": {
+   "address": "Republic Avenue, Building 1",
+   "city": "Temirtau",
+   "country": "KZ",
+   "lei": "549300C8KF7PXFLBR195",
+   "name": "QARMET JOINT STOCK COMPANY"
+  },
+  "VTBAKZKZXXX": {
+   "address": "26/29, Timiryazev Str.",
+   "city": "Almaty",
+   "country": "KZ",
+   "lei": "254900JHWE3G4G31ZK94",
+   "name": "Дочерняя организация Акционерное общество Банк ВТБ (Казахстан)"
+  }
+ },
+ "country": "KZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

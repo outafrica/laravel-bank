@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "ALSDBQE2XXX": {
+   "address": "Kaya Industria 15c",
+   "city": "Kralendijk",
+   "country": "BQ",
+   "lei": "254900H8TJWKDUKCTM91",
+   "name": "Algemene Spaar-en Kredietcoöperatie ACU"
+  },
+  "MCBKBQBNXXX": {
+   "address": "Bulevar Gobernador Nicolaas Debrot 81",
+   "city": "Kralendijk",
+   "country": "BQ",
+   "lei": "254900D9C6WH4TFOTC80",
+   "name": "Maduro & Curiel's Bank (Bonaire) N.V."
+  },
+  "RBTTBQBNXXX": {
+   "address": "Kaya Flamboyan 1",
+   "city": "Willemstad",
+   "country": "CW",
+   "lei": "54930037GWKAHR99K624",
+   "name": "RBC Royal Bank N.V."
+  }
+ },
+ "country": "BQ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "BOSLLCLCXXX": {
+   "address": "1 Bridge Street",
+   "city": "Castries",
+   "country": "LC",
+   "lei": "2549000X7ZI1Z3Q0SJ56",
+   "name": "Bank of Saint Lucia Limited"
+  },
+  "BSLULCLCXXX": {
+   "address": "C/O Proven Corporate Services Limited",
+   "city": "Gros Islet",
+   "country": "LC",
+   "lei": "254900R6OTLKYG4HE332",
+   "name": "Proven Bank (St. Lucia) Limited"
+  },
+  "EULULCL1XXX": {
+   "address": "OFFICE #2",
+   "city": "RODNEY BAY",
+   "country": "LC",
+   "lei": "894500LTESFZH553M544",
+   "name": "EURO EXIM BANK LIMITED"
+  },
+  "GVLCLCLCXXX": {
+   "address": "ACCOUTANT GENERAL'S DEPARTMENT, OLD GOVERNMENT BUILDINGS",
+   "city": "CASTRIES",
+   "country": "LC",
+   "lei": "213800TD77W87BZYP661",
+   "name": "GOVERNMENT OF ST LUCIA"
+  },
+  "HMBTLCLCXXX": {
+   "address": "C/O COLONIAL TRUST COMANY LTD",
+   "city": "GROS-ISLET",
+   "country": "LC",
+   "lei": "213800GL8IU2EJVXG214",
+   "name": "BERKELEY BANK & TRUST LIMITED"
+  },
+  "PTRVLCLCXXX": {
+   "address": "Rodney Bayside Building",
+   "city": "Gros Islet",
+   "country": "LC",
+   "lei": "254900ROEPGQJSQAZN74",
+   "name": "PETRUS PRIVATE BANK LIMITED"
+  },
+  "STTTLCLCXXX": {
+   "address": "C/O Corporate Services St. Lucia (1996) Limited",
+   "city": "Castries",
+   "country": "LC",
+   "lei": "254900UGYQCNZ0PJB202",
+   "name": "Alter Bank Ltd."
+  }
+ },
+ "country": "LC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

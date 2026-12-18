@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "CBVSSRPAXXX": {
+   "address": "Waterkant 20",
+   "city": "Paramaribo",
+   "country": "SR",
+   "lei": "2549006S4DE4WEZKWU87",
+   "name": "Centrale Bank van Suriname"
+  },
+  "RBNKSRPAXXX": {
+   "address": "9-17 PARK STREET",
+   "city": "PORT OF SPAIN",
+   "country": "TT",
+   "lei": "549300VDBAZ9LXIKWZ18",
+   "name": "REPUBLIC BANK LIMITED"
+  },
+  "SURBSRPAXXX": {
+   "address": "Henck Arronstraat No. 26-30",
+   "city": "Paramaribo",
+   "country": "SR",
+   "lei": "5493004GZ132X9VZ3I60",
+   "name": "De Surinaamsche Bank N.V."
+  }
+ },
+ "country": "SR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

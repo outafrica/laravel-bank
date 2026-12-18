@@ -1,0 +1,105 @@
+{
+ "bics": {
+  "AFDBCIABXXX": {
+   "address": "24TH FLOOR, CCIA BUILDING",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "549300LNCLMO3ITVCU07",
+   "name": "AFRICAN DEVELOPMENT BANK"
+  },
+  "AFRICIABXXX": {
+   "address": "ABIDJAN ANGLE AV TERRASSON DE FOURGERES ET RUE GOURGAS",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "2138008JU13PJ6VIC648",
+   "name": "BANK OF AFRICA COTE D'IVOIRE"
+  },
+  "ATCICIABXXX": {
+   "address": "BP 1036",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "213800Y3SGO9RF29QJ80",
+   "name": "BANQUE ATLANTIQUE COTE D'IVOIRE"
+  },
+  "BDAJCIABXXX": {
+   "address": "PLACE DE LA RÉPUBLIQUE",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "549300BDBM4VD1WIY331",
+   "name": "BANQUE D'ABIDJAN (BDA)"
+  },
+  "BICICIABXXX": {
+   "address": "ABIDJAN PLATEAU",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "213800AN74H6CW4MAP75",
+   "name": "BANQUE INTERNATIONALE POUR LE COMMERCE ET L'INDUSTRIE DE CÔTE D'IVOIRE"
+  },
+  "CITICIAXXXX": {
+   "address": "1er Etage, Immeuble Botreau Roussel, 28 Avenue Delafosse",
+   "city": "Abidjan",
+   "country": "CI",
+   "lei": "549300P8JY7KBLZSXM75",
+   "name": "Citibank Cote d'Ivoire SA"
+  },
+  "CORICIABXXX": {
+   "address": "Abidjan Treichville, Boulevard FHB Angle Boulevard Delafosse",
+   "city": "Abidjan Treichville",
+   "country": "CI",
+   "lei": "8945000CRNPY72D18346",
+   "name": "CORIS BANK INTERNATIONAL COTE D'IVOIRE"
+  },
+  "CSSSCIABXXX": {
+   "address": "Abidjan Plateau",
+   "city": "Abidjan",
+   "country": "CI",
+   "lei": "254900967NH31TMFYS96",
+   "name": "BANQUE NATIONALE D'INVESTISSEMENT (BNI)"
+  },
+  "ECOCCIABXXX": {
+   "address": "Immeuble Alliance, Avenue Terrasson de Fougères",
+   "city": "Abidjan",
+   "country": "CI",
+   "lei": "254900GYOIES0EKSHD95",
+   "name": "Ecobank Cote d'Ivoire SA"
+  },
+  "SBICCIABXXX": {
+   "address": "Abidjan Marcory",
+   "city": "Abidjan",
+   "country": "CI",
+   "lei": "254900JQHLYVAALH3154",
+   "name": "Stanbic Bank S.A."
+  },
+  "SCBLCIABXXX": {
+   "address": "23 BOULEVARD DE LA REPUBLIQUE, ABIDJAN 17, 17 B.P. 1141",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "54930016MQBB2NO5NB47",
+   "name": "STANDARD CHARTERED BANK COTE D'IVOIRE SA"
+  },
+  "SGCICIABXXX": {
+   "address": "BP 1355",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "549300JJPHM34SB2IK90",
+   "name": "SOCIÉTÉ GÉNÉRALE COTE D'IVOIRE S.A."
+  },
+  "SGHUCIA1XXX": {
+   "address": "18 BP 2294 ABIDJAN 18",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "254900EHSCRTMTX6PJ34",
+   "name": "SGI HUDSON & Cie"
+  },
+  "SIVBCIABXXX": {
+   "address": "34, Bd de la République - Immeuble Alpha 2000 - 01 BP 1300",
+   "city": "Abidjan",
+   "country": "CI",
+   "lei": "984500951D94BA4E1F75",
+   "name": "Societe Ivoirienne de Banque SA"
+  }
+ },
+ "country": "CI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

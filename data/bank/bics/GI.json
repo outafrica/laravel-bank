@@ -1,0 +1,126 @@
+{
+ "bics": {
+  "BJSBGIGXXXX": {
+   "address": "57/63 LINE WALL ROAD",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "549300HI3GYE86825R87",
+   "name": "BANK J. SAFRA SARASIN (GIBRALTAR) LTD"
+  },
+  "GIAMGIG1XXX": {
+   "address": "WORLD TRADE CENTER",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "213800T26OOLJ4M68603",
+   "name": "GIBRALTAR ASSET MANAGEMENT LIMITED"
+  },
+  "GIBKGIGIXXX": {
+   "address": "310 MAIN STREET",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "549300CEWWYG2REGSU04",
+   "name": "GIBRALTAR INTERNATIONAL BANK LIMITED"
+  },
+  "GUFUGIG1XXX": {
+   "address": "C/O ESTERA TRUST (CAYMAN) LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800EBZ4IG9IK3XI53",
+   "name": "GUEVOURA FUND LIMITED"
+  },
+  "GVSEGIGGXXX": {
+   "address": "SUITE 6, ATLANTIC SUITES",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "213800UQRHYN2BB9PP18",
+   "name": "ENTAIN OPERATIONS LIMITED"
+  },
+  "HAMBGIGIXXX": {
+   "address": "PO BOX 375, HAMBRO HOUSE",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "549300RJ6DQQVC9KSF08",
+   "name": "SG KLEINWORT HAMBROS (GIBRALTAR) LIMITED"
+  },
+  "IDFEGIG1XXX": {
+   "address": "57/63 LINE WALL ROAD",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "98450086A72L0A97TG67",
+   "name": "IDT Financial Services Limited"
+  },
+  "LOYDGIG1XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "H7FNTJ4851HG0EXQ1Z70",
+   "name": "LLOYDS BANK PLC"
+  },
+  "MOYPGIGIXXX": {
+   "address": "SUITE 23 PORTLAND HOUS",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "213800XLZGL9MX1X2Y70",
+   "name": "MONEYCORP BANK LIMITED"
+  },
+  "RBBOGIG2XXX": {
+   "address": "2 IRISH TOWN",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "98450095DBF5DE1DB005",
+   "name": "RIBBON PLC"
+  },
+  "RBOSGI21XXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSGIGIXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "TNOVGIGIXXX": {
+   "address": "PO BOX 143",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "213800WRWWDT3HW3HE26",
+   "name": "TRUSTED NOVUS BANK LIMITED"
+  },
+  "TURCGIGIXXX": {
+   "address": "Turicum House",
+   "city": "Gibraltar",
+   "country": "GI",
+   "lei": "213800YZE7UX9SHSHE23",
+   "name": "TURICUM PRIVATE BANK LIMITED"
+  },
+  "UBPGGIGIXXX": {
+   "address": "PO BOX 375, HAMBRO HOUSE",
+   "city": "GIBRALTAR",
+   "country": "GI",
+   "lei": "549300RJ6DQQVC9KSF08",
+   "name": "SG KLEINWORT HAMBROS (GIBRALTAR) LIMITED"
+  },
+  "XAPOGIG2XXX": {
+   "address": "Suite 23, Portland House",
+   "city": "Gibraltar",
+   "country": "GI",
+   "lei": "635400RRQI1XZUUCHG67",
+   "name": "Xapo (Gibraltar) Limited"
+  },
+  "XAPOGIGIXXX": {
+   "address": "Suite 23, Portland House",
+   "city": "Gibraltar",
+   "country": "GI",
+   "lei": "635400RRQI1XZUUCHG67",
+   "name": "Xapo (Gibraltar) Limited"
+  }
+ },
+ "country": "GI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

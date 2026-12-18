@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "BICIBFBXXXX": {
+   "address": "479 AVENUE DU DR KWAME N'KRUMAH 01",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "213800YIJVX7WSX9MI62",
+   "name": "VISTA BANK BURKINA"
+  },
+  "CORIBFBFXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  },
+  "ECOCBFBFXXX": {
+   "address": "49",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "254900HND4820WQIP187",
+   "name": "Ecobank Burkina"
+  },
+  "VSTBBFBFXXX": {
+   "address": "01 BP 585",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "5493006ZL3GIBMNREO59",
+   "name": "SOCIETE GENERALE BURKINA FASO"
+  }
+ },
+ "country": "BF",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

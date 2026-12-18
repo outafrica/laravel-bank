@@ -1,0 +1,1218 @@
+{
+ "bics": {
+  "AASANO21XXX": {
+   "address": "Stasjonsvegen 1",
+   "city": "Aasen",
+   "country": "NO",
+   "lei": "5967007LIEEXZX79E080",
+   "name": "AASEN SPAREBANK"
+  },
+  "AGSRNOK1XXX": {
+   "address": "RUSELØKKVEIEN 26",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "2138005DRCU66B8BNY04",
+   "name": "ABG SUNDAL COLLIER ASA"
+  },
+  "ALBFNOK1XXX": {
+   "address": "Støperigata 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300DT47YM6PPU3813",
+   "name": "ALFRED BERG KAPITALFORVALTNING AS"
+  },
+  "AREUNOK1XXX": {
+   "address": "Olav Vs gate 5",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX5AEG57",
+   "name": "SB1 MARKETS AS"
+  },
+  "ARFGNOK1XXX": {
+   "address": "Haakon VIIs Gate 5",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX9G3C87",
+   "name": "ARCTIC ASSET MANAGEMENT AS"
+  },
+  "ASEANOK1XXX": {
+   "address": "Haakon VIIs gate 5",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX4RVS72",
+   "name": "ARCTIC SECURITIES AS"
+  },
+  "ASKSNO21XXX": {
+   "address": "Dr.Randers gate 4",
+   "city": "ASKIM",
+   "country": "NO",
+   "lei": "5967007LIEEXZX884073",
+   "name": "ASKIM & SPYDEBERG SPAREBANK"
+  },
+  "AUSNNO21XXX": {
+   "address": "Senterveien 15",
+   "city": "Aurskog",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7H3S04",
+   "name": "AURSKOG SPAREBANK"
+  },
+  "BCIRNO22XXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "BCMMNOB1XXX": {
+   "address": "Vestre Torggaten 9",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "2138005I443DGTD2RC28",
+   "name": "BERGEN CAPITAL MANAGEMENT AS"
+  },
+  "BEBNNOB1XXX": {
+   "address": "Torgallmenningen 9",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "549300Q5JRTVVV8W8633",
+   "name": "BERGEN BUNKERS AS"
+  },
+  "BEEKNOB1XXX": {
+   "address": "Fantoftvegen 2",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "549300527HTVCIOC3Q61",
+   "name": "KINECT ENERGY MARKETS AS"
+  },
+  "BFHSNO21XXX": {
+   "address": "Torget 14",
+   "city": "Elnesvågen",
+   "country": "NO",
+   "lei": "5967007LIEEXZX661C73",
+   "name": "TINDE SPAREBANK"
+  },
+  "BIENNOK1XXX": {
+   "address": "Dronning Mouds gate 11",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZXEW2W49",
+   "name": "Bien Sparebank ASA"
+  },
+  "BJUGNO21XXX": {
+   "address": "Alf Nebbs gate 4",
+   "city": "ØRLAND",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6YL456",
+   "name": "BJUGN SPAREBANK"
+  },
+  "BLSPNO21XXX": {
+   "address": "Kammerherreløkka 5",
+   "city": "PORSGRUNN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX5OAG06",
+   "name": "SKAGERRAK SPAREBANK"
+  },
+  "BNPANOK2XXX": {
+   "address": "Oldenburg Alle 3",
+   "city": "Taastrup",
+   "country": "DK",
+   "lei": "529900PTQQGGAZ61PQ39",
+   "name": "EKSPRES BANK A/S"
+  },
+  "BNPANOKKXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNSSNOB1XXX": {
+   "address": "Markeveien 1A",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6SEW24",
+   "name": "BB BANK ASA"
+  },
+  "BONMNOB1XXX": {
+   "address": "Edvard Griegs Vei 1",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "254900XOMGYD88OABV84",
+   "name": "Borea Asset Management AS"
+  },
+  "BRGPNO21XXX": {
+   "address": "Storgata 10",
+   "city": "HALDEN",
+   "country": "NO",
+   "lei": "5967007LIEEXZXEVB408",
+   "name": "Berg Sparebank"
+  },
+  "BSNONOKKXXX": {
+   "address": "Strandveien 18",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "549300A08LH2961IPN13",
+   "name": "SANTANDER CONSUMER BANK AS"
+  },
+  "BSPANO21XXX": {
+   "address": "Bøgata 69",
+   "city": "BØ I TELEMARK",
+   "country": "NO",
+   "lei": "5967007LIEEXZXF30W48",
+   "name": "SPAREBANKEN DIN TELEMARK"
+  },
+  "CANGNOK1XXX": {
+   "address": "C/O Aker Brygge",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX57BC18",
+   "name": "Carnegie AS"
+  },
+  "CENDNO22XXX": {
+   "address": "Mo industripark",
+   "city": "Mo I Rana",
+   "country": "NO",
+   "lei": "5493000XA3Y41LWXY368",
+   "name": "7 STEEL NORDIC GROUP AS"
+  },
+  "CHUANOK1XXX": {
+   "address": "C. J. Hambros plass 2C",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5493001DLG1FWKNCS637",
+   "name": "CHRISTIANIA SECURITIES AS"
+  },
+  "CITINOKXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CPBINOKKXXX": {
+   "address": "42 Rue Benoît Malon",
+   "city": "Gentilly",
+   "country": "FR",
+   "lei": "9695007BB5MWMKDIJ143",
+   "name": "LOOMIS FX, GOLD AND SERVICES"
+  },
+  "CSMANO21XXX": {
+   "address": "Hinderveien 5C",
+   "city": "Sandefjord",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7FK859",
+   "name": "COSMOS MARKETS AS"
+  },
+  "CULTNOK1XXX": {
+   "address": "Holbergs gate 1",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZXFBIG54",
+   "name": "CULTURA SPAREBANK"
+  },
+  "DABANO22XXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "MAES062Z21O4RZ2U7M96",
+   "name": "DANSKE BANK A/S"
+  },
+  "DITRNOK2XXX": {
+   "address": "Nydalsveien 36A",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "894500GS1ESLAPZCEK68",
+   "name": "DINTERO AS"
+  },
+  "DNAMNOKKXXX": {
+   "address": "Bygg M-12",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "549300MX4M35DP7FZQ31",
+   "name": "DNB ASSET MANAGEMENT AS"
+  },
+  "DNBANOKKXXX": {
+   "address": "Dronning Eufemias gate 30",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300GKFG0RYRRQ1414",
+   "name": "DNB BANK ASA"
+  },
+  "DNVGNO22XXX": {
+   "address": "Veritasveien 1",
+   "city": "HØVIK",
+   "country": "NO",
+   "lei": "5967007LIEEXZX548841",
+   "name": "DNV GROUP AS"
+  },
+  "DRANNO21XXX": {
+   "address": "Bøgata 69",
+   "city": "BØ I TELEMARK",
+   "country": "NO",
+   "lei": "5967007LIEEXZX87C875",
+   "name": "TELEMARK SPAREBANK"
+  },
+  "EIDSNO21XXX": {
+   "address": "Storgaten 2",
+   "city": "MYSEN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8GLK62",
+   "name": "MARKER OG EIDSBERG SPAREBANK"
+  },
+  "EIKANOK1XXX": {
+   "address": "Parkveien 61",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX9HMW06",
+   "name": "Eika Kapitalforvaltning AS"
+  },
+  "ESSENOKXXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "ETSPNO21XXX": {
+   "address": "Kyrkjevegen 20",
+   "city": "Etnedal",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7GC039",
+   "name": "ETNEDAL SPAREBANK"
+  },
+  "EVJENO21XXX": {
+   "address": "Nils Heglands veg 69",
+   "city": "EVJE",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7ZMG21",
+   "name": "EVJE OG HORNNES SPAREBANK"
+  },
+  "EXAANOK1XXX": {
+   "address": "Dronning Mauds gate 3",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "635400C9BVPF96KLQS43",
+   "name": "Taiga Fund Management AS"
+  },
+  "FANANOB1XXX": {
+   "address": "Østre Nesttunvegen 1",
+   "city": "NESTTUN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX77UG71",
+   "name": "FANA SPAREBANK"
+  },
+  "FEFONOK1XXX": {
+   "address": "Dronning Eufemias gate 8",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6W9S34",
+   "name": "FEARNLEY SECURITIES AS"
+  },
+  "FFONNO21XXX": {
+   "address": "Kjopmannsgata 37",
+   "city": "Trondheim",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7OTK49",
+   "name": "FORTE FONDSFORVALTNING AS"
+  },
+  "FLEKNO21XXX": {
+   "address": "Brogaten 18",
+   "city": "FLEKKEFJORD",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6C7K33",
+   "name": "FLEKKEFJORD SPAREBANK"
+  },
+  "FOKANOK1XXX": {
+   "address": "Haakon VIIs gate 2",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZX93QW15",
+   "name": "FONDSFINANS KAPITALFORVALTNING AS"
+  },
+  "FOLTNOKKXXX": {
+   "address": "Haakon VIIs gate 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300CFI11HDPN4SZ38",
+   "name": "FOLKETRYGDFONDET"
+  },
+  "FONSNOK1XXX": {
+   "address": "HAAKON 7SG 2",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZX92Z414",
+   "name": "FONDSFINANS AS"
+  },
+  "FRFNNOK1XXX": {
+   "address": "Munkedamsveien 45E",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "549300K38X31USHAII08",
+   "name": "FIRST FONDENE AS"
+  },
+  "FRSFNOB2XXX": {
+   "address": "Jonsvollsgaten 2",
+   "city": "BERGEN",
+   "country": "NO",
+   "lei": "5967007LIEEXZXACI078",
+   "name": "FRENDE SKADEFORSIKRING AS"
+  },
+  "GAPTNOK1XXX": {
+   "address": "Hafslundveien 2",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "98450079O94CEVB55594",
+   "name": "GALLESIO PARTNERS AS"
+  },
+  "GILDNO21XXX": {
+   "address": "Inndyrveien 79",
+   "city": "INNDYR",
+   "country": "NO",
+   "lei": "5967007LIEEXZXEZ6043",
+   "name": "GILDESKÅL SPAREBANK"
+  },
+  "GJSPNO21XXX": {
+   "address": "Torvet 8",
+   "city": "ARENDAL",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7LQG72",
+   "name": "AGDER SPAREBANK"
+  },
+  "GRONNO21XXX": {
+   "address": "Sundspetvegen 2",
+   "city": "GRONG",
+   "country": "NO",
+   "lei": "5967007LIEEXZX66T412",
+   "name": "GRONG SPAREBANK"
+  },
+  "GRUENO21XXX": {
+   "address": "Solorvegen 1048",
+   "city": "Kirkenær",
+   "country": "NO",
+   "lei": "5967007LIEEXZX69W828",
+   "name": "GRUE SPAREBANK"
+  },
+  "HAALNO21XXX": {
+   "address": "Myren 41",
+   "city": "Ål",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6N0G88",
+   "name": "SPAREBANK 1 HALLINGDAL VALDRES"
+  },
+  "HALTNO21XXX": {
+   "address": "Aunvegen 24",
+   "city": "HALTDALEN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6VI040",
+   "name": "HALTDALEN SPAREBANK"
+  },
+  "HANDNOKKXXX": {
+   "address": "C/O Svenska Handelsbanken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "NHBDILHZTYCNBV5UYZ31",
+   "name": "Svenska Handelsbanken AB"
+  },
+  "HASBNO21XXX": {
+   "address": "Storgata 9",
+   "city": "Leknes",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8FTS90",
+   "name": "SPAREBANK 68 GRADER NORD"
+  },
+  "HAUGNO21XXX": {
+   "address": "SMEDASUNDET 77C",
+   "city": "HAUGESUND",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6X1K40",
+   "name": "HAUGESUND SPAREBANK"
+  },
+  "HEFONO21XXX": {
+   "address": "Knud Holms gate 8",
+   "city": "STAVANGER",
+   "country": "NO",
+   "lei": "1595PKFEYTAM6BDGMB47",
+   "name": "HEIMDAL FORVALTNING AS"
+  },
+  "HELGNO21XXX": {
+   "address": "Jernbanegata 15",
+   "city": "MO I RANA",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6OK028",
+   "name": "SPAREBANK 1 HELGELAND"
+  },
+  "HEMNNO21XXX": {
+   "address": "Yrjars gate 35",
+   "city": "Brekstad",
+   "country": "NO",
+   "lei": "5967007LIEEXZX89NK89",
+   "name": "TRØNDELAG SPAREBANK"
+  },
+  "HESPNOB1XXX": {
+   "address": "Einar Bergs veg 1",
+   "city": "HEGRA",
+   "country": "NO",
+   "lei": "5967007LIEEXZX82PK66",
+   "name": "HEGRA SPAREBANK"
+  },
+  "HOKANOK1XXX": {
+   "address": "Drammensveien 43",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300MJWLQYA5VQDC46",
+   "name": "HORISONT KAPITALFORVALTNING AS"
+  },
+  "HOLFNOB1XXX": {
+   "address": "Nygardsgaten 95",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "2549008JKPHX8EZXTT28",
+   "name": "Holberg Fondsforvaltning AS"
+  },
+  "HOLLNO21XXX": {
+   "address": "Bjørkeveien 20",
+   "city": "Bjørkelangen",
+   "country": "NO",
+   "lei": "5967007LIEEXZXF1HC35",
+   "name": "HØLAND OG SETSKOG SPAREBANK"
+  },
+  "ICAENOB1XXX": {
+   "address": "Fantoftvegen 2",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "549300ESJXOU0F7S8014",
+   "name": "ICAP ENERGY AS"
+  },
+  "ICCNNOK1XXX": {
+   "address": "Kristian Augusts gate 15C",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "635400ZK97VWMOTG2N87",
+   "name": "INCENTIVE AS"
+  },
+  "IDRENO21XXX": {
+   "address": "Statsråd Evensens Veg 8",
+   "city": "Årdalstangen",
+   "country": "NO",
+   "lei": "5967007LIEEXZXAXC017",
+   "name": "SOGN SPAREBANK"
+  },
+  "IEVENO21XXX": {
+   "address": "Storgata 95",
+   "city": "Moelv",
+   "country": "NO",
+   "lei": "549300OQKZVD4N4DSW57",
+   "name": "NÆRINGSBANKEN ASA"
+  },
+  "INKINOK1XXX": {
+   "address": "Haakon VIIs gate 1",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "254900BYEZ88HZQOU884",
+   "name": "Capguard Asset Management AS"
+  },
+  "INKTNOK2XXX": {
+   "address": "Oscars gate 30",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300D7KQYT1Q6PJU91",
+   "name": "INDUSTRIFINANS KAPITALFORVALTNING AS"
+  },
+  "ISASNOK2XXX": {
+   "address": "Drammensveien 175",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300GGE58VFJE5KJ70",
+   "name": "INSTABANK ASA"
+  },
+  "JERNNO21XXX": {
+   "address": "Rosenkrantz\\' gate 21",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8YCG57",
+   "name": "JBF Sparebank AS"
+  },
+  "JOMANOK1XXX": {
+   "address": "C/O Active Space AS 3. etg.",
+   "city": "FORNEBU",
+   "country": "NO",
+   "lei": "213800MTCBLX12RLVP59",
+   "name": "HAVNEGATEN INVEST AS"
+  },
+  "KBGGNO2KXXX": {
+   "address": "Kirkegårdsveien 45",
+   "city": "KONGSBERG",
+   "country": "NO",
+   "lei": "5967007LIEEXZXJ9HK73",
+   "name": "KONGSBERG GRUPPEN ASA"
+  },
+  "KBNONO22XXX": {
+   "address": "Kongens gate 2",
+   "city": "TRONDHEIM",
+   "country": "NO",
+   "lei": "5967007LIEEXZX4R4058",
+   "name": "BN BANK ASA"
+  },
+  "KLBUNO21XXX": {
+   "address": "Nordalsvegen 2",
+   "city": "KLÆBU",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7HVK26",
+   "name": "NIDAROS SPAREBANK"
+  },
+  "KLEPNO21XXX": {
+   "address": "Jernbanegata 6",
+   "city": "Bryne",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8L8854",
+   "name": "JÆREN SPAREBANK"
+  },
+  "KLPANOKKXXX": {
+   "address": "Dronning Eufemias gate 10",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8Z4848",
+   "name": "KLP KAPITALFORVALTNING AS"
+  },
+  "KLPKNO21XXX": {
+   "address": "Beddingen 8",
+   "city": "Trondheim",
+   "country": "NO",
+   "lei": "549300YVBU4V7JWHAJ32",
+   "name": "KLP BANKEN AS"
+  },
+  "KOBANOKKXXX": {
+   "address": "Filipstad brygge 1",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "I7ETN0QQO2AHZZGHJ389",
+   "name": "KOMMUNALBANKEN AS"
+  },
+  "KOMLNOK1XXX": {
+   "address": "Dronning Eufemias gate 10",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5493002TWSCUCMYHQT46",
+   "name": "KOMMUNAL LANDSPENSJONSKASSE GJENSIDIG FORSIKRINGSSELSKAP"
+  },
+  "KVIDNO21XXX": {
+   "address": "Nesgata 7A, Kvinesdal",
+   "city": "Agder",
+   "country": "NO",
+   "lei": "5967007LIEEXZX80E863",
+   "name": "KVINESDAL SPAREBANK"
+  },
+  "LANDNOK1XXX": {
+   "address": "Karl Johans gate 45",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX85SO43",
+   "name": "LANDKREDITT BANK AS"
+  },
+  "LILLNO21XXX": {
+   "address": "Storgata 10",
+   "city": "Lillesand",
+   "country": "NO",
+   "lei": "5967007LIEEXZXES8046",
+   "name": "LILLESANDS SPAREBANK"
+  },
+  "LINLNOK1XXX": {
+   "address": "Olav Kyrres gate 22",
+   "city": "BERGEN",
+   "country": "NO",
+   "lei": "5299005TCAEGOHRI6930",
+   "name": "NORDEA LIV FORSIKRING AS"
+  },
+  "LISTNO21XXX": {
+   "address": "Torvet 5",
+   "city": "LILLESTRØM",
+   "country": "NO",
+   "lei": "5967007LIEEXZXF29443",
+   "name": "ROMERIKE SPAREBANK"
+  },
+  "LOSKNO21XXX": {
+   "address": "Sognefjellsvegen 4",
+   "city": "LOM",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7SOG95",
+   "name": "SPAREBANK 1 LOM OG SKJÅK"
+  },
+  "LUSKNO21XXX": {
+   "address": "Øyagata 2",
+   "city": "Gaupne",
+   "country": "NO",
+   "lei": "5967007LIEEXZXEXMG87",
+   "name": "LUSTER SPAREBANK"
+  },
+  "LYPFNOK1XXX": {
+   "address": "Munkedamsveien 45D",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "254900WZJK52G26B2N42",
+   "name": "Vertu Kapitalforvaltning AS"
+  },
+  "MELHNO21XXX": {
+   "address": "Rådhusvegen 3",
+   "city": "MELHUS",
+   "country": "NO",
+   "lei": "5967007LIEEXZXI0QG32",
+   "name": "MELHUS SPAREBANK"
+  },
+  "MOELNO21XXX": {
+   "address": "Industrivegen 2",
+   "city": "Moelv",
+   "country": "NO",
+   "lei": "549300V68BDB4U60EZ86",
+   "name": "Moelven Industrier ASA"
+  },
+  "MRASNO21XXX": {
+   "address": "LANGBRYGGEN 9",
+   "city": "ARENDAL",
+   "country": "NO",
+   "lei": "213800MZ412TC3WMLB35",
+   "name": "VOLUE MARKET SERVICES AS"
+  },
+  "MRMANOK1XXX": {
+   "address": "Haakon VIIs gate 1",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300RO4882C2LQRT88",
+   "name": "MARITIME & MERCHANT BANK ASA"
+  },
+  "MYASNOK1XXX": {
+   "address": "Lars Hilles gate 30",
+   "city": "BERGEN",
+   "country": "NO",
+   "lei": "9845000671CA38DA6280",
+   "name": "HEDER BANK ASA"
+  },
+  "NARVNO21XXX": {
+   "address": "Kongens gate 41",
+   "city": "NARVIK",
+   "country": "NO",
+   "lei": "5967007LIEEXZX4WIG90",
+   "name": "SPAREBANKEN NARVIK"
+  },
+  "NBHKNOKKXXX": {
+   "address": "Bankplassen 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300O6E2WAK3IAXE34",
+   "name": "NORGES BANK"
+  },
+  "NDEANOKKXXX": {
+   "address": "Essendrops gate 7",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8S6851",
+   "name": "NORDEA DIRECT BANK ASA"
+  },
+  "NEOCNOK2XXX": {
+   "address": "Ruseløkkveien 26",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "6367003QI2VR7O241E20",
+   "name": "NEONOMICS AS"
+  },
+  "NEPRNO21XXX": {
+   "address": "Geilovegen 34",
+   "city": "Geilo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX850W58",
+   "name": "SKUE SPAREBANK"
+  },
+  "NFFANO22XXX": {
+   "address": "Håndverkeren 1",
+   "city": "ROGNAN",
+   "country": "NO",
+   "lei": "549300Z8RF8ZG4X73J32",
+   "name": "NORDNORGE FINANS FORUM ASA"
+  },
+  "NHYDNOKKXXX": {
+   "address": "Drammensveien 260",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300N1SDN71ZZ8BO45",
+   "name": "Norsk Hydro ASA"
+  },
+  "NOEENOK1XXX": {
+   "address": "Munkedamsveien 45",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300B2KZ06ZUALLM05",
+   "name": "NEF KAPITALFORVALTNING AS"
+  },
+  "NOPSNO21XXX": {
+   "address": "Karenslyst Allé 53",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5493003IZZWOHHJY1L88",
+   "name": "NASDAQ OSLO ASA"
+  },
+  "NORGNOK1XXX": {
+   "address": "Biskop Gunnerus' gate 14A",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "213800TR2QUHTOHDPR41",
+   "name": "POSTEN BRING AS"
+  },
+  "NORVNO21XXX": {
+   "address": "Langveien 21",
+   "city": "Kristiansund N",
+   "country": "NO",
+   "lei": "5967007LIEEXZX737S20",
+   "name": "SPAREBANK 1 NORDMØRE"
+  },
+  "NOSUNOK1XXX": {
+   "address": "Munkedamsveien 62C",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZXA40G44",
+   "name": "CLARKSONS SECURITIES AS"
+  },
+  "NRCANOK2XXX": {
+   "address": "Oscars gate 30",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "549300UZ2V9CC3FWDY92",
+   "name": "NORDIC CORPORATE BANK ASA"
+  },
+  "NRRCNO21XXX": {
+   "address": "Vollsveien 19",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "549300KKF90PR16SX010",
+   "name": "NORCAP AS"
+  },
+  "NSSVNOB1XXX": {
+   "address": "Jonsvollsgaten 2",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "5299001YA7DD6CGPIF92",
+   "name": "NORNE SECURITIES AS"
+  },
+  "OBOSNOK1XXX": {
+   "address": "Standardveien 1",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX76AW36",
+   "name": "OBOS-BANKEN AS"
+  },
+  "ODASNO21XXX": {
+   "address": "Sentrumsvegen 22",
+   "city": "SAGSTUA",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7WJC44",
+   "name": "Odal Sparebank"
+  },
+  "ODFONOKKXXX": {
+   "address": "HAAKON VIIS GATE 10",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "213800MUX4RIR4HITS15",
+   "name": "ODIN FORVALTNING AS"
+  },
+  "OKDLNO21XXX": {
+   "address": "Orkdalsveien 93",
+   "city": "ORKANGER",
+   "country": "NO",
+   "lei": "5967007LIEEXZX67KW92",
+   "name": "ORKLA SPAREBANK"
+  },
+  "ORKLNOKKXXX": {
+   "address": "Drammensveien 149A",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300PZS8G8RG6RVZ52",
+   "name": "ORKLA ASA"
+  },
+  "ORKONO21XXX": {
+   "address": "Sjøholtvegen 21",
+   "city": "Ørskog",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6JXC59",
+   "name": "ØRSKOG SPAREBANK"
+  },
+  "ORLANO21XXX": {
+   "address": "Meieriveien 7",
+   "city": "Brekstad",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8BYW44",
+   "name": "Ørland Sparebank"
+  },
+  "PAFNNOK1XXX": {
+   "address": "Dronning Mauds gate 3",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300H0QDQHRJXRM779",
+   "name": "PARETO SECURITIES AS"
+  },
+  "PAFVNOK1XXX": {
+   "address": "Dronning Mauds",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "25490099OGG2MVED5Y76",
+   "name": "Pareto Asset Management AS"
+  },
+  "PRBONO22XXX": {
+   "address": "Storgata 14A",
+   "city": "LILLESTRØM",
+   "country": "NO",
+   "lei": "894500ODSPS2E5QWS317",
+   "name": "BOLIGBANKEN ASA"
+  },
+  "PTAANOK1XXX": {
+   "address": "Dronning Mauds gate 3",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZX75J484",
+   "name": "PARETO BANK ASA"
+  },
+  "RIRINO21XXX": {
+   "address": "Søndre torv 6",
+   "city": "Hønefoss",
+   "country": "NO",
+   "lei": "5967007LIEEXZX73ZK25",
+   "name": "SPAREBANK 1 RINGERIKE HADELAND"
+  },
+  "RORBNO21XXX": {
+   "address": "Kjerkgata 1",
+   "city": "RØROS",
+   "country": "NO",
+   "lei": "5967007LIEEXZXF3SO40",
+   "name": "RØROSBANKEN RØROS SPAREBANK"
+  },
+  "RYGSNO21XXX": {
+   "address": "Varnaveien 43E",
+   "city": "MOSS",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7D8W16",
+   "name": "SPAREBANK 1 ØSTFOLD AKERSHUS"
+  },
+  "SAOENO22XXX": {
+   "address": "Stasjonsgata 14",
+   "city": "Hokksund",
+   "country": "NO",
+   "lei": "5967007LIEEXZX51WW28",
+   "name": "SPAREBANKEN ØST"
+  },
+  "SASANO22XXX": {
+   "address": "Forusbeen 50",
+   "city": "Stavanger",
+   "country": "NO",
+   "lei": "OW6OFBNCKXC4US5C7523",
+   "name": "EQUINOR ASA"
+  },
+  "SASKNO22XXX": {
+   "address": "Rådhusgata 3",
+   "city": "Sandnes",
+   "country": "NO",
+   "lei": "549300G2EWXR3BRFKQ37",
+   "name": "ROGALAND SPAREBANK"
+  },
+  "SCESNOK1XXX": {
+   "address": "Filipstad Brygge 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "635400FU1MGLAGWSAD25",
+   "name": "Sector Epsilon AS"
+  },
+  "SEGPNOK2XXX": {
+   "address": "Apotekergata 10B",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "549300J0YLPRCHNP5L73",
+   "name": "PLATA CAPITAL EUROPE AS"
+  },
+  "SEGSNOK1XXX": {
+   "address": "Kristian Augusts gate 15C",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "635400686VPVEMHVWL72",
+   "name": "SECTOR GAMMA AS"
+  },
+  "SELSNO21XXX": {
+   "address": "Gjelbakken 3",
+   "city": "SELBU",
+   "country": "NO",
+   "lei": "5967007LIEEXZX704O38",
+   "name": "SELBU SPAREBANK"
+  },
+  "SETHNOK1XXX": {
+   "address": "Kristian Augusts gate 15C",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "635400HLF68VROC6H145",
+   "name": "SECTOR THETA AS"
+  },
+  "SFEANOK1XXX": {
+   "address": "Kristian Augusts gate C 15",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "635400NYLD2ECXZPII28",
+   "name": "SECTOR FUND SERVICES AS"
+  },
+  "SGFSNO21XXX": {
+   "address": "Nedregata 69",
+   "city": "VINSTRA",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8DIG85",
+   "name": "SPAREBANK 1 GUDBRANDSDAL"
+  },
+  "SHEDNO22XXX": {
+   "address": "Strandgata 15",
+   "city": "HAMAR",
+   "country": "NO",
+   "lei": "549300VRM6G42M8OWN49",
+   "name": "SPAREBANK 1 ØSTLANDET"
+  },
+  "SIKRNOK1XXX": {
+   "address": "Dronning Mauds gate 10",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "JJF4RP35YKMAPSXPQX93",
+   "name": "BANKENES SIKRINGSFOND"
+  },
+  "SIRNNOK1XXX": {
+   "address": "Filipstad brygge 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZXB16W88",
+   "name": "SISSENER AS"
+  },
+  "SKAANO21XXX": {
+   "address": "ÅKRAVEGEN 1",
+   "city": "ÅKREHAMN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX772O08",
+   "name": "SKUDENES & AAKRA SPAREBANK"
+  },
+  "SNOWNO22XXX": {
+   "address": "Storgata 65",
+   "city": "TROMSØ",
+   "country": "NO",
+   "lei": "549300SXM92LQ05OJQ76",
+   "name": "SPAREBANK 1 NORD-NORGE"
+  },
+  "SOFJNO22XXX": {
+   "address": "NAUSTDALSVEGEN 4",
+   "city": "FØRDE",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8UHK11",
+   "name": "SPAREBANK 1 SOGN OG FJORDANE"
+  },
+  "SOGSNO21XXX": {
+   "address": "RÅDHUSVEIEN 39",
+   "city": "SØGNE",
+   "country": "NO",
+   "lei": "5967007LIEEXZX626G85",
+   "name": "SØGNE OG GREIPSTAD SPAREBANK"
+  },
+  "SOKNNO21XXX": {
+   "address": "Fagerliveien 1",
+   "city": "Soknedal",
+   "country": "NO",
+   "lei": "5967007LIEEXZX5L7C02",
+   "name": "SOKNEDAL SPAREBANK"
+  },
+  "SPARNO22XXX": {
+   "address": "Parkgata 2",
+   "city": "Ålesund",
+   "country": "NO",
+   "lei": "5967007LIEEXZX5PU005",
+   "name": "SPAREBANKEN MØRE"
+  },
+  "SPAVNOBBXXX": {
+   "address": "Jonsvollsgaten 2",
+   "city": "Bergen",
+   "country": "NO",
+   "lei": "213800M7T3CYVZ3ZRT12",
+   "name": "SPAREBANKEN NORGE"
+  },
+  "SPRONO22XXX": {
+   "address": "Christen Tranes gate 35",
+   "city": "STAVANGER",
+   "country": "NO",
+   "lei": "549300Q3OIWRHQUQM052",
+   "name": "SPAREBANK 1 SØR-NORGE ASA"
+  },
+  "SPSKNO21XXX": {
+   "address": "FESTNINGSGATA 11",
+   "city": "KRISTIANSAND S",
+   "country": "NO",
+   "lei": "5967007LIEEXZX62Y816",
+   "name": "SPARESKILLINGSBANKEN"
+  },
+  "SPTRNO22XXX": {
+   "address": "Søndre gate 4",
+   "city": "Trondheim",
+   "country": "NO",
+   "lei": "7V6Z97IO7R1SEAO84Q32",
+   "name": "SPAREBANK 1 SMN"
+  },
+  "STADNO21XXX": {
+   "address": "Rådhusveien 21",
+   "city": "RISSA",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8I5486",
+   "name": "STADSBYGD SPAREBANK"
+  },
+  "STFBNOKKXXX": {
+   "address": "Professor Kohts vei 9",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6Q3K70",
+   "name": "STOREBRAND BANK ASA"
+  },
+  "STKFNOK1XXX": {
+   "address": "Lilleakerveien 6",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "529900TH4OAW7WYG1777",
+   "name": "STATKRAFT AS"
+  },
+  "STKSNO22XXX": {
+   "address": "Forusbeen 50",
+   "city": "Stavanger",
+   "country": "NO",
+   "lei": "5493005ED53TFU5ANV25",
+   "name": "EQUINOR ASSET MANAGEMENT AS"
+  },
+  "STMMNO21XXX": {
+   "address": "Støperiveien 40",
+   "city": "STRØMMEN",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6J5K03",
+   "name": "STRØMMEN SPAREBANK"
+  },
+  "STRBNO22XXX": {
+   "address": "Professor Kohts vei 9",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "529900ZTCGG5XNFGB694",
+   "name": "STOREBRAND ASSET MANAGEMENT AS"
+  },
+  "SWEDNOKKXXX": {
+   "address": "C/O Swedbank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "M312WZV08Y7LYUC71685",
+   "name": "Swedbank AB"
+  },
+  "TEKONOK1XXX": {
+   "address": "Parkveien 61",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZX7JF455",
+   "name": "EIKA DIGITALBANK AS"
+  },
+  "TFBANOB2XXX": {
+   "address": "Box 947",
+   "city": "Borås",
+   "country": "SE",
+   "lei": "529900BGZZZTLLBR1X49",
+   "name": "Avarda Bank AB"
+  },
+  "TOSPNO21XXX": {
+   "address": "Ivarsveien 2",
+   "city": "Tolga",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8QMO62",
+   "name": "TOLGA-OS SPAREBANK"
+  },
+  "TRSPNO21XXX": {
+   "address": "Torget 5",
+   "city": "Trøgstad",
+   "country": "NO",
+   "lei": "5967007LIEEXZXEUJC13",
+   "name": "TRØGSTAD SPAREBANK"
+  },
+  "VARNNO22XXX": {
+   "address": "Vestre Svanholmen 1",
+   "city": "Sandnes",
+   "country": "NO",
+   "lei": "549300LIVN3FFOJN2K47",
+   "name": "VÅR ENERGI ASA"
+  },
+  "VENONOK1XXX": {
+   "address": "Essendrops gate 7",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300FL8SF8CAIDMI64",
+   "name": "VERDIPAPIRFONDET NORDEA GLOBAL"
+  },
+  "VESLNO21XXX": {
+   "address": "Slidrevegen 18",
+   "city": "Slidre",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6QVC82",
+   "name": "Valdres Sparebank"
+  },
+  "VOSKNO21XXX": {
+   "address": "VANGSGATA 18",
+   "city": "VOSS",
+   "country": "NO",
+   "lei": "5967007LIEEXZX6T6O52",
+   "name": "VOSS SPAREBANK"
+  },
+  "VPAYNOK2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VPSNNOKKXXX": {
+   "address": "TOLLBUGATA 2",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "5967007LIEEXZX9IEO75",
+   "name": "VERDIPAPIRSENTRALEN ASA"
+  },
+  "VSPANO21XXX": {
+   "address": "Nordibøvegen 143",
+   "city": "Valle",
+   "country": "NO",
+   "lei": "5967007LIEEXZX8CQO16",
+   "name": "Valle Sparebank"
+  },
+  "VVELNO21XXX": {
+   "address": "Vangsgata 24",
+   "city": "Voss",
+   "country": "NO",
+   "lei": "5967007LIEEXZX4N9429",
+   "name": "Voss Veksel- og Landsmandsbank ASA"
+  },
+  "WAWINO22XXX": {
+   "address": "STRANDVEIEN 20",
+   "city": "LYSAKER",
+   "country": "NO",
+   "lei": "549300NBN0URT3RA3Y54",
+   "name": "WALLENIUS WILHELMSEN ASA"
+  },
+  "WOAMNOK1XXX": {
+   "address": "Dronning Eufemias gate 8",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300SJWHR48MXCKE95",
+   "name": "C WORLDWIDE ASSET MANAGEMENT AS"
+  },
+  "XOSLNOK1XXX": {
+   "address": "Tollbugata 2",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "5967007LIEEXZXHDL433",
+   "name": "OSLO BØRS ASA"
+  },
+  "YARANOKKXXX": {
+   "address": "DRAMMENSVEIEN 131",
+   "city": "OSLO",
+   "country": "NO",
+   "lei": "213800WKOUWXWFJ5Z514",
+   "name": "YARA INTERNATIONAL ASA"
+  }
+ },
+ "country": "NO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "EIKBFOTFXXX": {
+   "address": "YVIRI VID STROND 2",
+   "city": "TÓRSHAVN",
+   "country": "FO",
+   "lei": "2138009MQOMM5QRC4N88",
+   "name": "P/F BETRI BANKI"
+  },
+  "FIFBFOTXXXX": {
+   "address": "Oknarvegur 5, Postrúm 3048",
+   "city": "Tórshavn",
+   "country": "FO",
+   "lei": "5299005W3ZSR35ZYJH59",
+   "name": "P/F Føroya Banki"
+  },
+  "NOYAFO21XXX": {
+   "address": "Ósávegur 1",
+   "city": "Klaksvík",
+   "country": "FO",
+   "lei": "5493007CF4BMP2NU7141",
+   "name": "Spk Norðoya Sparikassi"
+  },
+  "SUSPFOT1XXX": {
+   "address": "Vágsvegur 60",
+   "city": "Vágur",
+   "country": "FO",
+   "lei": "5493007B6KNLLMFKDJ80",
+   "name": "P/F Suðuroyar Sparikassi"
+  }
+ },
+ "country": "FO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

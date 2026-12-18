@@ -1,0 +1,357 @@
+{
+ "bics": {
+  "ACVRCOB1XXX": {
+   "address": "Calle 72 No 7 - 64",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "254900YJ0OY68HYDMQ61",
+   "name": "ACCIONES Y VALORES S.A COMISIONISTA DE BOLSА"
+  },
+  "AFESCOBMXXX": {
+   "address": "Calle 49",
+   "city": "Medellin",
+   "country": "CO",
+   "lei": "5493006MVLTRBJ556T82",
+   "name": "ADMINISTRADORA DE FONDOS DE PENSIONES, CESANTIA Y DEL COMPONENTE COMPLEMENTARIO DE AHORRO INDIVIDUAL PROTECCION S.A."
+  },
+  "AFIUCOBBXXX": {
+   "address": "Av 15 Nr. 82 - 99",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "54930073H2R2EG7O5W65",
+   "name": "ALIANZA FIDUCIARIA S A"
+  },
+  "AVCBCOB1XXX": {
+   "address": "CRA 15 N 82- 99",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "254900KCRFLE1JXYRJ12",
+   "name": "ALIANZA VALORES COMISIONISTA DE BOLSA S A"
+  },
+  "BBOGCOBBXXX": {
+   "address": "Piso 13",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300LYHE7LWSKDZT53",
+   "name": "BANCO DE BOGOTA"
+  },
+  "BCEXCOBBXXX": {
+   "address": "Cl 28 No. 13 A - 15 P 40",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300TORDQN20L5FJ25",
+   "name": "BANCO DE COMERCIO EXTERIOR DE COLOMBIA S.A."
+  },
+  "BCTOCOBBXXX": {
+   "address": "Piso 18",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493005VD794JCHUFK43",
+   "name": "Itaú Colombia S.A."
+  },
+  "BNPACOBBXXX": {
+   "address": "Carrera 7 No. 75-66",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300TYSBN1PJBJ5U41",
+   "name": "BNP PARIBAS COLOMBIA CORPORACION FINANCIERA S.A."
+  },
+  "BPABCOBBXXX": {
+   "address": "Carrera 43 A No. 1 - 50",
+   "city": "Medellin",
+   "country": "CO",
+   "lei": "254900RSH6YSV5DWK792",
+   "name": "Banco BTG Pactual Colombia S.A."
+  },
+  "BPOPCOBBXXX": {
+   "address": "Piso 04",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300E7H63UKSK2XO66",
+   "name": "Banco Popular S.A."
+  },
+  "BREPCOBBXXX": {
+   "address": "Carrera 7 No. 14-78",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300Q08P3G7KZVGB68",
+   "name": "BANCO DE LA REPUBLICA"
+  },
+  "BRMBCOB1XXX": {
+   "address": "Carrera 43 A 1",
+   "city": "Medellin",
+   "country": "CO",
+   "lei": "549300XJQRHCIWEIAL61",
+   "name": "BTG PACTUAL S.A. COMISIONISTA DE BOLSA"
+  },
+  "BSSCCOBBXXX": {
+   "address": "Calle 93 A 13 24",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300SOI7X1IESN6176",
+   "name": "S3 CACEIS COLOMBIA S.A. SOCIEDAD FIDUCIARIA"
+  },
+  "BSUDCOBBXXX": {
+   "address": "Carrera. 7 # 75-85",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300SO7QUETMQD9D84",
+   "name": "BANCO GNB SUDAMERIS S.A."
+  },
+  "CAFECOBBXXX": {
+   "address": "Piso 10",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300P161V4IPKAQS70",
+   "name": "BANCO DAVIVIENDA S A"
+  },
+  "CCAICOBBXXX": {
+   "address": "Carrera 8 No. 15-43",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493004N7XIZJSZB4Y25",
+   "name": "BANCO AGRARIO DE COLOMBIA S.A"
+  },
+  "CCDCCOBBXXX": {
+   "address": "Cr 7 No. 71-21",
+   "city": "Bogota D.C.",
+   "country": "CO",
+   "lei": "254900ZOYULOJ1V1KD30",
+   "name": "Camara De Riesgo Central De Contraparte De Colombia S.A."
+  },
+  "CDEACOBBXXX": {
+   "address": "Calle 93 13 45 Piso 1",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "2549007VY3IWUVGW7A82",
+   "name": "ENEL COLOMBIA S.A. E.S.P"
+  },
+  "CFVACOBCXXX": {
+   "address": "Pisos 3, 7 Y 8",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300UTJ6LGMSTZYJ30",
+   "name": "CORPORACION FINANCIERA COLOMBIANA S A"
+  },
+  "CHASCOBBXXX": {
+   "address": "CRA 11 NO. 84 09 OF. 701, 702, 703",
+   "city": "Bogotá",
+   "country": "CO",
+   "lei": "549300HGG1HANHW7SB47",
+   "name": "BANCO J.P. MORGAN COLOMBIA S.A"
+  },
+  "CITICO21XXX": {
+   "address": "Carrera 9A No. 99-02 Piso 3",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "SSER7O0CV66FF0PRYK94",
+   "name": "CITIBANK-COLOMBIA SA"
+  },
+  "CITICOBBXXX": {
+   "address": "Carrera 9A No. 99-02 Piso 3",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "SSER7O0CV66FF0PRYK94",
+   "name": "CITIBANK-COLOMBIA SA"
+  },
+  "CLTECOBMXXX": {
+   "address": "CALLE 7 D # 43 C 161",
+   "city": "MEDELLIN",
+   "country": "CO",
+   "lei": "5493004DJ3RMDFPQRB75",
+   "name": "COLTEFINANCIERA S.A. COMPAÑIA DE FINANCIAMIENTO"
+  },
+  "COLOCOBMXXX": {
+   "address": "CARRERA 48",
+   "city": "MEDELLIN",
+   "country": "CO",
+   "lei": "54930052NWJRPNMP1W58",
+   "name": "BANCOLOMBIA S.A."
+  },
+  "COZSCOBBXXX": {
+   "address": "Cra 13A",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "54930013W3TZHBMVB633",
+   "name": "ALLIANZ SEGUROS SA"
+  },
+  "CRRDCOBBXXX": {
+   "address": "Piso 16",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "549300K3XH58G82FRX97",
+   "name": "CORREDORES DAVIVIENDA S A COMISIONISTA DE BOLSA"
+  },
+  "CRVLCOBBXXX": {
+   "address": "Transversal 23",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493003HDTFLTSC5OX63",
+   "name": "CREDICORP CAPITAL COLOMBIA S.A."
+  },
+  "CTRUCOB1XXX": {
+   "address": "Carrera 9 A, 99-02, piso 3",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300242J3IJCOSGI49",
+   "name": "CITITRUST COLOMBIA S A SOCIEDAD FIDUCIARIA"
+  },
+  "DCVCCOB1XXX": {
+   "address": "AVENIDA APOQUINDO 4001 12",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "9598009TN7F4HTGJD246",
+   "name": "DEPOSITO CENTRAL DE VALORES S.A. DEPOSITO DE VALORES"
+  },
+  "DCVDCOB1XXX": {
+   "address": "Avenida Calle 26 59 51",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "254900VMUX4V1CPO9456",
+   "name": "Deposito Centralizado de Valores de Colombia DECEVAL S.A."
+  },
+  "ECOPCOBBXXX": {
+   "address": "Cra . 13",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "254900IDGKCJICKBPA66",
+   "name": "Ecopetrol S.A."
+  },
+  "ETBCCOBBXXX": {
+   "address": "Carrera 8 No. 20-56 Piso 9",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "529900B5TCVHIQ286S98",
+   "name": "Empresa de Telecomunicaciones de Bogotá S.A ESP"
+  },
+  "FALACOBTXXX": {
+   "address": "7th Floor Moneda 970",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300JGIJIWD1F37S39",
+   "name": "BANCO FALABELLA"
+  },
+  "FBBVCOBBXXX": {
+   "address": "CRA 9 N 72 21 Piso Sexto (6)",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "2549008GP9ZQIBMM9953",
+   "name": "BBVA ASSET MANAGEMENT, S.A. SOCIEDAD FIDUCIARIA (BBVA FIDUCIARIA)"
+  },
+  "FBOGCOBBXXX": {
+   "address": "CALLE 67 NO 7 - 37 PISO 3",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "549300ZDCVMBGESJ8C44",
+   "name": "FIDUCIARIA BOGOTA S.A."
+  },
+  "FDBCCOBMXXX": {
+   "address": "Piso 19",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300E3YERF55P5VX84",
+   "name": "FIDUCIARIA BANCOLOMBIA S.A SOCIEDAD FIDUCIARIA"
+  },
+  "FLARCOBBXXX": {
+   "address": "Calle 84A #12-18",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493004ND385U1DPOZ64",
+   "name": "Fondo Latinoamericano de Reservas"
+  },
+  "FOGICOBBXXX": {
+   "address": "Carrera 7",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "W0IG4VKGKE8BV0Q3ML15",
+   "name": "Fondo de Garantías de Instituciones Financieras"
+  },
+  "GASNCOBBXXX": {
+   "address": "Cl 71A # 5-30",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "254900QATJIUUOC9D504",
+   "name": "Vanti S.A. EP."
+  },
+  "GEROCOBBXXX": {
+   "address": "Piso 9",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493009W53901OCHI065",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A."
+  },
+  "GEXICOBBXXX": {
+   "address": "Carrera 48",
+   "city": "Envigado",
+   "country": "CO",
+   "lei": "549300OT5L7B87VWHP86",
+   "name": "ALMACENES EXITO S.A."
+  },
+  "GSCBCOB1XXX": {
+   "address": "Torre 2",
+   "city": "Medellin",
+   "country": "CO",
+   "lei": "549300R3I2M18P3ZLO82",
+   "name": "Global Securities S.A"
+  },
+  "ISGNCOBMXXX": {
+   "address": "Carrera 30 10 C 280",
+   "city": "Medellin",
+   "country": "CO",
+   "lei": "254900UN2NX4GAXDKJ55",
+   "name": "ISAGEN S.A. E.S.P."
+  },
+  "LVCCCOB1XXX": {
+   "address": "Torre B",
+   "city": "Bogota D.C.",
+   "country": "CO",
+   "lei": "549300FYQOZJ5FPFRH15",
+   "name": "LARRAIN VIAL COLOMBIA S A COMISIONISTA DE BOLSA"
+  },
+  "OCCICOBCXXX": {
+   "address": "Carrera 4 No 7-61",
+   "city": "Santiago De Cali",
+   "country": "CO",
+   "lei": "54930072MY36044H8N63",
+   "name": "BANCO DE OCCIDENTE"
+  },
+  "PICHCOBBXXX": {
+   "address": "Av Las Americas # 42 81",
+   "city": "Bogota D.C.",
+   "country": "CO",
+   "lei": "549300JTF4D3RNCGFU45",
+   "name": "BANCO PICHINCHA S.A."
+  },
+  "PORVCOBBXXX": {
+   "address": "Carrera 13 No. 26A-65",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "54930091S5RBO7D1SJ03",
+   "name": "Sociedad Administradora De Fondos De Pensiones, Cesantias Y Del Componente Complementario De Ahorro Individual Porvenir S A"
+  },
+  "SABMCOB1XXX": {
+   "address": "CR 53 A NO. 127 35",
+   "city": "BOGOTA",
+   "country": "CO",
+   "lei": "2138002QGPYHPA7YJZ93",
+   "name": "BAVARIA & CIA SCA"
+  },
+  "SANTCOBBXXX": {
+   "address": "Calle 93 A No.13-24",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "549300DI194U0XWATI47",
+   "name": "BANCO SANTANDER COLOMBIA S.A."
+  },
+  "VABCCOBMXXX": {
+   "address": "CARRERA 48 #26 85",
+   "city": "MEDELLIN",
+   "country": "CO",
+   "lei": "549300XM0RUUR7N89P36",
+   "name": "VALORES BANCOLOMBIA S.A. COMISIONISTA DE BOLSA"
+  }
+ },
+ "country": "CO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

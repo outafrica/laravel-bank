@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "AGRIGFG1XXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "969500TJ5KRTCJQWXH05",
+   "name": "CREDIT AGRICOLE SA"
+  }
+ },
+ "country": "GF",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

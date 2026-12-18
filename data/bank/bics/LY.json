@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "AIIILYLTXXX": {
+   "address": "Sikka Street",
+   "city": "Tripoli",
+   "country": "LY",
+   "lei": "2549005PLRIBS05XDH85",
+   "name": "مصرف الإستثمار العربي الإسلامي"
+  },
+  "ATIBLYLTXXX": {
+   "address": "GURGI ROAD",
+   "city": "TRIPOLI",
+   "country": "LY",
+   "lei": "549300R1H520FG7U1Q04",
+   "name": "ASSARAY TRADE AND INVESTMENT BANK"
+  },
+  "CBLJLYLXXXX": {
+   "address": "PO BOX 1103",
+   "city": "TRIPOLI",
+   "country": "LY",
+   "lei": "2549006FI2WBTM6W5X94",
+   "name": "مصرف ليبيا المركزي"
+  },
+  "CDBLLYLTXXX": {
+   "address": "BCD Tower",
+   "city": "Benghazi",
+   "country": "LY",
+   "lei": "254900COUK9G8T6ZLL59",
+   "name": "Bank Of Commerce & Development"
+  },
+  "FGBLLYLTXXX": {
+   "address": "Sikka Street",
+   "city": "Tripoli",
+   "country": "LY",
+   "lei": "254900389MX726AJTC88",
+   "name": "مصرف الخليج الأول الليبي"
+  },
+  "LAFBLYLTXXX": {
+   "address": "DAT ELMAD ADMINISTRATIVE COMPLEX, TOWER NO. 2",
+   "city": "TRIPOLI",
+   "country": "LY",
+   "lei": "549300WH9RIN045SG770",
+   "name": "LIBYAN FOREIGN BANK"
+  },
+  "LNCBLYLTXXX": {
+   "address": "NCB BUILDING",
+   "city": "AL BAYDA",
+   "country": "LY",
+   "lei": "549300HT66F3HW6NWF64",
+   "name": "NATIONAL COMMERCIAL BANK"
+  },
+  "LYIBLYLTXXX": {
+   "address": "Abu-Meliana street",
+   "city": "Tripoli",
+   "country": "LY",
+   "lei": "254900RNI4XU13JUD718",
+   "name": "LIBYAN ISLAMIC BANK JSC"
+  },
+  "NUBKLYLTXXX": {
+   "address": "Mohamed Efkini st",
+   "city": "Tripoli",
+   "country": "LY",
+   "lei": "254900HFWMOTFUJIED19",
+   "name": "Nuran Bank"
+  },
+  "SRILLYLTXXX": {
+   "address": "Andalus Street",
+   "city": "Benghazi",
+   "country": "LY",
+   "lei": "254900WW3L7L8YLJX146",
+   "name": "مصرف السِراج الإسلامي"
+  },
+  "WAHBLYLXXXX": {
+   "address": "Gamal Abdalnasser street",
+   "city": "Benghazi",
+   "country": "LY",
+   "lei": "254900D2M92VARM9EE44",
+   "name": "مصرف الوحدة للخدمات المصرفية"
+  }
+ },
+ "country": "LY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

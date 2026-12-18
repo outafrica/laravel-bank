@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "CBTUTM2AXXX": {
+   "address": "36, BITARAP TURKMENISTAN AVE.",
+   "city": "ASHGABAT",
+   "country": "TM",
+   "lei": "2549009TLMPNYVEXBY60",
+   "name": "CENTRAL BANK OF TURKMENISTAN"
+  },
+  "NBPATM22XXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  }
+ },
+ "country": "TM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

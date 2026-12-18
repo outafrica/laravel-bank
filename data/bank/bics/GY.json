@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "DMBKGYGTXXX": {
+   "address": "Lot 214 Camp Street",
+   "city": "Georgetown",
+   "country": "GY",
+   "lei": "2549004ITUH4C1O33876",
+   "name": "Demerara Bank Limited"
+  },
+  "GUBAGYGGXXX": {
+   "address": "1 Avenue Of The Republic",
+   "city": "Georgetown",
+   "country": "GY",
+   "lei": "254900JES8186NVIBN25",
+   "name": "Bank of Guyana"
+  },
+  "GUTIGYGEXXX": {
+   "address": "High and Young Streets",
+   "city": "Georgetown",
+   "country": "GY",
+   "lei": "549300BFUZT0WPLV8K64",
+   "name": "Guyana Bank for Trade and Industry Limited"
+  }
+ },
+ "country": "GY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

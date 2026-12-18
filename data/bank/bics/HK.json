@@ -1,0 +1,3843 @@
+{
+ "bics": {
+  "AABLHKHHXXX": {
+   "address": "Unit 1301",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006ZQ1MUJIL0VD24",
+   "name": "眾安銀行有限公司"
+  },
+  "AALHHKH1XXX": {
+   "address": "Suites 2407-2409, Level 24 Three Pacific Place",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "5493006XDBBG84Y77S30",
+   "name": "ABN AMRO Clearing Hong Kong Limited"
+  },
+  "ABCHHKHHXXX": {
+   "address": "1402 WORLD-WIDE HOUSE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500C9G4Z8908C5060",
+   "name": "ALLIED BANKING CORPORATION (HONG KONG) LIMITED"
+  },
+  "ABNGHKHHXXX": {
+   "address": "Suite 1501-04, 15/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900NJ68GLWOFC8B47",
+   "name": "THE ACCESS BANK UK LIMITED"
+  },
+  "ABOCHKHHXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ABSYHKH1XXX": {
+   "address": "13th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300RBFB4BPRK3BJ06",
+   "name": "ABCI Securities Company Limited"
+  },
+  "ACHIHKH1XXX": {
+   "address": "Rm 4001, 40/F Tower 2",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "54930082I3RDSBRNR559",
+   "name": "英高證券有限公司"
+  },
+  "ADHBHKH2XXX": {
+   "address": "17/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "25490047URNYJHD4I310",
+   "name": "鐘港資本有限公司"
+  },
+  "AFTLHKH2XXX": {
+   "address": "Room 1501, 15/F, Prosperity Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "875500AF58XR9ZJMUF06",
+   "name": "AFT HK Limited"
+  },
+  "AGRIHKHSXXX": {
+   "address": "30/F Two Pacific Place",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2138009CXUOQZ3WWFP41",
+   "name": "Credit Agricole Securities (Asia) Limited"
+  },
+  "AGRIHKHXXXX": {
+   "address": "QUAI GÉNÉRAL-GUISAN 4",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300D12H7JTV5GQM89",
+   "name": "CA INDOSUEZ (SWITZERLAND) SA"
+  },
+  "AIACHKHCXXX": {
+   "address": "35/F AIA CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "RU6VTXUC5TNXNI3V7Y80",
+   "name": "AIA Company Limited"
+  },
+  "AIFUHKH1XXX": {
+   "address": "德輔道中19號環球大廈26樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003002H8WM2EO2GX880",
+   "name": "中融国际期货有限公司"
+  },
+  "AIHKHKH1XXX": {
+   "address": "34/F Oxford House",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900J40IOSMRZ21V75",
+   "name": "Airwallex (Hong Kong) Limited"
+  },
+  "AIIEHKH2XXX": {
+   "address": "FLAT/RM J 15/F KING PALACE PLAZA",
+   "city": "KWUN TONG",
+   "country": "HK",
+   "lei": "875500QH6XDK1ZGL3L76",
+   "name": "ALLINPAY FINANCIAL SERVICES LIMITED"
+  },
+  "AILIHKK2XXX": {
+   "address": "UNIT 32 OF WORKSHOP NO.10,1ST FLOOR",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900TGSOUPUK2IGW74",
+   "name": "Ailingual Limited"
+  },
+  "AIRRHKHHXXX": {
+   "address": "Suites 3201-07, 32/F, Tower 5, The Gateway, Harbour City",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "984500F3E67C1D6D1486",
+   "name": "Ele Bank Limited"
+  },
+  "AITEHKH2XXX": {
+   "address": "UNIT 1309-1311, 13/F, THE OCTAGON",
+   "city": "TSUEN WAN",
+   "country": "HK",
+   "lei": "875500FHI1IJQQYUFL23",
+   "name": "AILE TECHNOLOGY LIMITED"
+  },
+  "ALRRHKH1XXX": {
+   "address": "Suite 3208-3209",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JH06QXEX6SD277",
+   "name": "全亞達投資有限公司"
+  },
+  "ANZBHKHXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "APWRHKH2XXX": {
+   "address": "香港RM1707-0817/F,HarbourCentre,25HarbourRoadWanchai,HK",
+   "city": "香港",
+   "country": "HK",
+   "lei": "836800C6XRP58EBSUZ14",
+   "name": "智滙通香港有限公司"
+  },
+  "ASCYHKH2XXX": {
+   "address": "UNIT 601A, 6/F INNOCENTRE, 72 TAT CHEE AVENU",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500CCD1E390D88103",
+   "name": "ASIABILL COMPANY LIMITED"
+  },
+  "ASEHHKHHXXX": {
+   "address": "Suites 2101-2105, 2201-2204 and 2301",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900PQ3EOCC8B95F23",
+   "name": "螞蟻銀行（香港）有限公司"
+  },
+  "ASLDHKH1XXX": {
+   "address": "52nd Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300ZM0JAJ8TK0HN16",
+   "name": "Banc of America Securities Asia Limited"
+  },
+  "ASTNHKK2XXX": {
+   "address": "16TH FLOOR",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493004CZE9BEQ2OF154",
+   "name": "ASPEX MANAGEMENT (HK) LIMITED"
+  },
+  "ATGAHKH1XXX": {
+   "address": "北角渣華道108號13字樓2室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003008MMC7OMKTV9D62",
+   "name": "Algorithmic Trading Group (ATG) Limited"
+  },
+  "ATIAHKH2XXX": {
+   "address": "3501, The Centrium",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "25490004B8LKDPE9SE12",
+   "name": "西京投資管理有限公司"
+  },
+  "ATRSHKH2XXX": {
+   "address": "UNIT 2005-6, 20/F KINWICK CENTER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845004E4C4B44575084",
+   "name": "Atlantic Partners Asia PS Limited"
+  },
+  "AXIMHKH1XXX": {
+   "address": "Suite 3303, 33/F, Singga Commercial Centre",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493005OTTYKSZHNBE73",
+   "name": "AXIOM INVESTMENT MANAGEMENT LIMITED"
+  },
+  "AXOMHKH1XXX": {
+   "address": "Unit 2715",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549003M3XTXY3UOUU19",
+   "name": "彤安有限公司"
+  },
+  "BAERHKHHXXX": {
+   "address": "39/F, One International Finance Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900DR3K0YG4BG7H46",
+   "name": "Bank Julius Bär & Co. AG"
+  },
+  "BARCHKHHXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BATSHKH1XXX": {
+   "address": "24/F SIX PACIFIC PLACE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800FA8O8GIBK9CX47",
+   "name": "英美煙草亞太地區有限公司"
+  },
+  "BBVAHKHHXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCITHKHHXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BCTCHKHHXXX": {
+   "address": "18/F Cosco Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300NUBTNVY9NFMS65",
+   "name": "銀聯信託有限公司"
+  },
+  "BEASHKHHXXX": {
+   "address": "10 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "CO6GC26LCGGRTUESIP55",
+   "name": "THE BANK OF EAST ASIA, LIMITED"
+  },
+  "BEEYHKH2XXX": {
+   "address": "UNIT 1402A 14/F, THE BELGIAN BANK BUILDING, NOS. 721-725 NATHAN ROAD, MONGKOK, KLN",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450053A5102EE7C044",
+   "name": "BeePay Limited"
+  },
+  "BFIRHKH1XXX": {
+   "address": "6th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "54930025BDY2HW6EF014",
+   "name": "瑞士信貸(香港)有限公司"
+  },
+  "BGFSHKHHXXX": {
+   "address": "13/F and suites 1705-1712",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "25490072ONTDMQSG5R37",
+   "name": "中銀集團人壽保險有限公司"
+  },
+  "BHKAHKHHXXX": {
+   "address": "湾仔港湾道18号中环广场24层2405室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "300300E9TD9KZEQTY981",
+   "name": "北京建工国际（香港）有限公司"
+  },
+  "BIAAHKH1XXX": {
+   "address": "35th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300HM4HEVJSKTDN54",
+   "name": "霸菱資產管理(亞洲)有限公司"
+  },
+  "BIYCHKH1XXX": {
+   "address": "1505, 15/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900VV3B1TP4S8UF14",
+   "name": "彬元資本有限公司"
+  },
+  "BKCHHKHHXXX": {
+   "address": "14/F BANK OF CHINA TOWER, NO 1 GARDEN RD",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "KNPC1X7GHDZW8U2ZSF89",
+   "name": "BANK OF CHINA (HONG KONG) LIMITED"
+  },
+  "BKCHHKHKXXX": {
+   "address": "7/ F",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300OGSFI8KL1WUU09",
+   "name": "Bank of China Limited Hong Kong Branch"
+  },
+  "BKIDHKHHXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BKKBHKHHXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BKTLHKKHXXX": {
+   "address": "1/F Far East Consortium Bldg",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900ELPNK7N2UNHR25",
+   "name": "交通銀行信託有限公司"
+  },
+  "BKTWHKHHXXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BLFLHKHHXXX": {
+   "address": "Two Exchange Square",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300C1DIJYADR7XM56",
+   "name": "LGT Bank AG"
+  },
+  "BMHKHKH1XXX": {
+   "address": "1/F, Far East Consortium Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900Y6AXA86G5ASI55",
+   "name": "交通財務有限公司"
+  },
+  "BMRIHKHHXXX": {
+   "address": "Plaza Mandiri",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300RSKQN4Z5ZSGH94",
+   "name": "PT. Bank Mandiri (Persero) Tbk."
+  },
+  "BNDLHKK2XXX": {
+   "address": "ROOM 05-181, 5/F, THE QUAYSIDE",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JDTKJMB5T94335",
+   "name": "Bindo Labs Limited"
+  },
+  "BNORHKHHXXX": {
+   "address": "FLAT/RM 1001 10/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300FKBDBMXH4N9N93",
+   "name": "BDO UNIBANK, INC. (HONG KONG BRANCH)"
+  },
+  "BNPAHKHHXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOCFHKHKXXX": {
+   "address": "26th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493002DXB50DBDXF755",
+   "name": "BOCI COMMODITIES & FUTURES LIMITED"
+  },
+  "BOCIHKHHXXX": {
+   "address": "20th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300VO4FJKJIJG2H24",
+   "name": "BOCI SECURITIES LIMITED"
+  },
+  "BOFAHKHXXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOFMHKHHXXX": {
+   "address": "129 Rue Saint-Jacques",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "NQQ6HPCNCCU6TUTQYE16",
+   "name": "Bank of Montréal"
+  },
+  "BOIUHKH1XXX": {
+   "address": "9/10/11/F, MAN YEE BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2138002GH184KUKM1248",
+   "name": "交銀國際證券有限公司"
+  },
+  "BOSHHKHHXXX": {
+   "address": "34/F Champion Tower",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300131DM2KKXKOX69",
+   "name": "Bank of Shanghai (Hong Kong) Limited"
+  },
+  "BOTKHKHHXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BOTUHKK2XXX": {
+   "address": "SUITES 1501-1507 & 1513-1516",
+   "city": "TAIKOO SHING",
+   "country": "HK",
+   "lei": "213800J2IAOOH68K8A76",
+   "name": "中銀國際英國保誠信託有限公司"
+  },
+  "BPHOHKH1XXX": {
+   "address": "Suite 3501, 35F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SRKGMNWVUDZX06",
+   "name": "BFAM Partners (Hong Kong) Limited"
+  },
+  "BPIIHKHHXXX": {
+   "address": "5th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JCSSHL03AXWG23",
+   "name": "BPI WEALTH HONG KONG LIMITED"
+  },
+  "BPRUHKH1XXX": {
+   "address": "27/F BANK OF CHINA TOWER",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800WLLX72KF2BWG41",
+   "name": "中銀國際英國保誠資產管理有限公司"
+  },
+  "BRPVHKH2XXX": {
+   "address": "ROOM 22, UNIT 603, 6/F., TOWER 1",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450045AC08D50A3466",
+   "name": "BRDGEPAY (H.K) PRIVATE LIMITED"
+  },
+  "BSCHHKHHXXX": {
+   "address": "PASEO DE PEREDA 9-12",
+   "city": "SANTANDER",
+   "country": "ES",
+   "lei": "5493006QMFDDMYWIAM13",
+   "name": "BANCO SANTANDER S.A."
+  },
+  "BSFOHKH1XXX": {
+   "address": "10/F & 23/F WING ON HOUSE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "3003003AE3BQIIBGOD21",
+   "name": "耀才期貨及商品有限公司"
+  },
+  "BSHKHKH1XXX": {
+   "address": "LEVEL 29",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800EM6BT4AHJDKX45",
+   "name": "BELL POTTER SECURITIES LIMITED"
+  },
+  "BSHLHKHHXXX": {
+   "address": "LEVEL 22, ONE INTERNATIONAL FINANCE CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300ADUET4CKK35E02",
+   "name": "MACQUARIE CAPITAL LIMITED"
+  },
+  "BSSNHKH1XXX": {
+   "address": "10/F & 23/F, WING ON HOUSE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800EH9GL2IL4WO939",
+   "name": "耀才證券國際(香港)有限公司"
+  },
+  "BTCLHKH2XXX": {
+   "address": "UNIT F 14/F SEABRIGHT PLAZA NOS.9,11,13,15,17,19,21 AND 23 SHELL STREET",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "8755001OVYTUKY2YKP26",
+   "name": "Berkerlin Technology Company Limited"
+  },
+  "BTFEHKHHXXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800J8DU4K8NQTRQ18",
+   "name": "滙豐機構信託服務(亞洲)有限公司"
+  },
+  "BTHGHKH1XXX": {
+   "address": "18/F KINWICK CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800BSSRYP2B397835",
+   "name": "BTIG HONG KONG LIMITED"
+  },
+  "BTREHKH2XXX": {
+   "address": "SHOP 18, 2/F., CHINA HONG KONG CITY",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450049144GFA607A73",
+   "name": "BTR Exchange Limited"
+  },
+  "BUIMHKH1XXX": {
+   "address": "5/F THE BANK OF EAST ASIA BLDG 10 DES VOEUX ROAD CENTRAL",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "5299007HF0HTJ1HD8I43",
+   "name": "BEA Union Investment Management Limited"
+  },
+  "BUVIHKH1XXX": {
+   "address": "No. 5, 17th Floor",
+   "city": "Sheung Wan",
+   "country": "HK",
+   "lei": "549300BHBJYBLKLYUZ38",
+   "name": "Bullion Ventura International Limited"
+  },
+  "BZWLHKHHXXX": {
+   "address": "41/F CHEUNG KONG CENTER",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "549300QJOOR7R6MY2T42",
+   "name": "巴克萊亞洲有限公司"
+  },
+  "CAEHHKH1XXX": {
+   "address": "37/F, BANK OF CHINA TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "2138002H4QLTWIPNVA44",
+   "name": "華夏基金(香港)有限公司"
+  },
+  "CAREHKH1XXX": {
+   "address": "26TH FLOOR, CITIC TOWER",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "254900EQ4EESUIKTW472",
+   "name": "中信証券經紀(香港)有限公司"
+  },
+  "CATHHKHHXXX": {
+   "address": "777 N Broadway",
+   "city": "Los Angeles",
+   "country": "US",
+   "lei": "FT6J43S06X6CLJ0R0B48",
+   "name": "Cathay Bank"
+  },
+  "CBHAHKHHXXX": {
+   "address": "Suite 2001 20/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900M9UP31LTT5VY55",
+   "name": "瑞金亞洲有限公司"
+  },
+  "CBHKHKHHXXX": {
+   "address": "Public Bank Centre",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493007RSNEL04GZPO18",
+   "name": "PUBLIC BANK (HONG KONG) LIMITED"
+  },
+  "CCBCHKHHXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CCBMHKH2XXX": {
+   "address": "Unit 1703",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900F7VDNHQSFEUW26",
+   "name": "建信資產管理(香港)有限公司"
+  },
+  "CCBQHKAXXXX": {
+   "address": "28th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300MPFMWO1KUUZ497",
+   "name": "China Construction Bank (Asia) Corporation Limited"
+  },
+  "CCEMHKH1XXX": {
+   "address": "2406-07, Man Yee Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300K7LUCBJS7USM69",
+   "name": "康利亞太有限公司"
+  },
+  "CCGGHKH1XXX": {
+   "address": "1502A International Commerce Center",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006T0F3Q9O4SAD93",
+   "name": "Cephei Capital Management (Hong Kong) Limited"
+  },
+  "CCNSHKHHXXX": {
+   "address": "12/F, CCB Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900A39DC9VARHLI74",
+   "name": "建銀國際證券有限公司"
+  },
+  "CDFCHKHHXXX": {
+   "address": "26/F BANK OF CHINA TOWER",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300KIPGRYLXDQDD87",
+   "name": "Bank of China International Limited"
+  },
+  "CDIBHKHHXXX": {
+   "address": "敦化北路135號9樓、10樓、11樓及18樓",
+   "city": "臺北市",
+   "country": "TW",
+   "lei": "5493004LOSHK43HOYT35",
+   "name": "凱基商業銀行股份有限公司"
+  },
+  "CECMHKH1XXX": {
+   "address": "28/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "5493008UK8L04OYCZ513",
+   "name": "時富商品有限公司"
+  },
+  "CEFTHKHHXXX": {
+   "address": "32/F, One Exchange Square",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300DXGB7KYNB0SE79",
+   "name": "CHINA MERCHANTS FUTURES (HK) CO., LIMITED"
+  },
+  "CEIFHKHHXXX": {
+   "address": "18/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900WDKUCL11K6CZ06",
+   "name": "中信建投(國際)財務有限公司"
+  },
+  "CEUMHKHHXXX": {
+   "address": "32/F, One Exchange Square",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300GWG5DD04NREX98",
+   "name": "CHINA MERCHANTS SECURITIES INVESTMENT MANAGEMENT (HK) CO., LIMITED"
+  },
+  "CEUTHKHHXXX": {
+   "address": "32/F, One Exchange Square",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300VCT4IH7HC2NQ22",
+   "name": "China Merchants Securities International Company Limited"
+  },
+  "CFAEHKH1XXX": {
+   "address": "23樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "300300C7EYM9JJ4DI613",
+   "name": "方達資本管理有限公司"
+  },
+  "CFCMHKHHXXX": {
+   "address": "The Center",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300TI8X31XV2WEG32",
+   "name": "建達(香港)資本市場有限公司"
+  },
+  "CFIMHKH1XXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER THREE GARDEN ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300S2WO6N5LZCA810",
+   "name": "CITIGROUP FIRST INVESTMENT MANAGEMENT LIMITED"
+  },
+  "CGHIHKKHXXX": {
+   "address": "香港湾仔轩尼诗道302号集成中心1912室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003005GSDIB3CZDHR07",
+   "name": "中广核华盛投资有限公司"
+  },
+  "CGIEHKH2XXX": {
+   "address": "20th Floor Wing On Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900A3KRK81VFYER64",
+   "name": "中國銀河國際資產管理(香港)有限公司"
+  },
+  "CGISHKH1XXX": {
+   "address": "20/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549004Z898950GUFQ10",
+   "name": "中國銀河國際證券(香港)有限公司"
+  },
+  "CGMGHKH1XXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300IJCOAVVTB9XV81",
+   "name": "CITIGROUP GLOBAL MARKETS HONG KONG HOLDINGS LIMITED"
+  },
+  "CGMIHKH1XXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493007CS9V3PVQK1115",
+   "name": "CITIGROUP GLOBAL MARKETS CHINA LIMITED"
+  },
+  "CHASHKALXXX": {
+   "address": "LEVEL 12, TOWER 2, THE QUAYSIDE 77 HOI BUN ROAD, KWUN TONG, KLN",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "871JPXVZ0Z8I863B6V34",
+   "name": "J.P. MORGAN SECURITIES (ASIA PACIFIC) LIMITED"
+  },
+  "CHASHKHHXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHASHKX1XXX": {
+   "address": "LEVEL 12, TOWER 2, THE QUAYSIDE 77 HOI BUN ROAD, KWUN TONG, KLN",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300PH8W6E9DMTQ364",
+   "name": "J.P. MORGAN SECURITIES (FAR EAST) LIMITED"
+  },
+  "CHBAHKHHXXX": {
+   "address": "中央区千葉港1番2号",
+   "city": "千葉県 千葉市",
+   "country": "JP",
+   "lei": "FGJPAKKCTZVSKZXNBS63",
+   "name": "株式会社 千葉銀行"
+  },
+  "CHBHHKHHXXX": {
+   "address": "Suite 1201",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900MR5G7N1HWD7563",
+   "name": "渤海銀行股份有限公司 (香港分行)"
+  },
+  "CHCOHKH1XXX": {
+   "address": "5/F, World-Wide House",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549007SYGUV2OH99M89",
+   "name": "致富期貨商品有限公司"
+  },
+  "CHGKHKHHXXX": {
+   "address": "丸の内一丁目15番20号",
+   "city": "岡山県 岡山市北区",
+   "country": "JP",
+   "lei": "M2M9DTFX7VM34QT15B77",
+   "name": "株式会社中国銀行"
+  },
+  "CHPOHKH1XXX": {
+   "address": "8th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300DIQMZKODEB1Y46",
+   "name": "PrimeCredit Limited"
+  },
+  "CHURHKH1XXX": {
+   "address": "香港中環皇后大道中183號中遠大厦36樓3605-3611室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003001TT6WMDVNHK013",
+   "name": "長江證券經紀(香港)有限公司"
+  },
+  "CHVTHKHHXXX": {
+   "address": "No. 2",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "875500T1NUIQKQ0I0153",
+   "name": "China Huadian Overseas Asset Management Company Limited"
+  },
+  "CIBBHKHKXXX": {
+   "address": "25TH FLOOR, GLOUCESTER TOWER",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "549300XJO5CGVWMZAQ80",
+   "name": "CIMB BANK BERHAD"
+  },
+  "CIBCHKHHXXX": {
+   "address": "81 BAY ST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "2IGI19DL77OX0HC3ZE78",
+   "name": "Canadian Imperial Bank of Commerce"
+  },
+  "CIBKHKHHXXX": {
+   "address": "光华路10号院1号楼6-30层、32-42层",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1030211000384",
+   "name": "中信银行股份有限公司"
+  },
+  "CICRHKH1XXX": {
+   "address": "29/F, One International Finance Centre 1 Harbour View Street Central",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "529900A2OXHI3I5TPV90",
+   "name": "CHINA INTERNATIONAL CAPITAL CORPORATION HONG KONG SECURITIES LIMITED"
+  },
+  "CIEAHKH1XXX": {
+   "address": "Level 17",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900PBVAJCRTMHCB61",
+   "name": "東吳證券國際經紀有限公司"
+  },
+  "CILSHKH2XXX": {
+   "address": "SUITES 5801-04&08, 58/F",
+   "city": "WAN CHAI",
+   "country": "HK",
+   "lei": "213800LWO9MF1YJ5OX03",
+   "name": "CINDA INTERNATIONAL SECURITIES LIMITED"
+  },
+  "CINYHKH2XXX": {
+   "address": "7601B-02A, International Commerce Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549008ADKEZJ72HAI31",
+   "name": "中國太保投資管理(香港)有限公司"
+  },
+  "CITIHKAXXXX": {
+   "address": "CITI TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "8KA1PQPA9THGG1BNCT31",
+   "name": "CITIBANK (HONG KONG) LIMITED"
+  },
+  "CITIHKHCXXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER THREE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "E1U3T9WF3OQZPH0PPJ84",
+   "name": "CITICORP INTERNATIONAL LIMITED"
+  },
+  "CITIHKHXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CIYUHKHHXXX": {
+   "address": "NO 74-78 Des Voeux Road",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900HY5QFETBNN7892",
+   "name": "集友銀行有限公司"
+  },
+  "CLFKHKH1XXX": {
+   "address": "27/F One Exchange Square",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006AGQNGH15BNV77",
+   "name": "中國人壽富蘭克林資產管理有限公司"
+  },
+  "CLSAHKHHXXX": {
+   "address": "18/F ONE PACIFIC PLACE",
+   "city": "ADMIRALTY",
+   "country": "HK",
+   "lei": "213800CF5G9GRZD2RV79",
+   "name": "中信里昂證券有限公司"
+  },
+  "CLSKHKH1XXX": {
+   "address": "18/F ONE PACIFIC PLACE",
+   "city": "KOWLOON",
+   "country": "HK",
+   "lei": "213800EN6XZANR1AFE93",
+   "name": "里昂證券(投資)有限公司"
+  },
+  "CMBCHKHHXXX": {
+   "address": "深南大道7088号招商银行大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "549300MKO5B60FFIHF58",
+   "name": "招商银行股份有限公司"
+  },
+  "CMBHHKH2XXX": {
+   "address": "45/F, ONE EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "2138001BB6WD5MI1QD94",
+   "name": "CMBC CAPITAL HOLDINGS LIMITED"
+  },
+  "CMBIHKH1XXX": {
+   "address": "45-46/F, Champion Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900LN0XRWKIE1KU86",
+   "name": "招銀國際證券有限公司"
+  },
+  "CMBTHKH2XXX": {
+   "address": "45/F, Champion Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900OPF16A3T5P7U05",
+   "name": "招銀國際環球市場有限公司"
+  },
+  "CMCIHKHHXXX": {
+   "address": "6 AVENUE DE PROVENCE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "N4JDFKKH2FTD8RKFXO39",
+   "name": "CREDIT INDUSTRIEL ET COMMERCIAL"
+  },
+  "CNNEHKH1XXX": {
+   "address": "Unit 2401-05",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900RPT03562128P32",
+   "name": "財通國際證券有限公司"
+  },
+  "CNORHKH1XXX": {
+   "address": "SUITE 3001-3006, LEVEL 30",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300EHFNROFBP5JG29",
+   "name": "北美信託香港有限公司"
+  },
+  "CNPIHKHKXXX": {
+   "address": "34/F - 35/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900X7HDIWNV87A561",
+   "name": "光銀國際資本有限公司"
+  },
+  "CNPPHKH1XXX": {
+   "address": "29th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300LUNNL5XMTU0J89",
+   "name": "中國國際金融香港資產管理有限公司"
+  },
+  "COMMHKHHXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "COMMHKHKXXX": {
+   "address": "20 PEDDER STREET",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900BIDL79UKUMX541",
+   "name": "BANK OF COMMUNICATIONS (HONG KONG) LIMITED"
+  },
+  "CPACHKH1XXX": {
+   "address": "32nd Floor, CITIC Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006I3Q3M98KHOT11",
+   "name": "CITIC Limited"
+  },
+  "CPMTHKH1XXX": {
+   "address": "16/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900OI6MEX0D546055",
+   "name": "JK Capital Management Limited"
+  },
+  "CPSIHKH1XXX": {
+   "address": "23/F TOWER 1 ADMIRALTY CENTRE 18 HARCOURT RD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "3003006CJLCA4YV6DX47",
+   "name": "Yuanta Securities (Hong Kong) Company Limited"
+  },
+  "CPTUHKH2XXX": {
+   "address": "20/F, ONE INTERNATIONAL FINANCE CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500B4OA4B8CEBA692",
+   "name": "CAP TRUST LIMITED"
+  },
+  "CRLYHKHHXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CRUHHKK1XXX": {
+   "address": "Units 8107-08, Level 81",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900IT44CK0D7A0Q18",
+   "name": "China Renaissance Securities (Hong Kong) Limited"
+  },
+  "CSCGHKH1XXX": {
+   "address": "C/O VISTRA (BVI) LIMITED",
+   "city": "ROAD TOWN",
+   "country": "VG",
+   "lei": "549300Y65V2O4QXDZJ93",
+   "name": "CITIC SECURITIES INTERNATIONAL CAPITAL MANAGEMENT LIMITED"
+  },
+  "CSEGHKH1XXX": {
+   "address": "Suite 2801-2803",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300HNJMXMN92LZ393",
+   "name": "南方東英資產管理有限公司"
+  },
+  "CSGKHKH1XXX": {
+   "address": "18/F ONE PACIFIC PLACE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300R4FSBSW1WY7052",
+   "name": "中信證券國際全球市場有限公司"
+  },
+  "CSHNHKH2XXX": {
+   "address": "UNITS 3601, 07 & 11-13, 36/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900XL3ASG0JK1XO11",
+   "name": "Ping An Securities (Hong Kong) Company Limited"
+  },
+  "CSHOHKH1XXX": {
+   "address": "Room 1001, 10/F.",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900BOHSVZR4F6FA82",
+   "name": "國泰證券(香港)有限公司"
+  },
+  "CSIRHKH1XXX": {
+   "address": "18/F & 20/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900QBMAV62MO7FL87",
+   "name": "中信建投(國際)証券有限公司"
+  },
+  "CSLDHKH1XXX": {
+   "address": "28/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900PDYZB1F6R7ZO27",
+   "name": "時富證券有限公司"
+  },
+  "CSNHHKH2XXX": {
+   "address": "Unit 1-3, 12/F Blk 3, Exchange Square",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300SKTZSFBDTOFJ56",
+   "name": "China Re Asset Management (Hong Kong) Company Limited"
+  },
+  "CSSTHKH1XXX": {
+   "address": "3/F., 308 Central Des Voeux",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900QVLTHLIQ6HN489",
+   "name": "群益證券(香港)有限公司"
+  },
+  "CSUEHKH1XXX": {
+   "address": "23/F-24/F EMPEROR GROUP CENTRE",
+   "city": "WANCHAI",
+   "country": "HK",
+   "lei": "213800OP76GJJBHVJL78",
+   "name": "CROSBY SECURITIES LIMITED"
+  },
+  "CTBAHKHKXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTCBHKHHXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CTFIHKHHXXX": {
+   "address": "SUITE #2305-8, 23/F.",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900A9YXC3UW0MBB64",
+   "name": "CITIC FINANCE INTERNATIONAL LIMITED"
+  },
+  "CTNAHKH2XXX": {
+   "address": "18/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549004WY1ZWSJ58WP92",
+   "name": "中信建投(國際)資產管理有限公司"
+  },
+  "CTSNHKH2XXX": {
+   "address": "Suites 3513-3519",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549005431DQG598IV23",
+   "name": "大成國際資產管理有限公司"
+  },
+  "CUEGHKH2XXX": {
+   "address": "3710-11",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900NBBFI8LWE19Q25",
+   "name": "匯添富資產管理(香港)有限公司"
+  },
+  "CURFHKH2XXX": {
+   "address": "ROOM 2529, 25/F, AXA SOUTHSIDE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845005FEB54CF08NX98",
+   "name": "Curfex (HK) Limited"
+  },
+  "CURXHKH2XXX": {
+   "address": "29TH FLOOR, CAMBRIDGE HOUSE, TAIKOO PLACE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450005DF97F2DDCE55",
+   "name": "CURRENXIE LIMITED"
+  },
+  "CVAMHKH1XXX": {
+   "address": "46/F, Far East Finance Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900KNT9RYIIPYD544",
+   "name": "中國光大資產管理有限公司"
+  },
+  "DBSSHKHHXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DBSVHKHKXXX": {
+   "address": "16th Floor, One Island East",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "25490026AB9ME1DX2507",
+   "name": "星展唯高達香港有限公司"
+  },
+  "DEUTHKHHXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DGCBHKHHXXX": {
+   "address": "莞城区体育路21号",
+   "city": "东莞市",
+   "country": "CN",
+   "lei": "300300C1083144000003",
+   "name": "东莞银行股份有限公司"
+  },
+  "DHBKHKHHXXX": {
+   "address": "11/F., The Center",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "JB11ZK3Z2RFU15QNWV97",
+   "name": "DBS BANK (HONG KONG) LIMITED"
+  },
+  "DHCHHKH1XXX": {
+   "address": "902 Wilson House",
+   "city": "Central",
+   "country": "HK",
+   "lei": "549300ZW7MOEIJH2N570",
+   "name": "Double Haven Capital (Hong Kong) Limited"
+  },
+  "DIMSHKH1XXX": {
+   "address": "5/F and 24/F (Rooms 2401 and 2412)",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900AQO8CABFDJ5989",
+   "name": "華富建業資產管理有限公司"
+  },
+  "DSALHKH1XXX": {
+   "address": "60F INTERNATIONAL COMMERCE CENTRE 1 AUSTIN ROAD WEST",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "529900D90NAWLSQNTI12",
+   "name": "DEUTSCHE SECURITIES ASIA LIMITED"
+  },
+  "DSBAHKHHXXX": {
+   "address": "26/F, DAH SING FINANCIAL CENTRE",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "54930092R8KXPUNCUI17",
+   "name": "DAH SING BANK, LIMITED"
+  },
+  "DWHKHKHHXXX": {
+   "address": "Level 26 One Pacific Place",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493006QFGLW3R4JYW87",
+   "name": "Daiwa Capital Markets Hong Kong Limited"
+  },
+  "EAFSHKH2XXX": {
+   "address": "ROOM 805, HO KING COMMERCIAL CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500FED703B805FD84",
+   "name": "EasyEuro Financial Services Limited"
+  },
+  "EAIMHKH1XXX": {
+   "address": "Office 1002, 10/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900Y19XFSY5FXSH69",
+   "name": "PFP CAPITAL LIMITED"
+  },
+  "EAISHKH1XXX": {
+   "address": "Unit 3203, Tower 1",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900TOFRFSZZMGQT69",
+   "name": "東方財富國際證券有限公司"
+  },
+  "EBFEHKH2XXX": {
+   "address": "UNIT 3003, 30TH FLOOR",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900ZOWA0AIY0S1U80",
+   "name": "EBANG FINANCIAL SERVICES LIMITED"
+  },
+  "ECFUHKH1XXX": {
+   "address": "23/F ONE HENNESSY",
+   "city": "WAN CHAI",
+   "country": "HK",
+   "lei": "213800KURY33VIX1BF32",
+   "name": "ECLIPSE FUTURES (HK) LIMITED"
+  },
+  "EFGBHKHHXXX": {
+   "address": "BLEICHERWEG 8",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300TBS2M2ML45V909",
+   "name": "EFG BANK AG"
+  },
+  "ELEVHKH1XXX": {
+   "address": "68/F CHEUNG KONG CENTER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "R4ZEGXBLATT51TRX0263",
+   "name": "ELEVATECH LIMITED"
+  },
+  "EMFUHKH1XXX": {
+   "address": "23RD-24TH FLOORS EMPEROR GROUP CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "30030095DC51EZVB4925",
+   "name": "EMPEROR FUTURES LIMITED"
+  },
+  "ENFGHKH1XXX": {
+   "address": "9th Floor",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "5493007MF15ECQNVUM37",
+   "name": "Emirates NBD Fund Management Limited"
+  },
+  "EPAHHKH2XXX": {
+   "address": "13/F GLOUCESTER TOWER THE LANDMARK 15 QUEEN'S RD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300TXDGINQJ75K298",
+   "name": "E&P Asia (HK) Limited"
+  },
+  "EPIIHKK2XXX": {
+   "address": "Room 1633, 16th Floor, Radio City",
+   "city": "Causeway Bay",
+   "country": "HK",
+   "lei": "875500F9OSFXN4M3MU84",
+   "name": "Easy Pay International Investment Co. Limited"
+  },
+  "EPYYHKK2XXX": {
+   "address": "Unit 12, 17/F Grand Tech Centre, 8 On Ping Street",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "8368006CL13056CK6659",
+   "name": "易派有限公司"
+  },
+  "ESISHKH1XXX": {
+   "address": "39/F One Exchange Square",
+   "city": "HK",
+   "country": "HK",
+   "lei": "30030081FA1ZU83C0D61",
+   "name": "SDIC Securities (Hong Kong) Limited"
+  },
+  "ESSEHKHHXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "ESUNHKHHXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "EVEPHKH2XXX": {
+   "address": "FLAT 88, 2/F ETON TOWER 8 HYSAN AVENUE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845001FC96FFSD88866",
+   "name": "EVERPRO HOLDINGS LIMITED"
+  },
+  "EVERHKHHXXX": {
+   "address": "23TH FLOOR, EVERBRIGHT CENTRE",
+   "city": "WANCHAI",
+   "country": "HK",
+   "lei": "549300WVNR4RWTGIV379",
+   "name": "中國光大銀行股份有限公司"
+  },
+  "EVLSHKH1XXX": {
+   "address": "Suites 301-303, 3/F, 12 Taikoo Wan Road",
+   "city": "Quarry Bay",
+   "country": "HK",
+   "lei": "8755005SSWV7LSNJQV90",
+   "name": "Ever-Long Securities Company Limited"
+  },
+  "EWBKHKHHXXX": {
+   "address": "135 N Los Robles Ave",
+   "city": "Pasadena",
+   "country": "US",
+   "lei": "F28JOQ8OBWCFUYM0UX93",
+   "name": "East West Bank"
+  },
+  "EXMTHKHHXXX": {
+   "address": "14/F., FLAT 07A LIPPO SUN PLAZA",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500B9E7ED5B70IB85",
+   "name": "Wirease Limited"
+  },
+  "FBIFHKH2XXX": {
+   "address": "UNIT 28 IN THE WEST WING ON",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900O1DABW3O0C8I80",
+   "name": "FBA INTERNATIONAL FINANCE LIMITED"
+  },
+  "FCBKHKHHXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FEINHKHHXXX": {
+   "address": "1ST FLOOR, 205, 207, 209, SECTION 2, DUNHUA SOUTH ROAD, DAAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MGVLXK8G4X5Y29",
+   "name": "遠東國際商業銀行股份有限公司"
+  },
+  "FFHOHKH2XXX": {
+   "address": "Room 3602-3605, 36/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900GGJXA90RX9W353",
+   "name": "睿遠基金（香港）有限公司"
+  },
+  "FGAMHKH2XXX": {
+   "address": "Room 2601 and 2608",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900BGN6AHGXC6PX95",
+   "name": "富國資產管理(香港)有限公司"
+  },
+  "FIHSHKH1XXX": {
+   "address": "1903 WING ON HOUSE 71 DES VOEUX ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500DA4D7147C75C36",
+   "name": "FIRST SHANGHAI SECURITIES LIMITED"
+  },
+  "FJIBHKHHXXX": {
+   "address": "香港中環港景街1號國際金融中心第1期10至12樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003007Y03W5HH1MXR96",
+   "name": "興業銀行股份有限公司香港分行"
+  },
+  "FLICHKHHXXX": {
+   "address": "C/O Ocorian Services (Bermuda) Limited",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "254900NKYX6KPF7R3083",
+   "name": "FWD Life Insurance Company (Bermuda) Limited"
+  },
+  "FOHEHKH1XXX": {
+   "address": "RM 2101-05 21/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900KX7DB9KWJQYO56",
+   "name": "復星國際證券有限公司"
+  },
+  "FRDTHKH2XXX": {
+   "address": "ROOM 4001, 40/F., TOWER ONE, LIPPO CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500ZA6Q06C3C4F933",
+   "name": "First Digital Trust Limited"
+  },
+  "FRIHHKH2XXX": {
+   "address": "Unit 2401-02",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900Q85ADD66KB7D18",
+   "name": "方瀛研究與投資(香港)有限公司"
+  },
+  "FRIPHKH1XXX": {
+   "address": "19/F MAN YEE BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800OV8Y4H6GMWM670",
+   "name": "惠譽國際評級有限公司"
+  },
+  "FSHKHKH1XXX": {
+   "address": "香港北角電氣道218號香港李寧大廈10樓1002室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003008EUC0O6VTK7J06",
+   "name": "富邦證券(香港)有限公司"
+  },
+  "FSHOHKH1XXX": {
+   "address": "Room 801-02 On 8th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SF1Y8HTGNOVK55",
+   "name": "方正證券(香港)有限公司"
+  },
+  "FTHLHKH1XXX": {
+   "address": "Unit 803 Level 8",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549005R1E81M02BTE57",
+   "name": "FAST TRACK HOLDINGS LIMITED"
+  },
+  "FTIOHKH2XXX": {
+   "address": "Victoria Place, 5th Floor",
+   "city": "Hamilton",
+   "country": "BM",
+   "lei": "549300LSHWT3B834RD96",
+   "name": "Chow Tai Fook Life Insurance Company Limited"
+  },
+  "FTRDHKHHXXX": {
+   "address": "Lifung Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900IMRXH2H76CGN77",
+   "name": "(利豐(貿易)有限公司)"
+  },
+  "FUEEHKH1XXX": {
+   "address": "Flat/RM 2207",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900S8E4K3QO1XLG98",
+   "name": "富昌證券有限公司"
+  },
+  "FUGLHKH2XXX": {
+   "address": "SUITE 5, ROOM 1208, 12/F, TOWER 2, CHEUNG SHA WAN PLAZA, 833 CHEUNG SHA WAN ROAD",
+   "city": "CHEUNG SHA WAN, KOWLOON",
+   "country": "HK",
+   "lei": "875500KT219LB0C32Z47",
+   "name": "Futurepay Global Limited"
+  },
+  "FUMEHKHHXXX": {
+   "address": "8 Finance Street, Central, Suites 3501-02, 35/F, Two International Finance Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300QA7IYEM9HDE217",
+   "name": "E FUND MANAGEMENT (HONG KONG) CO., LIMITED"
+  },
+  "FUNEHKH1XXX": {
+   "address": "23RD-24TH FLOORS EMPEROR GROUP CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845008JBWB446736772",
+   "name": "EMPEROR SECURITIES LIMITED"
+  },
+  "FUSSHKH1XXX": {
+   "address": "Wo On Lane 1",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300WT7Z39WFC3S063",
+   "name": "FULL SPEED SECURITIES COMPANY LIMITED"
+  },
+  "FUTUHKH2XXX": {
+   "address": "34/F, UNITED CENTRE, 95 QUEENSWAY",
+   "city": "ADMIRALTY",
+   "country": "HK",
+   "lei": "213800VQ96GU9PLDDE48",
+   "name": "富途證券國際(香港)有限公司"
+  },
+  "GAAGHKH2XXX": {
+   "address": "Room A, 21/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549009CUJBL7X9X8K80",
+   "name": "GEA Limited"
+  },
+  "GDBKHKHHXXX": {
+   "address": "NO. 713, DONGFENGDONG ROAD, YUEXIU DISTRICT",
+   "city": "GUANGZHOU",
+   "country": "CN",
+   "lei": "549300WZTQIHZUPFYM20",
+   "name": "广发银行股份有限公司"
+  },
+  "GECGHKHHXXX": {
+   "address": "SUITE NO. 04 & 05, 16/FL., TOWER 3",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500CHV795155R3845",
+   "name": "HARBOUR AND HILLS FINANCIAL SERVICES LIMITED"
+  },
+  "GENMHKH1XXX": {
+   "address": "18 Chater Road,Central 25/F",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300EDJVMU2N0U8F67",
+   "name": "GENERAL NOMINEES LIMITED"
+  },
+  "GENOHKHHXXX": {
+   "address": "Platz der Republik",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "529900HNOAA1KXQJUQ27",
+   "name": "DZ BANK AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main"
+  },
+  "GENTHKH1XXX": {
+   "address": "Unit No. 3902",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "5493008UMQIRUO4PVN69",
+   "name": "啟恒證券有限公司"
+  },
+  "GEOSHKH1XXX": {
+   "address": "Suite 2115-2118, Metropolis Tower, 10 Metropolis Drive, Hung Hom",
+   "city": "Kowloon City",
+   "country": "HK",
+   "lei": "30030032YL7NVEV3I935",
+   "name": "GeoSwift Solution Limited"
+  },
+  "GGLNHKH2XXX": {
+   "address": "8/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900HM5LY9L8T1S918",
+   "name": "國泰全球投資管理有限公司"
+  },
+  "GIBAHKHHXXX": {
+   "address": "AM BELVEDERE 1",
+   "city": "WIEN",
+   "country": "AT",
+   "lei": "PQOH26KWDF7CG10L6792",
+   "name": "ERSTE GROUP BANK AG"
+  },
+  "GJIHHKH1XXX": {
+   "address": "27/F., LOW BLOCK, GRAND MILLENNIUM PLAZA",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "2138006FECWIZUO67V37",
+   "name": "國泰君安國際控股有限公司"
+  },
+  "GJIHHKHHXXX": {
+   "address": "27/F, LOW BLOCK, GRAND MILLENNIUM PLAZA",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800R9WTWHCWK9M627",
+   "name": "國泰君安證券(香港)有限公司"
+  },
+  "GKGSHKH1XXX": {
+   "address": "UNIT 2808B-2811, 28/F, WING ON CENTRE",
+   "city": "SHEUNG WAN",
+   "country": "HK",
+   "lei": "213800QRM76KC7Q86N58",
+   "name": "中國銀河證券香港有限公司"
+  },
+  "GLAMHKH1XXX": {
+   "address": "ALEXANDRA HOUSE, 18 CHATER ROAD",
+   "city": "CENTRAL HONG KONG",
+   "country": "HK",
+   "lei": "549300W1JVT88HCZNQ04",
+   "name": "環球投資(香港)有限公司"
+  },
+  "GLCYHKH2XXX": {
+   "address": "LEVEL 54, HOPEWELL CENTRE 183 QUEEN'S ROAD EAST",
+   "city": "HK",
+   "country": "HK",
+   "lei": "875500H1JJN5QZ6FAY32",
+   "name": "GLOFORTUNE COMPANY LIMITED"
+  },
+  "GLEYHKH2XXX": {
+   "address": "Units Nos. 6804-05",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900U3WHMNMJMMOJ07",
+   "name": "Global E-Payment Limited"
+  },
+  "GLPCHKK2XXX": {
+   "address": "Flat 1420, 14/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900Y54IB077HBDA57",
+   "name": "環球通匯電子商務有限公司"
+  },
+  "GOAFHKHXXXX": {
+   "address": "LEVEL 3, ALEXANDER HOUSE, 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "0FRBUZNK0A53GHYLTX63",
+   "name": "GOLDMAN SACHS (ASIA) FINANCE"
+  },
+  "GOCGHKH2XXX": {
+   "address": "Suite 08, 70/F Two International Finance Center",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493001N15YSA7T6GL30",
+   "name": "Goldstream Capital Management Limited"
+  },
+  "GOHKHKH2XXX": {
+   "address": "FLAT/RM 8102, 8/F, YF LIFE TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500809TB66RFC4C06",
+   "name": "Gogotranx Hong Kong Limited"
+  },
+  "GOODHKH1XXX": {
+   "address": "10/F., Winbase Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900WAJHSKG9QP4O76",
+   "name": "SBI E2-CAPITAL SECURITIES LIMITED"
+  },
+  "GRTMHKH2XXX": {
+   "address": "34/F Tower Two Times Square",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900DAJXW33PFT9418",
+   "name": "橄欖樹資產管理(香港)有限公司"
+  },
+  "GSANHKH1XXX": {
+   "address": "2 QUEEN'S ROAD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "54930087ZW7MYVKQ1Q82",
+   "name": "Goldman Sachs Asset Management (Hong Kong) Limited"
+  },
+  "GSASHKH1XXX": {
+   "address": "68/F CHEUNG KONG CENTER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493009FWOE6CQ1J5K28",
+   "name": "GOLDMAN SACHS (ASIA) SECURITIES LIMITED"
+  },
+  "GSBHHKH1XXX": {
+   "address": "17th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900UAHEGWOPZRA557",
+   "name": "國元証券經紀(香港)有限公司"
+  },
+  "GSHBHKHKXXX": {
+   "address": "68/F, CHEUNG KONG CENTER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493007LAFON2CR3OD09",
+   "name": "Goldman Sachs Asia Bank Limited"
+  },
+  "GSHHHKH1XXX": {
+   "address": "68/F CHEUNG KONG CTR 2 QUEEN'S RD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300B1O56WFXWN3Y95",
+   "name": "Goldman Sachs Holdings (Hong Kong) Limited"
+  },
+  "GSHKHKHHXXX": {
+   "address": "Suites 3207-3212",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900RJ1I0691ANYT88",
+   "name": "國信證券(香港)經紀有限公司"
+  },
+  "GSHOHKH1XXX": {
+   "address": "68/F CHEUNG KONG CTR",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300MHAX26P4JQQ658",
+   "name": "Goldman Sachs (Hong Kong) International Investments Limited"
+  },
+  "GSSHHKH1XXX": {
+   "address": "68/F CHEUNG KONG CTR 2 QUEEN'S ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300J5VB24NI9MBU61",
+   "name": "Goldman Sachs Services (Hong Kong) Limited"
+  },
+  "GUATHKHHXXX": {
+   "address": "香港 德輔道中136號 東莞銀行大廈 地庫地下1樓18樓至21樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "984500D2AP5BBE2F0F63",
+   "name": "Bank of Dongguan International Limited"
+  },
+  "HASCHKH1XXX": {
+   "address": "83 DES VOEUX ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "21380025PU3NPIS4NF77",
+   "name": "恒生證券有限公司"
+  },
+  "HASEHKH2XXX": {
+   "address": "83 DES VOEUX ROAD CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800Y9TOY3ZBIAGP65",
+   "name": "恒生投資管理有限公司"
+  },
+  "HASEHKHHXXX": {
+   "address": "83 DES VOEUX ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "5493009Z5F07LWZYMK62",
+   "name": "恒生銀行有限公司"
+  },
+  "HBFHHKH1XXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2138002OAS93SFYSFT13",
+   "name": "滙豐金融期貨(香港)有限公司"
+  },
+  "HCAIHKHHXXX": {
+   "address": "ROOM 4201",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "21380072FPLBTFOSYG49",
+   "name": "華泰資本投資有限公司"
+  },
+  "HCBSHKHHXXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "549300EQI2U1JDWE9P35",
+   "name": "滙豐金融服務(亞洲)有限公司"
+  },
+  "HCEXHKHHXXX": {
+   "address": "1901, 19/F, THE SUN'S GROUP CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500675BICE781CF80",
+   "name": "海雲匯(香港)有限公司"
+  },
+  "HDFCHKHHXXX": {
+   "address": "HDFC BANK HOUSE SENAPATI BAPAT MARG , LOWER PAREL (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ZQ6I4E2JXENC50",
+   "name": "HDFC BANK LIMITED"
+  },
+  "HFLIHKHHXXX": {
+   "address": "Des Voeux Road 71",
+   "city": "Central And Western Disttrict",
+   "country": "HK",
+   "lei": "54930066NPX3B5OSR148",
+   "name": "Habib Bank Zurich (Hong Kong) Limited"
+  },
+  "HGFNHKHKXXX": {
+   "address": "9/F, TOWER 6, THE GATEWAY",
+   "city": "KOWLOON",
+   "country": "HK",
+   "lei": "2138009QIYIJIFHLOI25",
+   "name": "華為全球金融(香港)有限公司"
+  },
+  "HISMHKH1XXX": {
+   "address": "15/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300NE01PCWMXUF415",
+   "name": "海通國際證券有限公司"
+  },
+  "HKEXHKHHXXX": {
+   "address": "8/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800YTVSXYQN17BW16",
+   "name": "HONG KONG EXCHANGES AND CLEARING LIMITED"
+  },
+  "HKMCHKHHXXX": {
+   "address": "Level 65, International Commerce Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900W04TBDJ4UBOS04",
+   "name": "香港按揭證券有限公司"
+  },
+  "HKSCHKHHXXX": {
+   "address": "8/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800NM8ZN1F16ARD34",
+   "name": "香港中央結算有限公司"
+  },
+  "HLBBHKHHXXX": {
+   "address": "50/F The Center",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493002HDJOTQT0KAE63",
+   "name": "HONG LEONG BANK BERHAD"
+  },
+  "HNBKHKHHXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HSAOHKH1XXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800RQTGWKM42CJU35",
+   "name": "HSBC SECURITIES ASIA NOMINEES LIMITED"
+  },
+  "HSBCHKHHXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSBCHKHPXXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "21380026MQCOVUWBIC85",
+   "name": "HSBC PROVIDENT FUND TRUSTEE (HONG KONG) LIMITED"
+  },
+  "HSBCHKHTXXX": {
+   "address": "1 QUEEN'S ROAD CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800JONGF7ZPXVUE47",
+   "name": "HSBC TRUSTEE (HONG KONG) LIMITED"
+  },
+  "HSCAHKH1XXX": {
+   "address": "1 QUEEN'S ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800ZQ6LTG7N863K85",
+   "name": "HSBC CORPORATE FINANCE (HONG KONG) LIMITED"
+  },
+  "HSMHHKHHXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800R9W4BDUVGI6O12",
+   "name": "HSBC INVESTMENT FUNDS (HONG KONG) LIMITED"
+  },
+  "HTAMHKH1XXX": {
+   "address": "15/F., One Island South",
+   "city": "Wong Chuk Hang",
+   "country": "HK",
+   "lei": "254900T3F5TPJSMS9I29",
+   "name": "海通國際資產管理(香港)有限公司"
+  },
+  "HUIGHKHHXXX": {
+   "address": "RM 4201, 42/F & 53/F & 5807-12",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800KN4H8FSJQ3NS64",
+   "name": "華泰國際金融控股有限公司"
+  },
+  "HUSEHKHHXXX": {
+   "address": "62/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800H1A9HWDO9TP892",
+   "name": "HUATAI FINANCIAL HOLDINGS (HONG KONG) LIMITED"
+  },
+  "HUTSHKH1XXX": {
+   "address": "ROOM 1901, 19/F LEE GARDEN ONE 33 HYSAN AVENUE CAUSEWAY BAY",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300YUKIRT3WZ00383",
+   "name": "HULL TRADING ASIA LIMITED"
+  },
+  "HUYSHKH1XXX": {
+   "address": "SUITE 1406, 14/F, GREAT EAGLE CENTRE",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "984500676E585DA01A54",
+   "name": "DaoKou Securities Limited"
+  },
+  "HVBKHKHHXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HWIOHKH2XXX": {
+   "address": "FLAT 5, 7/F, WING ON PLAZA",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500D08757D884FY12",
+   "name": "HONGKONG WUZHOU INFORMATION TECHNOLOGY LIMITED"
+  },
+  "HXBKHKHHXXX": {
+   "address": "建国门内大街22号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "300300AKNDEHIGVDZW37",
+   "name": "华夏银行股份有限公司"
+  },
+  "HYSEHKH1XXX": {
+   "address": "Room 2003, 20/F., York House, The Landmark, 15 Queen's Road Central",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "213800S2Q2OOYMBRL266",
+   "name": "KB Securities Hong Kong Limited"
+  },
+  "IAMGHKH2XXX": {
+   "address": "Unit 2507-10, 25/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900OU8L1NQOWFV219",
+   "name": "工銀資管(全球)有限公司"
+  },
+  "IBALHKHHXXX": {
+   "address": "Fubon Bank Building",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "RZP0S2BXNUO20ZHKCV45",
+   "name": "FUBON BANK (HONG KONG) LIMITED"
+  },
+  "IBKOHKHHXXX": {
+   "address": "Two Pacific Place, 88 Queensway, Hong Kong",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "988400LHZ7K472GVR968",
+   "name": "Industrial Bank of Korea, Hong Kong Branch"
+  },
+  "IBKRHKHHXXX": {
+   "address": "Two Pacific Place",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "5493006E0OXBY133DB14",
+   "name": "盈透證券香港有限公司"
+  },
+  "IBOTHKHHXXX": {
+   "address": "NO.99, SECTION 2, DIDING AVENUE",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "54930060IU46JWRHN675",
+   "name": "王道商業銀行股份有限公司"
+  },
+  "ICBCHKHHXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBHHKHHXXX": {
+   "address": "37/F ICBC Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900ASE7KSYZL1P471",
+   "name": "工銀國際證券有限公司"
+  },
+  "ICBKHKHHXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICDIHKH1XXX": {
+   "address": "Suite 801-3 8/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SQWXMPAEM97J76",
+   "name": "ICBC UBS Asset Management (International) Company Limited"
+  },
+  "ICICHKHHXXX": {
+   "address": "ICICI BANK TOWER, NEAR CHAKLI CIRCLE, OLD PADRA ROAD NA",
+   "city": "VADODARA",
+   "country": "IN",
+   "lei": "R7RX8ER1V4666J8D1I38",
+   "name": "ICICI BANK LIMITED"
+  },
+  "ICILHKH1XXX": {
+   "address": "37/F, ICBC Tower",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "2549003AY2X6A55ATF21",
+   "name": "工銀國際控股有限公司"
+  },
+  "IFFUHKHHXXX": {
+   "address": "15/F",
+   "city": "WAN CHAI",
+   "country": "HK",
+   "lei": "213800HZ9JK1SGIMJ396",
+   "name": "富融銀行有限公司"
+  },
+  "INGBHKHHXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INGPHKHHXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493002HXPWNWONL4B16",
+   "name": "BANK OF SINGAPORE LIMITED"
+  },
+  "INUBHKH1XXX": {
+   "address": "32/F, INFINITUS PLAZA",
+   "city": "SHEUNG WAN",
+   "country": "HK",
+   "lei": "2138002VQRM34SEUVL84",
+   "name": "興證國際證券有限公司"
+  },
+  "IOBAHKHHXXX": {
+   "address": "762/763, IOB, ANNA SALAI,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800QFIPQ9AFX1CS84",
+   "name": "INDIAN OVERSEAS BANK"
+  },
+  "IPAMHKH1XXX": {
+   "address": "Flat D, 21/F, AXA Southside",
+   "city": "Wong Chuk Hang",
+   "country": "HK",
+   "lei": "54930010LUHRFRQM7V95",
+   "name": "Income Partners Asset Management (HK) Limited"
+  },
+  "IRVTHKHXXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "ISNTHKHHXXX": {
+   "address": "31F, Two International Finance Centre, 8 Finance Street",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300RI6VZUNIR81J81",
+   "name": "INSTINET PACIFIC LIMITED"
+  },
+  "ITGHHKH1XXX": {
+   "address": "Room 601",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "54930088A108K3K5M708",
+   "name": "Virtu ITG Hong Kong Limited"
+  },
+  "ITIAHKH2XXX": {
+   "address": "25/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "25490086TTF7Z2MMP179",
+   "name": "廣發國際資產管理有限公司"
+  },
+  "JAGOHKK2XXX": {
+   "address": "ROOM 2501, 25/F",
+   "city": "WANCHAI",
+   "country": "HK",
+   "lei": "984500F711567EDB8885",
+   "name": "JagoLink Limited"
+  },
+  "JCALHKHHXXX": {
+   "address": "17/F 1 QUEEN'S ROAD CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800Z1YSZTCTGENQ23",
+   "name": "滙豐證券經紀(亞洲)有限公司"
+  },
+  "JEFFHKHHXXX": {
+   "address": "LEVEL 26, TWO INTERNATIONAL FINANCE CENTRE, 8 FINANCE STREET, CENTRAL, HONG KONG",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300NUP2MJOCL4Q619",
+   "name": "Jefferies Hong Kong Limited"
+  },
+  "JFIMHKHHXXX": {
+   "address": "19/F, CHATER HOUSE 8 CONNAUGHT ROAD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493006DKST2MXVG4R57",
+   "name": "JPMorgan Asset Management (Asia Pacific) Limited"
+  },
+  "JGITHKH2XXX": {
+   "address": "UNIT 9B, 17/F., CHINA MERCHANTS TOWER, SHUN TAK CENTRE",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "984500D85875B0A5AB16",
+   "name": "JILLION GROUP INTERNATIONAL TRADING LIMITED"
+  },
+  "KAFUHKH1XXX": {
+   "address": "3102-05 SHUN TAK CENTRE WEST TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900W7BLCFW0P9S190",
+   "name": "嘉信期貨有限公司"
+  },
+  "KASIHKHHXXX": {
+   "address": "1 SOI RAT BURANA 27/1, RAT BURANA ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493004COSQ54937AW41",
+   "name": "บริษัท ธนาคารกสิกรไทย จำกัด (มหาชน)"
+  },
+  "KCAMHKH1XXX": {
+   "address": "Room 3008-10",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900FREHWO0E87UY32",
+   "name": "Keywise Capital Management (HK) Limited"
+  },
+  "KDHKHKHHXXX": {
+   "address": "Suites 6408-6410, 64/F",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "9884008H9HW0YBMTJT20",
+   "name": "The Korea Development Bank, Hong Kong Branch"
+  },
+  "KEXAHKHHXXX": {
+   "address": "2904, 29F, Central Plaza,",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "254900LOB3LC8BX0OD35",
+   "name": "KEXIM ASIA LIMITED"
+  },
+  "KFHKHKH1XXX": {
+   "address": "Level 33",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900GO8QWMS4UJCJ83",
+   "name": "KGI Futures (Hong Kong) Limited"
+  },
+  "KGAIHKH1XXX": {
+   "address": "Level 33",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900BXN2B02XPBB134",
+   "name": "凱基證券亞洲有限公司"
+  },
+  "KHBAHKHHXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 26 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300XXMOJSIW8P4769",
+   "name": "(주) 국민은행"
+  },
+  "KHITHKH2XXX": {
+   "address": "銅鑼灣希慎道8號裕景商業中心2楼47号",
+   "city": "香港",
+   "country": "HK",
+   "lei": "8368004LH09CA9PPTL19",
+   "name": "快收（香港）信息技术有限公司"
+  },
+  "KIEAHKH2XXX": {
+   "address": "Suites 3711-12, 3716-19",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JS1AHAPRJHW541",
+   "name": "韓國投資證券亞洲有限公司"
+  },
+  "KIHAHKK2XXX": {
+   "address": "UNIT 338, 3/F, PENINSULA CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450040B0AEBF4KFC39",
+   "name": "KINGDOM HARVEST INC LIMITED"
+  },
+  "KINSHKH1XXX": {
+   "address": "2801 One International Finance Centre",
+   "city": "Central",
+   "country": "HK",
+   "lei": "2549000CMF9XVJWL6U84",
+   "name": "Kingston Securities Limited"
+  },
+  "KODBHKHHXXX": {
+   "address": "SUITES 6402-6407, 64TH FLOOR",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "549300BHDVLB8717J837",
+   "name": "KDB Asia Limited"
+  },
+  "KOEXHKHAXXX": {
+   "address": "Unit 6203A, Level 62",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SPZ74QWOUBLA72",
+   "name": "換銀韓亞環球財務有限公司"
+  },
+  "KOEXHKHHXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KREDHKHXXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KVBTHKH2XXX": {
+   "address": "Unit 2701, Level 27",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900FIVKYV0PGC3C10",
+   "name": "昆侖國際貿易(香港)有限公司"
+  },
+  "KWHKHKHHXXX": {
+   "address": "61-65 Des Voeux Road",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "54930034UPFJV0NHXV95",
+   "name": "China CITIC Bank International Limited"
+  },
+  "LAPPHKH1XXX": {
+   "address": "9/F",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "549300T4BOZWLF4UEI52",
+   "name": "Lamprell (PLC) Limited"
+  },
+  "LBMGHKHHXXX": {
+   "address": "Room 402",
+   "city": "Central Hong Kong",
+   "country": "HK",
+   "lei": "254900SHUTHT7PCMV829",
+   "name": "Lynchpin Bondholder Management Limited"
+  },
+  "LBOTHKHHXXX": {
+   "address": "No. 46",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300RSNEVPCE8HET83",
+   "name": "臺灣土地銀行股份有限公司"
+  },
+  "LCHBHKHHXXX": {
+   "address": "Ground Floor, Chong Hing Bank Centre",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300UE27D3HDTZET39",
+   "name": "Chong Hing Bank Limited"
+  },
+  "LIVIHKHHXXX": {
+   "address": "28/F, Oxford House",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900EYI9IWKLR0UI93",
+   "name": "理慧銀行有限公司"
+  },
+  "LOIMHKH1XXX": {
+   "address": "1901 19/F RUTTONJEE HOUSE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800JLOOMVYHQJC212",
+   "name": "LIM ADVISORS LIMITED"
+  },
+  "LOYDHKHHXXX": {
+   "address": "43/F ONE TAIKOO PLACE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800ZNVCVND3VQE886",
+   "name": "萊斯遠東有限公司"
+  },
+  "LSHKHKH1XXX": {
+   "address": "20/F, One Hennessy",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "213800D7KZL474UAPT09",
+   "name": "TP ICAP MARKETS (HONG KONG) LIMITED"
+  },
+  "MABVHKH1XXX": {
+   "address": "9th Floor",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "549300MTYJII3EK63R40",
+   "name": "Majestic Boulevard Limited"
+  },
+  "MAGVHKH1XXX": {
+   "address": "Room 1101, 11/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300NL7HTCLIXMWU28",
+   "name": "未來資產環球投資(香港)有限公司"
+  },
+  "MAHGHKH1XXX": {
+   "address": "Unit 8501,8507-08, Level 85, International Commerce Centre,",
+   "city": "Hongkong",
+   "country": "HK",
+   "lei": "213800TUUUQUT8GHZ555",
+   "name": "Mirae Asset Securities (HK) Limited"
+  },
+  "MAMHHKH1XXX": {
+   "address": "10th Floor, Lee Garden One",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300T9VX2E2K8P3943",
+   "name": "Manulife Investment Management (Hong Kong) Limited"
+  },
+  "MBBEHKHHXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "MBBTHKHHXXX": {
+   "address": "No. 30, Tacheng Street",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900930YMK9AXL9O17",
+   "name": "臺灣中小企業銀行股份有限公司"
+  },
+  "MELIHKH1XXX": {
+   "address": "98a Kensington High Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "213800BC4TEGCCQH9V07",
+   "name": "MELLI BANK PLC"
+  },
+  "METHHKH2XXX": {
+   "address": "SUIT 7, ROOM 1208, 12/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900C1KB2Z6LU8R272",
+   "name": "百盟科技有限公司"
+  },
+  "MFHKHKHHXXX": {
+   "address": "9/F AIA CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2138005ZEOWWBQI5ZU43",
+   "name": "三菱日聯證券亞洲有限公司"
+  },
+  "MGEMHKH2XXX": {
+   "address": "Suite 1706, 17/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900JBNZ2XGYHMDU04",
+   "name": "永贏國際資產管理有限公司"
+  },
+  "MHCBHKHHXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MHSCHKHHXXX": {
+   "address": "14-15/F, K11 Atelier,",
+   "city": "Hong Kong, Kowloon",
+   "country": "HK",
+   "lei": "35380066IP7PQ32LZN84",
+   "name": "Mizuho Securities Asia Limited"
+  },
+  "MISGHKH1XXX": {
+   "address": "24/F, One Pacific Place",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493005HZUUD47O79D95",
+   "name": "Moody's Investors Service Hong Kong Limited"
+  },
+  "MKTBHKHHXXX": {
+   "address": "21 F., NO. 32, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006OZQQGARY37E62",
+   "name": "TAIWAN SHIN KONG COMMERCIAL BANK CO., LTD."
+  },
+  "MLCOHKH1XXX": {
+   "address": "C/O THE CORPORATION TRUST COMPANY",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "9DJT3UXIJIZJI4WXO774",
+   "name": "BANK OF AMERICA CORPORATION"
+  },
+  "MLFEHKHHXXX": {
+   "address": "55th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300VDY6P7FVMD4W57",
+   "name": "Merrill Lynch Far East Limited"
+  },
+  "MMANHKH2XXX": {
+   "address": "8 Connaught Place",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300LHMIP8TSSM5E16",
+   "name": "CMS ASSET MANAGEMENT (HK) CO., LIMITED"
+  },
+  "MNAPHKK1XXX": {
+   "address": "23/F, Arion Commercial Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900M0WQYKA3Y9UB43",
+   "name": "Axial Partners Limited"
+  },
+  "MNGOHKH2XXX": {
+   "address": "wang kwong road",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "894500AKLYJ29LONED57",
+   "name": "MANGOSTEEN LIMITED"
+  },
+  "MOXBHKHKXXX": {
+   "address": "39/F, OXFORD HOUSE TAIKOO PLACE",
+   "city": "QUARRY BAY",
+   "country": "HK",
+   "lei": "549300RIJI1OTIGU0H19",
+   "name": "MOX BANK LIMITED"
+  },
+  "MPACHKHDXXX": {
+   "address": "FLAT/ RM 6B1, 6F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900OP094T36TCX227",
+   "name": "德安華信託服務(香港)有限公司"
+  },
+  "MPMCHKH2XXX": {
+   "address": "FLAT/RM 615, 6/F, OCEAN CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845000602A2DP4EC935",
+   "name": "MPHK Management Company Limited"
+  },
+  "MRAIHKH2XXX": {
+   "address": "FLAT/RM 805 8/F 39 KING'S ROAD NO. 39 KING'S ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "87550017MPE3U1R48113",
+   "name": "Mercury Asia Limited"
+  },
+  "MSAIHKHHXXX": {
+   "address": "30th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300OX8NDYIQ4DB571",
+   "name": "摩根士丹利銀行亞洲有限公司"
+  },
+  "MSBCHKHHXXX": {
+   "address": "中环金融街8号国际金融中心二期37楼3701-3702,12-16室及40楼",
+   "city": "香港",
+   "country": "HK",
+   "lei": "635400BPCTF8TCGUXG82",
+   "name": "中国民生银行股份有限公司香港分行"
+  },
+  "MSHKHKHXXXX": {
+   "address": "4603-4609, 46th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300KZJFHUSUNKZZ03",
+   "name": "摩根士丹利亞洲有限公司"
+  },
+  "MSHNHKH2XXX": {
+   "address": "Units 2601-2603",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900IE3WU6Y4W7R349",
+   "name": "元富證券(香港)有限公司"
+  },
+  "MSHQHKHHXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "MSSCHKH1XXX": {
+   "address": "香港湾仔港湾道1号会展广场办公大楼二十一楼2101室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003002542BM11HOSO13",
+   "name": "茂宸證劵有限公司"
+  },
+  "MSSEHKH1XXX": {
+   "address": "4603-4609",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300SY0QG9QQ09KW20",
+   "name": "Morgan Stanley Hong Kong Securities Limited"
+  },
+  "MTBCHKHHXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "JBONEPAGQXF4QP29B387",
+   "name": "三菱UFJ信託銀行株式会社"
+  },
+  "MWAMHKH1XXX": {
+   "address": "23/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "635400F8XIYWT69LQH32",
+   "name": "MARSHALL WACE ASIA LIMITED"
+  },
+  "MYMAHKH2XXX": {
+   "address": "NO. 100 QUEEN'S ROAD CENTRAL UNIT 201, 2/F.",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300S3IVHLEK6L5N78",
+   "name": "MY.Alpha Management HK Advisors Limited"
+  },
+  "NACFHKHHXXX": {
+   "address": "Unit 9605",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900OANRVRV5DFM013",
+   "name": "농협은행"
+  },
+  "NATXHKHXXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NBADHKHHXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBPAHKHHXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NHSEHKH2XXX": {
+   "address": "Suites 1301-04, 13/F Two Pacific Place",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "54930070YHL660BGOO06",
+   "name": "NH INVESTMENT & SECURITIES (H.K.) LIMITED"
+  },
+  "NIWEHKH1XXX": {
+   "address": "Unit 1101-02 & 13B, 11/F, One Harbourfront",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900TLHBMFY3COVL61",
+   "name": "Nippon Wealth Limited"
+  },
+  "NKMCHKH2XXX": {
+   "address": "FLAT E G/F & FLAT C-E 14/F CHAMPION BUILDING",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "875500RK37QYHJO1I485",
+   "name": "NGAU KEE MONEY CHANGER COMPANY LIMITED"
+  },
+  "NKSCHKHHXXX": {
+   "address": "Suite 807-811",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900KF8E8L84LI7648",
+   "name": "日興證券（香港）有限公司"
+  },
+  "NOMAHKHHXXX": {
+   "address": "32/F Two International Finance Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900F4UVD4W8Y0T754",
+   "name": "野村投資管理香港有限公司"
+  },
+  "NOMHHKHHXXX": {
+   "address": "30th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300228WV14OKZYD84",
+   "name": "野村國際(香港)有限公司"
+  },
+  "NORRHKH1XXX": {
+   "address": "8th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900A1J3VUCUZ21S97",
+   "name": "Noble Resources Limited"
+  },
+  "NOSCHKHHXXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NOYPHKH2XXX": {
+   "address": "ROOM 845, 8/F, RYKADAN CAPITAL TOWER",
+   "city": "KWUN TONG",
+   "country": "HK",
+   "lei": "875500F2CIWK8NAK9227",
+   "name": "Nova2pay Limited"
+  },
+  "NTATHKH2XXX": {
+   "address": "10/F, China Hong Kong Tower, 8 Hennessy Road",
+   "city": "WANCHAI",
+   "country": "HK",
+   "lei": "984500BCADA899799B79",
+   "name": "NEAT LIMITED"
+  },
+  "NYCBHKHHXXX": {
+   "address": "Nanyang Commercial Bank Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "SC4P6WZO702RYEIU7J93",
+   "name": "南洋商業銀行有限公司"
+  },
+  "OAMHHKH2XXX": {
+   "address": "28/F-29/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900TL29XRN8UWEN27",
+   "name": "東方資產管理(香港)有限公司"
+  },
+  "OCBCHKHHXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OCCPHKHHXXX": {
+   "address": "8/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800CKBBZUAHHARH83",
+   "name": "香港場外結算有限公司"
+  },
+  "OCEAHKH2XXX": {
+   "address": "Unit 605C 6/F InnoCentre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900WM0K3IWVWAWE90",
+   "name": "Oceanpayment Co., Limited"
+  },
+  "OKIAHKH1XXX": {
+   "address": "Room 2605-7",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549009AOD2RSND56011",
+   "name": "岡三國際(亞洲)有限公司"
+  },
+  "ONWTHKH2XXX": {
+   "address": "Unit 1202C",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SY5SCE8P5W5Z26",
+   "name": "萬匯（香港）科技有限公司"
+  },
+  "OPISHKH1XXX": {
+   "address": "Unit 1002, 10/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900EVYMJJJHO2EW41",
+   "name": "凱萬亞洲有限公司"
+  },
+  "OSHKHKH1XXX": {
+   "address": "28/F-29/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549002RJETTB5INJW97",
+   "name": "東方證券(香港)有限公司"
+  },
+  "OSIFHKH2XXX": {
+   "address": "28 & 29/F 100 Queen's Rd",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900UIF7O8VZ5SOH03",
+   "name": "東證國際金融集團有限公司"
+  },
+  "OSKSHKH1XXX": {
+   "address": "12/F, WORLD-WIDE HOUSE, 19 DES VOEUX ROAD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900XKXT1N5LYQKS44",
+   "name": "RHB SECURITIES HONG KONG LIMITED"
+  },
+  "OTCNHKA2XXX": {
+   "address": "20/F, GOLDEN CENTRE",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493009WT8T3VXA8C024",
+   "name": "Forthright Capital Management Limited"
+  },
+  "OTPAHKH2XXX": {
+   "address": "UNIT 6105 THE CENTER NO.99 QUEEN'S ROAD CENTRAL CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300FDK28K2Q1RBS76",
+   "name": "OTT PAY HK Limited"
+  },
+  "OZFXHKH2XXX": {
+   "address": "29/F, BONHAM MAJORIS",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "25490070F191CD745X36",
+   "name": "OZFOREX (HK) LIMITED"
+  },
+  "PAHGHKH2XXX": {
+   "address": "ROOM 900, 9/F, MCDONALD'S BUILDING",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500AFAF771546E856",
+   "name": "PayGate Hong Kong Co., Limited"
+  },
+  "PAHNHKK2XXX": {
+   "address": "FLAT/RM 21 18/F RADIO CITY",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "875500344WRMHRXUPA24",
+   "name": "PANPAY HONG KONG LIMITED"
+  },
+  "PAMHHKH1XXX": {
+   "address": "Suite 1007-1009, 10/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006EUOEZE5CFIV89",
+   "name": "中國人保香港資產管理有限公司"
+  },
+  "PAVAHKK2XXX": {
+   "address": "33/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900ZKNXKF6X48BO43",
+   "name": "太平洋投資策略有限公司"
+  },
+  "PAYNHKH2XXX": {
+   "address": "26TH FLOOR, THREE EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500C63SC2A505Q091",
+   "name": "Payoneer Hong Kong Limited"
+  },
+  "PBOCHKHHXXX": {
+   "address": "中环干诺道中1号友邦金融中心16楼",
+   "city": "香港",
+   "country": "HK",
+   "lei": "549300J22EU1A0WATN43",
+   "name": "中国华安投资有限公司"
+  },
+  "PCAGHKHAXXX": {
+   "address": "SUITE 2301, 23RD FLOOR TWO INTERNATIONAL FINANCE CENTRE 8 FINANCE STREET",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900IABT88ZZKJV844",
+   "name": "PING AN OF CHINA ASSET MANAGEMENT (HONG KONG) COMPANY LIMITED"
+  },
+  "PCBCHKHHXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PEAGHKHKXXX": {
+   "address": "21/F & Panthouse Aon China China Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549003VQ218USFVEQ93",
+   "name": "翔鷹資產管理有限公司"
+  },
+  "PHDHHKK2XXX": {
+   "address": "ROOM 1742, 17/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500FA9FA55D2FC079",
+   "name": "Photon Dance (Hong Kong) Limited"
+  },
+  "PHSEHKH1XXX": {
+   "address": "11-12F United Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900O1A665IHXQ0F72",
+   "name": "輝立証券(香港)有限公司"
+  },
+  "PICSHKH1XXX": {
+   "address": "UNITS 3601, 07 & 11-13, 36/F., THE CENTER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900M2G8XQNUFVM680",
+   "name": "Ping An Securities (Hong Kong) Holdings Company Limited"
+  },
+  "PICTHKAHXXX": {
+   "address": "Route des Acacias 60",
+   "city": "Carouge",
+   "country": "CH",
+   "lei": "4LCYDN74UCFU5VPM4774",
+   "name": "Banque Pictet & Cie SA"
+  },
+  "PIMOHKH1XXX": {
+   "address": "Bank of America Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300VP00MZ3MBIIH98",
+   "name": "Prudence Investment Management (Hong Kong) Limited"
+  },
+  "PMAXHKH2XXX": {
+   "address": "8TH FLOOR, NO 168 QUEEN'S ROAD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450052E7CA9CAF7820",
+   "name": "PMmax Technology Limited"
+  },
+  "PNBMHKHHXXX": {
+   "address": "PNB Financial Center",
+   "city": "Pasay City",
+   "country": "PH",
+   "lei": "549300AFS0UU6SDK2K95",
+   "name": "Philippine National Bank"
+  },
+  "POAYHKHHXXX": {
+   "address": "UNIT 3202, 32/F",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "25490077NVBBJDT4SB46",
+   "name": "極支好有限公司"
+  },
+  "PONCHKHHXXX": {
+   "address": "ROOM 1903-1904",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900TZXPORYPPSU808",
+   "name": "平安數字銀行（國際）有限公司"
+  },
+  "PPGHHKH2XXX": {
+   "address": "ROOM B, UNIT 1206-1207, 12/F, EMPEROR GROUP CENTRE",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "9845005F56DD4442B896",
+   "name": "Ping Pong Global Holdings Limited"
+  },
+  "PRAYHKH1XXX": {
+   "address": "12/F Baskerville House",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900VYV9FDVIZ0KX64",
+   "name": "睿亞資產管理有限公司"
+  },
+  "PRUBHKH1XXX": {
+   "address": "Room 901",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900KRT6XZ16IW0A36",
+   "name": "信誠證券有限公司"
+  },
+  "PSHKHKH1XXX": {
+   "address": "Units 2603-6, 26/F, Infinitus Plaza, 199 Des Voeux Road Central",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "8755007KRHS1GB053Y71",
+   "name": "President Securities (Hong Kong) Limited"
+  },
+  "PYITHKH2XXX": {
+   "address": "ROOM 508, 5/F, EVERGLORY CENTRE",
+   "city": "TSIM SHA TSUI",
+   "country": "HK",
+   "lei": "5493000IWOVBXPR79X09",
+   "name": "PAYSSION INTERNATIONAL LIMITED"
+  },
+  "PYNTHKH2XXX": {
+   "address": "Suite 16, Room 1210A, 12/F.",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549003QHK9R8OEFZO07",
+   "name": "叁點壹肆網絡科技有限公司"
+  },
+  "QNBAHKHHXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "RABOHKHHXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RDTEHKH2XXX": {
+   "address": "UNITS 01-02, LEVEL 22 K11 ATELIER KING'S ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500AA1F67E4AC2B28",
+   "name": "RD Wallet Technologies Limited"
+  },
+  "REKEHKH2XXX": {
+   "address": "17/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300UHZNUZMJI2SN55",
+   "name": "Redwood Peak Limited"
+  },
+  "RERMHKH2XXX": {
+   "address": "28/F, 1063 King’s Road, Quarry Bay",
+   "city": "Hong Kong Island",
+   "country": "HK",
+   "lei": "894500PM501QCM5WNG28",
+   "name": "Reap (Remit) Limited"
+  },
+  "ROTRHKH1XXX": {
+   "address": "SUITES 3007-3010 LEVEL 30, ONE PACIFIC PLACE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800MUXSS7L95BSI24",
+   "name": "RBC GLOBAL ASSET MANAGEMENT (ASIA) LIMITED"
+  },
+  "ROYCHKHHXXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "SANKHKH1XXX": {
+   "address": "Units 301-2, 3rd Floor, Agricultural Bank of China Tower",
+   "city": "Central",
+   "country": "HK",
+   "lei": "549300QD7E6QF34IQV08",
+   "name": "Samsung Asset Management (Hong Kong) Limited"
+  },
+  "SARAHKHHXXX": {
+   "address": "ELISABETHENSTR. 62",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "5493008LFIYZKT5TJ445",
+   "name": "BANK J. SAFRA SARASIN AG"
+  },
+  "SBFAHKH2XXX": {
+   "address": "52nd Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "54930046C4LIH72FNN96",
+   "name": "UBS Warburg Finance Asia Limited"
+  },
+  "SBHKHKHHXXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER THREE GARDEN ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "YN1R0VWIBDPXRJR4IY48",
+   "name": "Citigroup Global Markets Asia Limited"
+  },
+  "SBINHKHHXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBOSHKHXXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SCBKHKHHXXX": {
+   "address": "Shanghai Commercial Bank Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300DLWZLXC60CXS69",
+   "name": "Shanghai Commercial Bank Limited"
+  },
+  "SCBLHKHHXXX": {
+   "address": "32ND FLOOR",
+   "city": "CENTRAL AND WESTERN DISTRICT",
+   "country": "HK",
+   "lei": "X5AV1MBDXGRPX5UGMX13",
+   "name": "STANDARD CHARTERED BANK (HONG KONG) LIMITED"
+  },
+  "SCHKHKH1XXX": {
+   "address": "Room 4209",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900P9MTC2Z6HX3M10",
+   "name": "淡水泉(香港)投資管理有限公司"
+  },
+  "SCNRHKHHXXX": {
+   "address": "7/F BANK OF EAST ASIA",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500T04A55D1A09D74",
+   "name": "Shoucheng Holdings Limited"
+  },
+  "SCNTHKH1XXX": {
+   "address": "Suite 3903-04, 39/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900L9HWNGATR5L645",
+   "name": "三星物産香港有限公司"
+  },
+  "SCSBHKHHXXX": {
+   "address": "NO. 2, SEC. 1, MINQUAN E. ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300TLB5ALPCGBHN23",
+   "name": "SHANGHAI COMMERCIAL AND SAVINGS BANK CO., LTD"
+  },
+  "SCSEHKH1XXX": {
+   "address": "15TH FLOOR, TWO INTERNATIONAL FINANCE CENTRE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "549300ZPSDER0RIECF87",
+   "name": "渣打證券(香港)有限公司"
+  },
+  "SDBCHKHHXXX": {
+   "address": "复兴门内大街18号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1020111000029",
+   "name": "国家开发银行"
+  },
+  "SDGSHKH2XXX": {
+   "address": "Rooms 4003-05, 40/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SCI8JYJNRDX480",
+   "name": "山金證券(香港)有限公司"
+  },
+  "SDISHKH2XXX": {
+   "address": "33/F, Spd Bank Tower, One Hennessy",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549003GVRFH6F3M6971",
+   "name": "浦銀國際證券有限公司"
+  },
+  "SEHAHKH1XXX": {
+   "address": "83 DES VOEUX ROAD CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2138003RL58W1AG82S71",
+   "name": "恒生授信有限公司"
+  },
+  "SEOCHKHHXXX": {
+   "address": "8/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800NAOHHKRD9IHE35",
+   "name": "香港聯合交易所期權結算所有限公司"
+  },
+  "SFHKHKH2XXX": {
+   "address": "39th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300DQEYY1QJS1ZF35",
+   "name": "盛博香港有限公司"
+  },
+  "SGOSHKHHXXX": {
+   "address": "23 Harbour Road",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "894500DH04TL2ZET0X87",
+   "name": "State Grid Overseas Investment Limited"
+  },
+  "SGSEHKHHXXX": {
+   "address": "LEVEL 38, THREE PACIFIC PLACE",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "549300X7ULDGXKFTX656",
+   "name": "SG SECURITIES (HK) LIMITED"
+  },
+  "SHBKHKHXXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SHIZHKHHXXX": {
+   "address": "呉服町一丁目１０番地",
+   "city": "静岡県 静岡市葵区",
+   "country": "JP",
+   "lei": "549300TJ1GRR4PX8GJ82",
+   "name": "株式会社静岡銀行"
+  },
+  "SHKSHKH1XXX": {
+   "address": "33/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900XH3J9C5IINBZ76",
+   "name": "光大證券投資服務(香港)有限公司"
+  },
+  "SICOHKHHXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "SIFHHKHHXXX": {
+   "address": "Suite 6301",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900IG9LGRQ1QP2L73",
+   "name": "國家電投香港財資管理有限公司"
+  },
+  "SIGAHKHHXXX": {
+   "address": "浜町１番３８号",
+   "city": "滋賀県 大津市",
+   "country": "JP",
+   "lei": "3538002NUIQ8JFEJNS94",
+   "name": "株式会社 滋賀銀行"
+  },
+  "SILDHKH2XXX": {
+   "address": "RM 225-16, 2/F., MEGACUBE, 8 WANG KWONG ROAD, KOWLOON BAY",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845005U5B1CAD6C4D68",
+   "name": "SINO ALLIED (HK) LIMITED"
+  },
+  "SINOHKHHXXX": {
+   "address": "NO. 36, NANJING EAST ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MTLEDCCBA8DW32",
+   "name": "永豐商業銀行股份有限公司"
+  },
+  "SIOTHKH2XXX": {
+   "address": "ROOM 42, 20/F., LEIGHTON CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450006AD1V391CCF45",
+   "name": "SingX (HK) Co Limited"
+  },
+  "SKHCHKK2XXX": {
+   "address": "ROOM 07, FLAT 02-03, 20/F., EMPRESS PLAZA, 17-19 CHATHAM ROAD, TSIM SHA TSUI, KLN, HONG KONG.",
+   "city": "Hong kong",
+   "country": "HK",
+   "lei": "875500RD41J2FYBZI697",
+   "name": "Skyee Hongkong Company Limited"
+  },
+  "SLSCHKH1XXX": {
+   "address": "香港上环皇后大道中183号中远大厦35楼3501-08室",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003009XFIA6FA2S0X22",
+   "name": "國金證券(香港)有限公司"
+  },
+  "SLVMHKHHXXX": {
+   "address": "Suites 1601-1605 and 1612, Level 16",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900EETCYH9TDFJ486",
+   "name": "永明投資管理亞洲有限公司"
+  },
+  "SMAOHKH2XXX": {
+   "address": "shop c2,Chun Hing Building,435 Reclamation Street,Kowloon",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "836800M5VYQS1TY26287",
+   "name": "SMOOTH ACCESS CORPORATION LIMITED"
+  },
+  "SMBCHKHHXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SNNRHKH2XXX": {
+   "address": "Room 608 , 6/F, Empire Centre",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "875500NHP6WLD5DQC326",
+   "name": "3 Sing Trustee Limited"
+  },
+  "SOCSHKH1XXX": {
+   "address": "36/F, The Centrium",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300RY23JYNT5OX436",
+   "name": "SOUTH CHINA SECURITIES LIMITED"
+  },
+  "SOGEHKA1XXX": {
+   "address": "LEVEL 38, THREE PACIFIC PLACE",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300O5NBH6AGRGPL96",
+   "name": "SOCIETE GENERALE ASIA LIMITED"
+  },
+  "SPDBHKHHXXX": {
+   "address": "中山东一路12号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1031031001330",
+   "name": "上海浦东发展银行股份有限公司"
+  },
+  "SRPYHKH2XXX": {
+   "address": "Room 617, 6/F, Bonham Circus",
+   "city": "Sheung Wan",
+   "country": "HK",
+   "lei": "8755005YSU28LAFJ6T44",
+   "name": "STARLINK PAY LIMITED"
+  },
+  "SSAHHKH1XXX": {
+   "address": "SUITES 501-509, 5TH FLOOR, CHATER HOUSE",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "5493000J5NVBJW5IPT48",
+   "name": "Schonfeld Strategic Advisors (Hong Kong) Limited"
+  },
+  "SSBHHKH1XXX": {
+   "address": "20th Floor",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300KK68CZPET8CV49",
+   "name": "Citigroup Global Markets Hong Kong Futures and Securities Limited"
+  },
+  "SSGAHKH1XXX": {
+   "address": "68/F TWO INTERNATIONAL FINANCE CTR 8 FINANCE ST",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "5493006K34F4FOPHOQ22",
+   "name": "STATE STREET GLOBAL ADVISORS ASIA LIMITED"
+  },
+  "SSHKHKHKXXX": {
+   "address": "SUITE 1101, OCEAN CENTRE, HARBOUR CITY",
+   "city": "TSIM SHA TSUI",
+   "country": "HK",
+   "lei": "5493005XMMXBE1N5QU11",
+   "name": "SBI Securities (Hong Kong) Limited"
+  },
+  "SSRKHKH1XXX": {
+   "address": "Room 1608, 16/F.",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549001K2DZ52GXWAK91",
+   "name": "SOUTHWEST SECURITIES (HK) BROKERAGE LIMITED"
+  },
+  "STCAHKH1XXX": {
+   "address": "13/F STANDARD CHARTERED BANK BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "549300JW85B6K24YJS45",
+   "name": "渣打(亞洲)有限公司"
+  },
+  "STESHKH1XXX": {
+   "address": "中環皇后大道中99號中環中心38樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "655600UX6DSW8NK5BN83",
+   "name": "山高國際證券有限公司"
+  },
+  "STHKHKH1XXX": {
+   "address": "Room 12B",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "254900JWON75ZAHWU522",
+   "name": "Shangding International Asset Management Company Limited"
+  },
+  "STYSHKHHXXX": {
+   "address": "FLAT/RM B 19/F Golden Star Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549005W7S9FWTK30R34",
+   "name": "Statrys Limited"
+  },
+  "SUGSHKH1XXX": {
+   "address": "UNIT 2901-05, 29TH FLOOR",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800L6IV5M3I6AOL41",
+   "name": "SUN GROWTH SECURITIES LIMITED"
+  },
+  "SUHOHKH2XXX": {
+   "address": "C/O Boardroom Corporate Services (HK) Limited",
+   "city": "NORTH POINT",
+   "country": "HK",
+   "lei": "549300QBV3W3IYX54U85",
+   "name": "SUSQUEHANNA HONG KONG LIMITED"
+  },
+  "SUSIHKH1XXX": {
+   "address": "ROOM 11114, 11/F, YF LIFE TOWER",
+   "city": "WANCHAI",
+   "country": "HK",
+   "lei": "213800RTGODUAP4OCD68",
+   "name": "SUNRATE SOLUTIONS LIMITED"
+  },
+  "SWHQHKHHXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SWHQHKHKXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SWLVHKH1GPI": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SWSLHKH1XXX": {
+   "address": "6/F, THREE PACIFIC PLACE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "2138004V8KAHW2GE5Y12",
+   "name": "申萬宏源證券(香港)有限公司"
+  },
+  "SYANHKH2XXX": {
+   "address": "6/F ALEXANDRA HSE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500B8O4C85A451006",
+   "name": "SYNCICAP Asset Management Limited"
+  },
+  "SZDBHKHHXXX": {
+   "address": "NO. 5047, SHENNAN EAST ROAD, LUOHU DISTRICT",
+   "city": "SHENZHEN",
+   "country": "CN",
+   "lei": "549300W9MKNIVWXFM679",
+   "name": "平安银行股份有限公司"
+  },
+  "TAAFHKH2XXX": {
+   "address": "Room 0526 4/F Lee Garden Three",
+   "city": "HK",
+   "country": "HK",
+   "lei": "875500EBKXTCXJMEEF31",
+   "name": "TransferClear HK Limited"
+  },
+  "TAAOHKH2XXX": {
+   "address": "SHOP 02, 6TH FLOOR, 93 WYS, NO.93 WAI YIP STREET",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450055CF40C392E890",
+   "name": "TRAVEL TAO LIMITED"
+  },
+  "TACBHKHHXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TACHHKH1XXX": {
+   "address": "FLAT/RM 3703B",
+   "city": "NORTH POINT Hong Kong",
+   "country": "HK",
+   "lei": "353800WM9GXGM1QDQT58",
+   "name": "立花証券（香港）有限公司"
+  },
+  "TACSHKH1XXX": {
+   "address": "Flat/RM 1601-1607",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549009JAD8W668TBE48",
+   "name": "Averest Capital Limited"
+  },
+  "TAMYHKH2XXX": {
+   "address": "Unit 1-2",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "3003007QS1OT7X161B47",
+   "name": "太平資產管理(香港)有限公司"
+  },
+  "TASDHKH2XXX": {
+   "address": "19/F , ASHLEY NINE, 9-11 ASHLEY ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845005D3EBE63EC6D36",
+   "name": "Transend Limited"
+  },
+  "TBIAHKH1XXX": {
+   "address": "UNITS 2001-2004 20/F AGRICULTURAL BANK OF CHINA TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300OWAIOB5PIYON10",
+   "name": "TBP Investment Advisory (HK) Limited"
+  },
+  "TDOMHKHHXXX": {
+   "address": "15FLR-66 ST Wellington W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "PT3QB789TSUIDF371261",
+   "name": "THE TORONTO-DOMINION BANK"
+  },
+  "TFSFHKH1XXX": {
+   "address": "16/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "3003002R14S1JYKIDY35",
+   "name": "天風國際證券與期貨有限公司"
+  },
+  "THRMHKHHXXX": {
+   "address": "32/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300J4ASJ4UGJ5R887",
+   "name": "安聯環球投資亞太有限公司"
+  },
+  "TKAMHKH1XXX": {
+   "address": "39/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900F89YIBSQ08RL69",
+   "name": "泰康資產管理(香港)有限公司"
+  },
+  "TPBKHKHHXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TRASHKH1XXX": {
+   "address": "Units 2201-2205, 22/F, Cosco Tower",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "300300817QQX56A0XS78",
+   "name": "LUK FOOK SECURITIES (HK) LIMITED"
+  },
+  "TRSWHKH2XXX": {
+   "address": "UNIT 904, 9/F, ISLAND PLACE TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845009793B6ECF46838",
+   "name": "TRANSWAP LIMITED"
+  },
+  "TRWIHKK1XXX": {
+   "address": "1St Floor",
+   "city": "London",
+   "country": "GB",
+   "lei": "213800U4GNTXRFYZKG18",
+   "name": "WISE PAYMENTS LIMITED"
+  },
+  "TSIBHKHHXXX": {
+   "address": "6th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300X18HY4B4D40R12",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "TTSEHKH1XXX": {
+   "address": "15/F, 33 Des Voeux Road",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549008MYN3KTWGXXU71",
+   "name": "東海東京證券(亞洲)有限公司"
+  },
+  "TUSSHKH1XXX": {
+   "address": "9/F, THE BANK OF EAST ASIA BUILDING",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "98450081BEBV0E50E933",
+   "name": "EAST ASIA SECURITIES COMPANY LIMITED"
+  },
+  "TYBLHKKWXXX": {
+   "address": "29TH FLOOR",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845002BK45FU0CO8B67",
+   "name": "TAI YAU BANK, LIMITED"
+  },
+  "TYSCHKH1XXX": {
+   "address": "Suites 2301-02&16",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900J4PLF1AE1T1F75",
+   "name": "東洋証券亞洲有限公司"
+  },
+  "UASHHKH1XXX": {
+   "address": "50TH FLOOR, CHAMPION TOWER",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300RSY622D5TQWS42",
+   "name": "CITIGROUP GLOBAL MARKETS HONG KONG LIMITED"
+  },
+  "UBHKHKHHXXX": {
+   "address": "33rd Floor, ICBC Tower",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300RB8ZUQ2QO5HJ15",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ASIA) LIMITED"
+  },
+  "UBIEHKH1XXX": {
+   "address": "32/F, One Exchange Square",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300YVK8SX0TLP0185",
+   "name": "CHINA MERCHANTS SECURITIES (HK) CO., LIMITED"
+  },
+  "UBPGHKHXXXX": {
+   "address": "LEVEL 26, AIA CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300PEHUAW62538U24",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA"
+  },
+  "UBSEHKH2XXX": {
+   "address": "52/F Two International",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300FTE4GOTKGCTC85",
+   "name": "UBS Securities Hong Kong Limited"
+  },
+  "UBSWHKH2XXX": {
+   "address": "52nd Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300Y35FCB6270R069",
+   "name": "UBS SECURITIES ASIA LIMITED"
+  },
+  "UBSWHKHHXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UCBAHKHHXXX": {
+   "address": "10, BIPLABI TRAILOKYA MAHARAJ",
+   "city": "SARANI",
+   "country": "IN",
+   "lei": "549300LJX4CMNFEQEJ54",
+   "name": "UCO BANK"
+  },
+  "UETCHKH2XXX": {
+   "address": "香港灣仔軒尼詩道298號298電腦特區1楼217铺",
+   "city": "香港",
+   "country": "HK",
+   "lei": "3003003Z4G36LLS7M554",
+   "name": "GOBABA LIMITED"
+  },
+  "UKHHHKH1XXX": {
+   "address": "6/F HARCOURT HOUSE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800HAMZBZXW9E1J10",
+   "name": "大華繼顯(香港)有限公司"
+  },
+  "UNFXHKH1XXX": {
+   "address": "Shop No 723, Fortune Metropolis,",
+   "city": "Kowloon City",
+   "country": "HK",
+   "lei": "5493000OFGM03NGCP128",
+   "name": "Uni Forex Limited"
+  },
+  "UNGLHKH2XXX": {
+   "address": "UNIT 101-106, 1/F., ENERGY PLAZA",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "9845007696A39DCDI128",
+   "name": "UniTrust Global Limited"
+  },
+  "UNIEHKH1XXX": {
+   "address": "R502-3, General Commercial Building",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300HEWVOGS3X2MA10",
+   "name": "益群證券有限公司"
+  },
+  "UOVBHKHHXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "USEEHKH2XXX": {
+   "address": "Room 9037",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "2549006XGNAM079KX864",
+   "name": "香港海泰付科技有限公司"
+  },
+  "UTIBHKH1XXX": {
+   "address": "TRISHUL, 3RD FLOOR",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "549300HVNWMJPOFVNI41",
+   "name": "AXIS BANK LIMITED"
+  },
+  "UTRTHKH2XXX": {
+   "address": "27/F 88WL 88 WING LOK STREET",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500F7F3EB6650JZ86",
+   "name": "UTR8 AP Limited"
+  },
+  "UWCBHKHHXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  },
+  "VACKHKH2XXX": {
+   "address": "25th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300CD7VYXUQLP3U85",
+   "name": "Vantage Capital Markets HK Limited"
+  },
+  "VICSHKH1XXX": {
+   "address": "1101-3 11/F YARDLEY COMMERCIAL BLDG 3 CONNAUGHT ROAD",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "98450059469DEPK43934",
+   "name": "VICTORY SECURITIES COMPANY LIMITED"
+  },
+  "VIEXHKH1XXX": {
+   "address": "9th Floor",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "54930036D1TNKD53W829",
+   "name": "Visa Fund Management Limited"
+  },
+  "WATPHKH2XXX": {
+   "address": "Room 317 3/F Strand 50",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "875500QB9CSH7AR08540",
+   "name": "M-DAQ Trading (HK) Limited"
+  },
+  "WBSEHKH2XXX": {
+   "address": "Unit 2701-03, 27/F, Infinitus Plaza",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SOGQL80SQIMX16",
+   "name": "西牛證券有限公司"
+  },
+  "WEDIHKHHXXX": {
+   "address": "23/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900G8TFWE2UURDM43",
+   "name": "匯立銀行有限公司"
+  },
+  "WFILHKH1XXX": {
+   "address": "1 QUEEN'S ROAD CENTRAL",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "213800LHGUAC8MK5VF48",
+   "name": "WAYFOONG FINANCE LIMITED"
+  },
+  "WIHBHKHHXXX": {
+   "address": "161 Queen's Road",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "1JJY8I27IN483BHQLX09",
+   "name": "OCBC Bank (Hong Kong) Limited"
+  },
+  "WIHKHKH2XXX": {
+   "address": "9TH FLOOR, V-POINT",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "984500CA4DE87F3AB960",
+   "name": "WireBarley Hong Kong Limited"
+  },
+  "WILUHKH1XXX": {
+   "address": "12/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900KCGXHOYIMQM903",
+   "name": "招商永隆資產管理有限公司"
+  },
+  "WMACHKH2XXX": {
+   "address": "31H, Legend Tower",
+   "city": "Kwun Tong",
+   "country": "HK",
+   "lei": "549300F7H0PR3DPQJ174",
+   "name": "Wealth Management Cube Limited"
+  },
+  "WOBRHKH1XXX": {
+   "address": "Flat/RM 1407, 14/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900SYM16W77U97H02",
+   "name": "第一金和昇證券有限公司"
+  },
+  "WOCSHKH1XXX": {
+   "address": "ROOM 1002-6, WING ON CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800PPIXH753HQGL60",
+   "name": "WOCOM SECURITIES LIMITED"
+  },
+  "WOFAHKH1XXX": {
+   "address": "20/F, TOWER ONE, TIMES SQUARE",
+   "city": "CAUSEWAY BAY",
+   "country": "HK",
+   "lei": "549300QZET8Z4YJN9I45",
+   "name": "WORLD FIRST ASIA LIMITED"
+  },
+  "WSINHKH2XXX": {
+   "address": "SUITES 3605-6, 36/F, TOWER 6, THE GATEWAY",
+   "city": "KOWLOON",
+   "country": "HK",
+   "lei": "8755008PT15XK86W2A31",
+   "name": "WATON SECURITIES INTERNATIONAL LIMITED"
+  },
+  "WTAMHKH2XXX": {
+   "address": "Floor 20",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900CX7GW2BMVFVI72",
+   "name": "WT Asset Management Limited"
+  },
+  "WTECHKH2XXX": {
+   "address": "UNIT 8 OF FLAT 225 2/F MEGACUBE",
+   "city": "KLN",
+   "country": "HK",
+   "lei": "875500AXP8FF028H6014",
+   "name": "Windpayer Technology Limited"
+  },
+  "WUBAHKHHXXX": {
+   "address": "45 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300O8T6I5A7FBMN18",
+   "name": "CMB WING LUNG BANK LIMITED"
+  },
+  "XGDFHKH2XXX": {
+   "address": "ROOM 759, 7/F, 181 QUEEN'S ROAD CENTRAL",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "984500E4B0C3B2B8A357",
+   "name": "XGD FinTech Limited"
+  },
+  "XHKFHKHHXXX": {
+   "address": "8/F, TWO EXCHANGE SQUARE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "213800WPJUJBAVXI5162",
+   "name": "香港期貨結算有限公司"
+  },
+  "YALIHKH1XXX": {
+   "address": "Rooms 1101-05 & 09-10, 11/F, China Resources Building, 26 Harbour Road, Wanchai",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "529900T05ELAE9V1NE48",
+   "name": "Core Pacific - Yamaichi International (H.K.) LIMITED"
+  },
+  "YEEWHKH2XXX": {
+   "address": "Unit 707, 7/F",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900VRF1T8I5LNW178",
+   "name": "易雲匯香港有限公司"
+  },
+  "YIGHHKH2XXX": {
+   "address": "Skyview, Capella HTR",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900L8D2MMNNYEFU47",
+   "name": "Yintran Group Holdings Limited"
+  },
+  "YXSCHKH2XXX": {
+   "address": "FLAT/RM 17-37 49/F",
+   "city": "WAN CHAI",
+   "country": "HK",
+   "lei": "213800ENUIW77M4EJN24",
+   "name": "越秀証券有限公司"
+  },
+  "ZAMNHKH2XXX": {
+   "address": "Flat/Rm 01-02 17/F",
+   "city": "Hong kong",
+   "country": "HK",
+   "lei": "254900IABT4K8P40Z414",
+   "name": "中歐基金國際有限公司"
+  },
+  "ZEALHKH2XXX": {
+   "address": "Bank of America Tower",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300TH3I6HFSEM8R89",
+   "name": "ZEAL ASSET MANAGEMENT LIMITED"
+  },
+  "ZHISHKH1XXX": {
+   "address": "德輔道中189號李寶椿大廈19樓",
+   "city": "香港",
+   "country": "HK",
+   "lei": "300300AN1RVO5EYR1V25",
+   "name": "中泰國際證券有限公司"
+  },
+  "ZJCBHKHHXXX": {
+   "address": "萧山区鸿宁路1788号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1031633000208",
+   "name": "浙商银行股份有限公司"
+  }
+ },
+ "country": "HK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

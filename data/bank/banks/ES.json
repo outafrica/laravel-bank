@@ -1,0 +1,909 @@
+{
+ "banks": {
+  "0003": {
+   "city": "MADRID",
+   "name": "BANCO DE DEPOSITOS, S.A."
+  },
+  "0011": {
+   "city": "MADRID",
+   "name": "ALLFUNDS BANK, S.A."
+  },
+  "0019": {
+   "city": "MADRID",
+   "name": "DEUTSCHE BANK, SOCIEDAD ANONIMA ESPAÑOLA"
+  },
+  "0036": {
+   "city": "BOADILLA DEL MONTE",
+   "name": "SANTANDER INVESTMENT, S.A."
+  },
+  "0038": {
+   "city": "POZUELO DE ALARCON",
+   "name": "CACEIS BANK SPAIN S.A."
+  },
+  "0049": {
+   "city": "SANTANDER",
+   "name": "BANCO SANTANDER, S.A."
+  },
+  "0061": {
+   "city": "PALMA",
+   "name": "BANCA MARCH, S.A."
+  },
+  "0073": {
+   "city": "BOADILLA DEL MONTE",
+   "name": "OPEN BANK, S.A."
+  },
+  "0078": {
+   "city": "VILLANUEVA DE LA SERENA",
+   "name": "BANCA PUEYO, S.A."
+  },
+  "0081": {
+   "city": "SABADELL",
+   "name": "BANCO DE SABADELL, S.A."
+  },
+  "0083": {
+   "city": "MADRID",
+   "name": "RENTA 4 BANCO, S.A."
+  },
+  "0091": {
+   "city": "BOADILLA DEL MONTE",
+   "name": "BANCO DE ALBACETE, S.A."
+  },
+  "0108": {
+   "city": "MADRID",
+   "name": "SOCIETE GENERALE, SUCURSAL EN ESPAÑA"
+  },
+  "0121": {
+   "city": "MADRID",
+   "name": "BANCO OCCIDENTAL, S.A."
+  },
+  "0128": {
+   "city": "MADRID",
+   "name": "BANKINTER, S.A."
+  },
+  "0133": {
+   "city": "MADRID",
+   "name": "NUEVO MICRO BANK, S.A."
+  },
+  "0136": {
+   "city": "MADRID",
+   "name": "ARESBANK, S.A."
+  },
+  "0145": {
+   "city": "MADRID",
+   "name": "DEUTSCHE BANK, A.G., SUCURSAL EN ESPAÑA"
+  },
+  "0149": {
+   "city": "MADRID",
+   "name": "BNP PARIBAS S.A., SUCURSAL EN ESPAÑA"
+  },
+  "0152": {
+   "city": "MADRID",
+   "name": "BARCLAYS BANK IRELAND PLC, SUCURSAL EN ESPAÑA"
+  },
+  "0154": {
+   "city": "MADRID",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK, SUCURSAL EN ESPAÑA"
+  },
+  "0159": {
+   "city": "MADRID",
+   "name": "COMMERZBANK AKTIENGESELLSCHAFT, SUCURSAL EN ESPAÑA"
+  },
+  "0160": {
+   "city": "MADRID",
+   "name": "MUFG BANK (EUROPE) N.V., SUCURSAL EN ESPAÑA"
+  },
+  "0162": {
+   "city": "MADRID",
+   "name": "HSBC CONTINENTAL EUROPE, SUCURSAL EN ESPAÑA"
+  },
+  "0169": {
+   "city": "MADRID",
+   "name": "BANCO DE LA NACION ARGENTINA, SUCURSAL EN ESPAÑA"
+  },
+  "0182": {
+   "city": "BILBAO",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A."
+  },
+  "0184": {
+   "city": "MADRID",
+   "name": "MORABANC, S.A."
+  },
+  "0186": {
+   "city": "VALENCIA",
+   "name": "BANCO MEDIOLANUM, S.A."
+  },
+  "0188": {
+   "city": "MADRID",
+   "name": "BANCO ALCALA, S.A."
+  },
+  "0198": {
+   "city": "MADRID",
+   "name": "BANCO COOPERATIVO ESPAÑOL, S.A."
+  },
+  "0200": {
+   "city": "MADRID",
+   "name": "ANDBANK ESPAÑA BANCA PRIVADA, S.A."
+  },
+  "0211": {
+   "city": "MADRID",
+   "name": "EBN BANCO DE NEGOCIOS, S.A."
+  },
+  "0218": {
+   "city": "ALCOBENDAS",
+   "name": "FCE BANK PLC SUCURSAL EN ESPAÑA"
+  },
+  "0219": {
+   "city": "MADRID",
+   "name": "BANK OF AFRICA EUROPE, S.A."
+  },
+  "0220": {
+   "city": "MADRID",
+   "name": "BANCO FINANTIA, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "0225": {
+   "city": "MADRID",
+   "name": "BANCO CETELEM, S.A."
+  },
+  "0226": {
+   "city": "MADRID",
+   "name": "UBS EUROPE SE, SUCURSAL EN ESPAÑA"
+  },
+  "0229": {
+   "city": "MADRID",
+   "name": "WIZINK BANK, S.A."
+  },
+  "0232": {
+   "city": "MADRID",
+   "name": "BANCO INVERSIS, S.A."
+  },
+  "0234": {
+   "city": "MADRID",
+   "name": "CBNK BANCO DE COLECTIVOS, S.A."
+  },
+  "0235": {
+   "city": "MADRID",
+   "name": "BANCO PICHINCHA ESPAÑA, S.A."
+  },
+  "0240": {
+   "city": "ALMERIA",
+   "name": "BANCO DE CREDITO SOCIAL COOPERATIVO, S.A."
+  },
+  "0241": {
+   "city": "MADRID",
+   "name": "A&G BANCO, S.A."
+  },
+  "0242": {
+   "city": "SABADELL",
+   "name": "SABADELL CONSUMER FINANCE, S.A."
+  },
+  "0244": {
+   "city": "MADRID",
+   "name": "MIRALTA FINANCE BANK, S.A."
+  },
+  "1000": {
+   "city": "MADRID",
+   "name": "INSTITUTO DE CREDITO OFICIAL"
+  },
+  "1123": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DEL BANCO DE LA NACION ARGENTINA"
+  },
+  "1137": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANQUE CENTRALE POPULAIRE"
+  },
+  "1177": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE CREDIT INDUSTRIEL ET COMMERCIAL"
+  },
+  "1193": {
+   "city": "ALCOBENDAS",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE PKB PRIVATBANK AG."
+  },
+  "1210": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANQUE REGIONALE D'ESCOMPTE ET DE DEPOTS"
+  },
+  "1236": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE LANDESBANK HESSEN-THUERINGEN GIROZENTRALE"
+  },
+  "1246": {
+   "city": "BARCELONA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE PRIMER BANCO AHORRO Y PRESTAMO VIVIENDA FAMILIAR, S.A. (VIVIBANCO)"
+  },
+  "1251": {
+   "city": "FUENGIROLA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE PRIVATBANK IHAG ZÜRICH"
+  },
+  "1255": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE AAREAL BANK AG"
+  },
+  "1267": {
+   "city": "NUEVA ANDALUCIA - MARBELLA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE NYKREDIT REALKREDIT A/S"
+  },
+  "1277": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANCOLOMBIA, S.A."
+  },
+  "1286": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANCO BOLIVARIANO C.A."
+  },
+  "1293": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANQUE INTERNATIONALE POUR LE MALI, S.A."
+  },
+  "1294": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANCO GANADERO, S.A."
+  },
+  "1300": {
+   "city": "MARBELLA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE ABN AMRO BANK N.V."
+  },
+  "1310": {
+   "city": "ALMERIA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANQUE DE DEVELOPPEMENT DU MALI, S.A."
+  },
+  "1312": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANQUE PRIVEE ESPIRITO SANTO, S.A."
+  },
+  "1315": {
+   "city": "MARBELLA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE SVENSKA HANDELSBANKEN AB (PUBL)"
+  },
+  "1316": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE TOWERBANK INTERNATIONAL, INC."
+  },
+  "1317": {
+   "city": "MARBELLA",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE DNB LUXEMBOURG, S.A."
+  },
+  "1319": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANCO NACIONAL DE GUINEA ECUATORIAL"
+  },
+  "1320": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACIÓN EN ESPAÑA DE NORDDEUTSCHE LANDESBANK -GIROZENTRALE-"
+  },
+  "1322": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE ITAU EUROPE, S.A."
+  },
+  "1323": {
+   "city": "MADRID",
+   "name": "ADYEN, N.V., OFICINA DE REPRESENTACION EN ESPAÑA"
+  },
+  "1325": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACIÓN EN ESPAÑA DE NOVO BANCO, S.A."
+  },
+  "1326": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACION EN ESPAÑA DE BANCO DE RESERVAS DE LA REPÚBLICA DOMINICANA - BANCO DE SERVICIOS MÚLTIPLES"
+  },
+  "1327": {
+   "city": "ALCOBENDAS",
+   "name": "OFICINA DE REPRESENTACIÓN EN ESPAÑA DE U.S. BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "1328": {
+   "city": "MADRID",
+   "name": "OFICINA DE REPRESENTACIÓN EN ESPAÑA DE BANCO LAFISE PANAMÁ, S.A."
+  },
+  "1329": {
+   "city": "MADRID",
+   "name": "BANCO MULTIPLE LOPEZ DE HARO, OFICINA DE REPRESENTACIÓN EN ESPAÑA"
+  },
+  "1451": {
+   "city": "BARCELONA",
+   "name": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL SUD MEDITERRANEE (ARIEGE ET PYRENEES ORIENTALES), S.E."
+  },
+  "1457": {
+   "city": "MADRID",
+   "name": "DE LAGE LANDEN INTERNATIONAL B.V., SUCURSAL EN ESPAÑA"
+  },
+  "1459": {
+   "city": "MADRID",
+   "name": "COOPERATIEVE RABOBANK U.A. SUCURSAL EN ESPAÑA"
+  },
+  "1465": {
+   "city": "MADRID",
+   "name": "ING BANK, N.V. SUCURSAL EN ESPAÑA"
+  },
+  "1472": {
+   "city": "MADRID",
+   "name": "CREDIT AGRICOLE LEASING & FACTORING, SUCURSAL EN ESPAÑA"
+  },
+  "1473": {
+   "city": "MADRID",
+   "name": "EDMOND DE ROTHSCHILD (EUROPE), SUCURSAL EN ESPAÑA"
+  },
+  "1474": {
+   "city": "MADRID",
+   "name": "CITIBANK EUROPE PLC, SUCURSAL EN ESPAÑA"
+  },
+  "1479": {
+   "city": "MADRID",
+   "name": "NATIXIS, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1480": {
+   "city": "ALCOBENDAS",
+   "name": "VOLKSWAGEN BANK GMBH, SUCURSAL EN ESPAÑA"
+  },
+  "1482": {
+   "city": "PARLA",
+   "name": "JOHN DEERE BANK, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1485": {
+   "city": "MADRID",
+   "name": "BANK OF AMERICA EUROPE DAC, SUCURSAL EN ESPAÑA"
+  },
+  "1487": {
+   "city": "ALCOBENDAS",
+   "name": "TOYOTA KREDITBANK GMBH, SUCURSAL EN ESPAÑA"
+  },
+  "1488": {
+   "city": "MADRID",
+   "name": "BANK PICTET & CIE (EUROPE) AG SUCURSAL EN ESPAÑA"
+  },
+  "1490": {
+   "city": "MADRID",
+   "name": "SINGULAR BANK, S.A."
+  },
+  "1491": {
+   "city": "LAS ROZAS",
+   "name": "TRIODOS BANK, N.V., S.E."
+  },
+  "1492": {
+   "city": "MADRID",
+   "name": "BNP PARIBAS LEASE GROUP S.A. SUCURSAL EN ESPAÑA"
+  },
+  "1493": {
+   "city": "EL SOTO (ALCOBENDAS)",
+   "name": "CAIXA BANCO DE INVESTIMENTO, S.A. SUCURSAL EN ESPAÑA"
+  },
+  "1494": {
+   "city": "MADRID",
+   "name": "INTESA SANPAOLO S.P.A., SUCURSAL EN ESPAÑA"
+  },
+  "1496": {
+   "city": "MADRID",
+   "name": "GENEFIM, SUCURSAL EN ESPAÑA"
+  },
+  "1497": {
+   "city": "MADRID",
+   "name": "HAITONG BANK, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1499": {
+   "city": "MADRID",
+   "name": "CLAAS FINANCIAL SERVICES, S.A.S., SUCURSAL EN ESPAÑA"
+  },
+  "1500": {
+   "city": "MADRID",
+   "name": "BPCE LEASE, SUCURSAL EN ESPAÑA"
+  },
+  "1501": {
+   "city": "MADRID",
+   "name": "DEUTSCHE PFANDBRIEFBANK AG, SUCURSAL EN ESPAÑA"
+  },
+  "1504": {
+   "city": "SANTA PERPETUA DE LA MOGODA",
+   "name": "HONDA BANK GMBH, SUCURSAL EN ESPAÑA"
+  },
+  "1508": {
+   "city": "ALCOBENDAS",
+   "name": "RCI BANQUE, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1509": {
+   "city": "MADRID",
+   "name": "BANCO PRIMUS, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1514": {
+   "city": "MADRID",
+   "name": "IC FINANCIAL SERVICES, SUCURSAL EN ESPAÑA"
+  },
+  "1520": {
+   "city": "MADRID",
+   "name": "MEDIOBANCA, SUCURSAL EN ESPAÑA"
+  },
+  "1525": {
+   "city": "MADRID",
+   "name": "BANQUE CHAABI DU MAROC, SUCURSAL EN ESPAÑA"
+  },
+  "1532": {
+   "city": "MADRID",
+   "name": "BNP PARIBAS FACTOR, S.A. SUCURSAL EN ESPAÑA"
+  },
+  "1533": {
+   "city": "MADRID",
+   "name": "BMW BANK GMBH, SUCURSAL EN ESPAÑA"
+  },
+  "1538": {
+   "city": "MADRID",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (EUROPE) S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1541": {
+   "city": "MADRID",
+   "name": "ATTIJARIWAFA BANK EUROPE, SUCURSAL EN ESPAÑA"
+  },
+  "1543": {
+   "city": "CORNELLA DE LLOBREGAT",
+   "name": "COFIDIS, S.A. SUCURSAL EN ESPAÑA"
+  },
+  "1544": {
+   "city": "MADRID",
+   "name": "MYINVESTOR BANCO, S.A."
+  },
+  "1545": {
+   "city": "MADRID",
+   "name": "CA INDOSUEZ WEALTH (EUROPE), SUCURSAL EN ESPAÑA"
+  },
+  "1546": {
+   "city": "MADRID",
+   "name": "CNH INDUSTRIAL CAPITAL EUROPE, S.A.S., SUCURSAL EN ESPAÑA"
+  },
+  "1547": {
+   "city": "MADRID",
+   "name": "LOMBARD ODIER (EUROPE), S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1548": {
+   "city": "MADRID",
+   "name": "DELL BANK INTERNATIONAL DESIGNATED ACTIVITY COMPANY, SUCURSAL EN ESPAÑA"
+  },
+  "1550": {
+   "city": "BILBAO",
+   "name": "BANCA POPOLARE ETICA SOCIETA COOPERATIVA PER AZIONI, SUCURSAL EN ESPAÑA"
+  },
+  "1551": {
+   "city": "MADRID",
+   "name": "SMBC BANK EU AG, SUCURSAL EN ESPAÑA"
+  },
+  "1552": {
+   "city": "MADRID",
+   "name": "MIRABAUD & CIE (EUROPE) S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1553": {
+   "city": "BARCELONA",
+   "name": "CHINA CONSTRUCTION BANK (EUROPE), S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1554": {
+   "city": "MADRID",
+   "name": "BFF BANK, S.P.A. SUCURSAL EN ESPAÑA"
+  },
+  "1555": {
+   "city": "MADRID",
+   "name": "CREDIT MUTUEL LEASING, SUCURSAL EN ESPAÑA"
+  },
+  "1559": {
+   "city": "MADRID",
+   "name": "MIZUHO BANK EUROPE N.V., SUCURSAL EN ESPAÑA"
+  },
+  "1560": {
+   "city": "BARCELONA",
+   "name": "YOUNITED, SUCURSAL EN ESPAÑA"
+  },
+  "1563": {
+   "city": "MADRID",
+   "name": "N26 BANK SE, SUCURSAL EN ESPAÑA"
+  },
+  "1564": {
+   "city": "MADRID",
+   "name": "GOLDMAN SACHS BANK EUROPE SE, SUCURSAL EN ESPAÑA"
+  },
+  "1567": {
+   "city": "MADRID",
+   "name": "J.P. MORGAN SE, SUCURSAL EN ESPAÑA"
+  },
+  "1569": {
+   "city": "MADRID",
+   "name": "BANCO DE INVESTIMENTO GLOBAL SA, SUCURSAL EN ESPAÑA"
+  },
+  "1570": {
+   "city": "MADRID",
+   "name": "THE GOVERNOR AND COMPANY OF THE BANK OF IRELAND, SUCURSAL EN ESPAÑA"
+  },
+  "1573": {
+   "city": "MADRID",
+   "name": "THE BANK OF NEW YORK MELLON SA/NV, SUCURSAL EN ESPAÑA"
+  },
+  "1574": {
+   "city": "MADRID",
+   "name": "BANK JULIUS BAER EUROPE, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1575": {
+   "city": "MADRID",
+   "name": "WESTERN UNION INTERNATIONAL BANK GMBH, SUCURSAL EN ESPAÑA."
+  },
+  "1576": {
+   "city": "MADRID",
+   "name": "BUNQ B.V., SUCURSAL EN ESPAÑA"
+  },
+  "1577": {
+   "city": "MADRID",
+   "name": "ODDO BHF SCA, SUCURSAL EN ESPAÑA"
+  },
+  "1578": {
+   "city": "MADRID",
+   "name": "SOLARIS SE, SUCURSAL EN ESPAÑA"
+  },
+  "1580": {
+   "city": "MADRID",
+   "name": "BANQUE J. SAFRA SARASIN (LUXEMBOURG), SA SUCURSAL EN ESPAÑA"
+  },
+  "1581": {
+   "city": "MADRID",
+   "name": "MORGAN STANLEY EUROPE SE, SUCURSAL EN ESPAÑA"
+  },
+  "1582": {
+   "city": "MADRID",
+   "name": "CITIGROUP GLOBAL MARKETS EU AG, SUCURSAL EN ESPAÑA"
+  },
+  "1583": {
+   "city": "MADRID",
+   "name": "REVOLUT BANK UAB SUCURSAL EN ESPAÑA"
+  },
+  "1584": {
+   "city": "PATERNA",
+   "name": "RIVERBANK, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1585": {
+   "city": "MÁLAGA",
+   "name": "AVARDA BANK AB SUCURSAL EN ESPAÑA"
+  },
+  "1586": {
+   "city": "MADRID",
+   "name": "TRADE REPUBLIC BANK GMBH SUCURSAL EN ESPAÑA"
+  },
+  "1587": {
+   "city": "MADRID",
+   "name": "BTG PACTUAL EUROPE, S.A., SUCURSAL EN ESPAÑA"
+  },
+  "1588": {
+   "city": "MADRID",
+   "name": "J.C.B. FINANCE, S.A.S., SUCURSAL EN ESPAÑA"
+  },
+  "1590": {
+   "city": "MADRID",
+   "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY, SUCURSAL EN ESPAÑA"
+  },
+  "1592": {
+   "city": "MADRID",
+   "name": "UNICREDIT BANK GMBH, SUCURSAL EN ESPAÑA"
+  },
+  "1593": {
+   "city": "POZUELO DE ALARCÓN",
+   "name": "UNICREDIT, S.P.A. II, SUCURSAL EN ESPAÑA"
+  },
+  "2000": {
+   "city": "MADRID",
+   "name": "CECABANK, S.A."
+  },
+  "2045": {
+   "city": "ONTINYENT",
+   "name": "CAJA DE AHORROS Y MONTE DE PIEDAD DE ONTINYENT"
+  },
+  "2056": {
+   "city": "POLLENSA",
+   "name": "COLONYA - CAIXA D'ESTALVIS DE POLLENSA"
+  },
+  "2080": {
+   "city": "BETANZOS",
+   "name": "ABANCA CORPORACION BANCARIA, S.A."
+  },
+  "2085": {
+   "city": "ZARAGOZA",
+   "name": "IBERCAJA BANCO, S.A."
+  },
+  "2095": {
+   "city": "BILBAO",
+   "name": "KUTXABANK, S.A."
+  },
+  "2100": {
+   "city": "VALENCIA",
+   "name": "CAIXABANK, S.A."
+  },
+  "2103": {
+   "city": "MALAGA",
+   "name": "UNICAJA BANCO, S.A."
+  },
+  "3001": {
+   "city": "ALMENDRALEJO",
+   "name": "CAJA RURAL DE ALMENDRALEJO, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3005": {
+   "city": "ORIHUELA",
+   "name": "CAJA RURAL CENTRAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3007": {
+   "city": "GIJON",
+   "name": "CAJA RURAL DE GIJON, SOCIEDAD COOPERATIVA ASTURIANA DE CREDITO"
+  },
+  "3008": {
+   "city": "PAMPLONA",
+   "name": "CAJA RURAL DE NAVARRA, S. COOP. DE CREDITO"
+  },
+  "3009": {
+   "city": "BADAJOZ",
+   "name": "CAJA RURAL DE EXTREMADURA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3016": {
+   "city": "SALAMANCA",
+   "name": "CAJA RURAL DE SALAMANCA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3017": {
+   "city": "SORIA",
+   "name": "CAJA RURAL DE SORIA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3018": {
+   "city": "FUENTE ALAMO",
+   "name": "CAJA RURAL REGIONAL SAN AGUSTIN FUENTE ALAMO MURCIA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3020": {
+   "city": "UTRERA",
+   "name": "CAJA RURAL DE UTRERA, SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "3023": {
+   "city": "GRANADA",
+   "name": "CAJA RURAL DE GRANADA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3025": {
+   "city": "BARCELONA",
+   "name": "CAIXA DE CREDIT DELS ENGINYERS- CAJA DE CREDITO DE LOS INGENIEROS, S. COOP. DE CREDITO"
+  },
+  "3029": {
+   "city": "PETRER",
+   "name": "CAJA DE CREDITO DE PETREL, CAJA RURAL, COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3035": {
+   "city": "MONDRAGON",
+   "name": "CAJA LABORAL POPULAR COOP. DE CREDITO"
+  },
+  "3045": {
+   "city": "ALTEA",
+   "name": "CAIXA RURAL ALTEA, COOPERATIVA DE CREDIT VALENCIANA"
+  },
+  "3058": {
+   "city": "ALMERIA",
+   "name": "CAJAMAR CAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3059": {
+   "city": "OVIEDO",
+   "name": "CAJA RURAL DE ASTURIAS, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3060": {
+   "city": "SEGOVIA",
+   "name": "CAJA RURAL DE BURGOS, FUENTEPELAYO, SEGOVIA Y CASTELLDANS, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3067": {
+   "city": "MENGIBAR",
+   "name": "CAJA RURAL DE JAEN, BARCELONA Y MADRID, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3070": {
+   "city": "LUGO",
+   "name": "CAIXA RURAL GALEGA, SOCIEDAD COOPERATIVA DE CREDITO LIMITADA GALLEGA"
+  },
+  "3076": {
+   "city": "SANTA CRUZ DE TENERIFE",
+   "name": "CAJASIETE, CAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3080": {
+   "city": "TERUEL",
+   "name": "CAJA RURAL DE TERUEL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3081": {
+   "city": "TOLEDO",
+   "name": "EUROCAJA RURAL, SOCIEDAD COOPERATIVA DE CRÉDITO"
+  },
+  "3085": {
+   "city": "ZAMORA",
+   "name": "CAJA RURAL DE ZAMORA, COOPERATIVA DE CREDITO"
+  },
+  "3089": {
+   "city": "BAENA",
+   "name": "CAJA RURAL DE BAENA NTRA. SRA. DE GUADALUPE SOCIEDAD COOPERATIVA DE CREDITO ANDALUZA"
+  },
+  "3095": {
+   "city": "ALMENARA",
+   "name": "CAJA RURAL SAN ROQUE DE ALMENARA S. COOP. DE CREDITO V."
+  },
+  "3096": {
+   "city": "L'ALCUDIA",
+   "name": "CAIXA RURAL DE L'ALCUDIA, SOCIEDAD COOPERATIVA VALENCIANA DE CREDITO"
+  },
+  "3098": {
+   "city": "NUEVA CARTEYA",
+   "name": "CAJA RURAL DE NUEVA CARTEYA, SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "3102": {
+   "city": "VALL DE UXO",
+   "name": "CAIXA RURAL SANT VICENT FERRER DE LA VALL D'UIXO, COOP. DE CREDIT V."
+  },
+  "3104": {
+   "city": "CAÑETE DE LAS TORRES",
+   "name": "CAJA RURAL DE CAÑETE DE LAS TORRES NTRA. SRA.DEL CAMPO SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "3105": {
+   "city": "CALLOSA D'EN SARRIA",
+   "name": "CAIXA RURAL DE CALLOSA D'EN SARRIA, COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3110": {
+   "city": "VILLARREAL DE LOS INFANTES",
+   "name": "CAJA RURAL CATOLICO AGRARIA, S. COOP. DE CREDITO V."
+  },
+  "3111": {
+   "city": "VALL DE UXO",
+   "name": "CAIXA RURAL LA VALL \"SAN ISIDRO\", SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3112": {
+   "city": "BURRIANA",
+   "name": "CAJA RURAL SAN JOSE DE BURRIANA, S. COOP. DE CREDITO V."
+  },
+  "3113": {
+   "city": "ALCORA",
+   "name": "CAJA RURAL SAN JOSE DE ALCORA S. COOP. DE CREDITO V."
+  },
+  "3115": {
+   "city": "ADAMUZ",
+   "name": "CAJA RURAL \"NUESTRA MADRE DEL SOL\", S. COOP. ANDALUZA DE CREDITO"
+  },
+  "3117": {
+   "city": "ALGEMESI",
+   "name": "CAIXA RURAL D'ALGEMESI, S. COOP. V. DE CREDIT"
+  },
+  "3118": {
+   "city": "TORRENT",
+   "name": "CAIXA RURAL TORRENT COOPERATIVA DE CREDIT VALENCIANA"
+  },
+  "3119": {
+   "city": "ALQUERIAS NIÑO PERDIDO",
+   "name": "CAJA RURAL SAN JAIME DE ALQUERIAS NIÑO PERDIDO S. COOP. DE CREDITO V."
+  },
+  "3121": {
+   "city": "CHESTE",
+   "name": "CAJA RURAL DE CHESTE, SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3123": {
+   "city": "TURIS",
+   "name": "CAIXA RURAL DE TURIS, COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3127": {
+   "city": "CASAS IBAÑEZ",
+   "name": "CAJA RURAL DE CASAS IBAÑEZ, S. COOP. DE CREDITO DE CASTILLA-LA MANCHA"
+  },
+  "3130": {
+   "city": "ALMASSORA",
+   "name": "CAJA RURAL SAN JOSE DE ALMASSORA, S. COOP. DE CREDITO V."
+  },
+  "3134": {
+   "city": "ONDA",
+   "name": "CAJA RURAL NUESTRA SEÑORA DE LA ESPERANZA DE ONDA, S. COOP. DE CREDITO V."
+  },
+  "3135": {
+   "city": "NULES",
+   "name": "CAJA RURAL SAN JOSE DE NULES S. COOP. DE CREDITO V."
+  },
+  "3138": {
+   "city": "BETXI",
+   "name": "RURALNOSTRA, SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "3140": {
+   "city": "GUISSONA",
+   "name": "CAJA RURAL DE GUISSONA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3144": {
+   "city": "VILLAMALEA",
+   "name": "CAJA RURAL DE VILLAMALEA, S. COOP. DE CREDITO AGRARIO DE CASTILLA-LA MANCHA"
+  },
+  "3150": {
+   "city": "ALBAL",
+   "name": "CAJA RURAL DE ALBAL COOP. DE CREDITO V."
+  },
+  "3152": {
+   "city": "VILLAR DEL ARZOBISPO",
+   "name": "CAJA RURAL DE VILLAR, COOP. DE CREDITO V."
+  },
+  "3157": {
+   "city": "CHILCHES",
+   "name": "CAJA RURAL LA JUNQUERA DE CHILCHES, S. COOP. DE CREDITO V."
+  },
+  "3159": {
+   "city": "PATERNA",
+   "name": "CAIXA POPULAR-CAIXA RURAL, S. COOP. DE CREDITO V."
+  },
+  "3160": {
+   "city": "VILLAVIEJA",
+   "name": "CAIXA RURAL SANT JOSEP DE VILAVELLA, S. COOP. DE CREDITO V."
+  },
+  "3162": {
+   "city": "BENICARLO",
+   "name": "CAIXA RURAL BENICARLO, S. COOP. DE CREDIT V."
+  },
+  "3165": {
+   "city": "VILAFAMES",
+   "name": "CAJA RURAL SAN ISIDRO DE VILAFAMES S. COOP. DE CREDITO V."
+  },
+  "3166": {
+   "city": "LES COVES DE VINROMA",
+   "name": "CAIXA RURAL LES COVES DE VINROMA, S. COOP. DE CREDIT V."
+  },
+  "3174": {
+   "city": "VINAROS",
+   "name": "CAIXA RURAL VINAROS, S. COOP. DE CREDIT. V."
+  },
+  "3179": {
+   "city": "ALGINET",
+   "name": "CAJA RURAL DE ALGINET, SOCIEDAD COOPERATIVA CREDITO VALENCIANA"
+  },
+  "3183": {
+   "city": "MADRID",
+   "name": "ARQUIA BANK, S.A."
+  },
+  "3187": {
+   "city": "SEVILLA",
+   "name": "CAJA RURAL DEL SUR, S. COOP. DE CREDITO"
+  },
+  "3190": {
+   "city": "ALBACETE",
+   "name": "CAJA RURAL DE ALBACETE, CIUDAD REAL Y CUENCA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "3191": {
+   "city": "ZARAGOZA",
+   "name": "CAJA RURAL DE ARAGON, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "6888": {
+   "city": "BARCELONA",
+   "name": "QONTO S.A. SUCURSAL EN ESPAÑA"
+  },
+  "7863": {
+   "city": "MADRID",
+   "name": "ASESORES Y GESTORES FINANCIEROS, S.A."
+  },
+  "7867": {
+   "city": "MADRID",
+   "name": "GRUCAJRURAL INVERSIONES, S.L."
+  },
+  "7868": {
+   "city": "MADRID",
+   "name": "LIBERTY PARTNERS, S.L."
+  },
+  "7870": {
+   "city": "MADRID",
+   "name": "MIRALTA HOLDING, S.L."
+  },
+  "7871": {
+   "city": "LUXEMBURGO",
+   "name": "ANETO S.A.R.L."
+  },
+  "7872": {
+   "city": "AMSTERDAM",
+   "name": "WP XII FINANCIAL HOLDINGS COÖPERATIEF (U.A.)"
+  },
+  "7873": {
+   "city": "MADRID",
+   "name": "U.C.I., S.A."
+  },
+  "7874": {
+   "city": "MADRID",
+   "name": "VALVORAC ITG, S.L."
+  },
+  "8640": {
+   "city": "ALCOBENDAS",
+   "name": "CA AUTO BANK, SPA, SUCURSAL EN ESPAÑA"
+  }
+ },
+ "code_at": {
+  "iban": [
+   4,
+   4
+  ]
+ },
+ "country": "ES",
+ "date": "2026-12-17",
+ "source": "bde"
+}

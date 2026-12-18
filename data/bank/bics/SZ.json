@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "SBICSZMXXXX": {
+   "address": "P. 0 BOX A294, SWAZI PLAZA",
+   "city": "MBABANE",
+   "country": "SZ",
+   "lei": "2549000IV408A4RRND84",
+   "name": "STANDARD BANK SWAZILAND LIMITED"
+  },
+  "SWAZSZMBXXX": {
+   "address": "P.O. Box 546",
+   "city": "Ezulwini",
+   "country": "SZ",
+   "lei": "2549002J8BB66THYB069",
+   "name": "Central Bank of Eswatini"
+  }
+ },
+ "country": "SZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

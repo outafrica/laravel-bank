@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "AGRNMD2XXXX": {
+   "address": "31 august 1989",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "254900B52ULZDEBJ3043",
+   "name": "Banca Comerciala\"MOLDOVA-AGROINDBANK\"S.A."
+  },
+  "CMTBMD2XXXX": {
+   "address": "Strada Independentei 1/1",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "253400VXM2X52M4JS131",
+   "name": "Banca Comerciala \"COMERTBANK\" S.A."
+  },
+  "ECBMMD2XXXX": {
+   "address": "Str.Ismail, 33",
+   "city": "Chișinău",
+   "country": "MD",
+   "lei": "254900U6NPCKHT2T7P30",
+   "name": "Banca Comerciala \"EuroCreditBank\" S.A."
+  },
+  "ENEGMD22XXX": {
+   "address": "23/3 Tighina street",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "2549008NO122MY7STH18",
+   "name": "Banca Comercială,,ENERGBANK'' S.A."
+  },
+  "EXMMMD22XXX": {
+   "address": "BOULEVARD STEFAN CEL MARE SI SFANT 171/1",
+   "city": "CHI?INAU",
+   "country": "MD",
+   "lei": "5493006UY56V4KORVP94",
+   "name": "INTESA SANPAOLO BANK SOCIETATE PE ACTIUNI"
+  },
+  "FTMDMD2XXXX": {
+   "address": "Str. Alexandr Pușkin 26",
+   "city": "Chișinău",
+   "country": "MD",
+   "lei": "254900KI7Q1RQDUXM686",
+   "name": "Banca De Finante Si Comert S.A."
+  },
+  "MOBBMD22XXX": {
+   "address": "ȘTEFAN CEL MARE șI SFÎNT, 81A",
+   "city": "CHIșINĂU",
+   "country": "MD",
+   "lei": "5493009LC5RTMFRLIJ89",
+   "name": "OTP BANK S.A."
+  },
+  "MOLDMD2XXXX": {
+   "address": "38 Armenească",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "48510000JUIJ1GQT2P10",
+   "name": "Commercial Bank ''Moldindconbank'' S.A."
+  },
+  "NBMDMD2XXXX": {
+   "address": "bulevardul Grigore Vieru 1",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "254900DCNILW1K20KF93",
+   "name": "Banca Nationala a Moldovei"
+  },
+  "PRCBMD22XXX": {
+   "address": "bd. Stefan cel Mare si Sfint 65, ap.(of.) 901",
+   "city": "Chisinau",
+   "country": "MD",
+   "lei": "529900UUEJRTK2FUKK65",
+   "name": "B.C. \"ProCredit Bank\" S.A."
+  },
+  "VICBMD2XXXX": {
+   "address": "141, 31 August 1989 Street",
+   "city": "Chișinuă",
+   "country": "MD",
+   "lei": "254900FGU9MREK4IMG41",
+   "name": "Banca Commercială \"Victoriabank\" S.A."
+  }
+ },
+ "country": "MD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

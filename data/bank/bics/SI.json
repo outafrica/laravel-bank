@@ -1,0 +1,231 @@
+{
+ "bics": {
+  "ADSVSI21XXX": {
+   "address": "Vilharjeva cesta 28",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "485100008LBCPGNX2W91",
+   "name": "GENERALI zavarovalnica d.d."
+  },
+  "BACXSI22XXX": {
+   "address": "Ameriška ulica 002",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "549300O2UN9JLME31F08",
+   "name": "UNICREDIT BANKA SLOVENIJA d.d."
+  },
+  "BAKOSI2XXXX": {
+   "address": "Pristaniška ulica 014",
+   "city": "KOPER - CAPODISTRIA",
+   "country": "SI",
+   "lei": "549300ECJDDLOVWWL932",
+   "name": "Banka Intesa Sanpaolo d.d."
+  },
+  "BFKKSI22XXX": {
+   "address": "St. Veiter Ring 43",
+   "city": "Klagenfurt",
+   "country": "AT",
+   "lei": "529900B9P29R8W03IX88",
+   "name": "BKS Bank AG"
+  },
+  "BSLJSI2XXXX": {
+   "address": "Slovenska cesta 035",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "529900OID1Z3U5WRAN31",
+   "name": "BANKA SLOVENIJE"
+  },
+  "GORESI2XXXX": {
+   "address": "Bleiweisova cesta 1",
+   "city": "Kranj",
+   "country": "SI",
+   "lei": "5493000UPYR7EEHN2R94",
+   "name": "GORENJSKA BANKA D.D., KRANJ"
+  },
+  "GRZASI21XXX": {
+   "address": "Gregorčičeva ulica 39",
+   "city": "Maribor",
+   "country": "SI",
+   "lei": "529900VX9P8B0EIQLQ52",
+   "name": "GRAWE zavarovalnica d.d."
+  },
+  "HAABSI22XXX": {
+   "address": "Dunajska cesta 117",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "529900VC4WC3QO8WTL13",
+   "name": "Addiko Bank d.d."
+  },
+  "HDELSI22XXX": {
+   "address": "Miklošičeva cesta 5",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "5299001PEMDU9N24CH60",
+   "name": "DELAVSKA HRANILNICA d.d. LJUBLJANA"
+  },
+  "HKVISI22XXX": {
+   "address": "Glavni trg 015",
+   "city": "VIPAVA",
+   "country": "SI",
+   "lei": "315700H8AYJ52S9PQN11",
+   "name": "PRIMORSKA HRANILNICA VIPAVA d.d."
+  },
+  "HLONSI22XXX": {
+   "address": "Žanova ulica 003",
+   "city": "Kranj",
+   "country": "SI",
+   "lei": "549300SOGU7U2WCM9D57",
+   "name": "Hranilnica LON d.d., Kranj"
+  },
+  "ILIISI21XXX": {
+   "address": "Slovenska cesta 54A",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "529900OSVFQK3XISEQ85",
+   "name": "ILIRIKA borzno posredniška hiša d.d., Ljubljana"
+  },
+  "KADRSI21XXX": {
+   "address": "Dunajska cesta 119",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "5493001X8GMKQO84H549",
+   "name": "KAPITALSKA DRUŽBA POKOJNINSKEGA IN INVALIDSKEGA ZAVAROVANJA, d.d."
+  },
+  "KBIZSI21XXX": {
+   "address": "Ulica Eve Lovše 007",
+   "city": "MARIBOR",
+   "country": "SI",
+   "lei": "549300WLK330OXO4QV57",
+   "name": "SAVA INFOND, družba za upravljanje, d.o.o."
+  },
+  "KBMASI2XXXX": {
+   "address": "Slovenska cesta 58",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "549300J0GSZ83GTKBZ89",
+   "name": "OTP banka d.d."
+  },
+  "KSPKSI22XXX": {
+   "address": "Cesta v Kleče 015",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "315700RO18UEKF9GP419",
+   "name": "BANKA SPARKASSE d.d."
+  },
+  "LJBASI2XXXX": {
+   "address": "Trg republike 002",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "5493001BABFV7P27OW30",
+   "name": "NOVA LJUBLJANSKA BANKA d.d., Ljubljana"
+  },
+  "MNPDSI21XXX": {
+   "address": "Ulica Eve Lovše 007",
+   "city": "Maribor",
+   "country": "SI",
+   "lei": "213800K2LJ7JKL6CU689",
+   "name": "Sava pokojninska družba, d.d."
+  },
+  "MOZVSI21XXX": {
+   "address": "Dunajska cesta 119",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "48510000V4RS1R2IJZ49",
+   "name": "Modra zavarovalnica, d.d."
+  },
+  "NSUPSI21XXX": {
+   "address": "Tivolska cesta 48",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "48510000IA9IKGSTNG14",
+   "name": "NLB Skladi, upravljanje premoženja, d.o.o."
+  },
+  "PEBPSI21XXX": {
+   "address": "Dunajska cesta 156",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "529900HWQDOQRB7CH356",
+   "name": "PERSPEKTIVA d.d. Borzno posrednika druba"
+  },
+  "POPJSI21XXX": {
+   "address": "Miklošičeva cesta 038",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "213800XQVC7ZTHV56Y85",
+   "name": "ALTA Invest, investicijske storitve, d.d. - v likvidaciji"
+  },
+  "PROZSI21XXX": {
+   "address": "Fajfarjeva ulica 33",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "315700BBRQHDWX6SHZ00",
+   "name": "PRVA OSEBNA ZAVAROVALNICA, d.d."
+  },
+  "PWSRSI22XXX": {
+   "address": "Bravničarjeva ulica 013",
+   "city": "LJUBLJANA",
+   "country": "SI",
+   "lei": "48510062OP64BYKPNO22",
+   "name": "PAYWISER družba za izdajo elektronskega denarja in plačilne storitve, d.o.o."
+  },
+  "SDRHSI21XXX": {
+   "address": "Mala ulica 5",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "5493008PLV3K7YYQ6V14",
+   "name": "Slovenski državni holding, d.d."
+  },
+  "SIDRSI22XXX": {
+   "address": "Ulica Josipine Turnograjske 006",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "549300BZ3GKOJ13V6F87",
+   "name": "SID - Slovenska izvozna in razvojna banka, d.d., Ljubljana"
+  },
+  "SKOOSI21XXX": {
+   "address": "Vilharjeva cesta 28",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "315700H80EFDLEQ0VD16",
+   "name": "Generali Investments, družba za upravljanje, d.o.o."
+  },
+  "SZKBSI2XXXX": {
+   "address": "Kolodvorska ulica 009",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "549300OBGOF2IVUD3L23",
+   "name": "DEŽELNA BANKA SLOVENIJE d.d."
+  },
+  "TRDRSI21XXX": {
+   "address": "Dunajska cesta 20",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "48510000NKZ3E6LSZM73",
+   "name": "Triglav Investments, upravljanje premoženja, d.o.o."
+  },
+  "XLJUSI21XXX": {
+   "address": "Slovenska cesta 056",
+   "city": "LJUBLJANA",
+   "country": "SI",
+   "lei": "74780000M03HFUUXFU21",
+   "name": "Ljubljanska borza vrednostnih papirjev, delniška družba, Ljubljana"
+  },
+  "ZAMASI21XXX": {
+   "address": "Ulica Eve Lovše 007",
+   "city": "Maribor",
+   "country": "SI",
+   "lei": "48510000OGX4W2DFYV52",
+   "name": "ZAVAROVALNICA SAVA, zavarovalna družba, d.d."
+  },
+  "ZATRSI21XXX": {
+   "address": "Miklošičeva cesta 019",
+   "city": "Ljubljana",
+   "country": "SI",
+   "lei": "549300KGI78MKHO38N42",
+   "name": "ZAVAROVALNICA TRIGLAV, d.d."
+  }
+ },
+ "country": "SI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

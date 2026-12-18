@@ -1,0 +1,1001 @@
+{
+ "bics": {
+  "AACLZAJJXXX": {
+   "address": "144",
+   "city": "Rosebank",
+   "country": "ZA",
+   "lei": "37890099F792AB3F9782",
+   "name": "Anglo American SA Finance (Pty) Ltd"
+  },
+  "ABIVZAJ1XXX": {
+   "address": "SECOND FLOOR COLINTON HOUSE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "2549008QC5MTGCB0W334",
+   "name": "Abax Investments (Pty) Limited"
+  },
+  "ABSAZAJ2XXX": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "213800CEN8XVF5RLT897",
+   "name": "ABSA STOCKBROKERS AND PORTFOLIO MANAGEMENT"
+  },
+  "ABSAZAJ3XXX": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "21380061Y9JUANJ4DJ45",
+   "name": "ABSA CAPITAL SECURITIES"
+  },
+  "ABSAZAJJ2AI": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJACS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJAIS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJCLS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJCWI": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJFI1": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJFI2": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJJAS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJMG1": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJMG2": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJMG3": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJMMD": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJNRS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJREK": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJSLB": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJTMS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJTPC": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJTRS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJVOS": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABSAZAJJXXX": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "SLI1CVYMJ21DST0Q8K25",
+   "name": "ABSA BANK"
+  },
+  "ABTRZAJ1XXX": {
+   "address": "7th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "2138004MXEU34VKAPI32",
+   "name": "ABSA TRUST"
+  },
+  "ACCYZAJ1XXX": {
+   "address": "1st Floor Building 4",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "254900AFNFMYBL9EK384",
+   "name": "Acumen Capital (Pty) Ltd"
+  },
+  "ACDFZAJ2XXX": {
+   "address": "10th Floor",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "3789003E955EFFDE1786",
+   "name": "Avior Capital Derivatives and Fixed Income Proprietary limited"
+  },
+  "AERPZAJ2XXX": {
+   "address": "5th Floor",
+   "city": "Woodstock",
+   "country": "ZA",
+   "lei": "378900628E65FE051735",
+   "name": "CTSE Registry Services Proprietary Limited"
+  },
+  "AFRCZAJJXXX": {
+   "address": "59-16TH ROAD",
+   "city": "MIDRAND",
+   "country": "ZA",
+   "lei": "2549008X8SL1B1J86F98",
+   "name": "AFRICAN BANK LIMITED"
+  },
+  "AFRFZAJJXXX": {
+   "address": "31B Impala Road",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "254900JG9PIWUIKPJO89",
+   "name": "Afrifocus Securities"
+  },
+  "AFRPZAJ1XXX": {
+   "address": "75 RICHARD CARTE ROAD",
+   "city": "MOBENI",
+   "country": "ZA",
+   "lei": "529900X2YGUNBIYF6F78",
+   "name": "Afripack"
+  },
+  "AREMZAJ1XXX": {
+   "address": "1st Floor Colinton House The Oval",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "378900EAEA38A4A4DC66",
+   "name": "Argon Asset Management Proprietary Limited"
+  },
+  "ASIVZAJ1XXX": {
+   "address": "31 Georgian Cresent East",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "2549006QPDU8W01S7859",
+   "name": "Ascendis Financial Services"
+  },
+  "ASTYZAJJXXX": {
+   "address": "25 Culross Road",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900C2E1BAF5DDF144",
+   "name": "Anchor Stockbrokers (Pty) Ltd"
+  },
+  "AXSPZAJ2XXX": {
+   "address": "177 Jan Smuts Avenue",
+   "city": "Rosebank",
+   "country": "ZA",
+   "lei": "378900E4A34F9B35D095",
+   "name": "Axon Seclend (Pty) Ltd"
+  },
+  "AYPTZAJ1XXX": {
+   "address": "5th Floor",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890015BBD627A22B74",
+   "name": "Aylett and Company (Proprietary) Limited"
+  },
+  "BATHZAJJXXX": {
+   "address": "BUILDING 3, INANDA GREEN BUSINESS PARK",
+   "city": "SANDTON",
+   "country": "ZA",
+   "lei": "549300JCH2GVKT4FK296",
+   "name": "GROBANK LIMITED"
+  },
+  "BERNZAJJXXX": {
+   "address": "Unit 7 No 1 The Parade on Kloof",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "3789001EC0C8B297FA40",
+   "name": "B P Bernstein Pty Ltd"
+  },
+  "BIDBZAJJXXX": {
+   "address": "2ND FLOOR BIDVEST HOUSE",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "254900CUKD5KZF5L9072",
+   "name": "BIDVEST BANK LIMITED"
+  },
+  "BJMRZAJJXXX": {
+   "address": "4 Merchant Place",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900F9589795F26F78",
+   "name": "FNB Stockbroking & Portfolio Management (Pty) Ltd"
+  },
+  "BKCHZAJJXXX": {
+   "address": "12-16th Floors",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "37890087D75CA7D1D544",
+   "name": "Bank of China Limited (Incorporated in China)"
+  },
+  "BKTWZAJJXXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BSSYZAJ1XXX": {
+   "address": "9 High Street",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "3789001633461389BB51",
+   "name": "Bond Street Securities (Pty) Ltd"
+  },
+  "CABLZAJJXXX": {
+   "address": "5 Neutron Road",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890032C55A8C635825",
+   "name": "Capitec Bank Limited"
+  },
+  "CAUGZAJ1XXX": {
+   "address": "MAZARS HOUSE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "254900AWP3R80F2WHC77",
+   "name": "Catalyst Fund Managers (Pty) Ltd"
+  },
+  "CBZAZAJJXXX": {
+   "address": "30 JELLICOE AVENUE",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300FHU7LNO7UIGR13",
+   "name": "TYME BANK LIMITED"
+  },
+  "CEQPZAJJXXX": {
+   "address": "Vunani Office Park",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900EA16CD131A4E98",
+   "name": "Vunani Securities (Pty) Ltd"
+  },
+  "CISHZAJ2XXX": {
+   "address": "GROUND FLOOR OFFICE OAKDALE HOUSE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "213800CRESVKU6PQEO46",
+   "name": "CONTRARIUS INVESTMENT SERVICES (SOUTH AFRICA)"
+  },
+  "CITIZAJXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CJSTZAJ1XXX": {
+   "address": "Regus Cradock Square",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900F01B9CDB0BEF73",
+   "name": "CJS Securities (Pty) Ltd"
+  },
+  "COCPZAJJXXX": {
+   "address": "6 President Place",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900BBAC7F62B39313",
+   "name": "Consilium Capital SA (Pty) Ltd"
+  },
+  "COMMZAJJXXX": {
+   "address": "9th Floor",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900F7EA3869532139",
+   "name": "Bank of Communications Co Ltd (Johannesburg Branch)"
+  },
+  "COUGZAJ1XXX": {
+   "address": "7th Floor MontClare Place",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "3789001BC9A294E6FF77",
+   "name": "Coronation Fund Managers Ltd"
+  },
+  "COUGZAJCXXX": {
+   "address": "7TH FLOOR",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "549300FHI0WC13LLFH88",
+   "name": "CORONATION ASSET MANAGEMENT (PTY) LTD"
+  },
+  "DESFZAJMXXX": {
+   "address": "1258 Lever Road",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "2549007IAZ4HOFUNIH94",
+   "name": "Development Bank of Southern Africa"
+  },
+  "DEUTZAJXXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "ECITZAJ1XXX": {
+   "address": "Catnia Building",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890091B35C9BB28E24",
+   "name": "Fundrock Collective Investments (RF) (Pty) Ltd"
+  },
+  "ENDEZAJJXXX": {
+   "address": "102 Rivonia Road",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900EA2579D4A60A23",
+   "name": "Enel Green Power RSA Pty Ltd"
+  },
+  "ENGZZAJCXXX": {
+   "address": "Engen Court",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "378900B3E97B6B501E76",
+   "name": "Engen Petroleum (Pty) Ltd"
+  },
+  "FIRNZAJJXXX": {
+   "address": "Group Company Secretarys Office",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "ZAYQDKTCATIXF9OQY690",
+   "name": "FirstRand Bank Limited"
+  },
+  "FNSOZAJCXXX": {
+   "address": "Maitland House 1",
+   "city": "Mowbray",
+   "country": "ZA",
+   "lei": "3789005DE061C86E8659",
+   "name": "Maitland Group South Africa Limited"
+  },
+  "FRDGZAJJXXX": {
+   "address": "8 Forest Mews",
+   "city": "Pinelands",
+   "country": "ZA",
+   "lei": "254900CA35U6OT57VT44",
+   "name": "Foord Asset Management (Pty) Ltd"
+  },
+  "GBSEZAJ2XXX": {
+   "address": "Building 2",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "3789007B50FD41593A13",
+   "name": "Sanlam Capital Markets Proprietary Limited"
+  },
+  "GBSEZAJ3XXX": {
+   "address": "Gensec Building",
+   "city": "Bellville",
+   "country": "ZA",
+   "lei": "3789005B3DE4B33A4B13",
+   "name": "Sanlam Private Wealth (Pty) Ltd"
+  },
+  "GOSNZAJSXXX": {
+   "address": "140 WEST STREET, 8TH FLOOR",
+   "city": "SANDTON",
+   "country": "ZA",
+   "lei": "549300OYYE9P450H6O40",
+   "name": "GOLDMAN SACHS INTERNATIONAL BANK (INCORPORATED IN ENGLAND)"
+  },
+  "GRAYZAJCXXX": {
+   "address": "1 SILO SQUARE",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "549300JYX4DF88DA4495",
+   "name": "ALLAN GRAY"
+  },
+  "GRTRZAJ1XXX": {
+   "address": "9 CHURCH SQUARE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "213800OEDOK2L1N9BJ55",
+   "name": "GRAAFFS TRUST LIMITED"
+  },
+  "GSAYZAJ1XXX": {
+   "address": "19 Impala Road Block A GF",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900A73BF0FBE28C14",
+   "name": "Garban South Africa (Pty) Ltd"
+  },
+  "GSJOZAJ1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "HBZHZAJJXXX": {
+   "address": "1 Ncondo Place",
+   "city": "Durban",
+   "country": "ZA",
+   "lei": "37890018A36990429339",
+   "name": "HBZ Bank Limited"
+  },
+  "ICPYZAJ2XXX": {
+   "address": "G02 THE GATEHOUSE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "254900AYMSUIYJ9DQY52",
+   "name": "INSELE CAPITAL PARTNERS PTY LTD"
+  },
+  "IMPNZAJ1XXX": {
+   "address": "2 Fricker Road",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "549300N16G77SO6AI465",
+   "name": "Impala Platinum"
+  },
+  "INYFZAJ1XXX": {
+   "address": "c/o Company Secretarial Investec Limited",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "254900J1KNM6W078S240",
+   "name": "Investec Property Fund Limited"
+  },
+  "ISBOZAJ1XXX": {
+   "address": "Office 201, 2nd Floor, Cape Quarter Square",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "378900B763ECA6C3D481",
+   "name": "AG Institutional Brokers (Pty) Ltd"
+  },
+  "ISECZAJJXXX": {
+   "address": "39 Ferguson Road",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900E31192E6F34859",
+   "name": "Independent Securities (Pty) Ltd"
+  },
+  "IVESZAJ2XXX": {
+   "address": "100 Grayston Drive",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900CEE329BEA35C22",
+   "name": "Investec Wealth & Investment International (Pty) Ltd"
+  },
+  "IVESZAJJXXX": {
+   "address": "100 Grayston Drive",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "549300RH5FFHO48FXT69",
+   "name": "Investec Bank"
+  },
+  "IVESZAJSXXX": {
+   "address": "100 Grayston Drive",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "549300PU0T1YNEGI0829",
+   "name": "Investec Markets Pty Ltd"
+  },
+  "JPMEZAJJXXX": {
+   "address": "1 FRICKER ROAD",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300R3H5XXNLWIOY79",
+   "name": "J P MORGAN EQUITIES SOUTH AFRICA"
+  },
+  "JPMSZAJJXXX": {
+   "address": "1 FRICKER ROAD",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300AC4BZFPGVSDO69",
+   "name": "J P MORGAN SECURITIES SOUTH AFRICA"
+  },
+  "KESYZAJJXXX": {
+   "address": "Suite 204, 1st Floor",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900C9BEEED097D518",
+   "name": "Kela Securities (Pty) Ltd"
+  },
+  "LADSZAJ1XXX": {
+   "address": "420 Witch Hazel Avenue",
+   "city": "Centurion",
+   "country": "ZA",
+   "lei": "378900AA119E5E041179",
+   "name": "Land and Agricultural Development Bank"
+  },
+  "LBAMZAJJXXX": {
+   "address": "Liberty Centre",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900D9F0747A38C490",
+   "name": "STANLIB Asset Management (Pty) Ltd"
+  },
+  "LESTZAJJXXX": {
+   "address": "OFFICE 1112 THE LEONARDO",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300AXKYD43EGOR526",
+   "name": "LEFIKA SECURITIES"
+  },
+  "LYXMZAJ2XXX": {
+   "address": "Unit 503 Block 3",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "3789WR9J4C0YG7WNTL88",
+   "name": "Catalyx Capital (Pty) Ltd"
+  },
+  "MAMRZAJ1XXX": {
+   "address": "5 Arundel Close",
+   "city": "Durban",
+   "country": "ZA",
+   "lei": "378900C791F626C47673",
+   "name": "Grindrod Bank Limited"
+  },
+  "MAZPZAJ1XXX": {
+   "address": "4TH FLOOR NORTH WING",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "254900YJ0IVCJF1CIA62",
+   "name": "MAZI ASSET MANAGEMENT"
+  },
+  "MDIMZAJ1XXX": {
+   "address": "9TH FLOOR STANDARD BANK CENTRE",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300KO2EX5JZ22XO06",
+   "name": "MELVILLE DOUGLAS INVESTMENT MANAGEMENT"
+  },
+  "MGTCZAJJXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "MIMTZAJ1XXX": {
+   "address": "2nd Floor",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890083DA9B01608667",
+   "name": "Mergence Investment Managers (Pty) Ltd"
+  },
+  "MSMFZAJJXXX": {
+   "address": "16 Peltier Drive",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "37890023CF18F9F05E18",
+   "name": "Massmart Management and Finance Company (Pty) Ltd"
+  },
+  "NAVGZAJJXXX": {
+   "address": "51 West Street",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "2549004R68ZXQ6YYFI14",
+   "name": "Navigare Securities (Pty) Ltd"
+  },
+  "NBOEZAJ2XXX": {
+   "address": "Block F 6th Floor",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "3789003107958968FE87",
+   "name": "Nedgroup Securities (Pty) Ltd"
+  },
+  "NEDSZAJJXXX": {
+   "address": "Nedbank 135 Rivonia Campus",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "213800ZBWY3BU3UUMA42",
+   "name": "Nedbank Limited"
+  },
+  "NITNZAJ2XXX": {
+   "address": "63 Kallenbach Drive",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "37890031CD1A66D92935",
+   "name": "Nitenso"
+  },
+  "NVSEZAJCXXX": {
+   "address": "NFB House",
+   "city": "East London",
+   "country": "ZA",
+   "lei": "378900AFA5A2B217A128",
+   "name": "NVest Securities Pty Limited"
+  },
+  "OASMZA21XXX": {
+   "address": "96 Upper Roodebloem Road",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890081C5918EF44260",
+   "name": "Oasis Crescent Capital (Pty) Ltd"
+  },
+  "OASMZAJ1XXX": {
+   "address": "96 UPPER ROODEBLOM ROAD",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "635400D3UKBLGJNUUO75",
+   "name": "OASIS ASSET MANAGEMENT LTD"
+  },
+  "OMAMZAJCXXX": {
+   "address": "RIVERLANDS BUILDING 1 1ST FLOOR",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "549300MYB1NZTDVHAG25",
+   "name": "OLD MUTUAL INVESTMENT GROUP"
+  },
+  "OMBTZAJ2XXX": {
+   "address": "Mutual Park",
+   "city": "Pinelands",
+   "country": "ZA",
+   "lei": "378909C0T3N8AFNCEA39",
+   "name": "OM Bank Ltd"
+  },
+  "OMGYZAJ1XXX": {
+   "address": "Omnia House",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "254900XTX2NJAUAKJH20",
+   "name": "Omnia Group"
+  },
+  "PAAYZAJ1XXX": {
+   "address": "PSG House",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "3789008B60C741695833",
+   "name": "PSG Asset Management (Pty) Limited"
+  },
+  "PCBCZAJJXXX": {
+   "address": "95 Grayston Drive",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900DD80F66453EC67",
+   "name": "China Construction Bank Corporation (Incorporated in China)"
+  },
+  "PCNTZAJCXXX": {
+   "address": "Block B Silverwood",
+   "city": "Cape Town",
+   "country": "ZA",
+   "lei": "37890013306D9CAB8422",
+   "name": "Prescient Securities (Pty) Ltd"
+  },
+  "PPCPZAJJXXX": {
+   "address": "148 Katherine Street (Cnr Grayston Drive)",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "5299002A9K9AKAFFIS09",
+   "name": "PPC"
+  },
+  "PPMTZAJCXXX": {
+   "address": "7TH FLOOR PROTEA PLACE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "549300G012A1BYW7RZ59",
+   "name": "MANDG INVESTMENT MANAGERS (PTY) LTD"
+  },
+  "PRSMZAJJXXX": {
+   "address": "9TH FLOOR BIDVEST BANK BUILDING",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "213800M4QRJUQAAI5Y46",
+   "name": "PERESEC PRIME BROKERS"
+  },
+  "PRVGZAJCXXX": {
+   "address": "PRESCIENT HOUSE",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "254900EGUPGR0LVWEA55",
+   "name": "PRESCIENT FUND SERVICES"
+  },
+  "PSSYZAJJXXX": {
+   "address": "Building 1, The Ingress",
+   "city": "Midrand",
+   "country": "ZA",
+   "lei": "3789000E98B64959B155",
+   "name": "PSG Securities Limited"
+  },
+  "RCIPZAJ1XXX": {
+   "address": "25 Culross Road",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "254900NOGY0LV0URBB20",
+   "name": "Robert Cowen Investments (Pty) Ltd"
+  },
+  "REPTZAJ1XXX": {
+   "address": "104 Villiers Road",
+   "city": "Port Elizabeth",
+   "country": "ZA",
+   "lei": "378900F86FDE8F4A8940",
+   "name": "Rezco Asset Management (Pty) Ltd"
+  },
+  "RRPLZAJJXXX": {
+   "address": "Refinery Road",
+   "city": "Germiston",
+   "country": "ZA",
+   "lei": "3789006CC3D706F8F214",
+   "name": "Rand Refinery (Pty) Limited"
+  },
+  "SABMZAJ1XXX": {
+   "address": "65 PARK LANE",
+   "city": "SANDTON",
+   "country": "ZA",
+   "lei": "3789008C5D3C18CC0429",
+   "name": "THE SOUTH AFRICAN BREWERIES"
+  },
+  "SANLZAJCXXX": {
+   "address": "55 Willie Van Schoor Avenue",
+   "city": "Bellville",
+   "country": "ZA",
+   "lei": "3789LXSTTTPFPG8U1343",
+   "name": "Sanlam Multi Manager International (Pty) Ltd"
+  },
+  "SARBZAJPXXX": {
+   "address": "370 HELEN JOSEPH STREET",
+   "city": "PRETORIA",
+   "country": "ZA",
+   "lei": "549300KEVMSOSY8T8R35",
+   "name": "SOUTH AFRICAN RESERVE BANK"
+  },
+  "SBEQZAJJXXX": {
+   "address": "5 Simmonds Street",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "378900E04C570BD2FB77",
+   "name": "SBG Securities Proprietary Limited"
+  },
+  "SBINZAJJXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBKHZAJJXXX": {
+   "address": "THE PLACE 3RD FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "1ASU5Y9CXIY9ETFWOY26",
+   "name": "MERRILL LYNCH SOUTH AFRICA"
+  },
+  "SBPTZAJJXXX": {
+   "address": "UNIT 904 SUITE 804 8TH FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300PW5CMJP3D8CT42",
+   "name": "SA STOCK BROKERS"
+  },
+  "SBZAZAJJXXX": {
+   "address": "9TH FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "QFC8ZCW3Q5PRXU1XTM60",
+   "name": "THE STANDARD BANK OF SOUTH AFRICA LTD"
+  },
+  "SCBLZAJJXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCDPZAJJXXX": {
+   "address": "48 Seventh Avenue",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "37890036E5CC493EAA85",
+   "name": "SCM DMA (Pty) Ltd"
+  },
+  "SCHYZAJJXXX": {
+   "address": "39 MELROSE BOULEVARD",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "213800CNRQUJCNNSNB93",
+   "name": "SOUTH32 SA COAL HOLDINGS PROPRIETARY LIMITED"
+  },
+  "SECTZAJ1XXX": {
+   "address": "SAMSUNG",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "549300LO2GWZ8BBSY014",
+   "name": "SAMSUNG ELECTRONICS SOUTH AFRICA (PTY) LTD"
+  },
+  "SEPTZAJ1XXX": {
+   "address": "2ND FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "254900Y3OHMIR1925093",
+   "name": "SESFIKILE CAPITAL"
+  },
+  "SFPSZAJJXXX": {
+   "address": "140 West Street",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "37890034DF8DAAC7BE70",
+   "name": "Otto1890 Securities (Pty) Limited"
+  },
+  "SICYZAJ1XXX": {
+   "address": "BROOKSIDE OFFICE PARK",
+   "city": "CLAREMONT",
+   "country": "ZA",
+   "lei": "967600SHMBTAAS1WTW67",
+   "name": "SIYANDA CAPITAL"
+  },
+  "SIVMZAJ2XXX": {
+   "address": "Pinotage House",
+   "city": "Bellville",
+   "country": "ZA",
+   "lei": "378900E3C4E6E1BCCA29",
+   "name": "Southchester Investment Managers"
+  },
+  "SMKSZAJ1XXX": {
+   "address": "135 Rivonia Road",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900EC4F3AB1091697",
+   "name": "Nedgroup Private Wealth Stockbrokers (Pty) Ltd"
+  },
+  "SSBSZAJJXXX": {
+   "address": "145 WEST STREET",
+   "city": "SANDTON",
+   "country": "ZA",
+   "lei": "DLEP71J34FBYRCZ61289",
+   "name": "CITIGROUP GLOBAL MARKETS"
+  },
+  "STRAZAJJXXX": {
+   "address": "5th Floor, The MARC Tower 1",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "378900F4A0A690EA6735",
+   "name": "Strate (Pty) Ltd"
+  },
+  "SYSYZAJ2XXX": {
+   "address": "Unit 40, 6th Floor",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "lei": "3789005A94B2DD2C7792",
+   "name": "Sygnia Securities (Pty) Ltd"
+  },
+  "TALMZAJPXXX": {
+   "address": "240",
+   "city": "Pretoria",
+   "country": "ZA",
+   "lei": "378900AAFB4F17004C49",
+   "name": "National Treasury of the Republic of South Africa"
+  },
+  "TELKZAJPXXX": {
+   "address": "61 Oak Avenue",
+   "city": "Highveld Centurion",
+   "country": "ZA",
+   "lei": "529900GES0BUVJEDKF90",
+   "name": "TELKOM SA"
+  },
+  "TPSVZAJJXXX": {
+   "address": "GROUND AND FIRST FLOOR BUILDING 14",
+   "city": "CENTURION",
+   "country": "ZA",
+   "lei": "254900ZLDTOLZKZV1L69",
+   "name": "TERRA PAYMENT SERVICES SOUTH AFRICA (RF)"
+  },
+  "UBSWZAJJXXX": {
+   "address": "144 OXFORD ROAD",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "3789006B42162EE9F789",
+   "name": "UBS South Africa"
+  },
+  "VCMTZAJJXXX": {
+   "address": "Vunani Office Park",
+   "city": "Sandton",
+   "country": "ZA",
+   "lei": "3789002D66F01CB83A31",
+   "name": "Vunani Capital Markets (Pty) Ltd"
+  },
+  "VFMPZAJ1XXX": {
+   "address": "1ST FLOOR 5 CAVENDISH STREET",
+   "city": "CAPE TOWN",
+   "country": "ZA",
+   "lei": "2549001R67IOB4EQJS41",
+   "name": "Vunani Fund Managers"
+  },
+  "VGRPZAJMXXX": {
+   "address": "Vodacom Corporate Park",
+   "city": "Johanesburg",
+   "country": "ZA",
+   "lei": "37890012A8DC24B8D663",
+   "name": "Vodacom Group Limited"
+  },
+  "VWAGZAJJXXX": {
+   "address": "103 Algoa Road",
+   "city": "Uitenhage",
+   "country": "ZA",
+   "lei": "529900JHYOVGR7RELD21",
+   "name": "VOLKSWAGEN GROUP OF AFRICA"
+  },
+  "WIMOZAJJXXX": {
+   "address": "NR 44-7TH STREET",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "254900A45IDI73LAUW45",
+   "name": "PPM WEALTH (PTY) LTD"
+  },
+  "XJSEZAJJXXX": {
+   "address": "One Exchange Square",
+   "city": "Sandown",
+   "country": "ZA",
+   "lei": "213800MZ1VUQEBWRFO39",
+   "name": "JSE Limited"
+  }
+ },
+ "country": "ZA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

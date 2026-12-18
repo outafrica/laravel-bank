@@ -1,0 +1,413 @@
+{
+ "bics": {
+  "ABBGBHBMXXX": {
+   "address": "BUILDING 370",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "549300Q3SVMKOB8NBS80",
+   "name": "AL BARAKA GROUP B.S.C"
+  },
+  "ABCOBHBMXXX": {
+   "address": "BUILDING 152, ROAD 1703",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "213800NCSKH968YFDB88",
+   "name": "المؤسسة العربيه المصرفيه ش.م.ب"
+  },
+  "ABIBBHBMXXX": {
+   "address": "C/O ALBARAKA HEADQUARTERS",
+   "city": "BAHRAIN BAY",
+   "country": "BH",
+   "lei": "213800UYR4MJ6VKWZS44",
+   "name": "AL BARAKA ISLAMIC BANK B.S.C - CLOSED"
+  },
+  "ABLWBHBMXXX": {
+   "address": "3 Tipu Block, Main Boulevard, New Garden Town",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "529900X6XIDYH83WGV81",
+   "name": "Allied Bank Limited"
+  },
+  "ALFHBHBMXXX": {
+   "address": "Flat 1302 Building 1459",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "254900FDBLDAFSYUA809",
+   "name": "Bank Alfalah Limited"
+  },
+  "ALSABHBMXXX": {
+   "address": "FLAT 11, BUILDING 935",
+   "city": "SANABIS",
+   "country": "BH",
+   "lei": "549300289UWVLHMQVV09",
+   "name": "بنك السلام ش.م.ب"
+  },
+  "ALUBBHBMXXX": {
+   "address": "PO BOX 11529",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "549300JBCWFMP0AEWN09",
+   "name": "ALUBAF ARAB INTERNATIONAL BANK"
+  },
+  "ARABBHBMXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ASCMBHBMXXX": {
+   "address": "Suite 102",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "254900SXM1G1SIL7Y508",
+   "name": "Askari Bank Limited"
+  },
+  "BAHLBHBMXXX": {
+   "address": "126-C OLD BAHAWALPUR ROAD",
+   "city": "MULTAN",
+   "country": "PK",
+   "lei": "213800OL96O67MO6RY80",
+   "name": "BANK AL HABIB LIMITED"
+  },
+  "BBKUBHBMXXX": {
+   "address": "PO BOX 597",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300MCPF5HTBF8ZR90",
+   "name": "BANK OF BAHRAIN AND KUWAIT"
+  },
+  "BBMEBHBXXXX": {
+   "address": "UNIT 401, LEVEL 4",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300F99IL9YJDWH369",
+   "name": "HSBC BANK MIDDLE EAST LIMITED"
+  },
+  "BFCCBHBMXXX": {
+   "address": "PO BOX 243",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "549300E7XSMTIA5ORC60",
+   "name": "شركة البحرين المالية ش.م.ب (مقفلة)"
+  },
+  "BIBBBHBMXXX": {
+   "address": "BUILDING 722, ROAD 1708, BLOCK 317",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "558600FAUY6XHS2B0J49",
+   "name": "بنك البحرين الاسلامي ش.م.ب"
+  },
+  "BIEEBHB1XXX": {
+   "address": "SHOP NO. 0, BUILDING NO. 181",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300L34SVNLDX2HM14",
+   "name": "BAHRAIN INDIAN INTERNATIONAL EXCHANGE CO"
+  },
+  "BJORBHBMXXX": {
+   "address": "Street 4626",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "254900DM7689GA2MD992",
+   "name": "Bank of Jordan Company"
+  },
+  "BMAGBHBMXXX": {
+   "address": "KING FAISAL HIGHWAY",
+   "city": "MANÂMA",
+   "country": "BH",
+   "lei": "54930065PJIB53WWMP12",
+   "name": "CENTRAL BANK OF BAHRAIN"
+  },
+  "BNPABHBCXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOMLBHBMXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "CAABBHBMXXX": {
+   "address": "SANABIS, ROAD 1010",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "2138008RSFB9GXWKG684",
+   "name": "بنك القاهرة عمان فرع شركة أجنبية"
+  },
+  "CHASBH21XXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIBHBXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "DENIBHBXXXX": {
+   "address": "Al Jasrah Tower 6th Floor No:62/63 Diplomatic Area",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "7890004ARP2VFYAW4818",
+   "name": "Denizbank Anonim Şirketi Bahrain Branch"
+  },
+  "FNNBBHBMXXX": {
+   "address": "Esentepe Mahallesi Büyükdere Caddesi Kristal Kule Binası No:215 Şişli - İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000Q21SW842S9IJ58",
+   "name": "QNB BANK ANONİM ŞİRKETİ"
+  },
+  "GCCOBHB1XXX": {
+   "address": "Sharq, Block 1-Building No. 18",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900GJU3DGE8IQOV52",
+   "name": "Gulf Custody Co. K.S.C.C."
+  },
+  "GFHIBHBMXXX": {
+   "address": "22 رقم الشقة ,رقم المبنى 1436,رقم الطريق 4626",
+   "city": "الواجهة البحرية",
+   "country": "BH",
+   "lei": "894500LRVO5AWZECNJ15",
+   "name": "بنك جي اف اتش ش.م.ب"
+  },
+  "GULFBHBMXXX": {
+   "address": "AI-Dowali Building",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "558600JW2XPMLG97TV14",
+   "name": "Gulf International Bank B.S.C"
+  },
+  "HABBBHBMXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "HBHOBHBMXXX": {
+   "address": "The Housing Bank Head Office Building",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "25490080W5BR794FYW42",
+   "name": "بنك الإسكان للتجارة والتمويل"
+  },
+  "HDFCBHBMXXX": {
+   "address": "HDFC BANK HOUSE SENAPATI BAPAT MARG , LOWER PAREL (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ZQ6I4E2JXENC50",
+   "name": "HDFC BANK LIMITED"
+  },
+  "HVBKBHBMXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "ICICBHBMXXX": {
+   "address": "ICICI BANK TOWER, NEAR CHAKLI CIRCLE, OLD PADRA ROAD NA",
+   "city": "VADODARA",
+   "country": "IN",
+   "lei": "R7RX8ER1V4666J8D1I38",
+   "name": "ICICI BANK LIMITED"
+  },
+  "INVCBHBMXXX": {
+   "address": "FLAT NO 61, BUILDING 499, ROAD 1706",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "213800A4MPQ69BJNWI51",
+   "name": "انفستكورب القابضة ش.م.ب (مقفلة)"
+  },
+  "JSBLBHBMXXX": {
+   "address": "FLAT / SHOP NO. 4502 BUILDING 1459",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "549300DB02FJSSLITX24",
+   "name": "JS BANK LIMITED"
+  },
+  "KHCBBHBMXXX": {
+   "address": "الشارع 4626 الواجهة البح",
+   "city": "المنامة",
+   "country": "BH",
+   "lei": "8945000CB8E77LB79R53",
+   "name": "خليجي بنك ش.م.ب"
+  },
+  "KOEXBHBMXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "MFSVBHB1XXX": {
+   "address": "Building 1459, Office 1103",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "549300G6M80TK2Q8SO02",
+   "name": "Mubasher Financial Services B.S.C. (C)"
+  },
+  "MUCBBHBMXXX": {
+   "address": "MCB Building",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "2549002SIFOER1TFOK04",
+   "name": "MCB Bank Limited"
+  },
+  "NBADBHBMXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBOBBHBMXXX": {
+   "address": "383 GOVERNMENT AVENUE",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "213800JKYNTCU1Y7VO14",
+   "name": "بنك البحرين الوطني ش.م.ب"
+  },
+  "NBOKBHBMXXX": {
+   "address": "P.O. BOX NO. 95",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300NB7FE83IH6BW96",
+   "name": "بنك الكويت الوطني / مساهمة العامة"
+  },
+  "NBPABHBMXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NECDBHBQXXX": {
+   "address": "Building no. 226, Road no. 330,",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "894500E5N7ZZ5H5AQ652",
+   "name": "NEC B.S.C. (c)"
+  },
+  "OSOLBHBMXXX": {
+   "address": "FLAT 101, BUILDING 551",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300QK2VLDRLVHWA62",
+   "name": "شركة ادارة الأصول ش.م.ب مقفلة"
+  },
+  "PINVBHBMXXX": {
+   "address": "PIBC Headquarters Building",
+   "city": "Al-Bireh",
+   "country": "PS",
+   "lei": "254900KM1NQQDV7LY263",
+   "name": "بنك الاستثمار الفلسطيني"
+  },
+  "SBINBHBMXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SCBLBHBMXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SGBDBHB2XXX": {
+   "address": "Manama Center",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "254900GN0X9C9Q356E85",
+   "name": "Singapore Gulf Bank B.S.C. Closed"
+  },
+  "SICSBHBMXXX": {
+   "address": "Flat/Shop No. 1401",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "2549008VXH81GNM3JS55",
+   "name": "Sico BSC (C)"
+  },
+  "SNCBBHBMXXX": {
+   "address": "Bahrain World Trade Center",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "558600CQTRGF105Z2J41",
+   "name": "The Saudi National Bank (Bahrain Branch)"
+  },
+  "TCZBBHBMXXX": {
+   "address": "Bahrain Financial Harbour",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "254900KM3UVL3M6X0619",
+   "name": "T.C ZIRAAT BANKASI A.S. - FOREIGN BRANCH"
+  },
+  "TRHBBHBMXXX": {
+   "address": "Finanskent Mahallesi Finans Caddesi No:42/1 Ümraniye, Istanbul, Türkiye",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "78900012HXPJ1YQGTH03",
+   "name": "TÜRKİYE HALK BANKASI ANONİM ŞİRKETİ"
+  },
+  "TVBABHBMXXX": {
+   "address": "Finanskent Mahallesi, Finans Caddesi No:40/1 Kat:34 Ümraniye/İstanbul",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000KAIHOLSQKQ9858",
+   "name": "TÜRKİYE VAKIFLAR BANKASI TÜRK ANONİM ORTAKLIĞI"
+  },
+  "UGUBBHBMXXX": {
+   "address": "شقة 0, مبنى440, الشارع1705 الطريق 1705",
+   "city": "المنامة",
+   "country": "BH",
+   "lei": "549300S5Y3SCCQM7YP79",
+   "name": "بنك برقان ش.م.ب مقفلة"
+  },
+  "UNILBHBMXXX": {
+   "address": "13TH FLOOR, UBL BUILDING",
+   "city": "ISLAMABAD",
+   "country": "PK",
+   "lei": "25490030EXC4CQV3JH29",
+   "name": "UNITED BANK LIMITED"
+  },
+  "VTOLBHBMXXX": {
+   "address": "ARCAPITA BUILDING",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300VFDTC6BKPD4415",
+   "name": "فيتول بحرين ش .م.ب.م"
+  },
+  "YAPIBHBXXXX": {
+   "address": "LEVENT MAH. ÇAMLIK CAD. YAPI KREDI GENEL MUDURLUGU NO: 1/1 İÇ KAPI NO: 1 BEŞİKTAŞ / İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "B85ZYWEZ5IZCZ2WNIO12",
+   "name": "YAPI VE KREDİ BANKASI ANONİM ŞİRKETİ"
+  },
+  "ZENJBHBMXXX": {
+   "address": "رقم المبنى 129, المحل 0",
+   "city": "السلمانية",
+   "country": "BH",
+   "lei": "894500NDAWRO7DXA4U47",
+   "name": "شركه الزنج للصرافه (ذ.م.م )"
+  }
+ },
+ "country": "BH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,210 @@
+{
+ "bics": {
+  "AGRIMCM1XXX": {
+   "address": "AVENUE PAUL ARENE",
+   "city": "DRAGUIGNAN",
+   "country": "FR",
+   "lei": "969500CP6UARAMYIGY51",
+   "name": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL PROVENCE COTE D'AZUR (ALPES DE HAUTE PROVENCE - ALPES MARITIMES - VAR)"
+  },
+  "AZFMMCMCXXX": {
+   "address": "7, Boulevard des Moulins",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "254900K6J9XHS2E6K386",
+   "name": "CGM-AZIMUT MONACO"
+  },
+  "BACAMCMCXXX": {
+   "address": "1, AV. DES CITRONNIERS",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300FBP86E1QBESK72",
+   "name": "ANDBANK MONACO SAM"
+  },
+  "BAERMCMCXXX": {
+   "address": "12 BD DES MOULINS/ 13 AV. DE GRANDE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300RMFVPWCJL9IX64",
+   "name": "BANK JULIUS BAER (MONACO) S.A.M."
+  },
+  "BARCMCMXXXX": {
+   "address": "31 Avenue De La Costa",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "2549003Q5J2G7ALNU316",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BERLMCMCXXX": {
+   "address": "2, AV DE MONTE-CARLO",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "2138004JHFADM38LBP89",
+   "name": "EDMOND DE ROTHSCHILD (MONACO)"
+  },
+  "BJSBMCMXXXX": {
+   "address": "17, AV. D'OSTENDE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300X8T9CWHQJ2PT67",
+   "name": "BANQUE J. SAFRA SARASIN (MONACO) SA"
+  },
+  "BNPAMCM1XXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "CCBPMCM1XXX": {
+   "address": "457 PROMENADE DES ANGLAIS",
+   "city": "NICE",
+   "country": "FR",
+   "lei": "969500NJ02LC5HAFDY89",
+   "name": "BANQUE POPULAIRE MEDITERRANEE"
+  },
+  "CEPAMCM1XXX": {
+   "address": "455 PROMENADE DES ANGLAIS",
+   "city": "NICE",
+   "country": "FR",
+   "lei": "9695005B0IXNAZ11QL51",
+   "name": "CAISSE EPARGNE PREVOYANCE COTE D'AZUR"
+  },
+  "CFMOMCMXXXX": {
+   "address": "11, BD ALBERT 1ER",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "5493007USZNUUKBOLU32",
+   "name": "CFM INDOSUEZ WEALTH"
+  },
+  "CMBMMCMXXXX": {
+   "address": "17 AVENUE DES SPÉLUGUES",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300D4KGDO77XZLK68",
+   "name": "CMB MONACO"
+  },
+  "CMCIMCM1LYB": {
+   "address": "8 RUE DE LA REPUBLIQUE",
+   "city": "LYON",
+   "country": "FR",
+   "lei": "969500GIRR9L94LVRP32",
+   "name": "LYONNAISE DE BANQUE"
+  },
+  "CMMDMCM1XXX": {
+   "address": "15, avenue de Grande-Bretagne",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "635400CPU9WLS99YCR40",
+   "name": "CREDIT MOBILIER DE MONACO"
+  },
+  "DOAVMCMCXXX": {
+   "address": "25 boulevard Albert 1er, Les Caravelles",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "549300WIYL2UYMYSRD52",
+   "name": "Doxa Advisors S.A.M."
+  },
+  "EFGBMCMCXXX": {
+   "address": "15, AV. D'OSTENDE REZ-DE-CHAUSEE, 1ER AU 4EME ET. 1ER ET 2EME SOUS-SOL",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "5299008QDTJDTAPUDC71",
+   "name": "EFG BANK (MONACO) S.A.M."
+  },
+  "HAVLMCMXXXX": {
+   "address": "3 ET 9, BD DES MOULINS",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300CIFNQOH0I25678",
+   "name": "MONCRIEF PRIVATE BANK (MONACO) S.A.M."
+  },
+  "KBLXMCMCXXX": {
+   "address": "8, AV. DE GRANDE-BRETAGNE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300JWO836U8W2PR12",
+   "name": "BANQUE RICHELIEU MONACO"
+  },
+  "MAEAMCM1XXX": {
+   "address": "29 AVENUE DE MESSINE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500IKNV38EK1P8O50",
+   "name": "ROTHSCHILD & CO MARTIN MAUREL"
+  },
+  "MMSEMCM1XXX": {
+   "address": "11, BD DES MOULINS",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300NZJLUO8SYMED69",
+   "name": "ROTHSCHILD & CO WEALTH MANAGEMENT MONACO"
+  },
+  "PICTMCMCXXX": {
+   "address": "2, AVENUE SAINT-MICHEL",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "222100I6KMHMB34RKP21",
+   "name": "BANK PICTET & CIE (EUROPE) AG - SUCCURSALE MONACO"
+  },
+  "POSOMCM1XXX": {
+   "address": "3 RUE PRINCESSE FLORESTINE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300RKZXTYP1MVYK60",
+   "name": "BANCA POPOLARE DI SONDRIO (SUISSE) SA, SUCCURSALE DE MONACO"
+  },
+  "RTLDMCMCXXX": {
+   "address": "4 ET 6, RUELLE SAINTE DEVOTE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300BYLG7XO0GJYP42",
+   "name": "ROTHELAND"
+  },
+  "SBMMMCMCXXX": {
+   "address": "Place du Casino",
+   "city": "Monaco",
+   "country": "MC",
+   "lei": "529900EOUMEP2AXWRT17",
+   "name": "SOCIETE ANONYME DES BAINS DE MER ET DU CERCLE DES ETRANGERS A MONACO"
+  },
+  "SGBTMCMCXXX": {
+   "address": "11, AV. DE GRANDE-BRETAGNE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300KUIHN585DKX254",
+   "name": "SOCIETE GENERALE PRIVATE BANKING (MONACO)"
+  },
+  "SOGEMCM1XXX": {
+   "address": "16, AV. DE LA COSTA",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "254900N8T2BRBQ9GMT85",
+   "name": "SOCIETE GENERALE"
+  },
+  "UBPGMCMXXXX": {
+   "address": "17 AVENUE D'OSTENDE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300PXM2B3LDNCT126",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA MONACO BRANCH"
+  },
+  "UBSWMCMXXXX": {
+   "address": "2, AV. DE GRANDE-BRETAGNE",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "213800EZQ98FF1ZGV445",
+   "name": "UBS (MONACO) S.A."
+  },
+  "VENUMCMCXXX": {
+   "address": "VILLA BIJOU",
+   "city": "MONACO",
+   "country": "MC",
+   "lei": "549300IVZNUXNLQY6W19",
+   "name": "VENUS MANAGEMENT COMPANY S.A.M."
+  }
+ },
+ "country": "MC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

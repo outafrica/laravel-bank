@@ -1,0 +1,2016 @@
+{
+ "bics": {
+  "ABBLINBBXXX": {
+   "address": "LIBERTY BUILDING, 41-42, SIR VIDHALDAS THACKERSEY MARG, NEW MARINE LINES,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800VOLFWHZGCROV17",
+   "name": "AB BANK PLC"
+  },
+  "ABNAINBBXXX": {
+   "address": "36 ST ANDREW SQUARE",
+   "city": "EDINBURGH",
+   "country": "GB",
+   "lei": "RR3QWICWWIPCS8A4S074",
+   "name": "NATWEST MARKETS PLC"
+  },
+  "ACBLINBBXXX": {
+   "address": "K.K.TOWER,ABHYUDAYA BANK LANE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800KG5M297IU4T791",
+   "name": "ABHYUDAYA CO-OPERATIVE BANK LTD"
+  },
+  "ADBMINB1XXX": {
+   "address": "INDIAN RAYON COMPOUND",
+   "city": "VERAVAL",
+   "country": "IN",
+   "lei": "335800FRN33Q2KFQRR87",
+   "name": "ADITYA BIRLA MONEY LIMITED"
+  },
+  "AICVINB2XXX": {
+   "address": "1203 Lotus Link Square, K3 and K4, CTS 195, Near Apna Bazar",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900IW90MD88R4JD61",
+   "name": "AIKYAM CAPITAL PRIVATE LIMITED"
+  },
+  "AJGSINB1XXX": {
+   "address": "408 A-wing Express Zone",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "98450059E70DBE786747",
+   "name": "AJCON GLOBAL SERVICES LTD"
+  },
+  "ALGUINB1XXX": {
+   "address": "LEVEL-5, GRANDE PALLADIUM,175 CST ROAD OFF BKC KALINA SANTACRUZ EAST VIDYANAGARI,MUMBAI",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800W8LKC28738UH05",
+   "name": "ALMONDZ GLOBAL SECURITIES LIMITED"
+  },
+  "AMCVINB1XXX": {
+   "address": "Ambit House, 449",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "2549001W0Y6FBB6L2N68",
+   "name": "AMBIT CAPITAL PRIVATE LIMITED"
+  },
+  "AMIIINB1XXX": {
+   "address": "NUCLEUS HOUSE, 5TH FLOOR,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800WF8CLG18649360",
+   "name": "ASIT C MEHTA INVESTMENT INTERRMEDIATES LTD"
+  },
+  "AMSVINB1XXX": {
+   "address": "B 709, EXPRESS ZONE W EXPRESS HIGHWAY, OPP ADANI ELECTRICITY MALAD (EAST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358006O8BU49MRQ9162",
+   "name": "ASIAN MARKETS SECURITIES PRIVATE LIMITED"
+  },
+  "ANSPINB1XXX": {
+   "address": "142 /A MITTAL TOWERS, NARIMAN POINT, 14TH FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "648822RRWA15J949IG33",
+   "name": "AMIT NALIN SECURITIES PRIVATE LIMITED"
+  },
+  "ANSRINB1XXX": {
+   "address": "ITI HOUSE 36, DR. R K. SHIRODKAR ROAD, PAREL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800XG87UBB5QPN237",
+   "name": "ANTIQUE STOCK BROKING LIMITED"
+  },
+  "ANSTINB1XXX": {
+   "address": "Kaledonia, Unit B-603, 06th Floor, B Wing, Sahar Road",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "984500A7M2F48ECA0823",
+   "name": "ANVIL SHARE AND STOCK BROKING PRIVATE LIMITED"
+  },
+  "ANZBINBXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "APEVINB2XXX": {
+   "address": "104 SIR VITHALDAS CHAMBERS",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "984500ETFB05FD691A68",
+   "name": "AIRPAY PAYMENT SERVICES PRIVATE LIMITED"
+  },
+  "ARERINB1XXX": {
+   "address": "48/49, FLOOR-4, 226, BAJAJ BHAVAN, BARRISTER RAJANI PATEL MARG",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "894500CO7L50PGPDO246",
+   "name": "ARJ SECURITIES PRIVATE LIMITED"
+  },
+  "ARHSINB1XXX": {
+   "address": "Express Zone, A Wing, 10th Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900SSWNMZQISLBX12",
+   "name": "ANAND RATHI SHARE AND STOCK BROKERS LIMITED"
+  },
+  "ASTKINC2XXX": {
+   "address": "TRINITY,226/1,A.J.C.BOSE ROAD",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800PEL6MSH7S29G12",
+   "name": "ASHIKA STOCK SERVICES LIMITED"
+  },
+  "AUBLINBBXXX": {
+   "address": "19-A DHULESHWAR GARDEN",
+   "city": "JAIPUR",
+   "country": "IN",
+   "lei": "3358006J6L5P5MWKCU97",
+   "name": "AU SMALL FINANCE BANK LIMITED"
+  },
+  "AXCPINB1XXX": {
+   "address": "Axis House, 1st Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "335800I6X7D6NYQOMD89",
+   "name": "AXIS CAPITAL LIMITED"
+  },
+  "AXISINBBXXX": {
+   "address": "TRISHUL, 3RD FLOOR",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "549300HVNWMJPOFVNI41",
+   "name": "AXIS BANK LIMITED"
+  },
+  "BARBINBBXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCINBBXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BBKUINBBXXX": {
+   "address": "PO BOX 597",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300MCPF5HTBF8ZR90",
+   "name": "BANK OF BAHRAIN AND KUWAIT"
+  },
+  "BCEYIN5MXXX": {
+   "address": "No.1, BOC Square",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900QP6R03LS83RQ52",
+   "name": "Bank of Ceylon"
+  },
+  "BCMLINBBXXX": {
+   "address": "PLOT NO 13/9A, MARUTAGIRI, SAMANT ESTATE,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800NLUFI5MTNO4878",
+   "name": "BHARAT COOPERATIVE BANK (MUMBAI) LIMITED"
+  },
+  "BCSCINB1XXX": {
+   "address": "NIRLON KNOWLEDGE PARK, LEVEL 9, BLOCK B-6, OFF WESTERN EXPRESS HIGHWAY",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300EOU1K8WJQRWD57",
+   "name": "BARCLAYS SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "BKCHINBBXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDINBBXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BKSEINB1XXX": {
+   "address": "7, LYONS RANGE, 3RD FLOOR, ROOM NO-3 & 4",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800UPB6WYCL1OGO02",
+   "name": "360 ONE CAPITAL MARKET PRIVATE LIMITED"
+  },
+  "BMCBINBBXXX": {
+   "address": "78, 78 MOHAMMEDALI ROAD, MUMBAI,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800EBHPQ6S23F7208",
+   "name": "BOMBAY MERCANTILE CO-OPERATIVE BANK LIMITED"
+  },
+  "BNDNINCCXXX": {
+   "address": "DN 32, SECTOR - V, SALT LAKE",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800Q13QAC32IOCH33",
+   "name": "BANDHAN BANK LIMITED"
+  },
+  "BNPAINBBXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOCEINB1XXX": {
+   "address": "1704, B WING, 17TH FLOOR , PARINEE CRESCENZO BANDRA KURLA COMPLEX, PLOT NO. C38/39, G BLOCK, BANDRA",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "894500W66S0NSQKWB132",
+   "name": "BOB CAPITAL MARKETS LIMITED"
+  },
+  "BOFAIN4XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOTKINBBXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPSDINB1XXX": {
+   "address": "8TH FLOOR, 1 NORTH AVENUE, MAKER MAXITY",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800THY2EXG32PVK33",
+   "name": "BNP PARIBAS SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "BSONINCCXXX": {
+   "address": "35-42, 44 Motijheel Commercial Area",
+   "city": "Motijheel",
+   "country": "BD",
+   "lei": "549300VE2H041QJDRU79",
+   "name": "Sonali Bank PLC"
+  },
+  "BSSEINBBXXX": {
+   "address": "CATHOLIC BANK BUILDING",
+   "city": "PALGHAR",
+   "country": "IN",
+   "lei": "335800BNB6QJGLLQUK34",
+   "name": "BASSEIN CATHOLIC CO-OPERATIVE BANK LTD"
+  },
+  "CAMVINC1XXX": {
+   "address": "WARDLEY HOUSE 25 SWALLOWLANE",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "98450043A4FE67CAC778",
+   "name": "KB CAPITAL MARKETS PVT LTD"
+  },
+  "CBININBBXXX": {
+   "address": "CENTRAL OFFICE CHANDER MUKHI NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800HLI3VBT9FVQE81",
+   "name": "CENTRAL BANK OF INDIA"
+  },
+  "CCILINBBXXX": {
+   "address": "CCIL BHAVAN S. K. BOLE ROAD DADAR (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800CNVQFGRCP1PR55",
+   "name": "THE CLEARING CORPORATION OF INDIA LIMITED"
+  },
+  "CDIFINB2XXX": {
+   "address": "UNIT-310 & 311,3RD FLOOR,SIGNATURE TOWER BLOCK-13,",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "335800TJBII6K5DHHO23",
+   "name": "INDIA INTERNATIONAL DEPOSITORY IFSC LIMITED"
+  },
+  "CDSCINB1XXX": {
+   "address": "UNIT NO. A-2501, MARATHON FUTUREX",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800YRV56TH7RQVH27",
+   "name": "CENTRAL DEPOSITORY SERVICES (INDIA) LIMITED"
+  },
+  "CHASIN41XXX": {
+   "address": "J.P. Morgan Tower, Off. C.S.T. Road",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "5493003NTMEZM4AYVW24",
+   "name": "J. P. MORGAN INDIA PRIVATE LIMITED"
+  },
+  "CHASINBXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CIEEINB1XXX": {
+   "address": "214, RAGHAVA RATNA TOWERSCHIRAG ALI LANE ABIDS",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "335800ZJW99TWA2TK987",
+   "name": "CIL SECURITIES LIMITED"
+  },
+  "CITIINBXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CIUBIN5MXXX": {
+   "address": "149, T.S.R.BIG STREET",
+   "city": "KUMBAKONAM",
+   "country": "IN",
+   "lei": "33580024M7FWA847JI64",
+   "name": "CITY UNION BANK LIMITED"
+  },
+  "CLSAINB1XXX": {
+   "address": "8/F DALAMAL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800QTEJ512NUDDT70",
+   "name": "CLSA INDIA PRIVATE LIMITED"
+  },
+  "CNRBINBBXXX": {
+   "address": "CANARA BANK, 112,",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "335800E4RH82Z8XC3C30",
+   "name": "CANARA BANK"
+  },
+  "COSDINBBXXX": {
+   "address": "PLOT NO. 06, ICE COLONY, COSMOS TOWER,",
+   "city": "PUNE",
+   "country": "IN",
+   "lei": "3358003AVC4MGGOFRH54",
+   "name": "THE COSMOS COOP BANK LTD"
+  },
+  "CRATINB1XXX": {
+   "address": "LIGHTBRIDGE IT PARK,SAKI VIHAR ROAD",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800XLQ1LWF1M6KM87",
+   "name": "CRISIL LIMITED"
+  },
+  "CRLYINBBXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CSFBINB1XXX": {
+   "address": "9TH FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300L2CGMMXM4BR047",
+   "name": "CREDIT SUISSE SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "CSIPINB1XXX": {
+   "address": "Unit no. 214, DBS House, Prescott Street, Fort",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800WMU5SCSVR3WI75",
+   "name": "CGS INTERNATIONAL SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "CSYBIN55XXX": {
+   "address": "HEAD OFFICE, \"CSB BHAVAN\", POST BOX NO.502, ST. MARY'S",
+   "city": "THRISSUR",
+   "country": "IN",
+   "lei": "335800R8M2WRZKDHJC88",
+   "name": "CSB BANK LIMITED"
+  },
+  "CTCBINDDXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CZNBINDDXXX": {
+   "address": "UNIT NO. 2B/2, 2ND FLOOR,",
+   "city": "GURUGRAM",
+   "country": "IN",
+   "lei": "335800X9O2LHZ2B9N337",
+   "name": "KOOKMIN BANK"
+  },
+  "DALBINB1XXX": {
+   "address": "506, 5TH FLOOR, MAKER CHAMBER V, 221 NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "254900GIG6WS9D7DJ907",
+   "name": "DALAL AND BROACHA STOCK BROKING PRIVATE LIMITED"
+  },
+  "DBSSINAAXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DCBLINBBXXX": {
+   "address": "601 & 602, PENINSULA BUSINESS PARK, 6TH FLOOR, TOWER A, SENAPATI BAPAT MARG, LOWER PARE, L",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300HLUOQ4ZGINVI30",
+   "name": "DCB BANK LIMITED"
+  },
+  "DEILINB1XXX": {
+   "address": "14th Floor, The Capital, C-70, G Block, Bandra Kurla Complex",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "529900K9ENYPTKECK071",
+   "name": "DEUTSCHE EQUITIES INDIA PRIVATE LIMITED"
+  },
+  "DEUTINBBXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DHSEINB2XXX": {
+   "address": "QUEST,1073 RAJABHAU DESAI MARG BEHIND BEAU MONDE TOWERS PRABHADEVI",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800OXLOLB85JQRR66",
+   "name": "DHARAMSHI SECURITIES PRIVATE LIMITED"
+  },
+  "DHSVINB1XXX": {
+   "address": "OFFICE NO. 302, HUBTOWN SOLARIS, 3RD FLOOR,, N S PHADKE RD, NEAR EAST WEST FLY OVER, ANDHERI(E)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "33580059VN4F6RLP5L74",
+   "name": "DHANKI SECURITIES PRIVATE LIMITED"
+  },
+  "DLXBINBBXXX": {
+   "address": "DHANALAKSHMI BANK BUILDING",
+   "city": "TRICHUR",
+   "country": "IN",
+   "lei": "335800CKSGJELHJHQ768",
+   "name": "DHANLAXMI BANK LIMITED"
+  },
+  "DOCMINB1XXX": {
+   "address": "1401-1409, DALAL STREET COMMERCIAL CO-OP SOC LTD",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "335800NTFGOHJY1G9C38",
+   "name": "DOLAT CAPITAL MARKET PVT LIMITED"
+  },
+  "DOHBINBBXXX": {
+   "address": "ALDAFNA STREET 61 - STREET 875",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300O5KAG21BMZ8N83",
+   "name": "DOHA BANK Q.P.S.C"
+  },
+  "DRLIINB1XXX": {
+   "address": "8-2-337 ROAD NO 3 BANJARA HILLS",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "335800OVDPY3DVZR2798",
+   "name": "DR. REDDY'S LABORATORIES LIMITED"
+  },
+  "DSMLINB1XXX": {
+   "address": "Ground Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300A5QXDCAXLKH833",
+   "name": "BOFA SECURITIES INDIA LIMITED"
+  },
+  "DSPIINC1XXX": {
+   "address": "IDEAL PLAZA, SUITE S401, 4TH FLOOR,",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800Q995RGALCIV746",
+   "name": "DALMIA SECURITIES PVT LTD"
+  },
+  "DSSIINB1XXX": {
+   "address": "OFFICE NO. N10 & N11, 9TH FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358007NM22VVYUYD844",
+   "name": "DAIWA CAPITAL MARKETS INDIA PRIVATE LIMITED"
+  },
+  "DTSIINB1XXX": {
+   "address": "10th FLOOR, EUCHARISTIC CONGRESS BUILDING NO. III 5th CONVENT ROAD",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "9845008OF60881C4D820",
+   "name": "DERIVIUM TRADITION SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "DUIPIND1XXX": {
+   "address": "Unit 1C(1), First Floor, Aria Tower,Hotel JW Marriott, Asset Area 4, Hospitality District, North Delhi",
+   "city": "New Delhi",
+   "country": "IN",
+   "lei": "5299003K986LVBFF9Y49",
+   "name": "DUCATI INDIA PRIVATE LIMITED"
+  },
+  "EAIEINB2XXX": {
+   "address": "DA-14 SALTLAKE CITY SECTOR-1",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "2549006K00N49D826378",
+   "name": "EAST INDIA SECURITIES LTD"
+  },
+  "EBILINBMXXX": {
+   "address": "PO BOX 777",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "54930029BCN8HF3B1286",
+   "name": "بنك المارات دبي الوطني (ش.م.ع)"
+  },
+  "ECFAINB1XXX": {
+   "address": "5TH FLOOR, TOWER 3, WING B, KOHINOOR CITY MALL,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800E1LG6WITKCC984",
+   "name": "ECL FINANCE LIMITED"
+  },
+  "ECSLINBBXXX": {
+   "address": "801 to 804 Wing A Building No 3Inspire BKC G BKC, Mumbai, Mumbai, Maharashtra, India,",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "3358005OOQYWPAGMAY65",
+   "name": "NUVAMA CUSTODIAL SERVICES LIMITED"
+  },
+  "EDCSINB1XXX": {
+   "address": "2ND FLOOR, MB TOWERS, PLOT NO. 5, ROAD NO. 2",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "33580099TUORRMRYD298",
+   "name": "EDELWEISS RURAL & CORPORATE SERVICES LIMITED"
+  },
+  "EDFVINB1XXX": {
+   "address": "801 TO 804 WING A BUILDING NO 3INSPIRE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "33580049HCK5HPWLJV93",
+   "name": "NUVAMA WEALTH FINANCE LIMITED"
+  },
+  "EESCINBBXXX": {
+   "address": "SEVENTH FLOOR, TOWER-A, RAMKY SELENIUM BUILDING, PLOT NO. 31 & 32 NANAKRAMGUDA, GACHIBOWLI",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "3358008MMM9X4T9UZT41",
+   "name": "CES LIMITED"
+  },
+  "EIBIINBBXXX": {
+   "address": "FLOOR 21, CENTRE ONE BUILDING, WORLD TRADE CENTRE COMPLEX, CUFFE PARADE, MUMBAI, MUMBAI, MAHARASHTRA",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800OFZ8YEIVN1QI11",
+   "name": "EXPORT-IMPORT BANK OF INDIA"
+  },
+  "EQSIINA1XXX": {
+   "address": "A-2102 B, 21ST FLOOR, A WING, MARATHON FUTUREX, N M JOSHI MARG, LOWER PAREL,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800EBGI4LTJTXQ691",
+   "name": "EQUIRUS SECURITIES PRIVATE LIMITED"
+  },
+  "EQSVINB1XXX": {
+   "address": "37 SHAKESPEARE SARANI 3RD FLOOR S.B. TOWER",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800JHHI4BCRNDT907",
+   "name": "CD EQUISEARCH PRIVATE LIMITED"
+  },
+  "EQTBIN55XXX": {
+   "address": "4TH FLOOR, PHASE II, SPENCER PLAZA NO.769 MOUNT ROAD, ANNA SALAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800MZBFLSP1VQKJ89",
+   "name": "EQUITAS SMALL FINANCE BANK LIMITED"
+  },
+  "ESFAINBBXXX": {
+   "address": "BUILDING NO.VII/83/8,ESAF BHAVAN THRISSUR-PALAKKAD NATIONAL HIGHWAY MANNUTHY",
+   "city": "THRISSUR",
+   "country": "IN",
+   "lei": "335800H9TMOMGKSV3Y60",
+   "name": "ESAF SMALL FINANCE BANK LIMITED"
+  },
+  "ESIRINB1XXX": {
+   "address": "ONE INTERNATIONAL CENTER,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300O4BITBUELR8P60",
+   "name": "ELARA SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "ESSAINB1XXX": {
+   "address": "1203A, Tower 2A, Floor 12A",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900GS7Y0I03LLQO54",
+   "name": "Haitong Securities India Private Limited"
+  },
+  "ESSRINB1XXX": {
+   "address": "7TH FLOOR, THE RUBY SENAPATI BAPAT MARG DADAR(WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800XRYC8K9H5EPG13",
+   "name": "EMKAY GLOBAL FINANCIAL SERVICES LIMITED"
+  },
+  "ESUNINBBXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "FDRLINBBXXX": {
+   "address": "FEDERAL TOWERS",
+   "city": "ERNAKULAM",
+   "country": "IN",
+   "lei": "335800J8VWGE2HGWF417",
+   "name": "THE FEDERAL BANK LIMITED"
+  },
+  "FEBNINB1XXX": {
+   "address": "ITI HOUSE 36 DR. R. K. SHIRODKAR MARG PAREL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358001KK97CTUO4IV33",
+   "name": "ITI SECURITIES BROKING LIMITED"
+  },
+  "FGSPINB1XXX": {
+   "address": "RATNAM SQUARE, FIRST FLOOR, PLOT NO. 38/39, SECTOR 19A, VASHI, NAVI MUMBAI, SANPADA,",
+   "city": "THANE",
+   "country": "IN",
+   "lei": "3358001KO2FZF5FDK324",
+   "name": "FIRST GLOBAL STOCK BROKING PRIVATE LIMITED"
+  },
+  "FIVPINB1XXX": {
+   "address": "7th Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "25490037PLZ7NK7WFO62",
+   "name": "JM FINANCIAL SERVICES LIMITED"
+  },
+  "FRIPIN41XXX": {
+   "address": "WOCKHARDT TOWER, LEVEL 4, WEST WING, PLOT C-2, G BLOCK, BANDRA KURLA COMPLEX BANDRA (EAST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800Z4V2ATR45MFJ41",
+   "name": "FITCH INDIA SERVICES PRIVATE LIMITED"
+  },
+  "FRSUINB1XXX": {
+   "address": "205, EMBASSY CENTRE, NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "8945002NX7FIQO3W5138",
+   "name": "FRR SHARES AND SECURITIES LIMITED"
+  },
+  "GAIIINDDXXX": {
+   "address": "16 BHIKAIJI CAMA PLACE",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800N82LJD42ZA5L32",
+   "name": "GAIL (INDIA) LIMITED"
+  },
+  "GEIEIN51XXX": {
+   "address": "11th Floor, 34/659-P Civil Line Road, Padivattom",
+   "city": "Kochi",
+   "country": "IN",
+   "lei": "213800CGHVK7ELH3IG75",
+   "name": "GEOJIT FINANCIAL SERVICES LIMITED"
+  },
+  "GSIAINB1XXX": {
+   "address": "9th and 10th Floor, Ascent-Worli, Sudam Kalu Ahire Marg",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "BNYCRRX33E5OU2WAW724",
+   "name": "GOLDMAN SACHS (INDIA) CAPITAL MARKETS LIMITED"
+  },
+  "GSNFINB1XXX": {
+   "address": "9th & 10th, Ascent- Worli",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "N7TVEU8EOUBOLJHJ5857",
+   "name": "GOLDMAN SACHS (INDIA) FINANCE PRIVATE LIMITED"
+  },
+  "GSSEINB1XXX": {
+   "address": "9th and 10th Floor, Ascent-Worli",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300KHCNR5IIBHUM44",
+   "name": "GOLDMAN SACHS ASSET MANAGEMENT (INDIA) PRIVATE LIMITED"
+  },
+  "GSSVINB1XXX": {
+   "address": "Helios Business Park, 150 Outer Ring Road, Kadubeesanahalli",
+   "city": "Bangalore",
+   "country": "IN",
+   "lei": "549300W3CGEVSBW7KS96",
+   "name": "GOLDMAN SACHS SERVICES PRIVATE LIMITED"
+  },
+  "GUEPINB1XXX": {
+   "address": "D-21, Dhanraj Mahal C. S. M. Marg, Colaba",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "894500EUFG3100C22A76",
+   "name": "GEPL CAPITAL PRIVATE LIMITED"
+  },
+  "HDFCINBBXXX": {
+   "address": "HDFC BANK HOUSE SENAPATI BAPAT MARG , LOWER PAREL (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ZQ6I4E2JXENC50",
+   "name": "HDFC BANK LIMITED"
+  },
+  "HDSEINB1XXX": {
+   "address": "I THINK TECHNO CAMPUS BLDG B ALPHA",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800XZ1B1RACI2RY08",
+   "name": "HDFC SECURITIES LIMITED"
+  },
+  "HGASINB1XXX": {
+   "address": "12/14, VEER NARIMAN ROAD",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800XXJHO94742B484",
+   "name": "RBS PRIME SERVICES (INDIA) PRIVATE LIMITED"
+  },
+  "HSBCINBBXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSBCINM1XXX": {
+   "address": "3RD FLOOR, MERCANTILE BANK CHAMBER, , 16 VEER NARIMAN ROAD, FORT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800RN68FCVI6OEI93",
+   "name": "HSBC MUTUAL FUND"
+  },
+  "HSIHINB1XXX": {
+   "address": "52/60 MAHATMA GANDHI ROAD",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800JPRY6Q79O7RK98",
+   "name": "HSBC SECURITIES AND CAPITAL MARKETS (INDIA) PRIVATE LIMITED"
+  },
+  "HVBKIN5MXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HYMOIN51XXX": {
+   "address": "G1-G4 SIPCOT INDUSTRIAL PARK IRRUNGATTUKOTTAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800MGL49IE44W9G58",
+   "name": "MOBIS INDIA LIMITED"
+  },
+  "IBBKINBBXXX": {
+   "address": "SENTRAL SENAYAN III LT.26",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "549300RHDK5D1O3JHU60",
+   "name": "PT BANK MAYBANK INDONESIA"
+  },
+  "IBKLINBBXXX": {
+   "address": "IDBI TOWER, WTC COMPLEX,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800UL1OJYBFEAPY30",
+   "name": "IDBI BANK LIMITED"
+  },
+  "IBKOINDDXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "ICBKINBBXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICBRINB1XXX": {
+   "address": "ICICI VENTURE HOUSE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800RT5NJ3UPWK7351",
+   "name": "ICICI SECURITIES LIMITED"
+  },
+  "ICEIINB1XXX": {
+   "address": "PARINEE CRESCENZO,C38&C39,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800FJGAWH53RWX535",
+   "name": "INVESTEC CAPITAL SERVICES (INDIA) PRIVATE LIMITED"
+  },
+  "ICICINBBXXX": {
+   "address": "ICICI BANK TOWER, NEAR CHAKLI CIRCLE, OLD PADRA ROAD NA",
+   "city": "VADODARA",
+   "country": "IN",
+   "lei": "R7RX8ER1V4666J8D1I38",
+   "name": "ICICI BANK LIMITED"
+  },
+  "ICMSINB1XXX": {
+   "address": "6th Floor, IDBI Tower, WTC Complex, Cuffe Parade",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "984500B4N6ED2A59C219",
+   "name": "IDBI CAPITAL MARKETS & SECURITIES LIMITED"
+  },
+  "ICWPINB2XXX": {
+   "address": "UNIT NO. 1203, 12TH FLOOR, B WING THE CAPITAL, PLOT NO. C - 70, G BLOCK, BKC MUMBAI MUMBAI CITY MH IN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800AUP248GI53GD66",
+   "name": "INCRED CAPITAL WEALTH PORTFOLIO MANAGERS PRIVATE LIMITED"
+  },
+  "IDDAINB1XXX": {
+   "address": "E -1, MIDC INDUSTRIAL AREA PHASE III VILLAGE NIGOJE MHALUNGE KHARABWADI CHAKAN TAL KHED",
+   "city": "PUNE",
+   "country": "IN",
+   "lei": "529900O9PU0658KRGN15",
+   "name": "SKODA AUTO VOLKSWAGEN INDIA PRIVATE LIMITED"
+  },
+  "IDDIIND1XXX": {
+   "address": "POST OFFICE, SPEED POST CENTRE BUILDING MARKET ROAD",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800FWYWJ2BZUUXF09",
+   "name": "INDIA POST PAYMENTS BANK LIMITED"
+  },
+  "IDFBINBBXXX": {
+   "address": "KRM TOWERS, 7TH FLOOR, NO 1, HARRINGTON ROAD, CHETPET, CHENNAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800SBNAPYVT1D2K13",
+   "name": "IDFC FIRST BANK LIMITED"
+  },
+  "IDIBINBBXXX": {
+   "address": "254-260, AVVAI SHANMUGAN SALAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "5493008JR8FCVQ6FJL94",
+   "name": "INDIAN BANK"
+  },
+  "IDIPINB2XXX": {
+   "address": "BLOCK NO.901&902 6TH FLR B TOWER UDHNA",
+   "city": "Surat",
+   "country": "IN",
+   "lei": "9845001E89CB78F8E337",
+   "name": "NJ INDIAINVEST PRIVATE LIMITED"
+  },
+  "IDSPINB1XXX": {
+   "address": "9th and 10th Floor, Ascent-Worli, Sudam Kalu Ahire Marg",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300R0SMAPALLYQD57",
+   "name": "GOLDMAN SACHS (INDIA) SECURITIES PRIVATE LIMITED"
+  },
+  "IDSUINB2XXX": {
+   "address": "601 & 602, SUKH SAGAR, N.S. PATKAR MARG, GIRGAUM CHOWPATTY",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800GV95IVLXOOUV79",
+   "name": "INDIANIVESH SECURITIES LIMITED"
+  },
+  "IFFEIN51XXX": {
+   "address": "IFCI TOWER 61 NEHRU PLACE, NEW DELHI, NEW DELHI, DELHI -",
+   "city": "DELHI",
+   "country": "IN",
+   "lei": "335800HFA163C9QCLA96",
+   "name": "IFCI FINANCIAL SERVICES LIMITED"
+  },
+  "IIGFINB1XXX": {
+   "address": "9-11 FLOORS, NESCO IT PARK, BUILDING NO. 3",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "213800VSQ5XC64W8OM58",
+   "name": "HSBC INVESTDIRECT (INDIA) PRIVATE LIMITED"
+  },
+  "IIWMINB1XXX": {
+   "address": "360 ONE CENTRE, KAMALA CITY",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800DDYMCDBO5OLL32",
+   "name": "360 ONE WAM LIMITED"
+  },
+  "INBPINB1XXX": {
+   "address": "402 ROTUNDA BUILDINGBOMBAY SAMACHAR MARG MUMBAI MH",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800BOI1T2NXZVPG28",
+   "name": "SI INVESTMENTS AND BROKING PRIVATE LIMITED"
+  },
+  "INDBINBBXXX": {
+   "address": "2401, GEN. THIMMAYYA ROAD",
+   "city": "PUNE",
+   "country": "IN",
+   "lei": "335800JDVJ8HSXG9G512",
+   "name": "INDUSIND BANK LTD"
+  },
+  "INHCINB2XXX": {
+   "address": "17TH FLOOR, LODHA SUPREMUS, SENAPATI BAPAT MARG, LOWER PAREL,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800UQ4KWJCUOR6764",
+   "name": "INDIANIVESH SHARES AND SECURITIES PRIVATE LIMITED"
+  },
+  "INLRINB1XXX": {
+   "address": "1216, MAKER CHAMBERS-V, NARIMAN POINT,, MUMBAI, MAHARASHTRA, INDIA,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800N8ZSQ9DCWOTR90",
+   "name": "INFINITY.COM FINANCIAL SECURITIES LIMITED"
+  },
+  "INOFINB1XXX": {
+   "address": "IIFL HOUSE, SUN INFOTECH PARK",
+   "city": "THANE",
+   "country": "IN",
+   "lei": "335800DFGY67CJENRH26",
+   "name": "IIFL CAPITAL SERVICES LIMITED"
+  },
+  "INSFINB1XXX": {
+   "address": "301/302, 215 ATRIUM",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "254900FXHWWJK69M5N47",
+   "name": "INDSEC SECURITIES AND FINANCE LTD"
+  },
+  "IOBAINBBXXX": {
+   "address": "762/763, IOB, ANNA SALAI,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800QFIPQ9AFX1CS84",
+   "name": "INDIAN OVERSEAS BANK"
+  },
+  "ISPDINB1XXX": {
+   "address": "501-B, FIRST INTERNATIONAL FINANCIAL CENTRE, PLOT C-54&55, G BLOCK,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "33580097BSYRDB39A191",
+   "name": "ICICI SECURITIES PRIMARY DEALERSHIP LIMITED"
+  },
+  "ITLDINB2XXX": {
+   "address": "ELECTRONICS CITY, HOSUR ROAD,",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "335800TYLGG93MM7PR89",
+   "name": "INFOSYS LIMITED"
+  },
+  "ITNIIN52XXX": {
+   "address": "TC 64/700 (3), ERA 38/2, PANTHOPE LANE EDAGRAMOM,",
+   "city": "TRIVANDRUM",
+   "country": "IN",
+   "lei": "335800BHG7EJYIIRF145",
+   "name": "INBIOGEN TECHNOLOGIES (INDIA) PRIVATE LIMITED"
+  },
+  "ITPYINB2XXX": {
+   "address": "2 LEMAN STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800JKAE2H7YH5SK11",
+   "name": "INTERPOLITAN MONEY P.L.C."
+  },
+  "JACSIND1XXX": {
+   "address": "1114, 11TH FLOOR NAURANG HOUSE, 21 K.G MARG",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800ZEH4TFIY19RG65",
+   "name": "JAYPEE CAPITAL LIMITED"
+  },
+  "JAKAINBBXXX": {
+   "address": "M.A. ROAD SRINAGAR",
+   "city": "SRINAGAR",
+   "country": "IN",
+   "lei": "3358003EPKRYNVG21Y80",
+   "name": "THE JAMMU AND KASHMIR BANK LTD"
+  },
+  "JEIPINB1XXX": {
+   "address": "16/F, Express Towers, Nariman Point",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300RYCNYHUWYKP329",
+   "name": "JEFFERIES INDIA PRIVATE LIMITED"
+  },
+  "JMFIINB1XXX": {
+   "address": "141 Maker Chambers III",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "2549003AOK7ESGAHQD79",
+   "name": "J M FINANCIAL AND INVESTMENT CONSULTANCY SERVICES PRIVATE LIMITED"
+  },
+  "JMFPINB1XXX": {
+   "address": "7th Floor, Cnergy",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900VSKVYY7FY6DS05",
+   "name": "JM FINANCIAL INSTITUTIONAL SECURITIES LIMITED"
+  },
+  "JSFNINBBXXX": {
+   "address": "THEFAIRWAYBUSINESSPARK #10/1,11/2,12/2B,OFF DOMLUR KORAMANGALA INNER RG RD, NEXT TO EGL,CHA, LLAGHAT",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "3358009CAB6PNXQHIK50",
+   "name": "JANA SMALL FINANCE BANK LIMITED"
+  },
+  "KAEPINB2XXX": {
+   "address": "A001, KEMP PLAZA MIND SPACE, MALAD WEST",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800BQVF54CHU88504",
+   "name": "KAVIRAJ SECURITIES PRIVATE LIMITED"
+  },
+  "KALUINAAXXX": {
+   "address": "KALUPUR BANK BHAVAN, ASHRAM ROAD,",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "335800WWUTVNXQETIF86",
+   "name": "THE KALUPUR COMMERCIAL CO-OPERATIVE BANK LIMITED"
+  },
+  "KARBINBBXXX": {
+   "address": "KARNATAKA BANK LTD REGD. AND HEAD OFFICE, P.B.NO.599 MAHAVEERA CIRCLE KANKANADY MANGALORE",
+   "city": "MANGALORE",
+   "country": "IN",
+   "lei": "335800G1GTTVASBXVW10",
+   "name": "KARNATAKA BANK LIMITED"
+  },
+  "KCAPINB1XXX": {
+   "address": "The Ruby, 9th floor Senapati Bapat Marg",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "9845008C61ENSC5D9028",
+   "name": "KEYNOTE CAPITALS LIMITED"
+  },
+  "KESNINB1XXX": {
+   "address": "UNIT NO.1101, 11TH FLOOR, A WING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800GJWX8DSIDXCC22",
+   "name": "MIB SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "KFPRINB2XXX": {
+   "address": "C-702, 7th FLR, WHISPERING PALMS EXCLUSIVE, AKURLI ROAD, KANDIVALI (EAST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "25490071ZKWP8NQL0613",
+   "name": "KANJALOCHANA FINSERVE PRIVATE LIMITED"
+  },
+  "KKBKINBBXXX": {
+   "address": "27 BKC C 27, G BLOCK BANDRA KURLA COMPLEX BANDRA EAST",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800E6GTTXKHXE2I75",
+   "name": "KOTAK MAHINDRA BANK LIMITED"
+  },
+  "KOEXIN55XXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KOSEINB1XXX": {
+   "address": "27 BKC, C 27, G BLOCK,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800UUZDPJ7XGOFU74",
+   "name": "KOTAK SECURITIES LIMITED"
+  },
+  "KRCSINB1XXX": {
+   "address": "701-702, DLH Plaza, Beeta CHS Ltd., Opp. Shoppers Stop, SV Road, Andheri West, Andheri Railway Station",
+   "city": "mumbai",
+   "country": "IN",
+   "lei": "335800O9WQWFK318EF36",
+   "name": "KRCHOKSEY SHARES AND SECURITIES PRIVATE LIMITED"
+  },
+  "KSBLIN41XXX": {
+   "address": "KARVY MILLENNIUM, PLOT NO.31/P,",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "335800FCFDAMVGRQEJ42",
+   "name": "KARVY STOCK BROKING LIMITED"
+  },
+  "KTCPINA2XXX": {
+   "address": "Office Nos. PO6-01A, 01B & 01C, 6th Floor, WTC Tower-A, Block No. 51, Road 5 E, Gift Cit",
+   "city": "Gandhinagar",
+   "country": "IN",
+   "lei": "335800DI9TEGF4IYU728",
+   "name": "KIFS TRADE CAPITAL PRIVATE LIMITED"
+  },
+  "KUFPINA1XXX": {
+   "address": "BLOCK B, FIRST FLOOR,",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "335800UI7UZ2X9L9HC67",
+   "name": "KUNVARJI FINSTOCK PRIVATE LIMITED"
+  },
+  "KVBLINBBXXX": {
+   "address": "NO.20, ERODE ROAD, VADIVEL NAGAR",
+   "city": "KARUR",
+   "country": "IN",
+   "lei": "335800GFMDHTPWI6JP97",
+   "name": "THE KARUR VYSYA BANK LIMITED"
+  },
+  "LBSPINB1XXX": {
+   "address": "203, The Empire Business Centre, Empire Complex 414",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "335800B9H9JNUPPJB787",
+   "name": "LEHMAN BROTHERS SECURITIES PRIVATE LIMITED"
+  },
+  "LKPCINB1XXX": {
+   "address": "203, EMBASSY CENTRE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800KYDEHRDWMPT458",
+   "name": "LKP FINANCE LIMITED"
+  },
+  "LKSSINB1XXX": {
+   "address": "203, EMBASSY CENTRE,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358005XRAM8XUJYLQ12",
+   "name": "LKP SECURITIES LIMITED"
+  },
+  "LMSPINB1XXX": {
+   "address": "VIRAJ BUILDING S.V ROAD KHAR -WEST 124",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "984500A474E2E3B0DG90",
+   "name": "LATIN MANHARLAL SECURITIES PRIVATE LIMITED"
+  },
+  "MAHBINBBXXX": {
+   "address": "LOKMANGAL",
+   "city": "PUNE",
+   "country": "IN",
+   "lei": "3358006F5LXCNN65HW12",
+   "name": "BANK OF MAHARASHTRA"
+  },
+  "MAPKINB1XXX": {
+   "address": "1ST FLOOR, TOWER 4, EQUINOX BUSINESS PARK, LBS MARG, OFF BKC, KURLA (WEST),, NA, MUMBAI CITY, MUMBAI",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358005X9ENMC38D7718",
+   "name": "MIRAE ASSET CAPITAL MARKETS (INDIA) PRIVATE LIMITED"
+  },
+  "MCSXINB1XXX": {
+   "address": "205(A), 2ND FLOOR,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358002YCEYDX7UK4352",
+   "name": "METROPOLITAN STOCK EXCHANGE OF INDIA LIMITED"
+  },
+  "MEEQINB1XXX": {
+   "address": "903, Lodha Supremus, Dr. E. Moses Road, Worli Naka",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "894500T104WTUAJRSI60",
+   "name": "MEHTA EQUITIES PRIVATE LIMITED"
+  },
+  "MHCBINBBXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MKFSINB2XXX": {
+   "address": "501, Heritage plaza, J P Road, Andheri west",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "894500FV37AAOPD6DQ75",
+   "name": "Mangal Keshav Financial Services LLP"
+  },
+  "MOOSINB1XXX": {
+   "address": "MOTILAL OSWAL TOWER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "2549005ASA9TUACEW325",
+   "name": "MOTILAL OSWAL SECURITIES LTD"
+  },
+  "MOSVINB1XXX": {
+   "address": "UNIT NO. 303, TOWER A, PENINSULA BUSINESS PARK GANPAT RAO KADAM MARG, LOWER PAREL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "9845000921051ED18946",
+   "name": "MONEYBEE SECURITIES PRIVATE LIMITED"
+  },
+  "MSCIINBBXXX": {
+   "address": "1, 9, SIR VITHALDAS THACKERSEY COMMERCIAL COMPLEX, MAHARASTRA CHAMBER OF COMMERCE LANE, FORT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358002SOIN1KGBDN953",
+   "name": "THE MAHARASHTRA STATE CO-OPERATIVE BANK LTD"
+  },
+  "MSFCIN52XXX": {
+   "address": "NO 25, THIRD STREET, ABHIRAMAPURAM",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "549300QQN4L60N5ZNP62",
+   "name": "MSE FINANCIAL SERVICES LIMITED"
+  },
+  "MSGFINAAXXX": {
+   "address": "BIFC, 1101, 11TH FLR",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "549300HJQPMYW2PURA72",
+   "name": "MORGAN STANLEY FUND ADVISOR IFSC PRIVATE LIMITED"
+  },
+  "MSGIINAAXXX": {
+   "address": "BIFC, 1101, 11TH FLR",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "549300R7W2KTE2IYTR23",
+   "name": "MORGAN STANLEY IFSC FUND"
+  },
+  "MSHQINBBXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "MSIPINB1XXX": {
+   "address": "B 402, 4TH FLOOR, BUSINESS SQUARE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "9845000A1D37Q811X574",
+   "name": "MATA SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "MSIVINB1XXX": {
+   "address": "92, Level 9, 2 North Avenue, Maker Maxity, Bandra Kurla Complex",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300S34RQ8CV99Y430",
+   "name": "MACQUARIE CAPITAL SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "MSMBINBXXXX": {
+   "address": "Altimus, Level 39 & 40",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "OYO6KC46QF54MHNL5D43",
+   "name": "MORGAN STANLEY INDIA COMPANY PRIVATE LIMITED"
+  },
+  "MSPDINB4XXX": {
+   "address": "Altimus, Level 39 & 40",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "9G2GJRT7BRGD6ZNJFT50",
+   "name": "MORGAN STANLEY INDIA PRIMARY DEALER PRIVATE LIMITED"
+  },
+  "NACFINDDXXX": {
+   "address": "서울특별시 중구 통일로 120 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GSDJCW3LKJBD20",
+   "name": "농협은행 주식회사"
+  },
+  "NBADINBBXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NEQPINB1XXX": {
+   "address": "B-2, 301 MARATHON INNOVA 3RD FLOOR, OFF. GANPATRAO KADAM MARG LOWER PAREL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358005A2DK6JFRMDC64",
+   "name": "NIRMAL BANG EQUITIES PRIVATE LIMITED"
+  },
+  "NESRINB1XXX": {
+   "address": "Unit No. 803-804A, 8th Floor, X-Change Plaza",
+   "city": "Gandhinagar",
+   "country": "IN",
+   "lei": "335800UYCR4R9TZ1KF37",
+   "name": "MONARCH NETWORTH CAPITAL LIMITED"
+  },
+  "NEWGINB1XXX": {
+   "address": "UNIT NO. 1409, 14TH FLOOR, G BLOCK",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300ZW1JDJ8MC0BG34",
+   "name": "NEWEDGE BROKER INDIA PRIVATE LIMITED"
+  },
+  "NFAEINB1XXX": {
+   "address": "Ceejay House, Level 11, Plot F",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900GRE90YJZDO4Q71",
+   "name": "NOMURA FINANCIAL ADVISORY AND SECURITIES (INDIA) PRIVATE LIMITED"
+  },
+  "NFIEINB1XXX": {
+   "address": "Ceejay House, 11th Level",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "335800QFR6AM34FHIC10",
+   "name": "NOMURA FIXED INCOME SECURITIES LIMITED"
+  },
+  "NICCINBBXXX": {
+   "address": "UNIT 1202, BRIGADE INTERNATIONAL FINANCIAL CENTRE",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "3358008BK48AHRZV4U98",
+   "name": "NSE IFSC CLEARING CORPORATION LIMITED"
+  },
+  "NISCINB1XXX": {
+   "address": "1401-1402, DALAL STREET COMMERCIAL CO-OP SOC LTD",
+   "city": "GANDHINAGAR",
+   "country": "IN",
+   "lei": "335800SLROFZRVI2TW92",
+   "name": "NIRPAN SECURITIES PRIVATE LIMITED"
+  },
+  "NKGSINBBXXX": {
+   "address": "GROUND FLOOR, 361, LAXMI SADAN, V P ROAD",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800SM3MDMBJGC2354",
+   "name": "NKGSB CO-OPERATIVE BANK LIMITED"
+  },
+  "NOSCINBBXXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NPCIINB1XXX": {
+   "address": "1001A, B WING, 10TH FLOOR,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800EM367P4IFA3341",
+   "name": "NATIONAL PAYMENTS CORPORATION OF INDIA"
+  },
+  "NSDLINB1XXX": {
+   "address": "301, 3RD FLOOR, NAMAN CHAMBERS,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800NFZPTMGTPAHE42",
+   "name": "NATIONAL SECURITIES DEPOSITORY LIMITED"
+  },
+  "NSPVINB2XXX": {
+   "address": "B-2 302,MARATHON INNOVA,GANPATRAO KADAM MARG PENINSULA CORPORATE PARK LOWER PAREL WEST",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800DSHNZCDC1AFE61",
+   "name": "NIRMAL BANG SECURITIES PRIVATE LIMITED"
+  },
+  "OFCLINBBXXX": {
+   "address": "4A, TECHNOPOLIS SECTOR 54",
+   "city": "GURGAON",
+   "country": "IN",
+   "lei": "335800J1ILMSBCCPKE83",
+   "name": "ORBIS FINANCIAL CORPORATION LIMITED"
+  },
+  "ORSPINB1XXX": {
+   "address": "1/1E, FIRST FLOOR, EAST PATEL NAGAR,",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800S97EUL93D26X41",
+   "name": "INDIABULLS SECURITIES LIMITED"
+  },
+  "OSBPINB1XXX": {
+   "address": "301-A, POONAM CHAMBERS, B WING, 3RD FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358006PZ551KNHESY62",
+   "name": "OHM STOCK BROKER PRIVATE LIMITED"
+  },
+  "PAPVIN51XXX": {
+   "address": "VANGUARD HOUSE, NO. 48",
+   "city": "Chennai",
+   "country": "IN",
+   "lei": "9845008FACQ404CA2D28",
+   "name": "PATERSON SECURITIES PRIVATE LIMITED"
+  },
+  "PHIRINB1XXX": {
+   "address": "No. 1, 18th Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "2549002HC6KJWQ8JJ892",
+   "name": "PhillipCapital (India) Private Limited"
+  },
+  "PMCBINBBADH": {
+   "address": "UNIT NO. 1201, 1202 & 1203, 12TH FLOOR ANSAL BHAWAN,16, K.G. MARG",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800A2B2MTFVQEWJ95",
+   "name": "UNITY SMALL FINANCE BANK LIMITED"
+  },
+  "PMCBINBBXXX": {
+   "address": "UNIT NO. 1201, 1202 & 1203, 12TH FLOOR ANSAL BHAWAN,16, K.G. MARG",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800A2B2MTFVQEWJ95",
+   "name": "UNITY SMALL FINANCE BANK LIMITED"
+  },
+  "PNBGINDDXXX": {
+   "address": "5 SANSAD MARG",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800LD4MVSKJDWTR77",
+   "name": "PNB GILTS LIMITED"
+  },
+  "PPFSINB1XXX": {
+   "address": "81/82, 8TH FLOOR, SAKHAR BHAVAN, RAMNATH GOENKA MARG,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800FFX85PEPYBCN28",
+   "name": "PARAG PARIKH FINANCIAL ADVISORY SERVICES LIMITED"
+  },
+  "PRAHINB1XXX": {
+   "address": "3RD FLOOR, SADHANA HOUSE, 570 P.B. MARG, BEHIND MAHINDRA TOWER, WORLI,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800K4N2RBFVVKTC52",
+   "name": "PRABHUDAS LILLADHER PRIVATE LIMITED"
+  },
+  "PRSPINB1XXX": {
+   "address": "701, LODHA SUPREMUS",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358008OGS8BB6G9FO07",
+   "name": "PRANAV SECURITIES PRIVATE LIMITED"
+  },
+  "PSIBINBBXXX": {
+   "address": "BANK HOUSE, 7TH FLOOR, 21 RAJENDRA PLACE NEW DELHI",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800SUILZU95L98637",
+   "name": "PUNJAB & SIND BANK"
+  },
+  "PUNBINBBXXX": {
+   "address": "CORPORATE OFFICE",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800LE3GBR6I412V82",
+   "name": "PUNJAB NATIONAL BANK"
+  },
+  "QNBAINBBXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "RATNINBBXXX": {
+   "address": "SHAHUPURI",
+   "city": "KOLHAPUR",
+   "country": "IN",
+   "lei": "335800JQTGMLAAQL1F37",
+   "name": "RBL BANK LIMITED"
+  },
+  "RBISINBBIDM": {
+   "address": "RESERVE BANK OF INDIA,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800IV7VCDQGIOI391",
+   "name": "RESERVE BANK OF INDIA"
+  },
+  "RBISINBBXXX": {
+   "address": "RESERVE BANK OF INDIA,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800IV7VCDQGIOI391",
+   "name": "RESERVE BANK OF INDIA"
+  },
+  "REILINBBXXX": {
+   "address": "3 RD FLOORMAKER CHAMBER IV 222 NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493003UOETFYRONLG31",
+   "name": "RELIANCE INDUSTRIES LIMITED"
+  },
+  "REVOINB2XXX": {
+   "address": "Unit No. 11B114, WeWork Enam Sambhav, C - 20, G Block Rd, G Block BKC, Bandra Kurla Complex, Bandra(East), Mumbai, Mumbai, Maharashtra, India",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800W4DIUIGIKRBL21",
+   "name": "REVOLUT FOREX INDIA PRIVATE LIMITED"
+  },
+  "ROSPINB1XXX": {
+   "address": "154-C, MITTAL COURT NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800Q1CM5EK4U8OI97",
+   "name": "ROSY BLUE SECURITIES PRIVATE LIMITED."
+  },
+  "RSERINB1XXX": {
+   "address": "11TH FLOOR, R-TECH IT PARK, NIRLON COMPOND, OFF. WESTERN EXPRESS HIGHWAY, GOREGAON (EAST),",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800QEMFKY8BFWBO72",
+   "name": "INDUSIND SECURITIES LIMITED"
+  },
+  "RSSUINB1XXX": {
+   "address": "801 TO 804 WING A BUILDING NO 3INSPIRE BKC G BLOCK BANDRA EAST",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358002Y23HZBJW49C38",
+   "name": "NUVAMA WEALTH MANAGEMENT LIMITED"
+  },
+  "SABRINDDXXX": {
+   "address": "улица Вавилова, дом 19",
+   "city": "Москва",
+   "country": "RU",
+   "lei": "549300WE6TAF5EEWQS81",
+   "name": "Публичное акционерное общество \"Сбербанк России\""
+  },
+  "SAIDINB2XXX": {
+   "address": "LEVEL 3A, 4TH FLOOR, FIRST INTERNATIONAL FINANCIAL CENTRE, PLOT NOS C-54 AND C-55, G BLOCK, NEAR CBI OFFICE, BANDRA KURLA COMPLEX, BANDRA (EAST), VIDYANAGARI,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800CEY6DBS3RZJJ32",
+   "name": "SANFORD C. BERNSTEIN (INDIA) PRIVATE LIMITED"
+  },
+  "SBIFINBBXXX": {
+   "address": "9TH FLOOR, CRESCENZO, C-38 & 39",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ES69GBGRRH7193",
+   "name": "SBI FUNDS MANAGEMENT LIMITED"
+  },
+  "SBININBBXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBSEINB1XXX": {
+   "address": "12TH FLOOR, UNIT NO. - 1201, B - WING, MARATHON FUTUREX, MAFATLAL MILL COMPOUND, N. M. JOSHI MARG, LOWER PAREL,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358003VKBXK6Z9KIQ13",
+   "name": "SBICAP SECURITIES LIMITED"
+  },
+  "SBSGINBBXXX": {
+   "address": "B-WING, JEEVAN SEVA, ANNEXE BUILDING GROUND FLOOR, S. V. ROAD, SANTACRUZ (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800F6EBRNF6L3Y962",
+   "name": "SBI-SG GLOBAL SECURITIES SERVICES PRIVATE LIMITED"
+  },
+  "SCBLINBBXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCDIIN51XXX": {
+   "address": "EA CHAMBERS TOWER II, NO 49, 50, 5TH FLOOR, WHITES ROAD,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "33580037I4RSP4981K70",
+   "name": "SPARK INSTITUTIONAL EQUITIES PRIVATE LIMITED"
+  },
+  "SEBOINB1XXX": {
+   "address": "C-4-A, SEBI BHAVAN, G BLOCK, BANDRA KURLA COMPLEX, BANDRA EAST MUMBAI SUBURBAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800MLIGJVTSM56G40",
+   "name": "SECURITIES AND EXCHANGE BOARD OF INDIA"
+  },
+  "SECTIND1XXX": {
+   "address": "6TH FLOOR, DLF CENTRE, SANSAD MARG",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800R9XILUYSTFDA59",
+   "name": "SAMSUNG INDIA ELECTRONICS PRIVATE LIMITED"
+  },
+  "SESIINB1XXX": {
+   "address": "101 A, 10TH FLOOR, MITTAL COURT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800M21UWOAMOHOW98",
+   "name": "ARETE SECURITIES LIMITED"
+  },
+  "SFSVINB1XXX": {
+   "address": "12 HOMJI STREET FORT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800LPGT7MFV9WNG05",
+   "name": "SUSHIL FINANCIAL SERVICES PRIVATE LIMITED"
+  },
+  "SGSEINB2XXX": {
+   "address": "PENINSULA BUSINESS PARK",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300JOY5AOTCRJCO70",
+   "name": "SOCIETE GENERALE SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "SHBKINBBXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SHRKINB1XXX": {
+   "address": "1ST FLOOR TOWER NO 3 EQUINOX BUSINESS PARK",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800YIE6ZAC5F6VU41",
+   "name": "SHAREKHAN LIMITED"
+  },
+  "SHSBINB1XXX": {
+   "address": "7th Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900XWK81ULQY0IE29",
+   "name": "JM Financial Limited"
+  },
+  "SHTSINB1XXX": {
+   "address": "6/2 Bouna Casa, 1st Floor, Sir P. M. Road, Fort",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "9845001051B7P7957C43",
+   "name": "SHREE STOCKVISION SECURITIES LIMITED"
+  },
+  "SIDBINBBXXX": {
+   "address": "SIDBI TOWER",
+   "city": "LUCKNOW",
+   "country": "IN",
+   "lei": "3358003NTGA2D7D31E14",
+   "name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA"
+  },
+  "SIHBINC1XXX": {
+   "address": "SHRIRAM HOUSE , NO.4, BURKIT ROAD, T.NAGAR",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800OF4W3IDWNJL923",
+   "name": "SHRIRAM INSIGHT SHARE BROKERS LIMITED"
+  },
+  "SIPOIND1XXX": {
+   "address": "8TH FLOOR, TOWER-C, DLF CYBER GREENS,",
+   "city": "GURGAON",
+   "country": "IN",
+   "lei": "335800QBE148SHV37295",
+   "name": "SAMSUNG C&T INDIA PRIVATE LIMITED"
+  },
+  "SKYDINB2XXX": {
+   "address": "INDIQUBE SERENITY, PHASE 2, 31",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "2549002LXBY6U72Z6629",
+   "name": "SKYDO TECHNOLOGIES PRIVATE LIMITED"
+  },
+  "SMBCINDDXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMGSINB1XXX": {
+   "address": "11/6B, SHANTI CHAMBER PUSA ROAD",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800HLTL4M1CE2VP40",
+   "name": "SMC GLOBAL SECURITIES LIMITED"
+  },
+  "SMSEINC1XXX": {
+   "address": "VAIBHAV4 LEE ROAD",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "2549008NVZNTKVX87256",
+   "name": "SMIFS LIMITED"
+  },
+  "SOININ55XXX": {
+   "address": "SIB HOUSE",
+   "city": "THRISSUR",
+   "country": "IN",
+   "lei": "3358003CCMTPZUJOKC45",
+   "name": "THE SOUTH INDIAN BANK LIMITED"
+  },
+  "SRCBINBBAND": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBBKC": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBCBB": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBFRT": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBGHT": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBKAL": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBMRL": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBNPT": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBOSB": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBTRS": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SRCBINBBXXX": {
+   "address": "SARASWAT BANK BHAVAN",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004XZ5GSB1CB9E84",
+   "name": "SARASWAT CO-OPERATIVE BANK LTD"
+  },
+  "SSBIINB1XXX": {
+   "address": "1202, 12th Floor, First International Financial Centre, G Block",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300WFG8RENRBOKH88",
+   "name": "CITIGROUP GLOBAL MARKETS INDIA PRIVATE LIMITED"
+  },
+  "SSBVINB1XXX": {
+   "address": "2, FLOOR 1ST , PLOT 66, HAJI KASAM BUILDING,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800UDMX1RG62XMH04",
+   "name": "SPS SHARE BROKERS PRIVATE LIMITED"
+  },
+  "SSKIINB1XXX": {
+   "address": "PG 1 Ground Floor",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900RLWHMAL7ELC872",
+   "name": "DAM CAPITAL ADVISORS LIMITED"
+  },
+  "STCBINBXXXX": {
+   "address": "101, RAHEJA CENTRE",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800X9LPH6HZ1Y9R82",
+   "name": "SBM BANK (INDIA) LIMITED"
+  },
+  "SVCBINBBXXX": {
+   "address": "4TH FLOOR, 4, SVC TOWER,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300OM47Z0Z2E7XU45",
+   "name": "SVC CO-OPERATIVE BANK LTD"
+  },
+  "SYSTINB1XXX": {
+   "address": "THE CAPITAL, \"A\" WING, 6TH FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493006JRVXDJZOHAC02",
+   "name": "SYSTEMATIX SHARES AND STOCKS (INDIA) LIMITED"
+  },
+  "TCILINBBXXX": {
+   "address": "11TH FLOOR, MARATHON FUTUREX, NM JOSHI MARG, LOWER PAREL EAST, MUMBAI",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358004YCPVBO1VKE410",
+   "name": "THOMAS COOK (INDIA) LIMITED"
+  },
+  "TFCSINB1XXX": {
+   "address": "109/110, BALARAMA, 1ST FLOOR, VILLAGE PARIGKHARI, BANDRA KURLA COMPLEX, BANDRA [EAST], MUMBAI",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358001RQFGNKXE1IW14",
+   "name": "TRUST FINANCIAL CONSULTANCY SERVICES PRIVATE LIMITED"
+  },
+  "TJSKINBBXXX": {
+   "address": "GR,1ST,2ND FLOOR, TJSB HOUSE, PLOT NO. 5B, TJSB HOUSE, ROAD NO 2, WAGLE INDUSTRIAL ESTATE, THANE, MA",
+   "city": "THANE",
+   "country": "IN",
+   "lei": "335800RBBCLBCQHBEK54",
+   "name": "TJSB SAHAKARI BANK LTD"
+  },
+  "TMBLINBBXXX": {
+   "address": "57,VICTORIA EXTENSION ROAD",
+   "city": "TUTICORIN",
+   "country": "IN",
+   "lei": "335800AYAN6LJY14L887",
+   "name": "TAMILNAD MERCANTILE BANK LIMITED"
+  },
+  "TMCSINB1XXX": {
+   "address": "BANDRA LIBERTY CO OP SOC LTD, 98-B HILL ROAD BANDRA WEST",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ADPAMMCPMB1T90",
+   "name": "TRIVENI MANAGEMENT CONSULTANCY SERVICES LIMITED"
+  },
+  "TPBKINAAXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TPRSINB2XXX": {
+   "address": "51/65, RAJBAUG ESTATE, 1ST FLOOR",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "984500CE7F3C41D9FF04",
+   "name": "TRANSPURE SOLUTIONS PRIVATE LIMITED"
+  },
+  "TRBIINBBXXX": {
+   "address": "ONE WORLD CENTER, 19TH FLOOR, TOWER 2A&2B, SENAPATI BAPAT MARG, LOWER PAREL",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800Z2E3HE6O4MLT96",
+   "name": "TRANSUNION CIBIL LIMITED"
+  },
+  "UBININBBXXX": {
+   "address": "UNION BANK BUILDING CENTRAL OFFICE 239 BACKBAY RECLAMATION POST BOX NO.93A NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493000P4HD6132SQ711",
+   "name": "UNION BANK OF INDIA"
+  },
+  "UCBAINBBXXX": {
+   "address": "10, BIPLABI TRAILOKYA MAHARAJ",
+   "city": "SARANI",
+   "country": "IN",
+   "lei": "549300LJX4CMNFEQEJ54",
+   "name": "UCO BANK"
+  },
+  "UJSFINBBXXX": {
+   "address": "GRAPE GARDEN, NO. 27, 3RD \"A\" CROSS,",
+   "city": "BANGALORE",
+   "country": "IN",
+   "lei": "335800D9P5CCZUX4X552",
+   "name": "UJJIVAN SMALL FINANCE BANK LIMITED"
+  },
+  "ULSVINB1XXX": {
+   "address": "1119/1120, STOCK EXCHANGE TOWERS",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "984500CAA0841DG75473",
+   "name": "ULJK FINANCIAL SERVICES PRIVATE LIMITED"
+  },
+  "UOVBINBBXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "USININB1XXX": {
+   "address": "ONLOOKER BUILDING 1ST FLOOR, ROOM NO.7 & 8 SIR P.M.ROAD FORT,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800XYNVSEZQPIWQ07",
+   "name": "DHAMM STEEL SERVICES PRIVATE LIMITED"
+  },
+  "USIPINB1XXX": {
+   "address": "Level 2, 3, North Avenue",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "549300TVEJCTJLRAKC65",
+   "name": "UBS SECURITIES INDIA PRIVATE LIMITED"
+  },
+  "UTSEINB1XXX": {
+   "address": "12TH FLOOR, CRESCENZO BUSINESS DISTRICT, C-38/39, G-BLOCK",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "54930024GANZB8ISDK66",
+   "name": "STANDARD CHARTERED SECURITIES (INDIA) LIMITED"
+  },
+  "VCKSINC1XXX": {
+   "address": "16 INDIA EXCHANGE PLACE",
+   "city": "KOLKATA",
+   "country": "IN",
+   "lei": "335800ZJP6F2CWT6JW24",
+   "name": "VCK SHARE & STOCK BROKING SERVICES LIMITED"
+  },
+  "VSIPINB1XXX": {
+   "address": "Embassy Techzone,9th floor, 1.3 Congo Building, Rajiv Gandhi Infotech Park,Hinjewadi Phase - II",
+   "city": "Pune",
+   "country": "IN",
+   "lei": "529900QKSD246D03T532",
+   "name": "VOLKSWAGEN GROUP DIGITAL SOLUTIONS PRIVATE LIMITED"
+  },
+  "VTBRINDDXXX": {
+   "address": "FIRST FLOOR, HINDUSTAN TIMES HOUSE, 18-20, KASTURBA GANDHI MARG, CONNAUGHT PLACE, CENTRAL DELHI",
+   "city": "NEW DELHI",
+   "country": "IN",
+   "lei": "335800LW6BBDNFASPG17",
+   "name": "VTB BANK (PUBLIC JOINT-STOCK COMPANY)"
+  },
+  "WAFRINB1XXX": {
+   "address": "205A, HARI CHAMBERS, S B MARG, FORT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "3358009JZZ79K4V5KZ80",
+   "name": "WALLFORT FINANCIAL SERVICES LIMITED"
+  },
+  "WFSPINB1XXX": {
+   "address": "2nd floor, D.J House, Old Nagar Das Road, Andheri east",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "254900SU7TCOIQA30G50",
+   "name": "WILSON FINANCIAL SERVICES PRIVATE LIMITED"
+  },
+  "WOBPINB1XXX": {
+   "address": "1201, 12th Floor, B Wing, 81 Crest",
+   "city": "Mumbai",
+   "country": "IN",
+   "lei": "9845008E455SC0EABE46",
+   "name": "WOODSTOCK BROKING PRIVATE LIMITED"
+  },
+  "XNSEINB1XXX": {
+   "address": "EXCHANGE PLAZA, C-1, BLOCK - G, BANDRA KURLA COMPLEX, BANDRA - EAST,",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800NLY5HYW9I7YE03",
+   "name": "NATIONAL STOCK EXCHANGE OF INDIA LIMITED"
+  },
+  "YESBINBBXXX": {
+   "address": "YES BANK HOUSE OFF WESTERN EXPRESS HIGHWAY SANTACRUZ (EAST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800X6WKDDXJUSFZ86",
+   "name": "YES BANK LIMITED"
+  },
+  "YESNINB1XXX": {
+   "address": "2ND FLOOR, NORTH SIDE, YES BANK HOUSE, OFF WEH",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ZDQXYYOPQFTW34",
+   "name": "YES SECURITIES (INDIA) LIMITED"
+  },
+  "ZESCINB1XXX": {
+   "address": "3RD FLOOR,VAMSEE ESTATES,",
+   "city": "HYDERABAD",
+   "country": "IN",
+   "lei": "3358007VZDCENDPAUB06",
+   "name": "ZEN SECURITIES LIMITED"
+  }
+ },
+ "country": "IN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

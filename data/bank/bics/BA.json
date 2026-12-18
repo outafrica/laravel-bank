@@ -1,0 +1,147 @@
+{
+ "bics": {
+  "ABSBBA22XXX": {
+   "address": "ul. Zmaja od Bosne broj 7",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "529900II9UW65S2XHJ20",
+   "name": "Sparkasse Bank dd Bosna i Hercegovina"
+  },
+  "BLBABA22XXX": {
+   "address": "MARIJE BURSAC 7",
+   "city": "BANJA LUKA",
+   "country": "BA",
+   "lei": "5493008EK06BBQGICG76",
+   "name": "UNICREDIT BANK A.D. BANJA LUKA"
+  },
+  "CBBSBA22XXX": {
+   "address": "Marsala Tita 25",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "485100KDTYSTDG8BYL71",
+   "name": "CENTRALNA BANKA BIH (Central Bank of Bosnia and Herzegovina)"
+  },
+  "HAABBA22XXX": {
+   "address": "SARAJEVO-NOVI GRAD, SARAJEVO DIO, UL. TRG SOLIDARNOSTI BR. 12",
+   "city": "SARAJEVO",
+   "country": "BA",
+   "lei": "5493006WFU44PJYFCD18",
+   "name": "ADDIKO BANK D.D. SARAJEVO"
+  },
+  "HAABBA2BXXX": {
+   "address": "Saint Sava Avenue number 13",
+   "city": "Banja Luka",
+   "country": "BA",
+   "lei": "54930015EZHLE41YBI85",
+   "name": "Addiko Bank a.d. Banja Luka"
+  },
+  "IBBHBA22XXX": {
+   "address": "Igmanska 1",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "529900W8QMYY84SG2E11",
+   "name": "Razvojna banka Federacije Bosne i Hercegovine"
+  },
+  "IKBZBA2XXXX": {
+   "address": "Trg Medunarodnog Prijateljstva Br. 25",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "984500A36B4U900D8023",
+   "name": "ASA BANKA DIONIČKO DRUŠTVO SARAJEVO"
+  },
+  "KINBBA22XXX": {
+   "address": "Tone Hrovata bb",
+   "city": "VELIKA KLADUŠA",
+   "country": "BA",
+   "lei": "747800U07EOV29XOZL22",
+   "name": "Komercijalno-investiciona banka d.d. Velika Kladuša"
+  },
+  "KOBBBA22XXX": {
+   "address": "Ulica Jevrejska 69",
+   "city": "Banja Luka",
+   "country": "BA",
+   "lei": "485100V535F1N3LWL094",
+   "name": "Banka Poštanska štedionica, a.d., Banja Luka"
+  },
+  "MEBBBA22XXX": {
+   "address": "ul. Franca Lehara bb",
+   "city": "Sarajevo-Centar",
+   "country": "BA",
+   "lei": "52990092DWWI7DDHPB12",
+   "name": "ProCredit Bank d.d. Sarajevo"
+  },
+  "NOBIBA22XXX": {
+   "address": "KRALJA ALFONSA XIII 37A",
+   "city": "BANJA LUKA",
+   "country": "BA",
+   "lei": "5493007C9QKR73NU2B46",
+   "name": "NOVA BANKA A.D."
+  },
+  "PAVLBA22XXX": {
+   "address": "Ivana Franje Jukića 1",
+   "city": "Banja Luka",
+   "country": "BA",
+   "lei": "5299000J0T304H8S6464",
+   "name": "Naša Banka a.d. Banja Luka"
+  },
+  "PBSCBA22XXX": {
+   "address": "ul. Obala Kulina bana broj 18",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "48510000T82HWHMCVN53",
+   "name": "PRIVREDNA BANKA SARAJEVO d.d. SARAJEVO"
+  },
+  "RAZBBA22XXX": {
+   "address": "Ulica Milana Tepića 4",
+   "city": "Banja Luka",
+   "country": "BA",
+   "lei": "48510000LGSBKZAL3U79",
+   "name": "\"NLB Banka\" a.d. Banja Luka"
+  },
+  "RZBABA2SXXX": {
+   "address": "ul. Zmaja od Bosne bb",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "529900CEJZKMQ4AKBF28",
+   "name": "RAIFFEISEN BANK DIONIČARSKO DRUŠTVO BOSNA I HERCEGOVINA"
+  },
+  "SABRBA2BXXX": {
+   "address": "Jevrejska 71",
+   "city": "Banja Luka",
+   "country": "BA",
+   "lei": "529900OW4G8NIRUOFT64",
+   "name": "Atos bank a.d. Banja Luka"
+  },
+  "TBTUBA22XXX": {
+   "address": "Koševo 3",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "48510000LKZC6WPHWF36",
+   "name": "NLB Banka d.d., Sarajevo"
+  },
+  "UBKSBA22XXX": {
+   "address": "ul. Hamdije Kreševljakovića br. 19",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "5299002JVIAEI4GNAG92",
+   "name": "UNION BANKA d.d. SARAJEVO"
+  },
+  "UNCRBA22XXX": {
+   "address": "KARDINALA STEPINCA BB.",
+   "city": "MOSTAR",
+   "country": "BA",
+   "lei": "549300RGT0JMDJZKVG34",
+   "name": "UNICREDIT BANK D.D."
+  },
+  "UPBKBA22XXX": {
+   "address": "ul.Milana Preloga br.12 A",
+   "city": "Sarajevo",
+   "country": "BA",
+   "lei": "549300IUOQXDZBVFHK88",
+   "name": "Intesa Sanpaolo banka d.d. Bosna i Hercegovina"
+  }
+ },
+ "country": "BA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

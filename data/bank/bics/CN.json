@@ -1,0 +1,4375 @@
+{
+ "bics": {
+  "ABOCCNBJXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ADBNCNBJXXX": {
+   "address": "西城区月坛北街甲2号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1020311000158",
+   "name": "中国农业发展银行"
+  },
+  "AINFCNBJXXX": {
+   "address": "亚洲基础设施投资银行总部",
+   "city": "北京",
+   "country": "CN",
+   "lei": "25490065OSV2524LCR32",
+   "name": "Asian Infrastructure Investment Bank"
+  },
+  "AIRCCNBJXXX": {
+   "address": "1ST FLOOR-9TH FLOOR 101, BUILDING 1, 30 TIANZHU ROAD",
+   "city": "BEIJING",
+   "country": "CN",
+   "lei": "213800I9TWC9K22N4502",
+   "name": "中国国际航空股份有限公司"
+  },
+  "AJCBCNBHXXX": {
+   "address": "安吉县昌硕街道昌硕东路1号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1264833000078",
+   "name": "浙江安吉农村商业银行股份有限公司"
+  },
+  "ANZBCNSHXXX": {
+   "address": "UNIT D, E, F 17TH FLOOR",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "549300VL8GRXJQGJCL77",
+   "name": "澳大利亚和新西兰银行（中国）有限公司"
+  },
+  "ARABCNSHXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "AWRCCNB2XXX": {
+   "address": "无为县人民广场北侧",
+   "city": "芜湖市",
+   "country": "CN",
+   "lei": "300300C1158534000018",
+   "name": "安徽无为农村商业银行股份有限公司"
+  },
+  "BARCCNSHXXX": {
+   "address": "陆家嘴环路1233号汇亚大厦3101，3102B",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "3003002TROKQ45Q3FL78",
+   "name": "英国巴克莱银行有限公司上海分行"
+  },
+  "BBVACNSHXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCITCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区银城中路501号5601、5606、5607和5608室",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1073231000031",
+   "name": "意大利联合圣保罗银行股份有限公司上海分行"
+  },
+  "BEASCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区花园石桥路66号23楼、25楼、26楼、27楼、28楼、37楼、38楼（名义楼层26楼，28楼、29楼、30楼、31楼、41楼、42楼）",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1050231004984",
+   "name": "东亚银行（中国）有限公司"
+  },
+  "BEZHCNB1XXX": {
+   "address": "北京市海淀区丰豪东路9号院2号楼3层2单元301-306,4层至10层2单元",
+   "city": "海淀区",
+   "country": "CN",
+   "lei": "300300C1380411000059",
+   "name": "北京中关村银行股份有限公司"
+  },
+  "BGFOCNSHXXX": {
+   "address": "区中国（上海）自由贸易试验区世博大道1859号1号楼9楼",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "3003006P7U6XMWQ1H258",
+   "name": "宝钢集团财务有限责任公司"
+  },
+  "BGSCCNB1XXX": {
+   "address": "金融大街7号-4至19层101内18层1802单元",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493006J69H2XC7C7245",
+   "name": "北京高盛顾问有限公司"
+  },
+  "BHBCCNBTXXX": {
+   "address": "自贸试验区（空港经济区）西三道158号金融中心1号楼",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "300300C1104912000087",
+   "name": "天津滨海农村商业银行股份有限公司"
+  },
+  "BHLDCNBDXXX": {
+   "address": "市龙港区龙湾大街33号",
+   "city": "葫芦岛市",
+   "country": "CN",
+   "lei": "300300C1082121000076",
+   "name": "葫芦岛银行股份有限公司"
+  },
+  "BHRCCNB1XXX": {
+   "address": "临河区西环办金川大道东侧",
+   "city": "巴彦淖尔市",
+   "country": "CN",
+   "lei": "300300C1248815000041",
+   "name": "巴彦淖尔河套农村商业银行股份有限公司"
+  },
+  "BHRVCNB1XXX": {
+   "address": "南华园二区甲41号楼",
+   "city": "怀柔区",
+   "country": "CN",
+   "lei": "300300C1138411000042",
+   "name": "北京怀柔融兴村镇银行有限责任公司"
+  },
+  "BJCNCNBJXXX": {
+   "address": "西城区金融大街甲17号首层",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1080211000042",
+   "name": "北京银行股份有限公司"
+  },
+  "BKCHCNBJXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKFSCNBFXXX": {
+   "address": "沈抚示范区芳庭街7号",
+   "city": "抚顺市",
+   "country": "CN",
+   "lei": "300300C1081221000029",
+   "name": "抚顺银行股份有限公司"
+  },
+  "BKGZCNBNXXX": {
+   "address": "赣江源大道26号",
+   "city": "赣州市",
+   "country": "CN",
+   "lei": "300300C1087336000018",
+   "name": "赣州银行股份有限公司"
+  },
+  "BKHDCNBJXXX": {
+   "address": "人民东路508号",
+   "city": "邯郸市",
+   "country": "CN",
+   "lei": "300300C1088813000006",
+   "name": "邯郸银行股份有限公司"
+  },
+  "BKHZCNBHXXX": {
+   "address": "红旗路268号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1092433000042",
+   "name": "湖州银行股份有限公司"
+  },
+  "BKJNCNBJXXX": {
+   "address": "金宇路6号",
+   "city": "济宁市",
+   "country": "CN",
+   "lei": "300300C1089737000084",
+   "name": "济宁银行股份有限公司"
+  },
+  "BKKBCNSHXXX": {
+   "address": "黄浦区中山东一路7号二层B区、C区、三层及四层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1063131000064",
+   "name": "盘谷银行（中国）有限公司"
+  },
+  "BKNBCN2NXXX": {
+   "address": "鄞州区宁东路345号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1092133000091",
+   "name": "宁波银行股份有限公司"
+  },
+  "BKQZCNBZXXX": {
+   "address": "丰泽区云鹿路3号",
+   "city": "泉州市",
+   "country": "CN",
+   "lei": "300300C1082335000021",
+   "name": "泉州银行股份有限公司"
+  },
+  "BKSHCNBJXXX": {
+   "address": "长安区平安北大街28号",
+   "city": "石家庄市",
+   "country": "CN",
+   "lei": "300300C1088513000055",
+   "name": "河北银行股份有限公司"
+  },
+  "BKTWCN22XXX": {
+   "address": "广东省广州市天河区珠江西路5号广州国际金融中心主塔写字楼第2404、2405、2406单元",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "300300RF4TUXNEJ4KP23",
+   "name": "台湾银行股份有限公司广州分行"
+  },
+  "BKTWCNSHXXX": {
+   "address": "南京西路1788号30楼",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1203631000040",
+   "name": "台湾银行股份有限公司上海分行"
+  },
+  "BMCECNSHXXX": {
+   "address": "世纪大道8号上海国金中心办公楼二期49层部分（4901&15-16）室、53层整层、55层整层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1053231000032",
+   "name": "美国银行有限公司上海分行"
+  },
+  "BMRICNSHXXX": {
+   "address": "银城中路501号上海中心大厦4101,4107,4108室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1174531000040",
+   "name": "印度尼西亚曼底利银行有限责任公司上海分行"
+  },
+  "BMZRCNB1XXX": {
+   "address": "区北京市门头沟区永定镇石龙南路8号",
+   "city": "门头沟区",
+   "country": "CN",
+   "lei": "300300C1196111000059",
+   "name": "北京门头沟珠江村镇银行股份有限公司"
+  },
+  "BNPACNSHFTU": {
+   "address": "ROOM 1701-1708, 17TH FLOOR AND ROOM 1804-1807 18TH FLOOR",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "5493006KYU0VX4EBIP66",
+   "name": "法国巴黎银行（中国）有限公司"
+  },
+  "BNPACNSHXXX": {
+   "address": "ROOM 1701-1708, 17TH FLOOR AND ROOM 1804-1807 18TH FLOOR",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "5493006KYU0VX4EBIP66",
+   "name": "法国巴黎银行（中国）有限公司"
+  },
+  "BNYMCNBJXXX": {
+   "address": "北京市西城区金融大街7号英蓝国际金融中心7层729-730室",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300F08D46XN3GM434",
+   "name": "美国纽约梅隆银行有限公司北京分行"
+  },
+  "BOAECNB1XXX": {
+   "address": "基金大樓24樓",
+   "city": "深圳",
+   "country": "CN",
+   "lei": "254900IISXKJ23FRVA82",
+   "name": "博时基金管理有限公司"
+  },
+  "BOCICNS1XXX": {
+   "address": "区银城中路200号中银大厦39层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003007E9G154XL2PS13",
+   "name": "中银国际证券股份有限公司"
+  },
+  "BOFACN3XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOFMCNBJXXX": {
+   "address": "27TH FLOOR, TOWER 3",
+   "city": "BEIJING",
+   "country": "CN",
+   "lei": "P392SPI69NXUSZMACF80",
+   "name": "蒙特利尔银行（中国）有限公司"
+  },
+  "BOGZCNBGXXX": {
+   "address": "观山湖区永昌路9号",
+   "city": "贵阳市",
+   "country": "CN",
+   "lei": "300300C1210952000059",
+   "name": "贵州银行股份有限公司"
+  },
+  "BOJJCNBJXXX": {
+   "address": "濂溪区长虹大道619号",
+   "city": "九江市",
+   "country": "CN",
+   "lei": "300300C1087136000083",
+   "name": "九江银行股份有限公司"
+  },
+  "BOJSCNBNXXX": {
+   "address": "中华路26号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1086832000046",
+   "name": "江苏银行股份有限公司"
+  },
+  "BOJXCNBJXXX": {
+   "address": "南湖区昌盛南路1001号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "300300C1092333000026",
+   "name": "嘉兴银行股份有限公司"
+  },
+  "BOLFCNBLXXX": {
+   "address": "广阳区爱民东道83号新世界中心办公楼大厦C区17号楼5-14层、22层",
+   "city": "廊坊市",
+   "country": "CN",
+   "lei": "300300C1083513000031",
+   "name": "廊坊银行股份有限公司"
+  },
+  "BOTKCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区海阳西路399号前滩时代广场17、18、19、20楼",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1056131000011",
+   "name": "三菱日联银行（中国）有限公司"
+  },
+  "BOTSCNBJXXX": {
+   "address": "路南区建设南路19号唐山新世界中心写字楼5层、21层、22层、23层、24层、26层、27层、28层、29层、30层",
+   "city": "唐山市",
+   "country": "CN",
+   "lei": "300300C1088613000071",
+   "name": "唐山银行股份有限公司"
+  },
+  "BOXNCNBLXXX": {
+   "address": "城西区西关大街130号1号楼",
+   "city": "西宁市",
+   "country": "CN",
+   "lei": "300300C1093363000055",
+   "name": "青海银行股份有限公司"
+  },
+  "BRASCNSHXXX": {
+   "address": "Q SAUN QUADRA 5 BLOCO B TORRE I, II, III",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "QE0Q0253K88YAGNPE356",
+   "name": "BANCO DO BRASIL SA"
+  },
+  "BRCBCNBJXXX": {
+   "address": "月坛南街1号院2号楼",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300C1104311000018",
+   "name": "北京农村商业银行股份有限公司"
+  },
+  "BSCHCNSHXXX": {
+   "address": "银城中路501号73层7301，7304室",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1136231000023",
+   "name": "西班牙桑坦德银行有限公司上海分行"
+  },
+  "BTCBCNBJXXX": {
+   "address": "包头市青山区钢铁大街6号",
+   "city": "包头市",
+   "country": "CN",
+   "lei": "300300C1087615000051",
+   "name": "包商银行股份有限公司"
+  },
+  "BXINCNBJXXX": {
+   "address": "中兴东大街111号",
+   "city": "邢台市",
+   "country": "CN",
+   "lei": "300300C1088913000022",
+   "name": "邢台银行股份有限公司"
+  },
+  "BYDOCNBBXXX": {
+   "address": "葵涌街道延安路一号",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "5299005557VL7ULJ7A69",
+   "name": "比亚迪股份有限公司"
+  },
+  "CABZCNBAXXX": {
+   "address": "高新区高新四路13号1幢1单元10101室",
+   "city": "西安市",
+   "country": "CN",
+   "lei": "300300C1091061000032",
+   "name": "长安银行股份有限公司"
+  },
+  "CBOCCNBCXXX": {
+   "address": "西御街16号",
+   "city": "成都市",
+   "country": "CN",
+   "lei": "30030030JPOKGL9K5418",
+   "name": "成都银行股份有限公司"
+  },
+  "CBXMCNBAXXX": {
+   "address": "思明区湖滨北路101号商业银行大厦",
+   "city": "厦门市",
+   "country": "CN",
+   "lei": "300300C1082435000037",
+   "name": "厦门银行股份有限公司"
+  },
+  "CCBCCNBKXXX": {
+   "address": "建邺区江东中路371号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1144732000095",
+   "name": "彰银商业银行有限公司"
+  },
+  "CCUDCNB2XXX": {
+   "address": "沧源佤族自治县勐懂镇",
+   "city": "临沧市",
+   "country": "CN",
+   "lei": "300300C3202253000092",
+   "name": "沧源佤族自治县农村信用合作联社"
+  },
+  "CDRCCNBCXXX": {
+   "address": "武侯区科华中路88号",
+   "city": "成都市",
+   "country": "CN",
+   "lei": "300300C1258851000087",
+   "name": "成都农村商业银行股份有限公司"
+  },
+  "CHASCNBJXXX": {
+   "address": "金融大街7号英蓝国际金融中心F1907-F1912,F2012B-F2019A单元",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "549300PJGF8BK9XKVB17",
+   "name": "摩根大通银行（中国）有限公司"
+  },
+  "CHBHCNBTXXX": {
+   "address": "海河东路218号",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "549300YB2ARX5DQT4F62",
+   "name": "渤海银行股份有限公司"
+  },
+  "CHCCCNSSXXX": {
+   "address": "岳麓区滨江路53号楷林商务中心B座",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300C1086243000041",
+   "name": "长沙银行股份有限公司"
+  },
+  "CHMCCNBSXXX": {
+   "address": "福田区福田街道福华一路111号",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "30030060IEIMX476KH87",
+   "name": "招商证券股份有限公司"
+  },
+  "CHMFCNB1XXX": {
+   "address": "福田区深南大道7088号",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "3003002I50K4WND3A235",
+   "name": "招商基金管理有限公司"
+  },
+  "CHSPCNS1XXX": {
+   "address": "安立路66号4号楼",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003006CDEBNKXHOI130",
+   "name": "中信建投证券股份有限公司"
+  },
+  "CHUDCNBCXXX": {
+   "address": "内蒙古自治区赤峰市新城区锦山路西临潢大街北",
+   "city": "赤峰市",
+   "country": "CN",
+   "lei": "300300C3146415000047",
+   "name": "赤峰市红山区农村信用合作联社"
+  },
+  "CHUYCNS1XXX": {
+   "address": "区中国(上海)自由贸易试验区郭守敬路498号",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300TAPEDMG3FF9T41",
+   "name": "中国银联股份有限公司"
+  },
+  "CHVGCNS1XXX": {
+   "address": "自由贸易试验区银城中路200号中银大厦45层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003009SKP2XN2A3MQ09",
+   "name": "中银基金管理有限公司"
+  },
+  "CIBBCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区陆家嘴环路1233号汇亚大厦18楼1805-1807单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1250531000075",
+   "name": "马来西亚联昌银行股份有限公司上海分行"
+  },
+  "CIBKCNBJXXX": {
+   "address": "光华路10号院1号楼6-30层、32-42层",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1030211000384",
+   "name": "中信银行股份有限公司"
+  },
+  "CICICNBJXXX": {
+   "address": "北京市朝阳门北大街1号新保利大厦16-19层",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "300300ASHV5MH3GQY470",
+   "name": "中国投资有限责任公司"
+  },
+  "CICPCNBBXXX": {
+   "address": "27th and 28th Floor, China World Tower 2, No.1 Jian Guo Men Wai Avenue",
+   "city": "Chaoyang District",
+   "country": "CN",
+   "lei": "529900OS3SVVTT56QN67",
+   "name": "中国国际金融股份有限公司"
+  },
+  "CIIYCNBJXXX": {
+   "address": "北京市朝阳区新源南路6号京城大厦低层",
+   "city": "朝阳区",
+   "country": "CN",
+   "lei": "300300C5014411000081",
+   "name": "中信财务有限公司"
+  },
+  "CIKCCNB1XXX": {
+   "address": "北京市朝阳区安定路5号院3号楼8层",
+   "city": "朝阳区",
+   "country": "CN",
+   "lei": "300300C1389011000077",
+   "name": "中信百信银行股份有限公司"
+  },
+  "CITICNSXXXX": {
+   "address": "花园石桥路33号花旗集团大厦主楼32楼A单元、33楼A单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "IMRQEARW2X0ZMJAJ5J58",
+   "name": "花旗银行（中国）有限公司"
+  },
+  "CIUGCNS1XXX": {
+   "address": "19TH FLOOR, NO. 16, YINCHENG ROAD",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "2138008VPZBXEN4VIA76",
+   "name": "中信保诚基金管理有限公司"
+  },
+  "CIYUCNBAXXX": {
+   "address": "NO 74-78 Des Voeux Road",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "254900HY5QFETBNN7892",
+   "name": "集友銀行有限公司"
+  },
+  "CKLBCNBJXXX": {
+   "address": "世纪大道7号",
+   "city": "克拉玛依市",
+   "country": "CN",
+   "lei": "300300C1137665000008",
+   "name": "昆仑银行股份有限公司"
+  },
+  "CMBCCNBSXXX": {
+   "address": "深南大道7088号招商银行大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "549300MKO5B60FFIHF58",
+   "name": "招商银行股份有限公司"
+  },
+  "CNULCNBJXXX": {
+   "address": "NO.27 CHENGFANG STREET",
+   "city": "BEIJING",
+   "country": "CN",
+   "lei": "5493007JJ9XIHU06YT94",
+   "name": "CHINA NATIONAL UNITED OIL CORPORATION"
+  },
+  "COBACNSXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COMMCNSHXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "COXICNBAXXX": {
+   "address": "思明区厦禾路189号银行中心大厦一层0104单元和三层03088-12单元及15单元",
+   "city": "厦门市",
+   "country": "CN",
+   "lei": "300300C1077335009988",
+   "name": "新联商业银行"
+  },
+  "CPEGCNB2XXX": {
+   "address": "北京市西城区金融大街7号英蓝国际金融中心16层",
+   "city": "北京",
+   "country": "CN",
+   "lei": "549300F88C76FKBIX006",
+   "name": "建信基金管理有限责任公司"
+  },
+  "CQCBCN22XXX": {
+   "address": "永平门街6号",
+   "city": "江北区",
+   "country": "CN",
+   "lei": "529900SL6VGZ82VFC372",
+   "name": "Bank of Chongqing Co., Ltd."
+  },
+  "CQRBCN22XXX": {
+   "address": "金沙门路36号",
+   "city": "江北区",
+   "country": "CN",
+   "lei": "300300C1126750000027",
+   "name": "重庆农村商业银行股份有限公司"
+  },
+  "CRCYCNB2XXX": {
+   "address": "新华区解放东路101",
+   "city": "沧州市",
+   "country": "CN",
+   "lei": "300300C3081013000016",
+   "name": "沧县农村信用联社股份有限公司"
+  },
+  "CRLYCNSHXXX": {
+   "address": "南京西路1266号二幢12层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1069331000086",
+   "name": "东方汇理银行（中国）有限公司"
+  },
+  "CSCLCNBJXXX": {
+   "address": "福田区中心三路8号卓越时代广场（二期）北座",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300E1006744000068",
+   "name": "中信证券股份有限公司"
+  },
+  "CSDACNB1XXX": {
+   "address": "北京市西城区太平桥大街17号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300S5FITTOJYVWC80",
+   "name": "中国证券登记结算有限责任公司"
+  },
+  "CSFDCNB1XXX": {
+   "address": "北京市北京经济技术开发区科谷一街10号院7号楼1层102室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003005KFELAECNVLS80",
+   "name": "北京证券有限责任公司"
+  },
+  "CSMYCNB1XXX": {
+   "address": "北京市西城区金融大街11号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300V32ACYS4C6PX95",
+   "name": "中再资产管理股份有限公司"
+  },
+  "CTAACNBSXXX": {
+   "address": "福田区莲花街道益田路5999号基金大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "3003004H5O0W502CUL73",
+   "name": "南方基金管理股份有限公司"
+  },
+  "CTBACNBJXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTCBCNSHXXX": {
+   "address": "浦东新区世纪大道100号上海环球金融中心27F",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1189031000032",
+   "name": "中国信托商业银行股份有限公司上海分行"
+  },
+  "CTFNCNS2XXX": {
+   "address": "吴淞路619号505室",
+   "city": "虹口区",
+   "country": "CN",
+   "lei": "300300E2002931000052",
+   "name": "财通基金管理有限公司"
+  },
+  "CTGBCN22XXX": {
+   "address": "白岩路3号",
+   "city": "万州区",
+   "country": "CN",
+   "lei": "3003002HONWAN7VQSV18",
+   "name": "重庆三峡银行股份有限公司"
+  },
+  "CUALCNB1XXX": {
+   "address": "鲜族自治州池北区（白河新城4号楼）",
+   "city": "延边朝鲜族自治州",
+   "country": "CN",
+   "lei": "300300C1369922000022",
+   "name": "长白山农村商业银行股份有限公司"
+  },
+  "CUCDCNBCXXX": {
+   "address": "湖南省长沙市天心区芙蓉南路一段439号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300C1113243000093",
+   "name": "长沙农村商业银行股份有限公司"
+  },
+  "CXBKCN2NXXX": {
+   "address": "慈溪市浒山街道南城路25号，59号5-6层",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1123233000023",
+   "name": "宁波慈溪农村商业银行股份有限公司"
+  },
+  "CYBKCNBJXXX": {
+   "address": "双塔区朝阳大街三段4号",
+   "city": "朝阳市",
+   "country": "CN",
+   "lei": "300300C1082021000060",
+   "name": "朝阳银行股份有限公司"
+  },
+  "CZNBCNBJXXX": {
+   "address": "朝阳区光华路5号院2号楼20层2301",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1204511000045",
+   "name": "国民银行（中国）有限公司"
+  },
+  "DAEBCNSHXXX": {
+   "address": "红宝石路500号东银中心B栋11楼03室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "30030066RI8M5XGWBG98",
+   "name": "韩国爱恩银行股份有限公司上海分行"
+  },
+  "DAFMCNB1XXX": {
+   "address": "南山区海德三道1236号大成基金总部大厦5层27层、28层、29层、30层、31层、32层、33层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "3003007JPAQIS8RMSS48",
+   "name": "大成基金管理有限公司"
+  },
+  "DBSSCNSHXXX": {
+   "address": "DBS BANK TOWER",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "549300BPHEJP44XN4232",
+   "name": "星展银行（中国）有限公司"
+  },
+  "DECCCNBDXXX": {
+   "address": "蒙山街14号",
+   "city": "德阳市",
+   "country": "CN",
+   "lei": "300300C1079451000095",
+   "name": "长城华西银行股份有限公司"
+  },
+  "DEUTCNBJXXX": {
+   "address": "No.81 Jianguo Avenue, Deutsche Bank Tower, 28th Floor (05, 06, 07), Chaoyang District",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "529900E7W7M9W46YY476",
+   "name": "德意志银行(中国)有限公司"
+  },
+  "DEUTCNSHBJG": {
+   "address": "No.81 Jianguo Avenue, Deutsche Bank Tower, 28th Floor (05, 06, 07), Chaoyang District",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "529900E7W7M9W46YY476",
+   "name": "德意志银行(中国)有限公司"
+  },
+  "DFCBCNSHXXX": {
+   "address": "大丰区常新中路9号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1116532000045",
+   "name": "江苏大丰农村商业银行股份有限公司"
+  },
+  "DGCBCN22XXX": {
+   "address": "莞城区体育路21号",
+   "city": "东莞市",
+   "country": "CN",
+   "lei": "300300C1083144000003",
+   "name": "东莞银行股份有限公司"
+  },
+  "DGCCCN22XXX": {
+   "address": "东城街道鸿福东路2号",
+   "city": "东莞市",
+   "country": "CN",
+   "lei": "300300C1131444000068",
+   "name": "东莞农村商业银行股份有限公司"
+  },
+  "DGRCCNBJXXX": {
+   "address": "Room 2301, 20th Floor, Building 3, No. 8 Wangjing Street",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "529900RKUVXPC1UCRB02",
+   "name": "梅赛德斯一奔驰（中国）投资有限公司"
+  },
+  "DHBCCN2NXXX": {
+   "address": "鄞州区和济街181号1幢4、5、6、7层鄞州区民安东路292号鄞州区鼎泰路355号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1187333000191",
+   "name": "宁波东海银行股份有限公司"
+  },
+  "DLCBCNBDXXX": {
+   "address": "中山区中山路88号",
+   "city": "大连市",
+   "country": "CN",
+   "lei": "300300C1081021000094",
+   "name": "大连银行股份有限公司"
+  },
+  "DQBKCNBDXXX": {
+   "address": "德清县武康街道沈长圩街50号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1124633000053",
+   "name": "浙江德清农村商业银行股份有限公司"
+  },
+  "DSBACNBXXXX": {
+   "address": "罗湖区桂园街道深南东路5016号京基100大厦A座15楼",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1051344000056",
+   "name": "大新银行(中国)有限公司"
+  },
+  "DWRBCNSUXXX": {
+   "address": "中国（江苏）自由贸易试验区苏州片区苏州工业园区钟园路728号",
+   "city": "苏州市",
+   "country": "CN",
+   "lei": "300300C1115332000047",
+   "name": "苏州银行股份有限公司"
+  },
+  "DYCBCNBDXXX": {
+   "address": "镇江市丹阳金陵西路152号",
+   "city": "镇江市",
+   "country": "CN",
+   "lei": "300300C1172932000048",
+   "name": "江苏丹阳农村商业银行股份有限公司"
+  },
+  "DYSHCNBJXXX": {
+   "address": "府前大街87-1号",
+   "city": "东营市",
+   "country": "CN",
+   "lei": "300300C1089437000036",
+   "name": "东营银行股份有限公司"
+  },
+  "EIBCCNBJXXX": {
+   "address": "复兴门内大街30号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1020211000045",
+   "name": "中国进出口银行"
+  },
+  "EPFACNS2XXX": {
+   "address": "上海市黄浦区中山东二路558号外滩金融中心1幢6层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003003VE4Z3W8VKY342",
+   "name": "光大保德信基金管理有限公司"
+  },
+  "ERRCCNB1XXX": {
+   "address": "二连浩特市成吉思汗大街0568号",
+   "city": "锡林郭勒盟",
+   "country": "CN",
+   "lei": "300300C1119215000063",
+   "name": "二连浩特农村合作银行"
+  },
+  "ESSECNSHXXX": {
+   "address": "上海市浦东新区世纪大道8号上海国金中心办公楼二期33层3301-05，15-16室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1068231000007",
+   "name": "瑞典北欧斯安银行有限公司上海分行"
+  },
+  "ESSUCNS1XXX": {
+   "address": "福田区福田街道福华一路119号安信金融大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300E1004944000071",
+   "name": "国投证券股份有限公司"
+  },
+  "ESUNCNBBXXX": {
+   "address": "中国,广东省,深圳市,前海深港合作区梦海大道5109号卓越前海壹号7栋1层01至06单元、2层03至05单元及30、31整层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1330944000075",
+   "name": "玉山银行（中国）有限公司"
+  },
+  "EVERCNBJXXX": {
+   "address": "西城区太平桥大街25号、甲25号中国光大中心",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "549300U6PKQ4H1P34E17",
+   "name": "中国光大银行股份有限公司"
+  },
+  "EVSOCNS1XXX": {
+   "address": "新闸路1508号",
+   "city": "静安区",
+   "country": "CN",
+   "lei": "300300631H57L451WO11",
+   "name": "光大证券股份有限公司"
+  },
+  "EWBKCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区世纪大道88号金茂大厦33楼01-08单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1077531000040",
+   "name": "华美银行（中国）有限公司"
+  },
+  "FABMCNSHXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "FBHKCNBSXXX": {
+   "address": "Fubon Bank Building",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "RZP0S2BXNUO20ZHKCV45",
+   "name": "FUBON BANK (HONG KONG) LIMITED"
+  },
+  "FCBKCNSHXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FCRCCNBCXXX": {
+   "address": "长乐吴航街道朝阳中路193号",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C3036235000014",
+   "name": "福建长乐农村商业银行股份有限公司"
+  },
+  "FDSCCNB1XXX": {
+   "address": "天心区湘江中路二段36号华远国际中心4、5号楼3701-3717",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300DSN6TINPUMGY45",
+   "name": "方正证券股份有限公司"
+  },
+  "FFHRCNBFXXX": {
+   "address": "福清市音西街道福和路88号",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C1203235000062",
+   "name": "福建福清汇通农村商业银行股份有限公司"
+  },
+  "FFRCCNBZXXX": {
+   "address": "台江区曙光支路128号",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C1162735000081",
+   "name": "福建福州农村商业银行股份有限公司"
+  },
+  "FJIBCNBAXXX": {
+   "address": "台江区江滨中大道398号兴业银行大厦",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C1030935001303",
+   "name": "兴业银行股份有限公司"
+  },
+  "FJRCCNBFXXX": {
+   "address": "福州市鼓楼区五四北路317号",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C3225935000005",
+   "name": "福建省农村信用社联合社"
+  },
+  "FJROCNBFXXX": {
+   "address": "晋江市青阳街道崇德路196号",
+   "city": "泉州市",
+   "country": "CN",
+   "lei": "300300C1108035000059",
+   "name": "福建晋江农村商业银行股份有限公司"
+  },
+  "FLRCCNBLXXX": {
+   "address": "龙海区石码镇港林路17号",
+   "city": "漳州市",
+   "country": "CN",
+   "lei": "300300C3037935000092",
+   "name": "福建龙海农村商业银行股份有限公司"
+  },
+  "FLRMCNB1XXX": {
+   "address": "新罗区龙岩大道中296号",
+   "city": "龙岩市",
+   "country": "CN",
+   "lei": "300300C1186235000058",
+   "name": "福建龙岩农村商业银行股份有限公司"
+  },
+  "FMCPCN21XXX": {
+   "address": "横琴新区环岛东路3018号2608室",
+   "city": "珠海市",
+   "country": "CN",
+   "lei": "254900GP1HXIKN7HRQ52",
+   "name": "广发基金管理有限公司"
+  },
+  "FNROCNBQXXX": {
+   "address": "南安市成功街889号",
+   "city": "泉州市",
+   "country": "CN",
+   "lei": "300300C1107935000043",
+   "name": "福建南安农村商业银行股份有限公司"
+  },
+  "FRCCCNBBXXX": {
+   "address": "禅城区华远东路5号",
+   "city": "佛山市",
+   "country": "CN",
+   "lei": "3003009WKIZA10JAOI89",
+   "name": "佛山农村商业银行股份有限公司"
+  },
+  "FRCVCNB2XXX": {
+   "address": "族苗族自治州富宁县城北路",
+   "city": "文山壮族苗族自治州",
+   "country": "CN",
+   "lei": "300300C3205153000071",
+   "name": "富宁县农村信用合作联社"
+  },
+  "FSBCCNSHXXX": {
+   "address": "区中国（上海）自由贸易试验区世纪大道1168号A座101室、18楼、19楼及20楼",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "5493001E6CZ41ZOIZF96",
+   "name": "富邦华一银行有限公司"
+  },
+  "FSRCCNB1XXX": {
+   "address": "福建省石狮市西环路619号",
+   "city": "泉州市",
+   "country": "CN",
+   "lei": "300300C1108135000075",
+   "name": "福建石狮农村商业银行股份有限公司"
+  },
+  "FUFMCNS1XXX": {
+   "address": "世纪汇办公楼二座27-30层",
+   "city": "上海",
+   "country": "CN",
+   "lei": "3003005N60MX1C6PHV30",
+   "name": "富国基金管理有限公司"
+  },
+  "FUMECN2NXXX": {
+   "address": "荣粤道188号6层",
+   "city": "珠海",
+   "country": "CN",
+   "lei": "254900CUR8CWXNKSKE37",
+   "name": "E Fund Management Co., Ltd."
+  },
+  "FXBKCNBJXXX": {
+   "address": "细河区中华路51号",
+   "city": "阜新市",
+   "country": "CN",
+   "lei": "300300C1081621000093",
+   "name": "阜新银行股份有限公司"
+  },
+  "FYBKCNSHXXX": {
+   "address": "富阳区鹿山街道依江路501号第1幢",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1123033000088",
+   "name": "浙江富阳农村商业银行股份有限公司"
+  },
+  "FZCBCNBSXXX": {
+   "address": "台江区江滨中大道358号海峡银行大厦",
+   "city": "福州市",
+   "country": "CN",
+   "lei": "300300C1082235000005",
+   "name": "福建海峡银行股份有限公司"
+  },
+  "FZRCCNBJXXX": {
+   "address": "芗城区水仙大街53号信合大厦A-B幢",
+   "city": "漳州市",
+   "country": "CN",
+   "lei": "300300C1161535000083",
+   "name": "福建漳州农村商业银行股份有限公司"
+  },
+  "GAOHCNB1XXX": {
+   "address": "ROOM 1801-1806, ROOM 1826-1832",
+   "city": "BEIJING",
+   "country": "CN",
+   "lei": "549300V9CB2J5I3SR572",
+   "name": "BEIJING GAO HUA SECURITIES COMPANY LIMITED"
+  },
+  "GBRCCNBHXXX": {
+   "address": "博罗县罗阳镇商业东街信合大楼",
+   "city": "惠州市",
+   "country": "CN",
+   "lei": "300300C1253944000074",
+   "name": "广东博罗农村商业银行股份有限公司"
+  },
+  "GBROCNB2XXX": {
+   "address": "宾阳县宾州镇文明路42号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C3060345000011",
+   "name": "广西宾阳农村商业银行股份有限公司"
+  },
+  "GCRCCNB1XXX": {
+   "address": "区梧州市岑溪市义洲大道192号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C1282945000031",
+   "name": "广西岑溪农村商业银行股份有限公司"
+  },
+  "GDACCNB2XXX": {
+   "address": "耿马县耿马镇建设路233号",
+   "city": "临沧市",
+   "country": "CN",
+   "lei": "30030036G9NCM6433161",
+   "name": "耿马傣族佤族自治县农村信用合作联社"
+  },
+  "GDBKCN22XXX": {
+   "address": "NO. 713, DONGFENGDONG ROAD, YUEXIU DISTRICT",
+   "city": "GUANGZHOU",
+   "country": "CN",
+   "lei": "549300WZTQIHZUPFYM20",
+   "name": "广发银行股份有限公司"
+  },
+  "GDHBCN22XXX": {
+   "address": "龙湖区黄山路28号四层",
+   "city": "汕头市",
+   "country": "CN",
+   "lei": "300300C1170944000083",
+   "name": "广东华兴银行股份有限公司"
+  },
+  "GDPBCN22XXX": {
+   "address": "广东省湛江市经济技术开发区乐山大道60号",
+   "city": "湛江市",
+   "country": "CN",
+   "lei": "300300C1083044000084",
+   "name": "广东南粤银行股份有限公司"
+  },
+  "GDRMCNB2XXX": {
+   "address": "大新县桃城镇养利中路中国人民银行大新县支行综合楼一层门面",
+   "city": "崇左市",
+   "country": "CN",
+   "lei": "300300C1291245000098",
+   "name": "广西大新农村商业银行股份有限公司"
+  },
+  "GDROCNB1XXX": {
+   "address": "区防城港市东兴市兴东路326号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C1322945000029",
+   "name": "广西东兴农村商业银行股份有限公司"
+  },
+  "GEBACN21XXX": {
+   "address": "Warandeberg 3",
+   "city": "Brussel",
+   "country": "BE",
+   "lei": "KGCEPHLVVKVRZYO1T647",
+   "name": "BNP Paribas Fortis"
+  },
+  "GGLRCNB1XXX": {
+   "address": "区桂林市七星区漓江路49号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C1110945000059",
+   "name": "广西桂林漓江农村合作银行"
+  },
+  "GJRCCNB1XXX": {
+   "address": "区百色市广西靖西市新靖镇绣球大道819号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C1310045000002",
+   "name": "广西靖西农村商业银行股份有限公司"
+  },
+  "GLBKCNBGXXX": {
+   "address": "临桂区公园北路8号",
+   "city": "桂林市",
+   "country": "CN",
+   "lei": "300300B1105H24503003",
+   "name": "桂林银行股份有限公司"
+  },
+  "GLRCCNB1XXX": {
+   "address": "龙州县龙州镇独山路172号",
+   "city": "崇左市",
+   "country": "CN",
+   "lei": "300300C1302345000031",
+   "name": "广西龙州农村商业银行股份有限公司"
+  },
+  "GLROCNB1XXX": {
+   "address": "临桂区联创飞扬国际T6栋",
+   "city": "桂林市",
+   "country": "CN",
+   "lei": "300300C1277145000073",
+   "name": "广西临桂农村商业银行股份有限公司"
+  },
+  "GMRCCNB1XXX": {
+   "address": "湄潭县湄江镇天文大道105号",
+   "city": "遵义市",
+   "country": "CN",
+   "lei": "300300C1227652000015",
+   "name": "贵州湄潭农村商业银行股份有限公司"
+  },
+  "GNRCCNB1XXX": {
+   "address": "那坡县城厢镇南街15号保合时代广场一楼",
+   "city": "百色市",
+   "country": "CN",
+   "lei": "300300C1306245000073",
+   "name": "广西那坡农村商业银行股份有限公司"
+  },
+  "GNROCNB1XXX": {
+   "address": "区崇左市宁明县城中镇明阳街3号",
+   "city": "崇左市",
+   "country": "CN",
+   "lei": "300300C1312245000063",
+   "name": "广西宁明农村商业银行股份有限公司"
+  },
+  "GPRCCNB2XXX": {
+   "address": "区崇左市凭祥市友谊关大道13号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C1320345000098",
+   "name": "广西凭祥农村商业银行股份有限公司"
+  },
+  "GPROCNB2XXX": {
+   "address": "区钦州市浦北县小江街道科园路218号",
+   "city": "钦州市",
+   "country": "CN",
+   "lei": "300300C1420845000076",
+   "name": "广西浦北农村商业银行股份有限公司"
+  },
+  "GRRBCNB1XXX": {
+   "address": "山东省东营市广饶县乐安大街569号",
+   "city": "东营市",
+   "country": "CN",
+   "lei": "300300C1120437000049",
+   "name": "山东广饶农村商业银行股份有限公司"
+  },
+  "GRRICNB1XXX": {
+   "address": "广西壮族自治区南宁市青秀区民族大道148号广西金融广场",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300E0001H24501068",
+   "name": "广西农村商业联合银行股份有限公司"
+  },
+  "GSBKCNBGXXX": {
+   "address": "城关区东岗西路路525-1号",
+   "city": "兰州市",
+   "country": "CN",
+   "lei": "300300C1175662000058",
+   "name": "甘肃银行股份有限公司"
+  },
+  "GSGACNB2XXX": {
+   "address": "金融大街7号北京英蓝国际金融中心十八层1807-1819室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "549300BNHLLHDMRJKL16",
+   "name": "高盛（中国）证券有限责任公司"
+  },
+  "GSROCNB1XXX": {
+   "address": "四会市东城街道四会大道中87座",
+   "city": "肇庆市",
+   "country": "CN",
+   "lei": "300300C1298244000081",
+   "name": "广东四会农村商业银行股份有限公司"
+  },
+  "GTJACNSHXXX": {
+   "address": "自由贸易试验区商城路618号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300E1005431000017",
+   "name": "国泰海通证券股份有限公司"
+  },
+  "GTUCCNB2XXX": {
+   "address": "台山市台城舜德路16号",
+   "city": "江门市",
+   "country": "CN",
+   "lei": "300300C3054144000016",
+   "name": "广东台山农村商业银行股份有限公司"
+  },
+  "GUSICNBSXXX": {
+   "address": "深圳市罗湖区红岭中路1012号国信证券大厦十六层至二十六层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "254900SSGIWSMEOHDN82",
+   "name": "国信证券股份有限公司"
+  },
+  "GYCBCNSIXXX": {
+   "address": "观山湖区长岭北路中天•会展城B区金融商务区东区1-6栋",
+   "city": "贵阳市",
+   "country": "CN",
+   "lei": "300300C1080552000050",
+   "name": "贵阳银行股份有限公司"
+  },
+  "GZCBCN22XXX": {
+   "address": "广州市天河区珠江东路30号广州银行大厦",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "3003000ELUQORSB44585",
+   "name": "广州银行股份有限公司"
+  },
+  "GZRCCN22XXX": {
+   "address": "黄埔区映日路9号",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "30030011VZSE9K4UUW54",
+   "name": "广州农村商业银行股份有限公司"
+  },
+  "HABBCNBUXXX": {
+   "address": "治区乌鲁木齐市高新区（新市区）四平路2288号科研总部基地（创新广场）3号－4号楼1层104室",
+   "city": "乌鲁木齐市",
+   "country": "CN",
+   "lei": "300300C1361565000039",
+   "name": "巴基斯坦哈比银行有限责任公司乌鲁木齐分行"
+  },
+  "HACDCNBHXXX": {
+   "address": "美兰区桂林洋经济开发区江东大道188号",
+   "city": "海口市",
+   "country": "CN",
+   "lei": "300300C1309246000041",
+   "name": "海南银行股份有限公司"
+  },
+  "HAHRCNB1XXX": {
+   "address": "东风路南段358号",
+   "city": "安阳市",
+   "country": "CN",
+   "lei": "300300C1276641000004",
+   "name": "河南安阳商都农村商业银行股份有限公司"
+  },
+  "HAMACNSHXXX": {
+   "address": "区中国(上海)自由贸易试验区世纪大道100号19楼T71室",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1132731000045",
+   "name": "日本横滨银行股份有限公司上海分行"
+  },
+  "HASECNSHXXX": {
+   "address": "34/F, 36/F, UNIT 031 OF 45/F, AND 46/F, HANG SENG BANK TOWER",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "213800T6KRBL2I1JLZ30",
+   "name": "恒生银行（中国）有限公司"
+  },
+  "HBRCCNB1XXX": {
+   "address": "开封市大梁路201号",
+   "city": "开封市",
+   "country": "CN",
+   "lei": "300300C1258741000050",
+   "name": "河南汴京农村商业银行股份有限公司"
+  },
+  "HBROCNB1XXX": {
+   "address": "市宝丰县城人民中路8号",
+   "city": "平顶山市",
+   "country": "CN",
+   "lei": "300300C1336941000049",
+   "name": "河南宝丰农村商业银行股份有限公司"
+  },
+  "HBXYCNS1XXX": {
+   "address": "世纪大道100号环球金融中心58楼",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003009PR9XSPGI87W13",
+   "name": "华宝基金管理有限公司"
+  },
+  "HCCBCNBHXXX": {
+   "address": "道里区上江街888号",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "300300C1085523000081",
+   "name": "哈尔滨银行股份有限公司"
+  },
+  "HCRCCNBJXXX": {
+   "address": "文昌路1229号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "300300C1124333000005",
+   "name": "浙江禾城农村商业银行股份有限公司"
+  },
+  "HCROCNB1XXX": {
+   "address": "运河区解放西路126号",
+   "city": "沧州市",
+   "country": "CN",
+   "lei": "300300C1112213000064",
+   "name": "河北沧州农村商业银行股份有限公司"
+  },
+  "HCRRCNBHXXX": {
+   "address": "鲜族自治州珲春市新安路1598号",
+   "city": "延边朝鲜族自治州",
+   "country": "CN",
+   "lei": "300300C1246122000002",
+   "name": "吉林珲春农村商业银行股份有限公司"
+  },
+  "HFCBCNSHXXX": {
+   "address": "庐阳区安庆路79号天徽大厦A座",
+   "city": "合肥市",
+   "country": "CN",
+   "lei": "300300C1080434000035",
+   "name": "徽商银行股份有限公司"
+  },
+  "HFMOCNS1XXX": {
+   "address": "中国（上海)自由贸易试验区临港新片区环湖西二路888号B楼2118室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003008KA897FJO7TF49",
+   "name": "华安基金管理有限公司"
+  },
+  "HGRCCNB1XXX": {
+   "address": "巩义市紫荆路33号",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1342041000089",
+   "name": "河南巩义农村商业银行股份有限公司"
+  },
+  "HHDCCNBHXXX": {
+   "address": "滨江区阡陌路555号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "3003000T24CMHQ382Y71",
+   "name": "杭州海康威视数字技术股份有限公司"
+  },
+  "HHRCCNBXXXX": {
+   "address": "铜山区北京南路26号",
+   "city": "徐州市",
+   "country": "CN",
+   "lei": "300300ZDIWI62NP71C12",
+   "name": "徐州农村商业银行股份有限公司"
+  },
+  "HICLCNB1XXX": {
+   "address": "经济技术开发区前湾港路218号",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "655600NJK8JHRYUWYP31",
+   "name": "青岛海信国际营销股份有限公司"
+  },
+  "HISFCNBQXXX": {
+   "address": "市南区东海西路17号",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300C5007337000086",
+   "name": "海信集团财务有限公司"
+  },
+  "HJFMCNS2XXX": {
+   "address": "8 CENTURY AVENUE, CHINA (SHANGHAI) PILOT FREE TRADE ZONE",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "21380029WFT97C1ZX319",
+   "name": "汇丰晋信基金管理有限公司"
+  },
+  "HLJRCNB2XXX": {
+   "address": "浏阳市劳动中路1号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300C1298643000075",
+   "name": "湖南浏阳江淮村镇银行股份有限公司"
+  },
+  "HLRCCNSCXXX": {
+   "address": "浏阳市浏阳大道1号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300290ZANE1RY2Q42",
+   "name": "湖南浏阳农村商业银行股份有限公司"
+  },
+  "HMCBCNBNXXX": {
+   "address": "江苏省海门市海门镇解放中路137号",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1152232000034",
+   "name": "江苏海门农村商业银行股份有限公司"
+  },
+  "HMROCNB2XXX": {
+   "address": "市黑龙江省鸡西市密山市东安街西段（260号）",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "300300C1352623000040",
+   "name": "黑龙江密山农村商业银行股份有限公司"
+  },
+  "HNBCCNBJXXX": {
+   "address": "海宁市海洲街道钱江西路278号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "3003004G549XOE7NGZ85",
+   "name": "浙江海宁农村商业银行股份有限公司"
+  },
+  "HNBKCNBSXXX": {
+   "address": "福田区中心四路1号嘉里建设广场第1座第18层03-04单元",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1147244000074",
+   "name": "华南商业银行股份有限公司深圳分行"
+  },
+  "HNBNCNBJXXX": {
+   "address": "道家园18号楼7层至11层、16层",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1059711000060",
+   "name": "韩亚银行（中国）有限公司"
+  },
+  "HNBNCNS1XXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "HRBICNBHXXX": {
+   "address": "滨市哈尔滨市道里区经纬二道街65号",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "30030019C1IYXNQV8E70",
+   "name": "哈尔滨农村商业银行股份有限公司"
+  },
+  "HRCBCNBNXXX": {
+   "address": "海安市长江中路88号（东楼）",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1152532000082",
+   "name": "江苏海安农村商业银行股份有限公司"
+  },
+  "HRCCCNBHXXX": {
+   "address": "海盐县武原街道枣园西路176号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "300300C1405133000022",
+   "name": "浙江海盐农村商业银行股份有限公司"
+  },
+  "HRCLCNB2XXX": {
+   "address": "牡丹区中华路2009号",
+   "city": "菏泽市",
+   "country": "CN",
+   "lei": "300300C1285737000016",
+   "name": "菏泽农村商业银行股份有限公司"
+  },
+  "HRCMCNBHXXX": {
+   "address": "市黑龙江省黑河市通江路12、14号",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "300300C1237923000021",
+   "name": "黑河农村商业银行股份有限公司"
+  },
+  "HRCNCNBHXXX": {
+   "address": "惠州大道江北段82号信合大厦",
+   "city": "惠州市",
+   "country": "CN",
+   "lei": "300300C1206444000040",
+   "name": "惠州农村商业银行股份有限公司"
+  },
+  "HRCOCNB1XXX": {
+   "address": "淇滨区兴鹤大街南段",
+   "city": "鹤壁市",
+   "country": "CN",
+   "lei": "300300C1290241000046",
+   "name": "鹤壁农村商业银行股份有限公司"
+  },
+  "HRFCCNBQXXX": {
+   "address": "崂山区海尔路178-2号1号楼裕龙国际中心",
+   "city": "青岛",
+   "country": "CN",
+   "lei": "549300LUUB7DIXUERJ03",
+   "name": "海尔集团财务有限责任公司"
+  },
+  "HRXJCNBCXXX": {
+   "address": "天心区湘江中路二段210号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300C1136043000055",
+   "name": "湖南银行股份有限公司"
+  },
+  "HSBCCNB1XXX": {
+   "address": "NO. 205, LIE SHAN ROAD",
+   "city": "HUBEI",
+   "country": "CN",
+   "lei": "2138002DUZUTW7A25X27",
+   "name": "湖北随州曾都汇丰村镇银行有限责任公司"
+  },
+  "HSBCCNSHXXX": {
+   "address": "L27, HSBC BUILDING",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "2CZOJRADNJXBLT55G526",
+   "name": "汇丰银行（中国）有限公司"
+  },
+  "HSEUCNS1XXX": {
+   "address": "广东路689号",
+   "city": "黄浦区",
+   "country": "CN",
+   "lei": "300300E1003931000068",
+   "name": "海通证券股份有限公司"
+  },
+  "HSQSCNB1XXX": {
+   "address": "UNIT 2201, 22/F, QIANHAI CHOW TAI FOOK FINANCE TOWER (PHASE I)",
+   "city": "SHENZHEN",
+   "country": "CN",
+   "lei": "213800H3TEBTFHD5JR69",
+   "name": "汇丰前海证券有限责任公司"
+  },
+  "HSSACNS2XXX": {
+   "address": "上海市自由贸易试验区基隆路6号1222室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300E1011731000055",
+   "name": "华泰证券（上海）资产管理有限公司"
+  },
+  "HSSYCNBHXXX": {
+   "address": "赛罕区腾飞南路33号",
+   "city": "呼和浩特市",
+   "country": "CN",
+   "lei": "300300HNU2KMVS1KPW47",
+   "name": "内蒙古银行股份有限公司"
+  },
+  "HSTRCNBHXXX": {
+   "address": "蜀山区长江西路101号",
+   "city": "合肥市",
+   "country": "CN",
+   "lei": "300300C1105234000026",
+   "name": "合肥科技农村商业银行股份有限公司"
+  },
+  "HTROCNB1XXX": {
+   "address": "县级行政区划天门市竟陵人民大道（中）126号",
+   "city": "武汉市",
+   "country": "CN",
+   "lei": "300300C1305542000042",
+   "name": "湖北天门农村商业银行股份有限公司"
+  },
+  "HUFMCNS2XXX": {
+   "address": "中国（上海）自由贸易试验区民生路1199弄上海证大五道口广场1号17层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "30030034Y5RLO3L5WS40",
+   "name": "华泰柏瑞基金管理有限公司"
+  },
+  "HURCCNB2XXX": {
+   "address": "美兰区五指山南路6号",
+   "city": "海口市",
+   "country": "CN",
+   "lei": "300300C1213646000071",
+   "name": "海口联合农村商业银行股份有限公司"
+  },
+  "HUSECNBNXXX": {
+   "address": "江东中路228号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "3003009ABT0UCWO79Q77",
+   "name": "华泰证券股份有限公司"
+  },
+  "HVBKCNBJXXX": {
+   "address": "北京市朝阳区望京东园四区13号楼A座地上11层至12层（电梯表示层）以及B座地上一层104-106室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003004MLSZBW7NJIN74",
+   "name": "友利银行（中国）有限公司"
+  },
+  "HWRCCNBHXXX": {
+   "address": "东街55号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1124433000021",
+   "name": "湖州吴兴农村商业银行股份有限公司"
+  },
+  "HWTCCNBSXXX": {
+   "address": "深圳市龙岗区坂田华为总部办公楼",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300G4NLFHF8PDPY52",
+   "name": "华为技术有限公司"
+  },
+  "HXBKCNBJXXX": {
+   "address": "建国门内大街22号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "300300AKNDEHIGVDZW37",
+   "name": "华夏银行股份有限公司"
+  },
+  "HXCBCN2HXXX": {
+   "address": "萧山区盈丰街道鸿宁路2288号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1122833000056",
+   "name": "浙江萧山农村商业银行股份有限公司"
+  },
+  "HXRECNB1XXX": {
+   "address": "西峡县白羽南路25号",
+   "city": "南阳市",
+   "country": "CN",
+   "lei": "300300C1257441000036",
+   "name": "河南西峡农村商业银行股份有限公司"
+  },
+  "HXRMCNB1XXX": {
+   "address": "新密市西大街西段203号",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1328741000095",
+   "name": "河南新密农村商业银行股份有限公司"
+  },
+  "HXROCNB1XXX": {
+   "address": "河南省新县城关京九北路168号",
+   "city": "信阳市",
+   "country": "CN",
+   "lei": "300300C1129641000055",
+   "name": "河南新县农村商业银行股份有限公司"
+  },
+  "HXRRCNBHXXX": {
+   "address": "长沙县星沙大道139号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "3003005SAUWVSUEF0T77",
+   "name": "湖南星沙农村商业银行股份有限公司"
+  },
+  "HXXRCNB1XXX": {
+   "address": "八一路110号",
+   "city": "许昌市",
+   "country": "CN",
+   "lei": "300300C1252341000093",
+   "name": "河南许昌许都农村商业银行股份有限公司"
+  },
+  "HYRECNB1XXX": {
+   "address": "偃师市商都路65号",
+   "city": "洛阳市",
+   "country": "CN",
+   "lei": "300300C1329841000077",
+   "name": "河南偃师农村商业银行股份有限公司"
+  },
+  "HYRMCNB1XXX": {
+   "address": "兰考县中原路15号",
+   "city": "开封市",
+   "country": "CN",
+   "lei": "300300C1308041000081",
+   "name": "河南兰考农村商业银行股份有限公司"
+  },
+  "HZCBCN2HXXX": {
+   "address": "上城区解放东路168号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1092033000075",
+   "name": "杭州银行股份有限公司"
+  },
+  "HZRCCNB1XXX": {
+   "address": "中牟县城关镇青年路31号",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1277541000051",
+   "name": "河南中牟农村商业银行股份有限公司"
+  },
+  "HZROCNB1XXX": {
+   "address": "镇平县工业路40号",
+   "city": "南阳市",
+   "country": "CN",
+   "lei": "300300C1401141000039",
+   "name": "河南镇平农村商业银行股份有限公司"
+  },
+  "IBKOCNBTXXX": {
+   "address": "南京路189号津汇广场2座30、31层",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "300300C1059612005061",
+   "name": "企业银行（中国）有限公司"
+  },
+  "IBXHCNBAXXX": {
+   "address": "思明区鹭江道8-10号国际银行大厦1-6层",
+   "city": "厦门市",
+   "country": "CN",
+   "lei": "300300C1078135000028",
+   "name": "厦门国际银行股份有限公司"
+  },
+  "ICBCCNBSXXX": {
+   "address": "工业园区旺墩路188号建屋大厦104室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003009L1QD3156EY682",
+   "name": "兆丰国际商业银行股份有限公司苏州分行"
+  },
+  "ICBKCNBJXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICICCNSHXXX": {
+   "address": "上海市静安区南京西路1717号2705室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1299331000026",
+   "name": "印度爱西爱西爱银行有限公司上海分行"
+  },
+  "ICSTCNB1XXX": {
+   "address": "金融大街5号、甲5号9层甲5号901",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003008B22YZKX7SAZ89",
+   "name": "工银瑞信基金管理有限公司"
+  },
+  "IGWFCNB2XXX": {
+   "address": "福田区中心四路1号嘉里建设广场第一座21层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "3003007F2CGOLPDQT925",
+   "name": "景顺长城基金管理有限公司"
+  },
+  "IMRCCNBHXXX": {
+   "address": "呼和浩特市内蒙古自治区呼和浩特市赛罕区陶利西街1号农金大厦",
+   "city": "包头市",
+   "country": "CN",
+   "lei": "300300C3131015000008",
+   "name": "内蒙古自治区农村信用社联合社"
+  },
+  "INGBCNSHXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IRVTCNSHXXX": {
+   "address": "区中国(上海)自由贸易试验区陆家嘴环路1000号41层",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1132531000013",
+   "name": "美国纽约梅隆银行有限公司上海分行"
+  },
+  "ITRCCNB1XXX": {
+   "address": "北京市朝阳区新源南路6号",
+   "city": "朝阳区",
+   "country": "CN",
+   "lei": "300300NIFA1100057377",
+   "name": "中国中信集团有限公司"
+  },
+  "IXABCNBXXXX": {
+   "address": "高新路60号",
+   "city": "西安市",
+   "country": "CN",
+   "lei": "300300C1091161000048",
+   "name": "西安银行股份有限公司"
+  },
+  "IYRCCNB2XXX": {
+   "address": "渝水区仰天岗东大道259号",
+   "city": "新余市",
+   "country": "CN",
+   "lei": "300300C1117936000064",
+   "name": "新余农村商业银行股份有限公司"
+  },
+  "JATDCNS1XXX": {
+   "address": "复兴西路57号甲1幢524室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300G0BRF4NTRXGW03",
+   "name": "杰润（中国）商贸有限公司"
+  },
+  "JBRCCNBYXXX": {
+   "address": "滨海县城迎宾中路1号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1224032000076",
+   "name": "江苏滨海农村商业银行股份有限公司"
+  },
+  "JCRRCNB2XXX": {
+   "address": "江城县勐烈镇三江大道",
+   "city": "普洱市",
+   "country": "CN",
+   "lei": "300300C3201353000045",
+   "name": "江城哈尼族彝族自治县农村信用合作联社"
+  },
+  "JDRECNBDXXX": {
+   "address": "东台市东城大道10号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1202132000064",
+   "name": "江苏东台农村商业银行股份有限公司"
+  },
+  "JDROCNB1XXX": {
+   "address": "德惠市德信街299号",
+   "city": "长春市",
+   "country": "CN",
+   "lei": "300300B0420H22010009",
+   "name": "吉林德惠农村商业银行股份有限公司"
+  },
+  "JGRCCNB1XXX": {
+   "address": "高淳区淳溪街道宝塔路123号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1185632000043",
+   "name": "江苏高淳农村商业银行股份有限公司"
+  },
+  "JGRMCNB1XXX": {
+   "address": "市灌云县水利路东侧2号",
+   "city": "连云港市",
+   "country": "CN",
+   "lei": "300300C1116132000078",
+   "name": "江苏灌云农村商业银行股份有限公司"
+  },
+  "JGROCNB1XXX": {
+   "address": "灌南县人民路29号",
+   "city": "连云港市",
+   "country": "CN",
+   "lei": "300300C1326332000051",
+   "name": "江苏灌南农村商业银行股份有限公司"
+  },
+  "JHCBCNBJXXX": {
+   "address": "丹溪路1388号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1092633000074",
+   "name": "金华银行股份有限公司"
+  },
+  "JHRCCNBHXXX": {
+   "address": "江苏省淮安市清江浦区水渡口大道20号金融中心B1号楼",
+   "city": "淮安市",
+   "country": "CN",
+   "lei": "300300C1189132000021",
+   "name": "江苏淮安农村商业银行股份有限公司"
+  },
+  "JIRCCNB1XXX": {
+   "address": "建湖县冠华东路8号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1154632000030",
+   "name": "江苏建湖农村商业银行股份有限公司"
+  },
+  "JIRMCNB2XXX": {
+   "address": "市新风路4号",
+   "city": "景德镇市",
+   "country": "CN",
+   "lei": "30030005BUDJG2EJ1B35",
+   "name": "景德镇农村商业银行股份有限公司"
+  },
+  "JISOCNSHXXX": {
+   "address": "经济技术开发区迎宾大道1号",
+   "city": "上饶市",
+   "country": "CN",
+   "lei": "300300RHCPJNG9KTKT10",
+   "name": "晶科能源股份有限公司"
+  },
+  "JJRCCNBRXXX": {
+   "address": "江都区龙城路21号",
+   "city": "扬州市",
+   "country": "CN",
+   "lei": "300300C1133832000097",
+   "name": "江苏江都农村商业银行股份有限公司"
+  },
+  "JLBKCNBJXXX": {
+   "address": "南关区人民大街10666号",
+   "city": "长春市",
+   "country": "CN",
+   "lei": "300300C1086722000009",
+   "name": "吉林银行股份有限公司"
+  },
+  "JNSHCNBNXXX": {
+   "address": "历下区经十路10817号",
+   "city": "济南市",
+   "country": "CN",
+   "lei": "300300C1088137000022",
+   "name": "齐鲁银行股份有限公司"
+  },
+  "JRCBCNBYXXX": {
+   "address": "姜堰区姜堰大道128号",
+   "city": "泰州市",
+   "country": "CN",
+   "lei": "300300C1152132000018",
+   "name": "江苏姜堰农村商业银行股份有限公司"
+  },
+  "JRCCCNBHXXX": {
+   "address": "浙江省建德市新安江街道新安东路126号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1378133000067",
+   "name": "浙江建德农村商业银行股份有限公司"
+  },
+  "JRCOCNB2XXX": {
+   "address": "吉州区大桥西路7号",
+   "city": "吉安市",
+   "country": "CN",
+   "lei": "300300C1181236000007",
+   "name": "吉安农村商业银行股份有限公司"
+  },
+  "JRCUCNB2XXX": {
+   "address": "江东中路395号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C3240632000013",
+   "name": "江苏省农村信用社联合社"
+  },
+  "JRZCCNBNXXX": {
+   "address": "建邺区江东中路381号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1158932000039",
+   "name": "江苏紫金农村商业银行股份有限公司"
+  },
+  "JSCBCNSHXXX": {
+   "address": "射阳县解放路385号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1116632000061",
+   "name": "江苏射阳农村商业银行股份有限公司"
+  },
+  "JSHBCNBJXXX": {
+   "address": "长风西街1号丽华大厦",
+   "city": "太原市",
+   "country": "CN",
+   "lei": "300300C1090414000041",
+   "name": "晋商银行股份有限公司"
+  },
+  "JSRECNB1XXX": {
+   "address": "江苏省睢宁县元府东街99号",
+   "city": "徐州市",
+   "country": "CN",
+   "lei": "300300C1115032000096",
+   "name": "江苏睢宁农村商业银行股份有限公司"
+  },
+  "JSROCNB2XXX": {
+   "address": "泗洪县长江路1号",
+   "city": "宿迁市",
+   "country": "CN",
+   "lei": "300300C1117632000027",
+   "name": "江苏泗洪农村商业银行股份有限公司"
+  },
+  "JTCBCNBJXXX": {
+   "address": "九台区新华大街504号",
+   "city": "长春市",
+   "country": "CN",
+   "lei": "300300C1114122000028",
+   "name": "吉林九台农村商业银行股份有限公司"
+  },
+  "JTRCCNBTXXX": {
+   "address": "泰兴市国庆东路166号",
+   "city": "泰州市",
+   "country": "CN",
+   "lei": "300300C1217932000070",
+   "name": "江苏泰兴农村商业银行股份有限公司"
+  },
+  "JTROCNSTXXX": {
+   "address": "海陵区西仓路36号",
+   "city": "泰州市",
+   "country": "CN",
+   "lei": "300300C1117132000044",
+   "name": "江苏泰州农村商业银行股份有限公司"
+  },
+  "JXRCCNBJXXX": {
+   "address": "东湖区洪都北大道555号",
+   "city": "南昌市",
+   "country": "CN",
+   "lei": "300300C1118136000096",
+   "name": "南昌农村商业银行股份有限公司"
+  },
+  "JXROCNBBXXX": {
+   "address": "新沂市钟吾路163号",
+   "city": "徐州市",
+   "country": "CN",
+   "lei": "300300C1114932000080",
+   "name": "江苏新沂农村商业银行股份有限公司"
+  },
+  "JXRRCNBRXXX": {
+   "address": "盱眙县合欢大道2号",
+   "city": "淮安市",
+   "country": "CN",
+   "lei": "300300C1191732000049",
+   "name": "江苏盱眙农村商业银行股份有限公司"
+  },
+  "JYCBCNSHXXX": {
+   "address": "江阴市澄江中路1号",
+   "city": "无锡市",
+   "country": "CN",
+   "lei": "300300C1114732000048",
+   "name": "江苏江阴农村商业银行股份有限公司"
+  },
+  "JYHRCNBCXXX": {
+   "address": "盐南高新区新都西路8号",
+   "city": "盐城市",
+   "country": "CN",
+   "lei": "300300C1133632000065",
+   "name": "江苏盐城农村商业银行股份有限公司"
+  },
+  "JYNSCNBCXXX": {
+   "address": "四川省成都市简阳市顺城街33号",
+   "city": "成都市",
+   "country": "CN",
+   "lei": "300300C1305651000009",
+   "name": "四川简阳农村商业银行股份有限公司"
+  },
+  "JYROCNB1XXX": {
+   "address": "仪征市真州东路101号",
+   "city": "扬州市",
+   "country": "CN",
+   "lei": "300300C1116732000077",
+   "name": "江苏仪征农村商业银行股份有限公司"
+  },
+  "KASICNBSXXX": {
+   "address": "深圳市罗湖区宝安北路华润置地笋岗中心07-01地块东区（T2栋）13层1301、1308、1309 和1310单元及14、15、16、17、18层整层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1063344000036",
+   "name": "开泰银行（中国）有限公司"
+  },
+  "KCCBCN2KXXX": {
+   "address": "西山区西园路1912号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1091753000069",
+   "name": "富滇银行股份有限公司"
+  },
+  "KCRCCNB2XXX": {
+   "address": "呈贡区米兰园小区东北角",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C3196253000005",
+   "name": "昆明市呈贡区农村信用合作联社"
+  },
+  "KODBCN22XXX": {
+   "address": "广州市天河区珠江新城华夏路8号合景国际金融广场17层02单元",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "300300RYOI43JV8HQW70",
+   "name": "韩国产业银行广州分行"
+  },
+  "KODBCNBQXXX": {
+   "address": "青岛市市南区延安三路234号1号楼海航万邦中心(写字楼)43层01-06单元",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300UX2YQQ66WLCO43",
+   "name": "韩国产业银行青岛分行"
+  },
+  "KPRCCNB1XXX": {
+   "address": "北京路1250号金色家园.紫竹园8幢",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C3195953000054",
+   "name": "昆明市盘龙区农村信用合作联社"
+  },
+  "KRCCCNB1XXX": {
+   "address": "盘龙区白塔路401号七彩俊园3幢",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C3252853000040",
+   "name": "昆明市农村信用合作社联合社"
+  },
+  "KREDCNSXXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KRTHCNB1XXX": {
+   "address": "五华区东风西路11号顺城东塔19楼",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1140553000020",
+   "name": "泰国泰京银行大众有限公司昆明分行"
+  },
+  "KWDRCNB2XXX": {
+   "address": "五华区护国路38号京瑞大厦",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "3003000PHV10Y5NUR125",
+   "name": "昆明市五华区农村信用合作联社"
+  },
+  "KWHKCNBSXXX": {
+   "address": "福田区南园街道南园社区深南中路2001号信云大厦31层3101-08单元",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "30030056PB7Y7HMHVN58",
+   "name": "中信银行国际（中国）有限公司"
+  },
+  "KXRCCNB2XXX": {
+   "address": "二环西路419号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C3196053000070",
+   "name": "昆明市西山区农村信用合作联社"
+  },
+  "LBOTCNBWXXX": {
+   "address": "湖北省武汉市武昌区积玉桥临江大道96号万达中心41层01-03/09-12室",
+   "city": "武汉市",
+   "country": "CN",
+   "lei": "300300URTLCUIANRHN19",
+   "name": "台湾土地银行股份有限公司武汉分行"
+  },
+  "LCBKCNSHXXX": {
+   "address": "鹿城区会展路1500号富银大厦",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "300300C1123533000071",
+   "name": "浙江温州鹿城农村商业银行股份有限公司"
+  },
+  "LCCMCNBLXXX": {
+   "address": "江阳区酒城大道三段18号1号楼",
+   "city": "泸州市",
+   "country": "CN",
+   "lei": "300300C1079151000047",
+   "name": "泸州银行股份有限公司"
+  },
+  "LCHBCN22XXX": {
+   "address": "天河区珠江东路28号越秀金融大厦102房自编01单元、201房、301房、5001室及5401室自编07单元",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "300300C1050744000057",
+   "name": "创兴银行有限公司广州分行"
+  },
+  "LDROCNB1XXX": {
+   "address": "大洼区新华街8号",
+   "city": "盘锦市",
+   "country": "CN",
+   "lei": "300300C1305821000075",
+   "name": "辽宁大洼农村商业银行股份有限公司"
+  },
+  "LGRCCNB2XXX": {
+   "address": "古城区长水路427号",
+   "city": "丽江市",
+   "country": "CN",
+   "lei": "300300C1398453000059",
+   "name": "丽江古城农村商业银行股份有限公司"
+  },
+  "LHBKCNBHXXX": {
+   "address": "临海市大洋街道河阳路299号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1211533000086",
+   "name": "浙江临海农村商业银行股份有限公司"
+  },
+  "LIFNCNB2XXX": {
+   "address": "福田区深南大道4013号兴业银行大厦19层1901-1908室20层2001-2008室",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "549300Y1J7P7CGMR6014",
+   "name": "诺安基金管理有限公司"
+  },
+  "LISHCNBSXXX": {
+   "address": "沈河区北站一路43号",
+   "city": "沈阳市",
+   "country": "CN",
+   "lei": "836800C1443521000015",
+   "name": "辽沈银行股份有限公司"
+  },
+  "LJBCCNBHXXX": {
+   "address": "滨市哈尔滨市道里区友谊路436号",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "300300C1128823000025",
+   "name": "龙江银行股份有限公司"
+  },
+  "LKRBCNB1XXX": {
+   "address": "龙口市港城大道707号",
+   "city": "烟台市",
+   "country": "CN",
+   "lei": "300300C1198537000032",
+   "name": "山东龙口农村商业银行股份有限公司"
+  },
+  "LRCCCNBHXXX": {
+   "address": "临安区锦城街道城中街442号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1403533000057",
+   "name": "浙江临安农村商业银行股份有限公司"
+  },
+  "LRCLCNB1XXX": {
+   "address": "龙山区人民大街3257号",
+   "city": "辽源市",
+   "country": "CN",
+   "lei": "300300C1279222000060",
+   "name": "辽源农村商业银行股份有限公司"
+  },
+  "LRCMCNB1XXX": {
+   "address": "洛阳市洛龙区开元大道52号",
+   "city": "洛阳市",
+   "country": "CN",
+   "lei": "300300C1349641000044",
+   "name": "洛阳农村商业银行股份有限公司"
+  },
+  "LRCOCNB1XXX": {
+   "address": "东昌府区军需南路2号",
+   "city": "聊城市",
+   "country": "CN",
+   "lei": "300300C1258237000078",
+   "name": "聊城农村商业银行股份有限公司"
+  },
+  "LSCCCNBLXXX": {
+   "address": "市中区春华路南段439号",
+   "city": "乐山市",
+   "country": "CN",
+   "lei": "3003009JMTFJKXRCJ022",
+   "name": "乐山市商业银行股份有限公司"
+  },
+  "LUSOCN2GXXX": {
+   "address": "天河区珠江新城华夏路8号合景国际金融广场1层104房、27层2701房自编2单元、34层3401房、35层3501房",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "300300C1375144000066",
+   "name": "澳门国际银行股份有限公司广州分行"
+  },
+  "LWBKCNSHXXX": {
+   "address": "龙湾区永中街道永宁西路555号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "3003006ATBC7C6VO8X76",
+   "name": "浙江温州龙湾农村商业银行股份有限公司"
+  },
+  "LWCBCNBJXXX": {
+   "address": "莱芜高新区龙潭东大街137号",
+   "city": "济南市",
+   "country": "CN",
+   "lei": "300300C1090137000051",
+   "name": "莱商银行股份有限公司"
+  },
+  "LYCBCNBLXXX": {
+   "address": "北城新区北京路37号",
+   "city": "临沂市",
+   "country": "CN",
+   "lei": "300300C1090237000067",
+   "name": "临商银行股份有限公司"
+  },
+  "LZBKCNBJXXX": {
+   "address": "东堤路12号金成大厦",
+   "city": "柳州市",
+   "country": "CN",
+   "lei": "300300C1139245000028",
+   "name": "柳州银行股份有限公司"
+  },
+  "LZCBCNBLXXX": {
+   "address": "城关区酒泉路211号",
+   "city": "兰州市",
+   "country": "CN",
+   "lei": "300300C1082562000003",
+   "name": "兰州银行股份有限公司"
+  },
+  "LZNSCNBLXXX": {
+   "address": "江阳区江阳西路39号5号楼107号、108-1号",
+   "city": "泸州市",
+   "country": "CN",
+   "lei": "300300C1387951000082",
+   "name": "泸州农村商业银行股份有限公司"
+  },
+  "MBBECNBKXXX": {
+   "address": "云南省昆明市五华区崇仁街1号东方柏丰首座商务中心东楼23楼2303-2304单元",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "3003002YUCPVE0O31F37",
+   "name": "马来西亚马来亚银行有限公司昆明分行"
+  },
+  "MBBECNBSXXX": {
+   "address": "深圳市福田区华富路1018号中航中心37楼01、07-08单元",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300QLGD44PGU8BR97",
+   "name": "马来西亚马来亚银行有限公司深圳分行"
+  },
+  "MBBECNSHXXX": {
+   "address": "中国（上海）自由贸易试验区陆家嘴环路333号金砖大厦名义楼层6层03-04室",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "3003000Z8JH9WIF00W61",
+   "name": "马来西亚马来亚银行有限公司上海分行"
+  },
+  "MBBTCNSHXXX": {
+   "address": "长宁区凯旋路399号龙之梦雅仕大厦38楼3803、3805、3806室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003009Y7ILKO6GSVO85",
+   "name": "台湾中小企业银行股份有限公司上海分行"
+  },
+  "MBTCCNBNXXX": {
+   "address": "建邺区江东中路347号国金中心办公楼一期2103-2111室、2201-2216室",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1137932000074",
+   "name": "首都银行（中国）有限公司"
+  },
+  "MCCBCNBMXXX": {
+   "address": "涪城区临园路西段文竹街3号",
+   "city": "绵阳市",
+   "country": "CN",
+   "lei": "300300C1079551000014",
+   "name": "绵阳市商业银行股份有限公司"
+  },
+  "MCCJCNB1XXX": {
+   "address": "民权县治安路南段3号(与秋水路交汇处向南100米路西)",
+   "city": "商丘市",
+   "country": "CN",
+   "lei": "300300C4101941000032",
+   "name": "民权县城关镇聚鑫农村资金互助社"
+  },
+  "MDEACNBBXXX": {
+   "address": "佛山市顺德区北滘镇美的大道6号美的总部大楼B区26-28楼",
+   "city": "佛山市",
+   "country": "CN",
+   "lei": "3003003TRPHLHZD2IF61",
+   "name": "美的集团股份有限公司"
+  },
+  "MHCBCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区世纪大道100号上海环球金融中心21、23楼",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1056431000059",
+   "name": "瑞穗银行（中国）有限公司"
+  },
+  "MINYCNBJXXX": {
+   "address": "北京市海淀区三里河路5号A247-A267(单)A226--A236（双）C106",
+   "city": "海淀区",
+   "country": "CN",
+   "lei": "300300C5000711000023",
+   "name": "五矿集团财务有限责任公司"
+  },
+  "MRCNCNB1XXX": {
+   "address": "纳傣族自治州勐海县沿河路63号",
+   "city": "西双版纳傣族自治州",
+   "country": "CN",
+   "lei": "300300C3205353000006",
+   "name": "勐海县农村信用合作联社"
+  },
+  "MRCOCNBMXXX": {
+   "address": "市雨山区红旗南路1659号",
+   "city": "马鞍山市",
+   "country": "CN",
+   "lei": "300300C1105334000042",
+   "name": "安徽马鞍山农村商业银行股份有限公司"
+  },
+  "MSBCCNBJXXX": {
+   "address": "复兴门内大街2号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "549300HBUGSQD1VCXG94",
+   "name": "中国民生银行股份有限公司"
+  },
+  "MSBKCN22XXX": {
+   "address": "2801-2807 和 2816 室",
+   "city": "珠海",
+   "country": "CN",
+   "lei": "7QYB5XBSRFPHJNR8FJ65",
+   "name": "摩根士丹利国际银行（中国）有限公司"
+  },
+  "MTFMCNB1XXX": {
+   "address": "针织路23号中国人寿金融中心6层02-07单元",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300E2001011000094",
+   "name": "宏利基金管理有限公司"
+  },
+  "NACFCNBJXXX": {
+   "address": "서울특별시 중구 통일로 120 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GSDJCW3LKJBD20",
+   "name": "농협은행 주식회사"
+  },
+  "NAGOCNBNXXX": {
+   "address": "南通市静海大道66号南通金融中心2号楼4层",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1166132000027",
+   "name": "日本名古屋银行股份有限公司南通分行"
+  },
+  "NATACNSHXXX": {
+   "address": "中国（上海）自由贸易试验区银城中路68号42层4201-4202室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1169231000065",
+   "name": "澳大利亚国民银行有限公司上海分行"
+  },
+  "NATXCNSHXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NBEGCNSHXXX": {
+   "address": "浦东大道1号船舶大厦12B07室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1138931000067",
+   "name": "埃及国民银行股份公司上海分行"
+  },
+  "NBOKCNSHXXX": {
+   "address": "P.O. BOX NO. 95",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300NB7FE83IH6BW96",
+   "name": "بنك الكويت الوطني / مساهمة العامة"
+  },
+  "NCCCCNBDXXX": {
+   "address": "四川省南充市顺庆区滨江中路一段97号26栋",
+   "city": "南充市",
+   "country": "CN",
+   "lei": "300300C1079651000030",
+   "name": "四川天府银行股份有限公司"
+  },
+  "NCCKCNBNXXX": {
+   "address": "红谷滩新区金融大街699号",
+   "city": "南昌市",
+   "country": "CN",
+   "lei": "300300C1087436000034",
+   "name": "江西银行股份有限公司"
+  },
+  "NDCCCNB1XXX": {
+   "address": "金融大街10号楼",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "3003003IRW6SZBF1PB90",
+   "name": "中央国债登记结算有限责任公司"
+  },
+  "NDEACNSHXXX": {
+   "address": "南京西路1539号嘉里中心办公楼二座27层2701-2703室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003002SLYVOHF4HGM92",
+   "name": "北欧银行瑞典有限公司上海分行"
+  },
+  "NEDVCNSHXXX": {
+   "address": "新開發銀行總部",
+   "city": "上海",
+   "country": "CN",
+   "lei": "254900VPI91W77OOUM06",
+   "name": "New Development Bank"
+  },
+  "NFRCCNBNXXX": {
+   "address": "奉化区中山路27号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1249533000055",
+   "name": "宁波奉化农村商业银行股份有限公司"
+  },
+  "NIRCCNBNXXX": {
+   "address": "宁海县跃龙街道学勉路1号（金融中心）",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1322333000063",
+   "name": "宁波宁海农村商业银行股份有限公司"
+  },
+  "NJCBCNBNXXX": {
+   "address": "建邺区江山大街88号",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1086932000062",
+   "name": "南京银行股份有限公司"
+  },
+  "NLRCCNBLXXX": {
+   "address": "醴陵市瓷城大道100号",
+   "city": "株洲市",
+   "country": "CN",
+   "lei": "300300C1319843000072",
+   "name": "湖南醴陵农村商业银行股份有限公司"
+  },
+  "NOSCCN22XXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NRCBCNBNXXX": {
+   "address": "崇川区工农南路89号",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1139332000007",
+   "name": "江苏南通农村商业银行股份有限公司"
+  },
+  "NSPECNBNXXX": {
+   "address": "奉化区经济开发区滨海新区滨沙路399号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "836800J3326004962527",
+   "name": "宁波赛派科技有限公司"
+  },
+  "NUDRCNBNXXX": {
+   "address": "中国(广西)自由贸易试验区南宁片区歌海路11号",
+   "city": "南宁市",
+   "country": "CN",
+   "lei": "300300C3059945000044",
+   "name": "南宁市区农村信用合作联社"
+  },
+  "NUGPCNB1XXX": {
+   "address": "横琴新区港澳大道88号横琴总部大厦2栋3001室",
+   "city": "珠海市",
+   "country": "CN",
+   "lei": "300300C1366444000032",
+   "name": "大西洋银行股份有限公司广东自贸试验区横琴分行"
+  },
+  "NXBKCNBHXXX": {
+   "address": "南浔镇人瑞路1188号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1124533000037",
+   "name": "浙江南浔农村商业银行股份有限公司"
+  },
+  "NYCBCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区浦明路898号13层至20层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003000307H131000032",
+   "name": "南洋商业银行（中国）有限公司"
+  },
+  "OCBCCNSHXXX": {
+   "address": "源深路1155号华侨银行大厦B103,103,106A,301-308,401-408,501-508单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300KD5PDUFGGVGQ18",
+   "name": "华侨银行有限公司"
+  },
+  "OHBKCNSHXXX": {
+   "address": "瓯海区瓯海大道989号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "300300C1123733000006",
+   "name": "浙江温州瓯海农村商业银行股份有限公司"
+  },
+  "ORCBCNBLXXX": {
+   "address": "市海州区郁洲南路10号",
+   "city": "连云港市",
+   "country": "CN",
+   "lei": "300300C1116032000062",
+   "name": "连云港东方农村商业银行股份有限公司"
+  },
+  "OSBOCNS1XXX": {
+   "address": "上海市中山南路119号东方证券大厦",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300E1005131000066",
+   "name": "东方证券股份有限公司"
+  },
+  "OUBKCNB1XXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "PASCCNSHXXX": {
+   "address": "太仓路233号新茂大厦2501-2503室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1131831000095",
+   "name": "意大利西雅那银行股份有限公司上海分行"
+  },
+  "PBOCCNBJXXX": {
+   "address": "成方街32号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300CHNPBC19481202",
+   "name": "中国人民银行"
+  },
+  "PBOCCNSFXXX": {
+   "address": "中山东一路15号",
+   "city": "黄浦区",
+   "country": "CN",
+   "lei": "3003009BLGRRBA4K8M15",
+   "name": "中国外汇交易中心（全国银行间同业拆借中心）"
+  },
+  "PCBCCNBJXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PEFACNB1XXX": {
+   "address": "樓層 43",
+   "city": "深圳",
+   "country": "CN",
+   "lei": "254900KUSV3W0CAWT028",
+   "name": "鹏华基金管理有限公司"
+  },
+  "PHKSCNB2XXX": {
+   "address": "Public Bank Centre",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "5493007RSNEL04GZPO18",
+   "name": "PUBLIC BANK (HONG KONG) LIMITED"
+  },
+  "PHRCCNSHXXX": {
+   "address": "平湖市胜利路518号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "300300C1124233000086",
+   "name": "浙江平湖农村商业银行股份有限公司"
+  },
+  "PIICCNB2XXX": {
+   "address": "47th, 48th, 108th,109th, 110th, 111th and 112th Floors, Ping An Finance Center, No. 5033 Yitian Road",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lei": "529900M9MC28JLN35U89",
+   "name": "中国平安保险（集团）股份有限公司"
+  },
+  "PINGCNB2XXX": {
+   "address": "广东省深圳市福田区福田街道益田路5033号平安金融中心34层",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300E2006244000035",
+   "name": "平安基金管理有限公司"
+  },
+  "PNBPCNSHXXX": {
+   "address": "世纪大道100号上海环球金融中心32楼30单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1132231000062",
+   "name": "美国富国银行有限公司上海分行"
+  },
+  "PRDPCNBNXXX": {
+   "address": "磐安县安文街道新兴街185号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1372533000044",
+   "name": "浙江磐安农村商业银行股份有限公司"
+  },
+  "PSBCCNBJXXX": {
+   "address": "金融大街3号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1040311005298",
+   "name": "中国邮政储蓄银行股份有限公司"
+  },
+  "PUSBCNBNXXX": {
+   "address": "부산광역시 남구 문현금융로 30 (문현동)",
+   "city": "Busan Metropolitan City",
+   "country": "KR",
+   "lei": "98840019Y9P721BO0L96",
+   "name": "(주)부산은행"
+  },
+  "PUSBCNBQXXX": {
+   "address": "崂山区香港东路195号8号楼齐鲁交通大厦1403/1404",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300C1211837000026",
+   "name": "韩国釜山银行股份有限公司青岛分行"
+  },
+  "PZCBCNBPXXX": {
+   "address": "邳州市建设中路16号",
+   "city": "徐州市",
+   "country": "CN",
+   "lei": "300300C1138232000025",
+   "name": "江苏邳州农村商业银行股份有限公司"
+  },
+  "QCCBCNBQXXX": {
+   "address": "3 号楼",
+   "city": "青岛",
+   "country": "CN",
+   "lei": "254900EBL1SU6XXME180",
+   "name": "青岛银行股份有限公司"
+  },
+  "QCCOCNB1XXX": {
+   "address": "麒麟区南宁西路(麒麟区政府对面)",
+   "city": "曲靖市",
+   "country": "CN",
+   "lei": "300300C1091853000085",
+   "name": "曲靖市商业银行股份有限公司"
+  },
+  "QCEDCNB1XXX": {
+   "address": "玉马路8号科技创业中心融英楼7楼64-1号、64-2号、64-3号（经开区拓展区内）",
+   "city": "重庆市",
+   "country": "CN",
+   "lei": "549300Q0JB7QCXBFP534",
+   "name": "重庆市经济技术开发区庆盛小额贷款有限公司"
+  },
+  "QCZRCNB2XXX": {
+   "address": "城阳区正阳中路160号-12",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300C1197637000082",
+   "name": "青岛城阳珠江村镇银行股份有限公司"
+  },
+  "QDCBCNBQXXX": {
+   "address": "启东市汇龙镇金沙江路1688号",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1194032000029",
+   "name": "江苏启东农村商业银行股份有限公司"
+  },
+  "QDRCCNBQXXX": {
+   "address": "崂山区秦岭路6号1号楼",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300C1194637000087",
+   "name": "青岛农村商业银行股份有限公司"
+  },
+  "QIKFCNB1XXX": {
+   "address": "福田街道福安社区中心四路1-1号嘉里建设广场第三座T3座3302，3303A",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "549300KNUZPLW6UD1E30",
+   "name": "高盛期货（深圳）有限公司"
+  },
+  "QRCBCNBZXXX": {
+   "address": "丰泽区滨海街222号香缤中心1层靠府东路区域、10层、11层",
+   "city": "泉州市",
+   "country": "CN",
+   "lei": "300300C1247835000020",
+   "name": "泉州农村商业银行股份有限公司"
+  },
+  "QTBKCNBQXXX": {
+   "address": "青田县鹤城街道鹤城东路180号",
+   "city": "丽水市",
+   "country": "CN",
+   "lei": "300300C1297733000007",
+   "name": "浙江青田农村商业银行股份有限公司"
+  },
+  "QUDRCNB2XXX": {
+   "address": "三沿路33号",
+   "city": "钦州市",
+   "country": "CN",
+   "lei": "300300C3066145000066",
+   "name": "钦州市区农村信用合作联社"
+  },
+  "RABOCNSHXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RCBJCNBJXXX": {
+   "address": "江苏省靖江市南环西路12号",
+   "city": "泰州市",
+   "country": "CN",
+   "lei": "300300C1117232000060",
+   "name": "江苏靖江农村商业银行股份有限公司"
+  },
+  "RCBXCNBXXXX": {
+   "address": "兴化市长安南路999号",
+   "city": "泰州市",
+   "country": "CN",
+   "lei": "300300C1117332000076",
+   "name": "江苏兴化农村商业银行股份有限公司"
+  },
+  "RCBZCNSHXXX": {
+   "address": "张家港市杨舍镇人民中路66号",
+   "city": "苏州市",
+   "country": "CN",
+   "lei": "300300C1115632000095",
+   "name": "江苏张家港农村商业银行股份有限公司"
+  },
+  "RCCSCNBSXXX": {
+   "address": "顺德区大良德和居委会兴业路8号",
+   "city": "佛山市",
+   "country": "CN",
+   "lei": "300300C1131344000052",
+   "name": "广东顺德农村商业银行股份有限公司"
+  },
+  "RCNHCN22XXX": {
+   "address": "南海区桂城街道南海大道北26号",
+   "city": "佛山市",
+   "country": "CN",
+   "lei": "300300C1178844000086",
+   "name": "广东南海农村商业银行股份有限公司"
+  },
+  "RCRCCNB1XXX": {
+   "address": "族景颇族自治州瑞丽市瑞江路21号",
+   "city": "大理白族自治州",
+   "country": "CN",
+   "lei": "300300C3253553000055",
+   "name": "瑞丽市农村信用合作联社"
+  },
+  "RCXHCNBJXXX": {
+   "address": "新会区会城中心南路30号",
+   "city": "江门市",
+   "country": "CN",
+   "lei": "300300C1412744000068",
+   "name": "江门农村商业银行股份有限公司"
+  },
+  "RCXMCNBAXXX": {
+   "address": "中国（福建）自由贸易试验区厦门片区东港北路31号（1层、17层、19层、27-28层、30-31层）",
+   "city": "厦门市",
+   "country": "CN",
+   "lei": "3003000D2JSBRBC3LA90",
+   "name": "厦门农村商业银行股份有限公司"
+  },
+  "RDCCCNBJXXX": {
+   "address": "阜成路18号华融大厦1221室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300901VEJMB37RA93",
+   "name": "中国人民银行清算总中心"
+  },
+  "RDRCCNB2XXX": {
+   "address": "东港区海曲中路55号",
+   "city": "日照市",
+   "country": "CN",
+   "lei": "300300C1325437000063",
+   "name": "日照东港农村商业银行股份有限公司"
+  },
+  "RFBKCNBJXXX": {
+   "address": "历城区唐冶东路3799号（高铁·黄金广场5号楼、8号楼、9号楼）",
+   "city": "济南市",
+   "country": "CN",
+   "lei": "300300C1299737000025",
+   "name": "济南农村商业银行股份有限公司"
+  },
+  "RGCBCNBRXXX": {
+   "address": "如皋市如城街道海阳南路999号",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1141032000085",
+   "name": "江苏如皋农村商业银行股份有限公司"
+  },
+  "RLRCCNB2XXX": {
+   "address": "岚山区岚山东路",
+   "city": "日照市",
+   "country": "CN",
+   "lei": "300300C1285837000032",
+   "name": "日照岚山农村商业银行股份有限公司"
+  },
+  "ROFUCNB1XXX": {
+   "address": "41、42层",
+   "city": "深圳",
+   "country": "CN",
+   "lei": "254900EDYBK8ZR0TG862",
+   "name": "融通基金管理有限公司"
+  },
+  "ROYCCNBJXXX": {
+   "address": "北京市西城区金融大街7号英蓝国际金融中心9层921-925室",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "300300C1141111000086",
+   "name": "加拿大皇家银行有限公司北京分行"
+  },
+  "RRCBCNBRXXX": {
+   "address": "如东县掘港镇钟山路66号",
+   "city": "南通市",
+   "country": "CN",
+   "lei": "300300C1198032000087",
+   "name": "江苏如东农村商业银行股份有限公司"
+  },
+  "RUCQCNB1XXX": {
+   "address": "庆云县中心街北首35号",
+   "city": "德州市",
+   "country": "CN",
+   "lei": "300300C1291337000039",
+   "name": "山东庆云农村商业银行股份有限公司"
+  },
+  "RZBACNBJXXX": {
+   "address": "北京市朝阳区建国门外大街21号院6号楼第7层700单元",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1064111000085",
+   "name": "奥地利奥合国际银行股份有限公司北京分行"
+  },
+  "RZCBCNBDXXX": {
+   "address": "烟台路197号",
+   "city": "日照市",
+   "country": "CN",
+   "lei": "300300C1090037000035",
+   "name": "日照银行股份有限公司"
+  },
+  "SAGGCN21XXX": {
+   "address": "珠海横琴新区荣珠道191号写字楼2005房",
+   "city": "珠海市",
+   "country": "CN",
+   "lei": "3003005YJ284V411SQ10",
+   "name": "广发证券资产管理（广东）有限公司"
+  },
+  "SAPFCNSHXXX": {
+   "address": "华京路8号三层317室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C5008031000069",
+   "name": "上海汽车集团财务有限责任公司"
+  },
+  "SAXGCNBCXXX": {
+   "address": "长沙市岳麓区潇湘北路三段1207号三银商业中心A栋",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300C1362743000049",
+   "name": "湖南三湘银行股份有限公司"
+  },
+  "SBINCNSHXXX": {
+   "address": "淮海中路1010号嘉华中心4206室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "30030037QNBZEWNAFH62",
+   "name": "印度国家银行上海分行"
+  },
+  "SBOSCNBJXXX": {
+   "address": "东三环1号1幢1单元1501内1-2号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1158611000073",
+   "name": "美国道富银行有限公司北京分行"
+  },
+  "SBRCCNB1XXX": {
+   "address": "博兴县博城五路522号",
+   "city": "滨州市",
+   "country": "CN",
+   "lei": "300300C1263337000021",
+   "name": "山东博兴农村商业银行股份有限公司"
+  },
+  "SCBKCNBSXXX": {
+   "address": "福田区中心四路1号嘉里建设广场第一座20层01-03室",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1051144000024",
+   "name": "上海商业银行有限公司深圳分行"
+  },
+  "SCBLCNB1XXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCBLCNSXXXX": {
+   "address": "STANDARD CHARTERED TOWER",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "549300VGE7QN15BPTZ72",
+   "name": "渣打银行（中国）有限公司"
+  },
+  "SCNXCNBCXXX": {
+   "address": "成都市高新区天顺路126号10栋2层1号、3层1号",
+   "city": "成都市",
+   "country": "CN",
+   "lei": "300300C3215651000059",
+   "name": "四川省农村信用社联合社"
+  },
+  "SCSBCNBSXXX": {
+   "address": "NO. 2, SEC. 1, MINQUAN E. ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300TLB5ALPCGBHN23",
+   "name": "SHANGHAI COMMERCIAL AND SAVINGS BANK CO., LTD"
+  },
+  "SCUCCNB1XXX": {
+   "address": "茌平区振兴路1412号",
+   "city": "聊城市",
+   "country": "CN",
+   "lei": "300300C1331137000005",
+   "name": "山东茌平农村商业银行股份有限公司"
+  },
+  "SCUDCNB2XXX": {
+   "address": "僳族自治州泸水市六库镇穿城路260号",
+   "city": "楚雄彝族自治州",
+   "country": "CN",
+   "lei": "300300C3207053000084",
+   "name": "泸水市农村信用合作联社"
+  },
+  "SDBCCNBJXXX": {
+   "address": "复兴门内大街18号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1020111000029",
+   "name": "国家开发银行"
+  },
+  "SDPHCNB1XXX": {
+   "address": "平邑县蒙山大道北段53号",
+   "city": "临沂市",
+   "country": "CN",
+   "lei": "300300C1279937000058",
+   "name": "山东平邑汉源村镇银行股份有限公司"
+  },
+  "SEOOCN21XXX": {
+   "address": "黄埔区中新广州知识城腾飞一街2号618室",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "3003007E0Y3ZJ5HNA936",
+   "name": "广发证券股份有限公司"
+  },
+  "SFRCCNB1XXX": {
+   "address": "费县钟山路168号",
+   "city": "临沂市",
+   "country": "CN",
+   "lei": "300300C1221637000042",
+   "name": "山东费县农村商业银行股份有限公司"
+  },
+  "SGCLCNBJBEJ": {
+   "address": "北京启皓中心西塔15层",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "549300FEPVSYKWC0I854",
+   "name": "法国兴业银行（中国）有限公司"
+  },
+  "SGCLCNBJXXX": {
+   "address": "北京启皓中心西塔15层",
+   "city": "Beijing",
+   "country": "CN",
+   "lei": "549300FEPVSYKWC0I854",
+   "name": "法国兴业银行（中国）有限公司"
+  },
+  "SGRBCNB1XXX": {
+   "address": "寿光市银海路19号",
+   "city": "潍坊市",
+   "country": "CN",
+   "lei": "3003008CSN4NOK4PMA14",
+   "name": "山东寿光农村商业银行股份有限公司"
+  },
+  "SGRCCNB1XXX": {
+   "address": "高唐县官道南路108号",
+   "city": "聊城市",
+   "country": "CN",
+   "lei": "300300C1281737000055",
+   "name": "山东高唐农村商业银行股份有限公司"
+  },
+  "SHAXCNBSXXX": {
+   "address": "山西转型综合改革示范区学府产业园高新街15号",
+   "city": "太原市",
+   "country": "CN",
+   "lei": "655600C1442914000094",
+   "name": "山西银行股份有限公司"
+  },
+  "SHBKCNBJXXX": {
+   "address": "朝阳区景辉街31号院1号楼-6至57层101内5层501、502，6层601-3、601-4室",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "300300C1059511000028",
+   "name": "新韩银行（中国）有限公司"
+  },
+  "SHCDCNB1XXX": {
+   "address": "大武口区朝阳西街39号",
+   "city": "石嘴山市",
+   "country": "CN",
+   "lei": "300300C1088064000053",
+   "name": "石嘴山银行股份有限公司"
+  },
+  "SHCHCNB1XXX": {
+   "address": "LEVEL 32",
+   "city": "BEIJING",
+   "country": "CN",
+   "lei": "549300MH1CA06T7E7F09",
+   "name": "SHELL (CHINA) LIMITED"
+  },
+  "SHEUCNB2XXX": {
+   "address": "府西街69号山西国际贸易中心东塔楼",
+   "city": "太原市",
+   "country": "CN",
+   "lei": "300300E1007214000085",
+   "name": "山西证券股份有限公司"
+  },
+  "SHNGCNB2XXX": {
+   "address": "信州区带湖路23号",
+   "city": "上饶市",
+   "country": "CN",
+   "lei": "300300C1296336000090",
+   "name": "上饶农村商业银行股份有限公司"
+  },
+  "SHRBCNSHXXX": {
+   "address": "区中国（上海）自由贸易试验区世纪大道1239号第一层01、02单元",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1295031000017",
+   "name": "上海华瑞银行股份有限公司"
+  },
+  "SHRCCNSHXXX": {
+   "address": "黄浦区中山东二路70号",
+   "city": "黄浦区",
+   "country": "CN",
+   "lei": "300300C1122131000095",
+   "name": "上海农村商业银行股份有限公司"
+  },
+  "SICOCNSHXXX": {
+   "address": "世纪大道100号环球金融中心74楼T15室",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300C1403631000030",
+   "name": "泰国汇商银行大众有限公司上海分行"
+  },
+  "SINCCNBJXXX": {
+   "address": "河北雄安新区起步区雄安大街319号8-9层",
+   "city": "保定市",
+   "country": "CN",
+   "lei": "300300C5002811000068",
+   "name": "中化集团财务有限责任公司"
+  },
+  "SINOCNBNXXX": {
+   "address": "建邺区庐山路248号4号楼3501室、3601室",
+   "city": "南京市",
+   "country": "CN",
+   "lei": "300300C1255632000088",
+   "name": "永丰银行（中国）有限公司"
+  },
+  "SISDCNB2XXX": {
+   "address": "青羊区东城根上街95号",
+   "city": "成都市",
+   "country": "CN",
+   "lei": "300300XTI3CMWAP25D43",
+   "name": "国金证券股份有限公司"
+  },
+  "SITICNS1XXX": {
+   "address": "6/F., SITICO BUILDING, 111 JIU JIANG ROAD",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "213800JMKOMQ1NAIM748",
+   "name": "上海国际信托有限公司"
+  },
+  "SITNCNSHXXX": {
+   "address": "长清北路233号12层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003008GJL4F1TTACV55",
+   "name": "中化国际（控股）股份有限公司"
+  },
+  "SJRCCNB1XXX": {
+   "address": "山东省菏泽市鄄城县鄄四路中段014号",
+   "city": "菏泽市",
+   "country": "CN",
+   "lei": "300300C1314137000098",
+   "name": "山东鄄城农村商业银行股份有限公司"
+  },
+  "SLRCCNB1XXX": {
+   "address": "灵石县新建街148号",
+   "city": "晋中市",
+   "country": "CN",
+   "lei": "300300C1180214000053",
+   "name": "山西灵石农村商业银行股份有限公司"
+  },
+  "SLRMCNB2XXX": {
+   "address": "利津县津三路276号",
+   "city": "东营市",
+   "country": "CN",
+   "lei": "300300C1198737000064",
+   "name": "山东利津农村商业银行股份有限公司"
+  },
+  "SLROCNB1XXX": {
+   "address": "莱州市光州西街1388号",
+   "city": "烟台市",
+   "country": "CN",
+   "lei": "300300C1120537000065",
+   "name": "山东莱州农村商业银行股份有限公司"
+  },
+  "SLRRCNB1XXX": {
+   "address": "冠县冠宜春东路145号",
+   "city": "聊城市",
+   "country": "CN",
+   "lei": "300300C1154437000057",
+   "name": "山东聊城润昌农村商业银行股份有限公司"
+  },
+  "SMBCCNSFXXX": {
+   "address": "11F, 12F, 13F",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "5493001B6TPTVRVISB73",
+   "name": "三井住友银行（中国）有限公司"
+  },
+  "SMBCCNSHXXX": {
+   "address": "11F, 12F, 13F",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "5493001B6TPTVRVISB73",
+   "name": "三井住友银行（中国）有限公司"
+  },
+  "SMSNCNS1XXX": {
+   "address": "世纪大道8号上海国金中心二期（即B座）48楼4813室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300RKRZUJ1D5BSQ90",
+   "name": "上海墨盛资产管理有限公司"
+  },
+  "SNRCCNB1XXX": {
+   "address": "宁阳县七贤路944号",
+   "city": "泰安市",
+   "country": "CN",
+   "lei": "300300C1267537000014",
+   "name": "山东宁阳农村商业银行股份有限公司"
+  },
+  "SOLACNSHXXX": {
+   "address": "Am Hauptbahnhof 2",
+   "city": "Stuttgart",
+   "country": "DE",
+   "lei": "B81CK4ESI35472RHJ606",
+   "name": "Landesbank Baden-Württemberg"
+  },
+  "SOSOCNS1XXX": {
+   "address": "苏州市工业园区星阳街5号",
+   "city": "苏州市",
+   "country": "CN",
+   "lei": "300300E1008532000098",
+   "name": "东吴证券股份有限公司"
+  },
+  "SPDBCNSHXXX": {
+   "address": "中山东一路12号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1031031001330",
+   "name": "上海浦东发展银行股份有限公司"
+  },
+  "SQRCCNB1XXX": {
+   "address": "齐河县齐鲁大街215号",
+   "city": "德州市",
+   "country": "CN",
+   "lei": "300300C1268137000013",
+   "name": "山东齐河农村商业银行股份有限公司"
+  },
+  "SQRMCNB2XXX": {
+   "address": "山东省栖霞市腾飞路197号B座",
+   "city": "烟台市",
+   "country": "CN",
+   "lei": "300300C1308237000027",
+   "name": "山东栖霞农村商业银行股份有限公司"
+  },
+  "SQROCNB1XXX": {
+   "address": "陕西省西安市莲湖区西二环26号",
+   "city": "西安市",
+   "country": "CN",
+   "lei": "300300C1301861000004",
+   "name": "陕西秦农农村商业银行股份有限公司"
+  },
+  "SRCCCNBSXXX": {
+   "address": "宝安区新安街道海旺社区海秀路2028号农商银行大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C4409644000004",
+   "name": "深圳农村商业银行股份有限公司"
+  },
+  "SRCUCNB2XXX": {
+   "address": "峨山县双江街道嶍峨路153号",
+   "city": "玉溪市",
+   "country": "CN",
+   "lei": "300300C3198553000082",
+   "name": "峨山彝族自治县农村信用合作联社"
+  },
+  "SRRCCNB1XXX": {
+   "address": "乳山市胜利街101号",
+   "city": "威海市",
+   "country": "CN",
+   "lei": "300300C1329537000040",
+   "name": "山东乳山农村商业银行股份有限公司"
+  },
+  "SSRECNB2XXX": {
+   "address": "市陕州区陕州大道中段南侧",
+   "city": "三门峡市",
+   "country": "CN",
+   "lei": "300300C1380941000008",
+   "name": "三门峡陕州农村商业银行股份有限公司"
+  },
+  "SSRMCNB1XXX": {
+   "address": "寿阳县朝阳街158号",
+   "city": "晋中市",
+   "country": "CN",
+   "lei": "300300C1186514000091",
+   "name": "山西寿阳农村商业银行股份有限公司"
+  },
+  "SSVBCNSHXXX": {
+   "address": "上海市杨浦区大连路588号宝地广场B座21层整层及22层01、06B室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1204031000007",
+   "name": "上海科创银行有限公司"
+  },
+  "STBCCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区世纪大道88号金茂大厦50楼01、02、05、06、07、08、09、10单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1133931000043",
+   "name": "日本三井住友信托银行股份有限公司上海分行"
+  },
+  "SVSACNS2XXX": {
+   "address": "杨高南路799号3号楼26层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300E1004531000067",
+   "name": "上海光大证券资产管理有限公司"
+  },
+  "SWEDCNSHXXX": {
+   "address": "C/O Swedbank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "M312WZV08Y7LYUC71685",
+   "name": "Swedbank AB"
+  },
+  "SWFGCNS2XXX": {
+   "address": "上海市黄浦区中山南路100号11层",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300E2003931000018",
+   "name": "申万菱信基金管理有限公司"
+  },
+  "SWRCCNB1XXX": {
+   "address": "海滨中路56号",
+   "city": "威海市",
+   "country": "CN",
+   "lei": "300300C1172637000059",
+   "name": "山东威海农村商业银行股份有限公司"
+  },
+  "SWRMCNB1XXX": {
+   "address": "五莲县沿河路382号",
+   "city": "日照市",
+   "country": "CN",
+   "lei": "300300C1254537000068",
+   "name": "山东五莲农村商业银行股份有限公司"
+  },
+  "SWROCNB1XXX": {
+   "address": "无棣县城院前街东首",
+   "city": "滨州市",
+   "country": "CN",
+   "lei": "300300C1348937000040",
+   "name": "山东无棣农村商业银行股份有限公司"
+  },
+  "SXCBCN2XXXX": {
+   "address": "中兴南路1号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1092533000058",
+   "name": "绍兴银行股份有限公司"
+  },
+  "SXHXCNBSXXX": {
+   "address": "越城区中兴中路159号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1125333000068",
+   "name": "浙江绍兴恒信农村商业银行股份有限公司"
+  },
+  "SYCBCNBYXXX": {
+   "address": "沈河区北站路109号",
+   "city": "沈阳市",
+   "country": "CN",
+   "lei": "300300C1080921000078",
+   "name": "盛京银行股份有限公司"
+  },
+  "SYRCCNB1XXX": {
+   "address": "沂水县城鑫华路42号",
+   "city": "临沂市",
+   "country": "CN",
+   "lei": "300300C1256037000017",
+   "name": "山东沂水农村商业银行股份有限公司"
+  },
+  "SYRECNB1XXX": {
+   "address": "禹城市汉槐街181号",
+   "city": "德州市",
+   "country": "CN",
+   "lei": "300300C1267437000095",
+   "name": "山东禹城农村商业银行股份有限公司"
+  },
+  "SYRMCNB1XXX": {
+   "address": "阳谷县谷山北路64号",
+   "city": "聊城市",
+   "country": "CN",
+   "lei": "300300C1300137000089",
+   "name": "山东阳谷农村商业银行股份有限公司"
+  },
+  "SYRRCNB1XXX": {
+   "address": "阳曲县城新阳西街62号",
+   "city": "太原市",
+   "country": "CN",
+   "lei": "300300C1323614000008",
+   "name": "山西阳曲农村商业银行股份有限公司"
+  },
+  "SZBKCNBQXXX": {
+   "address": "嵊州市剡湖街道官河路398号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1125033000020",
+   "name": "浙江嵊州农村商业银行股份有限公司"
+  },
+  "SZDBCNBSXXX": {
+   "address": "NO. 5047, SHENNAN EAST ROAD, LUOHU DISTRICT",
+   "city": "SHENZHEN",
+   "country": "CN",
+   "lei": "549300W9MKNIVWXFM679",
+   "name": "平安银行股份有限公司"
+  },
+  "TAACCNB1XXX": {
+   "address": "天津自贸试验区（中心商务区）新华路3678号宝风大厦（新金融大厦）16层02单元3号房间",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "300300E2008112000039",
+   "name": "天弘基金管理有限公司"
+  },
+  "TABKCNBJXXX": {
+   "address": "长城路3号圣地大厦",
+   "city": "泰安市",
+   "country": "CN",
+   "lei": "300300C1315837000079",
+   "name": "泰安银行股份有限公司"
+  },
+  "TACBCNBSXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TCCBCNBTXXX": {
+   "address": "友谊路15号",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "300300C1080312000031",
+   "name": "天津银行股份有限公司"
+  },
+  "TCRBCNSHXXX": {
+   "address": "太仓市娄东街道上海东路198号",
+   "city": "苏州市",
+   "country": "CN",
+   "lei": "300300C1115732000014",
+   "name": "江苏太仓农村商业银行股份有限公司"
+  },
+  "TFBLCNSHXXX": {
+   "address": "中山东一路23号4楼401-404、406、408A室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1387431000057",
+   "name": "大丰银行股份有限公司上海分行"
+  },
+  "TJRCCNBTXXX": {
+   "address": "河西区友谊路32号",
+   "city": "天津市",
+   "country": "CN",
+   "lei": "3003000F11D51PUQ8M59",
+   "name": "天津农村商业银行股份有限公司"
+  },
+  "TKLICNB1XXX": {
+   "address": "1 樓",
+   "city": "北京",
+   "country": "CN",
+   "lei": "254900L590Y4JXC8LT40",
+   "name": "泰康人寿保险有限责任公司"
+  },
+  "TLRBCN2AXXX": {
+   "address": "桐庐县城迎春南路278号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1123133000007",
+   "name": "浙江桐庐农村商业银行股份有限公司"
+  },
+  "TORMCNB1XXX": {
+   "address": "新华大街372号",
+   "city": "通化市",
+   "country": "CN",
+   "lei": "300300C1289322000027",
+   "name": "通化农村商业银行股份有限公司"
+  },
+  "TXRCCNBTXXX": {
+   "address": "桐乡市梧桐街道校场东路59号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "3003007UQ1S6WVGGJD88",
+   "name": "浙江桐乡农村商业银行股份有限公司"
+  },
+  "UBSUCNB1XXX": {
+   "address": "15 楼",
+   "city": "北京",
+   "country": "CN",
+   "lei": "549300YZ2GIMNB6S2A13",
+   "name": "UBS Securities Co. Limited"
+  },
+  "UBSWCNBJXXX": {
+   "address": "英蓝国际金融中心",
+   "city": "北京",
+   "country": "CN",
+   "lei": "5493000HWTDXOFGRIX13",
+   "name": "UBS (China) Limited"
+  },
+  "UCCBCNBJXXX": {
+   "address": "治区乌鲁木齐市水磨沟区会展大道599号新疆财富中心A座4层至31层",
+   "city": "乌鲁木齐市",
+   "country": "CN",
+   "lei": "300300C1091365000069",
+   "name": "乌鲁木齐银行股份有限公司"
+  },
+  "UNNNCNS1XXX": {
+   "address": "中国（上海）自由贸易试验区国展路1899号9楼",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300JYTEK7LMXD9124",
+   "name": "银联国际有限公司"
+  },
+  "UOVBCNSHXXX": {
+   "address": "ROOM 1601, FLOOR 3, FLOOR 13 (ACTUAL FLOOR 12), FLOOR 15 (ACTUAL FLOOR 13), FLOOR 16 (ACTUAL FLOOR 14)",
+   "city": "SHANGHAI",
+   "country": "CN",
+   "lei": "549300DBDCVZPLXHN447",
+   "name": "大华银行（中国）有限公司"
+  },
+  "URCBCN2HXXX": {
+   "address": "上城区建国中路99号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1122733000040",
+   "name": "杭州联合农村商业银行股份有限公司"
+  },
+  "URCCCNSHXXX": {
+   "address": "宜兴市宜城街道解放东路579号",
+   "city": "无锡市",
+   "country": "CN",
+   "lei": "300300C1140232000054",
+   "name": "江苏宜兴农村商业银行股份有限公司"
+  },
+  "USRCCNSHXXX": {
+   "address": "金融二街9号",
+   "city": "无锡市",
+   "country": "CN",
+   "lei": "300300C1114632000032",
+   "name": "无锡农村商业银行股份有限公司"
+  },
+  "UWCBCNSHXXX": {
+   "address": "中国（上海）自由贸易试验区陆家嘴环路1366号富士康大厦8楼01-03单元",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1142031000078",
+   "name": "国泰世华银行（中国）有限公司"
+  },
+  "VTBRCNSHXXX": {
+   "address": "33/3, Manandyan Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "25340077S9WKUJJ9YT95",
+   "name": "\"VTB Bank (Armenia)\" Closed Joint-Stock Company"
+  },
+  "WBOCCNBJXXX": {
+   "address": "环翠区新威路17-2号",
+   "city": "威海市",
+   "country": "CN",
+   "lei": "300300C1380037000069",
+   "name": "威海蓝海银行股份有限公司"
+  },
+  "WELACNS1XXX": {
+   "address": "Neue Mainzer Str. 52-58",
+   "city": "Frankfurt am Main und Erfurt",
+   "country": "DE",
+   "lei": "DIZES5CFO5K3I5R58746",
+   "name": "Landesbank Hessen-Thüringen Girozentrale"
+  },
+  "WFCBCNBNXXX": {
+   "address": "奎文区胜利东街5139号",
+   "city": "潍坊市",
+   "country": "CN",
+   "lei": "300300C1089637000068",
+   "name": "潍坊银行股份有限公司"
+  },
+  "WHBKCNBJXXX": {
+   "address": "青岛北路137A号",
+   "city": "威海市",
+   "country": "CN",
+   "lei": "300300C1089937000019",
+   "name": "威海银行股份有限公司"
+  },
+  "WHCBCNBNXXX": {
+   "address": "江汉区建设大道933号",
+   "city": "武汉市",
+   "country": "CN",
+   "lei": "300300C1085642000166",
+   "name": "汉口银行股份有限公司"
+  },
+  "WJRBCNBWXXX": {
+   "address": "吴江区中山南路1777号",
+   "city": "苏州市",
+   "country": "CN",
+   "lei": "300300C1115832000030",
+   "name": "江苏苏州农村商业银行股份有限公司"
+  },
+  "WLBKCNSHXXX": {
+   "address": "温岭市城东街道下保路100号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1126233000018",
+   "name": "浙江温岭农村商业银行股份有限公司"
+  },
+  "WRCBCNBJXXX": {
+   "address": "奎文区新华路1409号1号楼",
+   "city": "潍坊市",
+   "country": "CN",
+   "lei": "300300C1200237000013",
+   "name": "潍坊农村商业银行股份有限公司"
+  },
+  "WRCCCNBNXXX": {
+   "address": "江岸区建设大道618号",
+   "city": "武汉市",
+   "country": "CN",
+   "lei": "300300C1112842000056",
+   "name": "武汉农村商业银行股份有限公司"
+  },
+  "WRCOCNBWXXX": {
+   "address": "文成县大峃镇伯温路6号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "3003003V3B3GCCAX5M02",
+   "name": "浙江文成农村商业银行股份有限公司"
+  },
+  "WRCUCNB1XXX": {
+   "address": "武城县振华西街84号",
+   "city": "德州市",
+   "country": "CN",
+   "lei": "300300C1341037000037",
+   "name": "山东武城农村商业银行股份有限公司"
+  },
+  "WUBACN22XXX": {
+   "address": "广东省广州市天河区珠江西路5号广州国际金融中心主塔写字楼4202、4203、4204房",
+   "city": "广州市",
+   "country": "CN",
+   "lei": "30030041W3VB0Z90H567",
+   "name": "招商永隆银行有限公司广州分行"
+  },
+  "WUBACNBSXXX": {
+   "address": "罗湖区深南东路5016号京基一百大厦A座53楼5301单元",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "300300C1051244000040",
+   "name": "招商永隆银行有限公司深圳分行"
+  },
+  "WUBACNSHXXX": {
+   "address": "中国（上海）自由贸易试验区世纪大道8号国际金融中心二期26楼2601-2609室",
+   "city": "静安区",
+   "country": "CN",
+   "lei": "300300HFPQQS6F1J0671",
+   "name": "招商永隆银行有限公司上海分行"
+  },
+  "WUDRCNB1XXX": {
+   "address": "长洲区新兴三路11号",
+   "city": "梧州市",
+   "country": "CN",
+   "lei": "300300C3062545000072",
+   "name": "梧州市区农村信用合作联社"
+  },
+  "WUZCCNB1XXX": {
+   "address": "黄陂区盘龙城经济开发区汉口北大道88号汉口北国际商品交易中心D2区1-2层、22-23层",
+   "city": "武汉市",
+   "country": "CN",
+   "lei": "300300C1377342000084",
+   "name": "武汉众邦银行股份有限公司"
+  },
+  "WZCBCNSHXXX": {
+   "address": "鹿城区会展路1316号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "300300C1092233000010",
+   "name": "温州银行股份有限公司"
+  },
+  "XIRCCNB2XXX": {
+   "address": "西盟县勐卡路449号",
+   "city": "普洱市",
+   "country": "CN",
+   "lei": "300300C3201553000077",
+   "name": "西盟佤族自治县农村信用合作联社"
+  },
+  "XISCCNB1XXX": {
+   "address": "长沙市天心区湘府中路198号新南城商务中心A栋11楼",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "300300E1009343000026",
+   "name": "湘财证券股份有限公司"
+  },
+  "XRCCCNB1XXX": {
+   "address": "城乡一体化示范区芙蓉大道金融大厦",
+   "city": "许昌市",
+   "country": "CN",
+   "lei": "300300C1128141000009",
+   "name": "许昌农村商业银行股份有限公司"
+  },
+  "XRCOCNB2XXX": {
+   "address": "象山天安路985号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "3003000UZDNVO71NJR95",
+   "name": "宁波象山农村商业银行股份有限公司"
+  },
+  "XSGECNC1XXX": {
+   "address": "中国（上海）自由贸易试验区浦电路500号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300PO4S8DFVMPJP62",
+   "name": "上海期货交易所"
+  },
+  "XSHGCNS1XXX": {
+   "address": "区浦东新区浦东南路528号",
+   "city": "浦东新区",
+   "country": "CN",
+   "lei": "300300LRJ5FEZ23N8725",
+   "name": "上海证券交易所"
+  },
+  "YACRCNB2XXX": {
+   "address": "云南省安宁市中华路135号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1205953000008",
+   "name": "云南安宁稠州村镇银行股份有限公司"
+  },
+  "YBROCNB2XXX": {
+   "address": "宾川县金牛镇金川路209号",
+   "city": "大理白族自治州",
+   "country": "CN",
+   "lei": "300300C1396653000062",
+   "name": "云南宾川农村商业银行股份有限公司"
+  },
+  "YCCBCNBYXXX": {
+   "address": "区银川市金凤区北京中路157号",
+   "city": "银川市",
+   "country": "CN",
+   "lei": "3003005DYVWS7P5JF437",
+   "name": "宁夏银行股份有限公司"
+  },
+  "YCRCCNB2XXX": {
+   "address": "昌宁县田园镇兴宁街127号",
+   "city": "保山市",
+   "country": "CN",
+   "lei": "300300C1364953000034",
+   "name": "云南昌宁农村商业银行股份有限公司"
+  },
+  "YDBKCNBLXXX": {
+   "address": "尧都区向阳西路",
+   "city": "临汾市",
+   "country": "CN",
+   "lei": "300300C1239614000051",
+   "name": "山西尧都农村商业银行股份有限公司"
+  },
+  "YDCRCNBDXXX": {
+   "address": "族自治州大理市云岭大道1号",
+   "city": "大理白族自治州",
+   "country": "CN",
+   "lei": "300300C1122553000050",
+   "name": "云南大理市农村商业银行股份有限公司"
+  },
+  "YFRCCNB2XXX": {
+   "address": "凤庆县凤山镇龙泉社区滇红南路中段",
+   "city": "临沧市",
+   "country": "CN",
+   "lei": "300300C1363453000085",
+   "name": "云南凤庆农村商业银行股份有限公司"
+  },
+  "YGAICNSHXXX": {
+   "address": "临港新片区业盛路190号17层1718室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "3003005S8Q604VP1TG80",
+   "name": "延锋国际汽车技术有限公司"
+  },
+  "YHBKCNBHXXX": {
+   "address": "余杭区南苑街道南大街72号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1122933000072",
+   "name": "浙江杭州余杭农村商业银行股份有限公司"
+  },
+  "YHRCCNB1XXX": {
+   "address": "红河哈尼族彝族自治州河口县人民路29-30号",
+   "city": "红河哈尼族彝族自治州",
+   "country": "CN",
+   "lei": "300300C1371753000055",
+   "name": "云南河口农村商业银行股份有限公司"
+  },
+  "YICHCNB2XXX": {
+   "address": "市伊春区红升办林城社区通河路56号",
+   "city": "哈尔滨市",
+   "country": "CN",
+   "lei": "300300C1256323000055",
+   "name": "伊春农村商业银行股份有限公司"
+  },
+  "YIRCCNB2XXX": {
+   "address": "月湖区信江南路1号",
+   "city": "鹰潭市",
+   "country": "CN",
+   "lei": "300300C1208436000091",
+   "name": "鹰潭农村商业银行股份有限公司"
+  },
+  "YJRCCNB2XXX": {
+   "address": "景洪市民航路12号",
+   "city": "西双版纳傣族自治州",
+   "country": "CN",
+   "lei": "300300C1414253000065",
+   "name": "云南景洪农村商业银行股份有限公司"
+  },
+  "YJROCNB2XXX": {
+   "address": "景东县凌云路111号",
+   "city": "普洱市",
+   "country": "CN",
+   "lei": "300300C1363253000053",
+   "name": "云南景东农村商业银行股份有限公司"
+  },
+  "YKCBCNBJXXX": {
+   "address": "站前区市府路北1号、北3号",
+   "city": "营口市",
+   "country": "CN",
+   "lei": "3003007AJ8LJ816EZ692",
+   "name": "营口银行股份有限公司"
+  },
+  "YLLRCNB2XXX": {
+   "address": "临翔区凤翔路176号",
+   "city": "临沧市",
+   "country": "CN",
+   "lei": "300300C1411253000070",
+   "name": "云南临沧临翔农村商业银行股份有限公司"
+  },
+  "YLRCCNB2XXX": {
+   "address": "陇川县章凤镇环城东路1号",
+   "city": "德宏傣族景颇族自治州",
+   "country": "CN",
+   "lei": "300300C1403353000067",
+   "name": "云南陇川农村商业银行股份有限公司"
+  },
+  "YMBKCNBDXXX": {
+   "address": "大连市西岗区中山路147号森茂大厦14楼",
+   "city": "大连市",
+   "country": "CN",
+   "lei": "300300AO8L8U0W5HKE42",
+   "name": "日本山口银行股份有限公司大连分行"
+  },
+  "YMBKCNBQXXX": {
+   "address": "市南区香港中路76号青岛颐中皇冠假日酒店2楼",
+   "city": "青岛市",
+   "country": "CN",
+   "lei": "300300C1056537000010",
+   "name": "日本山口银行股份有限公司青岛分行"
+  },
+  "YMRCCNB1XXX": {
+   "address": "纳傣族自治州勐腊县南腊新城B-18栋",
+   "city": "西双版纳傣族自治州",
+   "country": "CN",
+   "lei": "300300C1363953000068",
+   "name": "云南勐腊农村商业银行股份有限公司"
+  },
+  "YMRECNB2XXX": {
+   "address": "蒙自市民安路1号",
+   "city": "红河哈尼族彝族自治州",
+   "country": "CN",
+   "lei": "300300C1403053000019",
+   "name": "云南蒙自农村商业银行股份有限公司"
+  },
+  "YMRMCNB2XXX": {
+   "address": "尼族彝族自治州弥勒市弥勒大道与二环南路交叉口",
+   "city": "红河哈尼族彝族自治州",
+   "country": "CN",
+   "lei": "300300C1371653000039",
+   "name": "云南弥勒农村商业银行股份有限公司"
+  },
+  "YMROCNB2XXX": {
+   "address": "族景颇族自治州芒市广腊亮街8号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1403453000083",
+   "name": "云南芒市农村商业银行股份有限公司"
+  },
+  "YMRRCNB2XXX": {
+   "address": "马关县马白镇园中西路2号",
+   "city": "文山壮族苗族自治州",
+   "country": "CN",
+   "lei": "300300C1426253000045",
+   "name": "云南马关农村商业银行股份有限公司"
+  },
+  "YNRCCNBKXXX": {
+   "address": "官渡区国贸路789号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1122353000018",
+   "name": "昆明官渡农村合作银行"
+  },
+  "YNROCNB1XXX": {
+   "address": "南华县龙川镇龙泉东路259号",
+   "city": "楚雄彝族自治州",
+   "country": "CN",
+   "lei": "300300C1365353000098",
+   "name": "云南南华农村商业银行股份有限公司"
+  },
+  "YPSRCNB2XXX": {
+   "address": "云南省普洱市思茅区振兴大道116号",
+   "city": "普洱市",
+   "country": "CN",
+   "lei": "300300C1396953000013",
+   "name": "云南普洱思茅农村商业银行股份有限公司"
+  },
+  "YRCBCNBHXXX": {
+   "address": "永康市九铃东路3259号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1153833000069",
+   "name": "浙江永康农村商业银行股份有限公司"
+  },
+  "YRCCCNB1XXX": {
+   "address": "阳信县城阳城四路667号",
+   "city": "滨州市",
+   "country": "CN",
+   "lei": "300300C1344437000096",
+   "name": "山东阳信农村商业银行股份有限公司"
+  },
+  "YSRCCNB2XXX": {
+   "address": "嵩明县嵩阳街道办事处南街177号",
+   "city": "昆明市",
+   "country": "CN",
+   "lei": "300300C1365153000066",
+   "name": "云南嵩明农村商业银行股份有限公司"
+  },
+  "YTCBCNSDXXX": {
+   "address": "芝罘区海港路25号",
+   "city": "烟台市",
+   "country": "CN",
+   "lei": "300300C1089537000052",
+   "name": "烟台银行股份有限公司"
+  },
+  "YTRCCNB2XXX": {
+   "address": "腾冲市腾越镇秀峰社区新闻一小区3号",
+   "city": "保山市",
+   "country": "CN",
+   "lei": "300300C1406553000094",
+   "name": "云南腾冲农村商业银行股份有限公司"
+  },
+  "YTROCNB2XXX": {
+   "address": "通海县秀山街道办事处西街84号",
+   "city": "玉溪市",
+   "country": "CN",
+   "lei": "300300C1366653000015",
+   "name": "云南通海农村商业银行股份有限公司"
+  },
+  "YWBKCN2XXXX": {
+   "address": "义乌市城北路677号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1125633000019",
+   "name": "浙江义乌农村商业银行股份有限公司"
+  },
+  "YWRCCNB2XXX": {
+   "address": "族苗族自治州文山市开化街道普阳西路4号",
+   "city": "文山壮族苗族自治州",
+   "country": "CN",
+   "lei": "300300C3204453000056",
+   "name": "云南文山市农村商业银行股份有限公司"
+  },
+  "YXRCCNB2XXX": {
+   "address": "祥云县祥城镇清红路西侧彩云路北侧",
+   "city": "大理白族自治州",
+   "country": "CN",
+   "lei": "300300C1363053000021",
+   "name": "云南祥云农村商业银行股份有限公司"
+  },
+  "YYBKCN2NXXX": {
+   "address": "余姚市新建路69号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1123333000039",
+   "name": "宁波余姚农村商业银行股份有限公司"
+  },
+  "YYHRCNB2XXX": {
+   "address": "红塔区南北大街128号",
+   "city": "玉溪市",
+   "country": "CN",
+   "lei": "3003005SSXDFBLMP1P26",
+   "name": "云南玉溪红塔农村商业银行股份有限公司"
+  },
+  "YYRMCNB2XXX": {
+   "address": "永胜县永北镇环城东路94号",
+   "city": "丽江市",
+   "country": "CN",
+   "lei": "300300C1363753000036",
+   "name": "云南永胜农村商业银行股份有限公司"
+  },
+  "YYROCNB2XXX": {
+   "address": "玉龙纳西族自治县金川路28号",
+   "city": "丽江市",
+   "country": "CN",
+   "lei": "300300C1399053000058",
+   "name": "云南玉龙农村商业银行股份有限公司"
+  },
+  "YZBKCN2NXXX": {
+   "address": "鄞州区民惠西路88号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1123433000055",
+   "name": "宁波鄞州农村商业银行股份有限公司"
+  },
+  "YZRCCNBYXXX": {
+   "address": "同泰路107号",
+   "city": "扬州市",
+   "country": "CN",
+   "lei": "300300C1155132000013",
+   "name": "江苏扬州农村商业银行股份有限公司"
+  },
+  "ZAOZCNB1XXX": {
+   "address": "薛城区光明大道1666号",
+   "city": "枣庄市",
+   "country": "CN",
+   "lei": "300300C1089337000020",
+   "name": "枣庄银行股份有限公司"
+  },
+  "ZBBKCNBZXXX": {
+   "address": "张店区人民西路212号",
+   "city": "淄博市",
+   "country": "CN",
+   "lei": "300300C1088337000054",
+   "name": "齐商银行股份有限公司"
+  },
+  "ZCBCCNBZXXX": {
+   "address": "桥东区胜利北路51号",
+   "city": "张家口市",
+   "country": "CN",
+   "lei": "300300C1089113000054",
+   "name": "张家口银行股份有限公司"
+  },
+  "ZCCBCN22XXX": {
+   "address": "广东省珠海市高新区北城东三路88号1栋",
+   "city": "珠海市",
+   "country": "CN",
+   "lei": "300300C1082944000068",
+   "name": "广东华润银行股份有限公司"
+  },
+  "ZCIGCNBHXXX": {
+   "address": "钱江新城五星路199号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300WSAUHDAL3QFN46",
+   "name": "浙江省交通投资集团有限公司"
+  },
+  "ZCRBCNB1XXX": {
+   "address": "诸城市北环路中段北侧",
+   "city": "潍坊市",
+   "country": "CN",
+   "lei": "30030065UKRFUZRPGQ21",
+   "name": "山东诸城农村商业银行股份有限公司"
+  },
+  "ZCRCCNBWXXX": {
+   "address": "苍南县灵溪镇人民大道425号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "3003001TFFEL8VJOI488",
+   "name": "浙江苍南农村商业银行股份有限公司"
+  },
+  "ZCXICNBHXXX": {
+   "address": "长兴县太湖街道明珠路1298号",
+   "city": "湖州市",
+   "country": "CN",
+   "lei": "300300C1124733000069",
+   "name": "浙江长兴农村商业银行股份有限公司"
+  },
+  "ZDRBCNBQXXX": {
+   "address": "张店区柳泉路256号",
+   "city": "淄博市",
+   "country": "CN",
+   "lei": "300300C1120037000082",
+   "name": "山东张店农村商业银行股份有限公司"
+  },
+  "ZDRCCNBZXXX": {
+   "address": "端州区建设二路83号",
+   "city": "肇庆市",
+   "country": "CN",
+   "lei": "300300C1432944000002",
+   "name": "肇庆农村商业银行股份有限公司"
+  },
+  "ZFRBCNBQXXX": {
+   "address": "芝罘区西盛街26号",
+   "city": "烟台市",
+   "country": "CN",
+   "lei": "300300C1210337000077",
+   "name": "烟台农村商业银行股份有限公司"
+  },
+  "ZHECCNBBXXX": {
+   "address": "西湖区翠苑街道学院路77号黄龙国际中心8号楼14-20层",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1302533000096",
+   "name": "浙江网商银行股份有限公司"
+  },
+  "ZHICCNBCXXX": {
+   "address": "岳麓区银盆南路361号",
+   "city": "长沙市",
+   "country": "CN",
+   "lei": "529900QZ3EMAU0QKFK85",
+   "name": "ZOOMLION HEAVY INDUSTRY SCIENCE AND TECHNOLOGY CO., LTD."
+  },
+  "ZHONCNBJXXX": {
+   "address": "河南省郑州市郑东新区金融岛外环路9号",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1290141000030",
+   "name": "中原银行股份有限公司"
+  },
+  "ZHRCCNBZXXX": {
+   "address": "镇海区骆驼街道镇海大道中段788号",
+   "city": "宁波市",
+   "country": "CN",
+   "lei": "300300C1249633000071",
+   "name": "宁波镇海农村商业银行股份有限公司"
+  },
+  "ZHZCCNB1XXX": {
+   "address": "中牟县官渡大街中段",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1129241000088",
+   "name": "中牟郑银村镇银行股份有限公司"
+  },
+  "ZJCBCN2NXXX": {
+   "address": "萧山区鸿宁路1788号",
+   "city": "杭州市",
+   "country": "CN",
+   "lei": "300300C1031633000208",
+   "name": "浙商银行股份有限公司"
+  },
+  "ZJCTCNBJXXX": {
+   "address": "婺城区八一南街123号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1125433000084",
+   "name": "浙江金华成泰农村商业银行股份有限公司"
+  },
+  "ZJDRCNBDXXX": {
+   "address": "东阳市双岘路18号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1296333000074",
+   "name": "浙江东阳农村商业银行股份有限公司"
+  },
+  "ZJJRCNBZXXX": {
+   "address": "嘉善县罗星街道车站南路999号",
+   "city": "嘉兴市",
+   "country": "CN",
+   "lei": "300300C1404833000071",
+   "name": "浙江嘉善农村商业银行股份有限公司"
+  },
+  "ZJMTCNSHXXX": {
+   "address": "温岭市太平街道三星大道168号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "3003003NOCO4Y8BY8C48",
+   "name": "浙江民泰商业银行股份有限公司"
+  },
+  "ZJPTCNBZXXX": {
+   "address": "普陀区东港街道麒麟街225号（自贸试验区内）",
+   "city": "舟山市",
+   "country": "CN",
+   "lei": "300300C1126533000066",
+   "name": "浙江舟山普陀农村商业银行股份有限公司"
+  },
+  "ZJRBCNBHXXX": {
+   "address": "诸暨市暨阳街道大桥东路2号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1125233000052",
+   "name": "浙江诸暨农村商业银行股份有限公司"
+  },
+  "ZJRUCNBIXXX": {
+   "address": "江山市江滨路188号",
+   "city": "衢州市",
+   "country": "CN",
+   "lei": "300300C1126633000082",
+   "name": "浙江江山农村商业银行股份有限公司"
+  },
+  "ZJTLCNBHXXX": {
+   "address": "路桥区南官大道188号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1092933000025",
+   "name": "浙江泰隆商业银行股份有限公司"
+  },
+  "ZJYRCNBYXXX": {
+   "address": "玉环市玉城街道珠港大道26号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1126033000083",
+   "name": "浙江玉环农村商业银行股份有限公司"
+  },
+  "ZJZDCNBZXXX": {
+   "address": "定海区环城东路81号",
+   "city": "舟山市",
+   "country": "CN",
+   "lei": "300300C1126433000050",
+   "name": "浙江舟山定海海洋农村商业银行股份有限公司"
+  },
+  "ZLBKCNBHXXX": {
+   "address": "路桥区路北街道中心大道5789号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1125933000067",
+   "name": "浙江台州路桥农村商业银行股份有限公司"
+  },
+  "ZLRCCNBJXXX": {
+   "address": "兰溪市兰江街道丹溪大道18号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1125533000003",
+   "name": "浙江兰溪农村商业银行股份有限公司"
+  },
+  "ZPRBCNB1XXX": {
+   "address": "邹平市鹤伴一路35号",
+   "city": "滨州市",
+   "country": "CN",
+   "lei": "300300C1121237000080",
+   "name": "山东邹平农村商业银行股份有限公司"
+  },
+  "ZQRCCNBWXXX": {
+   "address": "乐清市城南街道伯乐西路99号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "300300C1123833000022",
+   "name": "浙江乐清农村商业银行股份有限公司"
+  },
+  "ZRCBCNBZXXX": {
+   "address": "香洲兴业路223号农信金融大厦",
+   "city": "珠海市",
+   "country": "CN",
+   "lei": "300300C1210144000050",
+   "name": "珠海农村商业银行股份有限公司"
+  },
+  "ZRCCCNB1XXX": {
+   "address": "市驻马店文化路360号",
+   "city": "驻马店市",
+   "country": "CN",
+   "lei": "300300C1369541000027",
+   "name": "驻马店农村商业银行股份有限公司"
+  },
+  "ZRCUCNB2XXX": {
+   "address": "镇康县南伞镇勐英路9号",
+   "city": "临沧市",
+   "country": "CN",
+   "lei": "300300C3202053000060",
+   "name": "镇康县农村信用合作联社"
+  },
+  "ZRRCCNBZXXX": {
+   "address": "瑞安市安阳街道万松东路148号",
+   "city": "温州市",
+   "country": "CN",
+   "lei": "300300C1124033000054",
+   "name": "浙江瑞安农村商业银行股份有限公司"
+  },
+  "ZSCLCNB1XXX": {
+   "address": "高新区经十路7000号汉峪金融商务中心五区3号楼",
+   "city": "济南市",
+   "country": "CN",
+   "lei": "300300E1012137000054",
+   "name": "中泰证券股份有限公司"
+  },
+  "ZSRBCN2SXXX": {
+   "address": "柯桥笛扬路1363号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "3003003S7J37T2AFF182",
+   "name": "浙江绍兴瑞丰农村商业银行股份有限公司"
+  },
+  "ZSRCCNBBXXX": {
+   "address": "东区中山三路26号之一",
+   "city": "中山市",
+   "country": "CN",
+   "lei": "300300C1226944000022",
+   "name": "中山农村商业银行股份有限公司"
+  },
+  "ZSROCNBZXXX": {
+   "address": "上虞区百官街道德盛路55号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1124933000004",
+   "name": "浙江上虞农村商业银行股份有限公司"
+  },
+  "ZTECCNBSXXX": {
+   "address": "南山区科技南路55号中兴通讯大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "3003004FBGVVG1CW5U45",
+   "name": "中兴通讯股份有限公司"
+  },
+  "ZTHRCNBTXXX": {
+   "address": "黄岩区洞天路88号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1125833000051",
+   "name": "浙江台州黄岩农村商业银行股份有限公司"
+  },
+  "ZTJRCNBZXXX": {
+   "address": "浙江省台州市椒江区洪家街道中心大道4081号",
+   "city": "台州市",
+   "country": "CN",
+   "lei": "300300C1125733000035",
+   "name": "浙江台州椒江农村商业银行股份有限公司"
+  },
+  "ZWRCCNBZXXX": {
+   "address": "武义县城武阳中路37号",
+   "city": "金华市",
+   "country": "CN",
+   "lei": "300300C1139033000029",
+   "name": "浙江武义农村商业银行股份有限公司"
+  },
+  "ZXBCCNSHXXX": {
+   "address": "四川中路213号久事商务大厦1楼03A室、01楼07室，17楼02-03室",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "300300C1130131000017",
+   "name": "正信银行有限公司"
+  },
+  "ZXBKCN2XXXX": {
+   "address": "新昌县七星街道七星路18号",
+   "city": "绍兴市",
+   "country": "CN",
+   "lei": "300300C1125133000036",
+   "name": "浙江新昌农村商业银行股份有限公司"
+  },
+  "ZZBKCNBZXXX": {
+   "address": "郑东新区商务外环路22号",
+   "city": "郑州市",
+   "country": "CN",
+   "lei": "300300C1085141000016",
+   "name": "郑州银行股份有限公司"
+  }
+ },
+ "country": "CN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

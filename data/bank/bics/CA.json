@@ -1,0 +1,2464 @@
+{
+ "bics": {
+  "ACCTCA61XXX": {
+   "address": "Suite 800",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "254900G2I0OT2KACCM56",
+   "name": "Acumen Capital Finance Partners Limited"
+  },
+  "ACKFCAT1XXX": {
+   "address": "181 University Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "25490037UV2GCHX1IK53",
+   "name": "Acker Finley Inc."
+  },
+  "ACMTCAMMXXX": {
+   "address": "1800 McGill College avenue",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300V7NU090M6XCS31",
+   "name": "Air Canada Pension Master Trust Fund"
+  },
+  "ACNACA2QXXX": {
+   "address": "7373 DE LA CôTE VERTU BLVD. WEST",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "4B4HI3CGXMBDC0G6BM51",
+   "name": "AIR CANADA"
+  },
+  "AFMICATTXXX": {
+   "address": "16 York Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "9F443AVI6KXI3MYCLS29",
+   "name": "INVESCO CANADA LTD."
+  },
+  "AFTECA62XXX": {
+   "address": "10665 Jasper Avenue",
+   "city": "Edmonton",
+   "country": "CA",
+   "lei": "984500B62DBC46E87483",
+   "name": "Africhange Technologies Limited"
+  },
+  "AGFECA81XXX": {
+   "address": "3200 - 650 WEST GEORGIA STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "549300BENYSF664A4K89",
+   "name": "AGILITY FOREX LTD."
+  },
+  "AIMCCA66XXX": {
+   "address": "1600 -10250 101 St.",
+   "city": "Edmonton",
+   "country": "CA",
+   "lei": "549300211OPKUEMQ9F64",
+   "name": "Alberta Investment Management Corporation"
+  },
+  "AIVVCATTXXX": {
+   "address": "81 Bay St",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900ABQ7Q0GFG7FD81",
+   "name": "AGF INVESTMENTS INC."
+  },
+  "ALPICAM1XXX": {
+   "address": "2420-1800 av. McGill College",
+   "city": "Montréal",
+   "country": "CA",
+   "lei": "549300XQKJLDSIMR5332",
+   "name": "ALPHAFIXE CAPITAL INC."
+  },
+  "ALTTCA61XXX": {
+   "address": "410-585 8th Avenue SW",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "549300K6BTPH3TXTDU71",
+   "name": "ATB CAPITAL MARKETS INC."
+  },
+  "AMPFCA82XXX": {
+   "address": "422 RICHARDS ST #170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "549300FJD3YBXWX4JP34",
+   "name": "AMPR FINANCE LTD."
+  },
+  "ARYYCA82XXX": {
+   "address": "9850 KING GEORGE BLVD",
+   "city": "SURREY",
+   "country": "CA",
+   "lei": "5493000M6P8ABNGIOB15",
+   "name": "LANSDOWNE PAYMENTS LTD."
+  },
+  "ASGGCAT1XXX": {
+   "address": "PO Box 100",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300RMVY7CFMPI4Z48",
+   "name": "TD Asset Management Inc."
+  },
+  "ASILCAT1XXX": {
+   "address": "1 First Canadian Place",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500GSCHW4KON3PM80",
+   "name": "AscendantFX Capital Inc."
+  },
+  "ATBRCA6EXXX": {
+   "address": "10020 100 Street North West",
+   "city": "Edmonton",
+   "country": "CA",
+   "lei": "549300U08PFO1SAY6V60",
+   "name": "ATB Financial"
+  },
+  "ATLFCA82XXX": {
+   "address": "329 HOWE STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500UC92F8I0943058",
+   "name": "ATLASPAY FINANCE LTD."
+  },
+  "ATRFCA61XXX": {
+   "address": "600 Barnett House 11010 142 ST NW",
+   "city": "Edmonton",
+   "country": "CA",
+   "lei": "549300XQBGBEAABTUC05",
+   "name": "Alberta Teachers' Retirement Fund Board"
+  },
+  "BAGNCAT1XXX": {
+   "address": "161 BAY STREET, SUITE 2500",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300YTZPMRP8RYSY86",
+   "name": "BLACKROCK ASSET MANAGEMENT CANADA LIMITED"
+  },
+  "BAMZCATTXXX": {
+   "address": "Suite 100, Brookfield Place, 181 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "C6J3FGIWG6MBDGTE8F80",
+   "name": "BROOKFIELD CORPORATION"
+  },
+  "BAYYCA82XXX": {
+   "address": "Suite 900, 885 West Georgia Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "984500BBA5D054DCCD79",
+   "name": "BANCORAGE PAY CORP."
+  },
+  "BBRPCAWAXXX": {
+   "address": "181 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "54930015Q5KVUYRLFR34",
+   "name": "BROOKFIELD BRP CANADA CORP."
+  },
+  "BCANCAW2XXX": {
+   "address": "234 Wellington Street",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "549300PN6MKI0CLP4T28",
+   "name": "Bank of Canada"
+  },
+  "BCNGCAT1XXX": {
+   "address": "1200-123 FRONT STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300TSH0U05UHSZW19",
+   "name": "BLACK CREEK INVESTMENT MANAGEMENT INC."
+  },
+  "BCVMCA8VXXX": {
+   "address": "750 Pandora Ave.",
+   "city": "Victoria",
+   "country": "CA",
+   "lei": "549300C74Y46JUAO4N13",
+   "name": "British Columbia Investment Management Corporation"
+  },
+  "BCVPCA82XXX": {
+   "address": "422 RICHARDS ST.",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "8945006IY92SD7IUET34",
+   "name": "BCV PAY LIMITED"
+  },
+  "BFXCCAT2XXX": {
+   "address": "360 BAY STREET SUITE 300",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300QYTWV3I6FUNZ69",
+   "name": "BENDIX FOREIGN EXCHANGE CORPORATION"
+  },
+  "BGCOCATTXXX": {
+   "address": "20 EGLINTON AVENUE WEST, SUITE 2000",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300EET58YV5QD4578",
+   "name": "BEUTEL, GOODMAN & COMPANY LTD."
+  },
+  "BHCNCA8VXXX": {
+   "address": "1055 WEST HASTINGS STREET",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "B3BS7ACMDUWISF18KY76",
+   "name": "BAUSCH HEALTH COMPANIES INC."
+  },
+  "BHIMCAT1XXX": {
+   "address": "1 FIRST CANADIAN PLACE",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300G5331W09285383",
+   "name": "BMO PRIVATE INVESTMENT COUNSEL INC."
+  },
+  "BIHOCAMMXXX": {
+   "address": "400, chemin de la Côte-Vertu Ouest",
+   "city": "Dorval",
+   "country": "CA",
+   "lei": "W7L3VLU8EHQY34Z36697",
+   "name": "BOMBARDIER INC."
+  },
+  "BKCHCAT2XXX": {
+   "address": "6108 One First Canadian Place",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900U4KF2ZOBL7QX25",
+   "name": "BANK OF CHINA, TORONTO BRANCH"
+  },
+  "BKCHCATTXXX": {
+   "address": "161 Bay, Bce Place 3740",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300OLZFLPH7LVXW89",
+   "name": "BANK OF CHINA (CANADA)"
+  },
+  "BLCMCAMMXXX": {
+   "address": "600-1360 boul. René-Lévesque Ouest",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "HO0K6ZULL3QE6S6SFW60",
+   "name": "LAURENTIAN BANK OF CANADA"
+  },
+  "BLCSCAM1XXX": {
+   "address": "1360, boul. René-Lévesque Ouest",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "5493001JLHK7WY7QPD28",
+   "name": "LAURENTIAN BANK SECURITIES INC."
+  },
+  "BLOCCA8VXXX": {
+   "address": "1055 West Hastings Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300NY6OZM39SO6475",
+   "name": "Bausch + Lomb Corporation"
+  },
+  "BNBNCAT2XXX": {
+   "address": "300 Front Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "984500J9B52E3945O150",
+   "name": "BnB Transfer Corp."
+  },
+  "BNDCCAMMXXX": {
+   "address": "800, RUE SAINT-JACQUES",
+   "city": "MONTRÉAL",
+   "country": "CA",
+   "lei": "BSGEFEIOM18Y80CKCV46",
+   "name": "NATIONAL BANK OF CANADA"
+  },
+  "BNPACAMMXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNPVCAM1XXX": {
+   "address": "2001 Robert-Bourassa",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "549300SXQO4RWLD24V90",
+   "name": "BNP Paribas (Canada) Securities Inc."
+  },
+  "BOFACATTXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOFMCAM2XXX": {
+   "address": "129 Rue Saint-Jacques",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "NQQ6HPCNCCU6TUTQYE16",
+   "name": "Bank of Montréal"
+  },
+  "BOFMCAMBXXX": {
+   "address": "250 Yonge Street, 9th floor",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "EM9NIB0WONJGQBM1NS92",
+   "name": "BMO Life Assurance Company"
+  },
+  "BOTKCATXXXX": {
+   "address": "PO Box 42",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300DG7CU0C6T7Q866",
+   "name": "Bank of Tokyo-Mitsubishi UFJ (Canada)"
+  },
+  "BOXSCA82XXX": {
+   "address": "2300-2850 SHAUGHNESSY ST #319",
+   "city": "PORT COQUITLAM",
+   "country": "CA",
+   "lei": "984500D95H456Y64CF82",
+   "name": "BOXPAY SERVICES INC."
+  },
+  "BRCOCAMMXXX": {
+   "address": "2010-1010 RUE de la Gauchetière O",
+   "city": "Montréal",
+   "country": "CA",
+   "lei": "89RLTMP2WM4KXYJMWI06",
+   "name": "PGM Global Inc."
+  },
+  "BRGCCATTXXX": {
+   "address": "1600-925",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "0O4KBQCJZX82UKGCBV73",
+   "name": "BARRICK MINING CORPORATION"
+  },
+  "BRIKCAT2XXX": {
+   "address": "100 King street west, suite 5700",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "9845008BD6B96DC1A217",
+   "name": "Breinrock Limited"
+  },
+  "BRPYCA82XXX": {
+   "address": "373-901 3RD STREET WEST",
+   "city": "NORTH VANCOUVER",
+   "country": "CA",
+   "lei": "254900Y9DSBOVP67L469",
+   "name": "BRISK PAY LTD."
+  },
+  "BRWLCAT1XXX": {
+   "address": "181 UNIVERSITY AVE",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "213800IWXH2PMBVHE552",
+   "name": "INTEGRAL WEALTH SECURITIES LIMITED"
+  },
+  "BUAMCAT1XXX": {
+   "address": "181 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493002OQQTCON2GMX20",
+   "name": "BURGUNDY ASSET MANAGEMENT LTD."
+  },
+  "BUBRCA82XXX": {
+   "address": "6TH FLOOR - 905 WEST PENDER STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "254900GAKUBARR5EDV22",
+   "name": "BUBURUZA AI INC."
+  },
+  "BUPYCAT2XXX": {
+   "address": "800 STEELES W AVENUE",
+   "city": "ONTARIO",
+   "country": "CA",
+   "lei": "984500A1A77A3964C423",
+   "name": "BUSINESSBANK PAY INC."
+  },
+  "CALWCAT1XXX": {
+   "address": "150 KING ST WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300ORF2FMHXODHJ66",
+   "name": "CALDWELL SECURITIES LTD."
+  },
+  "CASCCAM1XXX": {
+   "address": "1200 MCGILL COLLEGE AVENUE",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "5493003LBDEDV2IVJW19",
+   "name": "CASGRAIN & COMPANY LIMITED"
+  },
+  "CAUOCA91XXX": {
+   "address": "295, Boulevard Saint-Pierre Ouest",
+   "city": "Caraquet",
+   "country": "CA",
+   "lei": "549300UVWEGG1R4OF168",
+   "name": "CAISSE POPULAIRE ACADIENNE"
+  },
+  "CAVUCAT1XXX": {
+   "address": "100 York Boulevard",
+   "city": "RICHMOND HILL",
+   "country": "CA",
+   "lei": "549300HMTMNNSEFN9D07",
+   "name": "CANSO INVESTMENT COUNSEL LTD."
+  },
+  "CCDQCAMMXXX": {
+   "address": "100 RUE des Commandeurs",
+   "city": "Lévis",
+   "country": "CA",
+   "lei": "549300B2Q47IR0CR5B54",
+   "name": "FÉDÉRATION DES CAISSES DESJARDINS DU QUÉBEC"
+  },
+  "CCGSCAT2XXX": {
+   "address": "Canada Post Corporation Registered Pension Plan",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "U0HUTGM2UEREXFHM6H12",
+   "name": "Canada Post Corporation Registered Pension Plan"
+  },
+  "CCLFCA81XXX": {
+   "address": "1090 West Pender Suite #8",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300OEJ6A7AFFQDN13",
+   "name": "CONNOR, CLARK & LUNN FINANCIAL GROUP LTD."
+  },
+  "CDCCCAM1XXX": {
+   "address": "1190, avenue des Canadiens-de-Montreal",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "5493004XJK1P32XQLA57",
+   "name": "CANADIAN DERIVATIVES CLEARING CORPORATION"
+  },
+  "CDICCAW2XXX": {
+   "address": "50 O'Connor Street, 17th floor",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "549300TVLW3S530Z3J57",
+   "name": "Canada Deposit Insurance Corporation"
+  },
+  "CDPECAM1XXX": {
+   "address": "65, RUE SAINTE-ANNE, 14 IEME ETAGE",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "HWR6ATEU4L0XN8IT6Y39",
+   "name": "Caisse de dépôt et placement du Québec"
+  },
+  "CDSLCATTXXX": {
+   "address": "100 Adelaide Street West",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300BMUBP6YOC66N50",
+   "name": "CDS Clearing and Depository Services Inc."
+  },
+  "CEMTCATTXXX": {
+   "address": "2121 11TH STREET W",
+   "city": "SASKATOON",
+   "country": "CA",
+   "lei": "N4BHALMXL3GMZKCUON55",
+   "name": "CAMECO CORPORATION"
+  },
+  "CEPHCA82XXX": {
+   "address": "319 W HASTINGS STREET, #400",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500C475B9DO0F0257",
+   "name": "CEPHEUS PAYMENT CORP"
+  },
+  "CGAACAMBXXX": {
+   "address": "81 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300DG5JVB2XX2A247",
+   "name": "CIBC ASSET MANAGEMENT INC."
+  },
+  "CHASCATTXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHZICA82XXX": {
+   "address": "422 Richards Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "254900MQK059GPTGCK75",
+   "name": "CHIIZU INC."
+  },
+  "CIBCCATTXXX": {
+   "address": "81 BAY ST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "2IGI19DL77OX0HC3ZE78",
+   "name": "Canadian Imperial Bank of Commerce"
+  },
+  "CITCCATTXXX": {
+   "address": "20 TORONTO STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300U6C5DCBKSIEB26",
+   "name": "CITCO BANK CANADA"
+  },
+  "CITICATTBCH": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITICATTXXX": {
+   "address": "600 - 1741 LOWER WATER STREET",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "YJW4XPRSVL5L1ANG2086",
+   "name": "CITIBANK CANADA"
+  },
+  "CLSTCAT1XXX": {
+   "address": "EXCHANGE TOWER",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300J3VGZXNP7PEB59",
+   "name": "CLARUS SECURITIES INC."
+  },
+  "CLVMCAT2XXX": {
+   "address": "150 KING STREET WEST, SUITE 1702",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300EKNXW7AF23JZ77",
+   "name": "CALDWELL INVESTMENT MANAGEMENT LTD."
+  },
+  "CMCKCAT2XXX": {
+   "address": "3550-81 BAY STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "213800AMC6NV2C4RHT24",
+   "name": "CMC MARKETS CANADA INC."
+  },
+  "CMFXCATTXXX": {
+   "address": "400-212 ST KING W",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493007HHN4G8PA5MS11",
+   "name": "CAMBRIDGE MERCANTILE CORP."
+  },
+  "CMHCCAW2XXX": {
+   "address": "700 Montreal Road",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "549300XC6BQVZTLJJX23",
+   "name": "Canada Mortgage and Housing Corporation"
+  },
+  "CMTYCATTXXX": {
+   "address": "1 York Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500AJ89WPG8NJII86",
+   "name": "CIBC Mellon Trust Company"
+  },
+  "CNADCA91XXX": {
+   "address": "600-1741 LOWER WATER STREET",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "549300LCQ7UM3GW8VB53",
+   "name": "CONVERSE CANADA CORP."
+  },
+  "CNLACA44XXX": {
+   "address": "100 Osborne Street North",
+   "city": "Winnipeg",
+   "country": "CA",
+   "lei": "5493006CYZTYGMZ3N558",
+   "name": "The Canada Life Assurance Company"
+  },
+  "CNORCATTXXX": {
+   "address": "50 S La Salle St",
+   "city": "Chicago",
+   "country": "US",
+   "lei": "6PTKHDJ8HDUF78PFWH30",
+   "name": "The Northern Trust Company"
+  },
+  "CNRRCAMTXXX": {
+   "address": "935 DE LA GAUCHETIERE ST. W.",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "3SU7BEP7TH9YEQOZCS77",
+   "name": "Canadian National Railway Company"
+  },
+  "CPAACA22XXX": {
+   "address": "800-350 Albert Street",
+   "city": "Ottawac",
+   "country": "CA",
+   "lei": "254900VNMLQ2Q4XDWY39",
+   "name": "Canadian Payments Association"
+  },
+  "CPPBCATTXXX": {
+   "address": "141 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "70DNWEAINTGFO4DMV441",
+   "name": "CANADA PENSION PLAN INVESTMENT BOARD"
+  },
+  "CRLYCAM1XXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CRNLCA81XXX": {
+   "address": "151 Yonge Street, Suite 1200",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300NT7XMQ7NR16L72",
+   "name": "Aviso Wealth Inc."
+  },
+  "CSFBCAT1XXX": {
+   "address": "1, FIRST CANADIAN PLACE 2900",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300XLNS8GBET6ZF43",
+   "name": "CREDIT SUISSE SECURITIES (CANADA), INC."
+  },
+  "CTBLCA66XXX": {
+   "address": "322 11th Avenue SW",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "254900SLB3368N50EF66",
+   "name": "Cidel Trust Company"
+  },
+  "CTBLCAT3XXX": {
+   "address": "60 West Bloor Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900BEBSPM2EJAZA78",
+   "name": "Cidel Bank Canada"
+  },
+  "CTBLCATTXXX": {
+   "address": "60 Bloor Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900WRA4L4USW7TP27",
+   "name": "CIDEL ASSET MANAGEMENT INC."
+  },
+  "CTCBCA8VXXX": {
+   "address": "350-2608 Granville St.",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300OVLWK5JUQ6ZH26",
+   "name": "CTBC Bank Corp. (Canada)"
+  },
+  "CTZNCA8VXXX": {
+   "address": "183 Terminal Avenue",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300UM4UKZYVOLCQ72",
+   "name": "Vancouver City Savings Credit Union"
+  },
+  "CUCHCA52XXX": {
+   "address": "PO Box 3030, 2055 Albert Street",
+   "city": "Regina",
+   "country": "CA",
+   "lei": "549300NDVW3TSNX6N213",
+   "name": "Credit Union Central of Saskatchewan"
+  },
+  "CUCXCATTXXX": {
+   "address": "1441 Creekside Drive",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300XXHOD8SXSZKY72",
+   "name": "Central 1 Credit Union"
+  },
+  "CUELCA62XXX": {
+   "address": "227 11 Avenue SW",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "549300PHVVLJP2WH0I02",
+   "name": "Credit Union Central Alberta Limited"
+  },
+  "DAFNCA82XXX": {
+   "address": "810 QUAYSIDE DR #205",
+   "city": "NEW WESTMINSTER",
+   "country": "CA",
+   "lei": "5493000H2GQXFOBM1T56",
+   "name": "DAXIL FINANCE LTD."
+  },
+  "DENNCA82XXX": {
+   "address": "1771 ROBSON STREET -1359",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "98450053770890F64D59",
+   "name": "DESTA FINANCE LTD."
+  },
+  "DETFCAT2XXX": {
+   "address": "250 University Ave",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "9845002F63DHA97B0B24",
+   "name": "DELTHA FINANCE INC."
+  },
+  "DEUTCATTXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DFSECA82XXX": {
+   "address": "319 W HASTINGS STREET, #400",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "98450087D8F4CF0D6A87",
+   "name": "DEIMA FINANCIAL SERVICES LTD."
+  },
+  "DIEECA66XXX": {
+   "address": "C/O Jeffrey J. Smith",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "54930032SQVGM8QUYV23",
+   "name": "DirectCash Bank"
+  },
+  "DMICCA82XXX": {
+   "address": "1055 West Hastings Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "254900XA3RVNQBQRRU37",
+   "name": "Dixon Mitchell Investment Counsel Inc."
+  },
+  "DOASCAW1XXX": {
+   "address": "56 Sparks Street",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "254900KG6CLOHVI1TS29",
+   "name": "Doherty & Associates Ltd."
+  },
+  "DRRSCAT1XXX": {
+   "address": "181 University Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493006CQL3O3WJLVX08",
+   "name": "DBRS LIMITED"
+  },
+  "DUNSCAT1XXX": {
+   "address": "181 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900YP4QOI3880UZ56",
+   "name": "Echelon Wealth Partners Inc."
+  },
+  "EDCOCAW2XXX": {
+   "address": "150 Slater Street",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "Z6MHCSLXHKYG4B6PHW02",
+   "name": "Export Development Canada"
+  },
+  "EDDJCAM1XXX": {
+   "address": "90 BURNHAMTHORPE ROAD WEST 9TH FLOOR",
+   "city": "MISSISSAUGA",
+   "country": "CA",
+   "lei": "549300HHDH8V7N22JR54",
+   "name": "EDWARD JONES"
+  },
+  "EDIGCAT1XXX": {
+   "address": "700-150 BLOOR STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300PO25CJTOVWTP67",
+   "name": "EDGEPOINT INVESTMENT GROUP INC."
+  },
+  "EDWECAT1XXX": {
+   "address": "700-150 BLOOR STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300D7XC3E0ZRD6626",
+   "name": "EDGEPOINT WEALTH MANAGEMENT INC."
+  },
+  "ENCRCA88XXX": {
+   "address": "C/O Fillmore Riley LLP",
+   "city": "Winnipeg",
+   "country": "CA",
+   "lei": "549300J53CHFXTQML197",
+   "name": "EncoreFX Inc."
+  },
+  "FAFACA82XXX": {
+   "address": "2281 BURRARD STREET",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "894500C144RUY97HIR11",
+   "name": "Fastpay Financial Inc."
+  },
+  "FAGCCA22XXX": {
+   "address": "5063 North Service Road",
+   "city": "Burlington",
+   "country": "CA",
+   "lei": "2549001DQZLC2BCOI885",
+   "name": "Falcon Global Capital Inc."
+  },
+  "FBDBCAM1XXX": {
+   "address": "5, Place Ville Marie, Suite 100",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300HBUNHZ41EGEU21",
+   "name": "Business Development Bank of Canada"
+  },
+  "FCAICAMMXXX": {
+   "address": "1981 McGill College Avenue",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300KJAKQN5OEO4N05",
+   "name": "FIERA CAPITAL CORPORATION"
+  },
+  "FCBBCA22XXX": {
+   "address": "7030 Woodbine Ave",
+   "city": "Markham",
+   "country": "CA",
+   "lei": "984500C5611BTBH9B954",
+   "name": "FCB NA LTD."
+  },
+  "FCBKCA8VXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FFFXCA66XXX": {
+   "address": "10205 101 Street",
+   "city": "EDMONTON",
+   "country": "CA",
+   "lei": "5493003CO4FTPCMQC869",
+   "name": "FIRMA FOREIGN EXCHANGE CORPORATION"
+  },
+  "FIDDCAM1XXX": {
+   "address": "25e-1 Complexe Desjardins, Tour Sud",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300RTRGKQT0K2UY67",
+   "name": "FIDUCIE DESJARDINS INC."
+  },
+  "FIYMCAW2XXX": {
+   "address": "5307 VICTORIA DRIVE #417",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500936J7580F05952",
+   "name": "FINVOKA PAYMENTS INC."
+  },
+  "FIYYCA82XXX": {
+   "address": "422 RICHARDS ST #170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "5493000FDXVOLQBM0Z02",
+   "name": "FINVISE PAY LTD."
+  },
+  "FNMNCAW2XXX": {
+   "address": "1870 Alta Vista Drive",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "54930022WPTHOSLI7H90",
+   "name": "MD Financial Management Inc."
+  },
+  "FNNFCA62XXX": {
+   "address": "2320-700 2nd Street SW",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "254900X3ZFR2FRSJXV59",
+   "name": "Finofo Inc."
+  },
+  "FNNGCA8VXXX": {
+   "address": "19100 94th Avenue",
+   "city": "Surrey",
+   "country": "CA",
+   "lei": "549300QLDCP11KB6XW55",
+   "name": "FINNING INTERNATIONAL INC."
+  },
+  "FNPYCA82XXX": {
+   "address": "5307 VICTORIA DRIVE, 773",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "8945003M3NGIKCQUTO69",
+   "name": "LEVEX FINTECH CANADA LTD."
+  },
+  "FOAICA82XXX": {
+   "address": "310 Miwate Private",
+   "city": "Ottawa",
+   "country": "CA",
+   "lei": "254900HAEDA35D3CBL60",
+   "name": "Myducat CA Ltd."
+  },
+  "FOGOCAM1XXX": {
+   "address": "1010 SHERBROOKE ST. WEST",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "5493005BUQ03YLI37F38",
+   "name": "FORMULA GROWTH LIMITED"
+  },
+  "FOGYCAT1XXX": {
+   "address": "1 ADELAIDE STREET EAST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300GF62L1BQ3N3D92",
+   "name": "FOYSTON, GORDON & PAYNE INC."
+  },
+  "GCMICA81XXX": {
+   "address": "860-980 Howe Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "8945009RTM61TJX11L94",
+   "name": "Genus Capital Management Inc."
+  },
+  "GFMICATTXXX": {
+   "address": "2060 Winston Park Drive, Suite 300",
+   "city": "Oakville",
+   "country": "CA",
+   "lei": "549300OUL3PXD17HV644",
+   "name": "Sagen Mortgage Insurance Company Canada"
+  },
+  "GILACAMMXXX": {
+   "address": "600 de Maisonneuve Boulevard West",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300SB3IBI34M00Z45",
+   "name": "GILDAN ACTIVEWEAR INC."
+  },
+  "GLCDCA91XXX": {
+   "address": "600-1741 LOWER WATER STREET",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "549300N3SBVMRN52OB12",
+   "name": "GOLDMAN SACHS GLOBAL COMMODITIES (CANADA) CORPORATION"
+  },
+  "GLCECAT2XXX": {
+   "address": "1027 Gordon Street",
+   "city": "GUELPH",
+   "country": "CA",
+   "lei": "549300HJFRP8GNBWY020",
+   "name": "GLOBAL CURRENCY SERVICES INC."
+  },
+  "GLOMCA62XXX": {
+   "address": "8579 Carson Way SW",
+   "city": "Edmonton, Alberta",
+   "country": "CA",
+   "lei": "8945005EMAEMXQMIK819",
+   "name": "O A GLOBAL PAYMENT LIMITED"
+  },
+  "GLSACAT1XXX": {
+   "address": "130 Adelaide Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493008GPM536ZBKNN26",
+   "name": "ONEX CANADA ASSET MANAGEMENT INC."
+  },
+  "GPHDCAM1XXX": {
+   "address": "1150-1000 Rue De la Gauchetiere Ouest O",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "254900COMZHSEXPKJX69",
+   "name": "GESTION DE PLACEMENTS HÉLÈNE DION INC."
+  },
+  "GRCDCA21XXX": {
+   "address": "777 BAYLY STREET WEST",
+   "city": "AJAX",
+   "country": "CA",
+   "lei": "549300CHV3ZDT1NGD029",
+   "name": "Volkswagen Group Canada Inc."
+  },
+  "GRISCAT1XXX": {
+   "address": "TD TOWER 12TH FLOOR",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300EM9IELBMKYHT27",
+   "name": "TD WATERHOUSE CANADA INC."
+  },
+  "GRMNCA51XXX": {
+   "address": "1874 SCARTH STREET",
+   "city": "REGINA",
+   "country": "CA",
+   "lei": "5493006VYHT9WJOTEQ44",
+   "name": "GREYSTONE MANAGED INVESTMENTS INC."
+  },
+  "GRMPCAT1XXX": {
+   "address": "201 Portage Avenue",
+   "city": "Winnipeg",
+   "country": "CA",
+   "lei": "5493005JKLVWNZ3BD305",
+   "name": "RF SECURITIES CLEARING LP"
+  },
+  "GSLTCAT1XXX": {
+   "address": "North Tower, Toronto-Dominion Centre",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493009SS6U10C4KDV21",
+   "name": "GOLDMAN SACHS CANADA INC."
+  },
+  "GUCACATTXXX": {
+   "address": "199 BAY STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300F70RYK3Z5ZPU58",
+   "name": "GUARDIAN CAPITAL LP"
+  },
+  "HASRCA81XXX": {
+   "address": "700-200 Burrard Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300UUZ6SLQGGQTD76",
+   "name": "HAYWOOD SECURITIES INC."
+  },
+  "HBZUCATTXXX": {
+   "address": "C/O Muslim Hassan",
+   "city": "MISSISSAUGA",
+   "country": "CA",
+   "lei": "549300G6DE5CLEBNZG48",
+   "name": "Habib Canadian Bank"
+  },
+  "HECDCAT1XXX": {
+   "address": "Purdy's Wharf Tower II",
+   "city": "Halifax",
+   "country": "CA",
+   "lei": "549300MO4PIYW10JJ098",
+   "name": "ESIT Canada Enterprise Services Co."
+  },
+  "HIFXCATTXXX": {
+   "address": "470 Harry Walker Parkway South, Unit 1a-1b",
+   "city": "Newmarket",
+   "country": "CA",
+   "lei": "9845007E6BD2E3F3D183",
+   "name": "XE CORPORATION"
+  },
+  "HIMTCAM1XXX": {
+   "address": "2200 rue Stanley",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "2549009EKCR3IPJNKB08",
+   "name": "HEWARD INVESTMENT MANAGEMENT INC."
+  },
+  "HQPFCAM1XXX": {
+   "address": "75 René-Lévesque Boulevard West",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "UCPL15L0T7IZTJH6UT16",
+   "name": "Caisse de retraite d'Hydro-Québec"
+  },
+  "HQQCCAMMXXX": {
+   "address": "75 BOUL. Rene-Levesque O",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "6THEVG93PYJH84S4D167",
+   "name": "HYDRO-QUÉBEC"
+  },
+  "HSBCCAT1XXX": {
+   "address": "1800 TYSONS BOULEVARD",
+   "city": "MCLEAN",
+   "country": "US",
+   "lei": "1IE8VN30JCEQV1H4R804",
+   "name": "HSBC BANK USA, NATIONAL ASSOCIATION"
+  },
+  "HWICCAT1XXX": {
+   "address": "95 Wellington Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300L3R4ZB01CCMA36",
+   "name": "HAMBLIN WATSA INVESTMENT COUNSEL LTD."
+  },
+  "HYSYCA81XXX": {
+   "address": "Suite 2600",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "5493000K7I01NNSZ9X66",
+   "name": "HYPERWALLET SYSTEMS INC."
+  },
+  "IATACAMMXXX": {
+   "address": "SS135-800 RUE DU SQUARE-VICTORIA",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "21380016LG58XVM8XF70",
+   "name": "INTERNATIONAL AIR TRANSPORT ASSOCIATION"
+  },
+  "IBCNCAT1XXX": {
+   "address": "8200 Warden Avenue",
+   "city": "Markham",
+   "country": "CA",
+   "lei": "549300YVMQ5W0B9X2Q27",
+   "name": "IBM CANADA LIMITED"
+  },
+  "IBKRCAMMXXX": {
+   "address": "1800 MCGILL COLLEGE AVENUE",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "549300QOMHWIXQCEYW57",
+   "name": "Interactive Brokers Canada Inc."
+  },
+  "IBTACA82XXX": {
+   "address": "300-3665 KINGSWAY",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "98450007DJ8F0A05D472",
+   "name": "IBAN TRANSFER LIMITED"
+  },
+  "ICBCCATTXXX": {
+   "address": "1002-4950 YONGE STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300UJC0AVAFMADF74",
+   "name": "MEGA INTERNATIONAL COMMERCIAL BANK CO., LTD., CANADA BRANCH"
+  },
+  "ICBKCAT2XXX": {
+   "address": "333 Bay Street, Unit 3710",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493001CN6FN6RIWPB75",
+   "name": "Industrial and Commercial Bank of China (Canada)"
+  },
+  "ICICCATTXXX": {
+   "address": "366 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493000G6B54FO0VAI98",
+   "name": "ICICI Bank Canada"
+  },
+  "ICSOCATTXXX": {
+   "address": "5300 Dundas Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "54930035UWQJCLZL4T98",
+   "name": "Italian Canadian Savings & Credit Union Limited"
+  },
+  "IMROCATTXXX": {
+   "address": "16 York Street, Suite 2400",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300LGZ1IY6IGRCP97",
+   "name": "INVESTMENT MANAGEMENT CORPORATION OF ONTARIO SOCIETE ONTARIENNE DE GESTION DES PLACEMENTS"
+  },
+  "INCDCAT1XXX": {
+   "address": "121 King Street West, Suite 1770",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300SU730FTQOKTE75",
+   "name": "INSTINET CANADA LIMITED"
+  },
+  "INYDCAT2XXX": {
+   "address": "100 King St W, Suite 5600",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500U7YN40Y3M3CN16",
+   "name": "Interpolitan Money Canada"
+  },
+  "ISPACA82XXX": {
+   "address": "329 HOWE STREET #1273",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "8945005E00C4HMORD838",
+   "name": "ISWISS PAY LIMITED"
+  },
+  "ITGCCAT1XXX": {
+   "address": "600-1741 LOWER WATER STREET",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "5HPLP7FVD3SPX7MNDL06",
+   "name": "VIRTU CANADA CORP."
+  },
+  "ITIMCAM2XXX": {
+   "address": "2020 Boulevard Robert-Bourassa",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "5493007D4E72MSOUTF87",
+   "name": "Intact Investment Management Inc."
+  },
+  "IVADCAT1XXX": {
+   "address": "39 Hazelton Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493000EB732GO3MMK19",
+   "name": "RP INVESTMENT ADVISORS LP"
+  },
+  "IVSACAT1XXX": {
+   "address": "77 KING STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300AQMZGW0QXDCL59",
+   "name": "GS INVESTMENT STRATEGIES CANADA INC."
+  },
+  "JFIFCA82XXX": {
+   "address": "404 19292 60 Avenue",
+   "city": "Surrey",
+   "country": "CA",
+   "lei": "984500149KFIB0EB9E32",
+   "name": "JFC - JUERGEN FITSCHEN & CO. INTERNATIONALE FINANZDIENSTLEISTUNGEN AG"
+  },
+  "JPMSCATTXXX": {
+   "address": "TD Bank Tower, Suite 4500",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300F310BOLPDDZ813",
+   "name": "J.P. Morgan Securities Canada Inc."
+  },
+  "JREFCAT2XXX": {
+   "address": "3000 Danforth Ave, 5",
+   "city": "East York",
+   "country": "CA",
+   "lei": "9845009JF5A3B89B9E54",
+   "name": "JAPAN REMIT FINANCE CO., LTD."
+  },
+  "KAPYCA82XXX": {
+   "address": "305 SUITE, SOUTH TOWER 5811 COONEY ROAD",
+   "city": "RICHMOND",
+   "country": "CA",
+   "lei": "894500LIMVVOOMNSDZ29",
+   "name": "Kanzum Pay LTD"
+  },
+  "KEYRCA62XXX": {
+   "address": "OFFICE C 1100-717 7 AVE SW",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "98450041T76YF9D41E12",
+   "name": "KEYRAILS INC."
+  },
+  "KOEXCATTXXX": {
+   "address": "4950 YONGE STREET",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300377KFK0S3U9569",
+   "name": "KEB Hana Bank Canada"
+  },
+  "KPSACAT2XXX": {
+   "address": "600-20 Richmond St E",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "2549006AU8WIR5VMKD68",
+   "name": "Knit Payment Services (Canada) Inc."
+  },
+  "LALLCAMMXXX": {
+   "address": "1620, Rue Prefontaine",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "254900X7SMH2CRPNPS39",
+   "name": "Lallemand Inc"
+  },
+  "LAPMCA82XXX": {
+   "address": "777 HORNBY STREET SUITE 600",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500ABFE69050EAA65",
+   "name": "LAPSA PAYMENTS LTD."
+  },
+  "LATLCAT1XXX": {
+   "address": "PO BOX 96",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300VGITPUHSMP1639",
+   "name": "W.D. Latimer Co. Limited"
+  },
+  "LBGECAM1XXX": {
+   "address": "1155 Metcalfe Street, 4th Floor",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300D83GR71RNG0O65",
+   "name": "NATIONAL BANK FINANCIAL INC."
+  },
+  "LEQPCAT2XXX": {
+   "address": "130 Bloor Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300BWSLLQ87D3BQ32",
+   "name": "Langdon Equity Partners Ltd."
+  },
+  "LICDCAT1XXX": {
+   "address": "1 TORONTO STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "21380031335M4LHQJ436",
+   "name": "LIQUIDNET CANADA INC."
+  },
+  "LINTCAT2XXX": {
+   "address": "5000 Yonge St Suite 1901",
+   "city": "North York",
+   "country": "CA",
+   "lei": "9845006BAE8REN06F280",
+   "name": "Linkqit Payments Inc."
+  },
+  "LOIVCA91XXX": {
+   "address": "202 - 230 Champlain St",
+   "city": "Dieppe",
+   "country": "CA",
+   "lei": "549300JESI5VYMIRYH75",
+   "name": "Louisbourg Investments Inc."
+  },
+  "LOPYCAT2XXX": {
+   "address": "410 Adelaide Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900AW3RDC9G3NYV96",
+   "name": "LOOP PAYMENTS INC."
+  },
+  "LOTCCA62XXX": {
+   "address": "130, 11680 Sarcee Trail NW",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "984500E4EBB0154F9176",
+   "name": "Lowbee Technologies Limited"
+  },
+  "LUOCCA22XXX": {
+   "address": "130 Spadina Avenue, Unit 807",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "984500B9ECO37B3BD658",
+   "name": "LUOPAY CANADA LTD."
+  },
+  "LWICCA81XXX": {
+   "address": "1600-925 West Georgia Street",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "549300E9BVJVEGKBBK15",
+   "name": "LEITH WHEELER INVESTMENT COUNSEL LTD."
+  },
+  "MAFCCAT1XXX": {
+   "address": "180 Queen Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "DBL8DHRKOXEUHU7IVM29",
+   "name": "Mackenzie Financial Corporation"
+  },
+  "MAINCA2AXXX": {
+   "address": "337 Magna Drive",
+   "city": "AURORA",
+   "country": "CA",
+   "lei": "95RWVLFZX6VGDZNNTN43",
+   "name": "MAGNA INTERNATIONAL INC."
+  },
+  "MAIPCAM1XXX": {
+   "address": "130 ADELAIDE STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300XP4CV80NAOS116",
+   "name": "MAISON PLACEMENTS CANADA INC."
+  },
+  "MCFOCANNXXX": {
+   "address": "8800, MAIN STREET",
+   "city": "FLORENCEVILLE-BRISTOL",
+   "country": "CA",
+   "lei": "549300JY1SNI78TP4048",
+   "name": "MCCAIN FOODS LIMITED"
+  },
+  "MCMICAT1XXX": {
+   "address": "199 Bay Street, Suite 1510, Commerce Court West, Box 263",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "529900AZS6GG6GBDMN90",
+   "name": "DEUTSCHE BANK SECURITIES LIMITED"
+  },
+  "MCOTCAT1XXX": {
+   "address": "227, KING STREET SOUTH",
+   "city": "WATERLOO",
+   "country": "CA",
+   "lei": "549300HR1PFH1I522K11",
+   "name": "SUN LIFE FINANCIAL TRUST INC."
+  },
+  "MEDYCAT2XXX": {
+   "address": "80 Birmingham St",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "391200G8HVBKTPQW7827",
+   "name": "MEDIACUBE PAY INC."
+  },
+  "MELNCATTXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "MEMTCAT2XXX": {
+   "address": "56 Temperance Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900GA1NAKAR9ZZ557",
+   "name": "Mercury Mercantile Technologies Inc."
+  },
+  "MEPNCA82XXX": {
+   "address": "Suite 600 777 Hornby Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "254900LLKY3SXH5AG372",
+   "name": "METAX PAYMENTS LTD."
+  },
+  "METCCAT1XXX": {
+   "address": "300-885 WEST GEORGIA STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "213800ADTTGIOL88BK40",
+   "name": "HSBC TRUST COMPANY (CANADA)"
+  },
+  "MEXOCAT2XXX": {
+   "address": "14th Floor",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300BJHZ5S3CR5W615",
+   "name": "MERCANTILE EXCHANGE CORPORATION"
+  },
+  "MFCTCATAXXX": {
+   "address": "200 Bloor Street East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300FGSGT5QIJPPO24",
+   "name": "The Manufacturers Life Insurance Company"
+  },
+  "MFCTCATTXXX": {
+   "address": "200 Bloor Street East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493007GBX87QOZACS27",
+   "name": "Manulife Financial Corporation"
+  },
+  "MFNNCA22XXX": {
+   "address": "30 Wertheim Court, Unit 12",
+   "city": "Ontario",
+   "country": "CA",
+   "lei": "254900APQ1380SK9JT03",
+   "name": "MAGMA FINANCE INC."
+  },
+  "MHCBCATTXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MIRICAMMXXX": {
+   "address": "2810-1 PLACE Ville-Marie",
+   "city": "Montréal",
+   "country": "CA",
+   "lei": "5493001B191NKBHPGZ15",
+   "name": "MIRABAUD CANADA INC."
+  },
+  "MLCICATTXXX": {
+   "address": "181 BAY STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "QBB7LJ15BSZOYGYACQ50",
+   "name": "MERRILL LYNCH CANADA INC."
+  },
+  "MNCACATTXXX": {
+   "address": "199 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493001JJ831YWV7OD12",
+   "name": "Monex Canada, Inc."
+  },
+  "MODDCAT1XXX": {
+   "address": "70 York Street, Suite 1400",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300HOCPXIDHGFIQ97",
+   "name": "MOODY'S CANADA INC."
+  },
+  "MOFOCA82XXX": {
+   "address": "355 Burrard Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300HJQJ15MZML2E03",
+   "name": "MONEYWAY FINANCIAL GROUP CORP."
+  },
+  "MRCTCAT2XXX": {
+   "address": "21 St. Clair Avenue East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300DHAG8DBBHSYW02",
+   "name": "MAPLE ROCK CAPITAL PARTNERS INC."
+  },
+  "MRCUCA21XXX": {
+   "address": "75 Corporate Park Drive",
+   "city": "Saint-Catharines",
+   "country": "CA",
+   "lei": "549300JIZNNQPMQBIM70",
+   "name": "Meridian Credit Union Limited"
+  },
+  "MRIECA2VXXX": {
+   "address": "3210 Langstaff Road",
+   "city": "Vaughan",
+   "country": "CA",
+   "lei": "5493004U3PUN21MLJG41",
+   "name": "MARTINREA INTERNATIONAL INC."
+  },
+  "MSCACATXXXX": {
+   "address": "181 BAY STREET",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "54930065FO7CXEUTGL76",
+   "name": "MORGAN STANLEY CANADA LIMITED"
+  },
+  "MSCDCA8VXXX": {
+   "address": "200 Bay Street, Royal Bank Plaza South Tower",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300Y1PMK3RWXMWR72",
+   "name": "MUFG SECURITIES (CANADA), LTD."
+  },
+  "MTENCA82XXX": {
+   "address": "970 BURRARD STREET SUITE 112",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500DC2BB2D8440D47",
+   "name": "MELON TECHNOLOGIES LIMITED"
+  },
+  "MTXXCA22XXX": {
+   "address": "18 Wynford Dr, Suite 401",
+   "city": "North York",
+   "country": "CA",
+   "lei": "549300Z87IDPSBOIBO71",
+   "name": "MTFX INC."
+  },
+  "MWIMCA61XXX": {
+   "address": "1900-520 3 AVE SW",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "549300TDINW3ZOSQAR28",
+   "name": "MAWER INVESTMENT MANAGEMENT LTD."
+  },
+  "NAPCCAT2XXX": {
+   "address": "100 King Street West, Suite 6200, 1 First Canadian Place",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "875500Q2YYI6M1TLFZ65",
+   "name": "NALA PAYMENTS CANADA INC."
+  },
+  "NATXCAMMXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NESUCAM1XXX": {
+   "address": "100 KING STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "M3LKFDNSJGJ7TMLH6Z15",
+   "name": "BMO Nesbitt Burns Inc."
+  },
+  "NEWGCAMMXXX": {
+   "address": "1501 AVENUE MCGILL COLLEGE",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "85M6SLXL8PVZZO6V3174",
+   "name": "Societe Generale Capital Canada Inc."
+  },
+  "NIPACA22XXX": {
+   "address": "200 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300IHT3UMGTGZSX08",
+   "name": "NinePoint Partners LP"
+  },
+  "NMONCA62XXX": {
+   "address": "5240 1A ST SE, UNIT 201",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "9845006FDCBADE42AF91",
+   "name": "NOVAXIS MONEY INC."
+  },
+  "NOPMCAT2XXX": {
+   "address": "325 Front Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "984500B41APA7F70D559",
+   "name": "NoLimit Payments Ltd."
+  },
+  "NOSCCATTXXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NTTACA22XXX": {
+   "address": "220-1110 Finch Avenue West",
+   "city": "North York",
+   "country": "CA",
+   "lei": "894500FHZQF1LMRE6J46",
+   "name": "Nota Inc."
+  },
+  "ODLUCA81XXX": {
+   "address": "530 355 BURRARD STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "549300XXGQ3ZBUATAA14",
+   "name": "ODLUM BROWN LIMITED"
+  },
+  "OMACCAT1XXX": {
+   "address": "900-100 Adelaide St W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "HK15VDWNE3FL77FUSC13",
+   "name": "OMERS ADMINISTRATION CORPORATION"
+  },
+  "ONPBCAT1XXX": {
+   "address": "200 King Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300W520SF54JPDV50",
+   "name": "Ontario Pension Board"
+  },
+  "ORMOCA22XXX": {
+   "address": "5100 ERIN MILLS POBOX 70 SUITE # I3",
+   "city": "MISSISSAUGA",
+   "country": "CA",
+   "lei": "984500FF0FF79H4DA434",
+   "name": "ORBIT MONEY INC."
+  },
+  "OTCICA82XXX": {
+   "address": "319 W HASTINGS STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "54930024XUJMX3SPRY85",
+   "name": "OTRY CAPITAL INC."
+  },
+  "OTPBCA2TXXX": {
+   "address": "160 Front Street West, Suite 3200",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "H8N91ZZ5ZBHE2NQ34P83",
+   "name": "Ontario Teachers' Pension Plan Board"
+  },
+  "PAEHCA81XXX": {
+   "address": "1901 SOOKE RD, SUITE 202",
+   "city": "Victoria",
+   "country": "CA",
+   "lei": "54930023PNOK3KH4NX70",
+   "name": "PAYLINE BY ICE LIMITED PARTNERSHIP"
+  },
+  "PAKLCA66XXX": {
+   "address": "Suite 1800, 240 - 4th Avenue S.W.",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "549300UY5C6HUV0XLS53",
+   "name": "Parkland Corporation"
+  },
+  "PARDCAT1XXX": {
+   "address": "PO Box 55",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300G7D3M2W356ZS32",
+   "name": "PARADIGM CAPITAL INC."
+  },
+  "PAYFCA82XXX": {
+   "address": "300-1095 MCKENZIE AVE.",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "54930033ECMO3S8KHU37",
+   "name": "PAYMIQ FINANCIAL GROUP LTD"
+  },
+  "PCBCCATTXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PEICCA82XXX": {
+   "address": "422 RICHARDS ST #170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "5493000ILSJWYSU0GJ48",
+   "name": "ME PAY LTD."
+  },
+  "PELDCA82XXX": {
+   "address": "9940-2785 COMMERCIAL DRIVE",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "254900NL58B800SSFQ06",
+   "name": "PAYDO CANADA LTD."
+  },
+  "PEPCCA22XXX": {
+   "address": "600 Matheson Boulevard West",
+   "city": "Mississauga",
+   "country": "CA",
+   "lei": "984500EF9EFD8CC75E77",
+   "name": "Pesapeer Inc."
+  },
+  "PICTCAM2XXX": {
+   "address": "1000 de la Gauchetière Street West",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "549300I70EP612DH5T64",
+   "name": "PICTET OVERSEAS INC."
+  },
+  "PICTCAMMXXX": {
+   "address": "3100-1000 rue De La Gauchetiere O",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300ZW5W660U16FP37",
+   "name": "PICTET CANADA L.P."
+  },
+  "PIMHCA21XXX": {
+   "address": "33 Yonge Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493000UVR55B53B3J67",
+   "name": "Picton Mahoney Asset Management"
+  },
+  "PISICA81XXX": {
+   "address": "199 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300IVDRYC7JY3QC31",
+   "name": "VENTUM FINANCIAL CORP."
+  },
+  "PLCDCAT2XXX": {
+   "address": "130 Spadina Avenue, Unit 807",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "9845008C2B91CE587F33",
+   "name": "PLAUDE CANADA INC."
+  },
+  "PNCCCA22XXX": {
+   "address": "222 Delaware Avenue",
+   "city": "Wilmington",
+   "country": "US",
+   "lei": "AD6GFRVSDT01YPT1CS68",
+   "name": "PNC Bank, National Association"
+  },
+  "POCDCAT2XXX": {
+   "address": "800 Talbot Street",
+   "city": "St. Thomas",
+   "country": "CA",
+   "lei": "254900BSCWLQXPGX2E98",
+   "name": "POWERCO CANADA INC."
+  },
+  "POLLCAT1XXX": {
+   "address": "330 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493002Q6TEMGS1BGC56",
+   "name": "POLLITT & CO. INC."
+  },
+  "POPPCA82XXX": {
+   "address": "1095 MCKENZIE AVE SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "549300QJDAIXJFGHRM37",
+   "name": "POPCORNPAY LTD."
+  },
+  "POSUCAT1XXX": {
+   "address": "16 York Street, Suite 2900",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500P1NVW2C9W77B23",
+   "name": "Polar Asset Management Partners Inc."
+  },
+  "PPCVCA82XXX": {
+   "address": "1095 MCKENZIE AVE SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "9845001DA1WDD96DDB44",
+   "name": "PAYPUGS CARDS SERVICES LTD."
+  },
+  "PPIMCAM2XXX": {
+   "address": "751 Victoria Square",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "5493006SXR2Y4OZ2UP54",
+   "name": "POWER SUSTAINABLE INVESTMENT MANAGEMENT INC."
+  },
+  "PPNVCAT2XXX": {
+   "address": "3100-130 Adelaide Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500CEIW278REU1682",
+   "name": "Purpose Investments Inc."
+  },
+  "PPSYCA22XXX": {
+   "address": "30 Wertheim Court, Unit 12, Suite 201",
+   "city": "Richmond Hill",
+   "country": "CA",
+   "lei": "89450077AKCMZE5MDL71",
+   "name": "PAILY PAYMENT SYSTEMS INC."
+  },
+  "PRHECAW2XXX": {
+   "address": "889 BANK STREET, UNIT 201C",
+   "city": "OTTAWA,",
+   "country": "CA",
+   "lei": "984500D2A6K03EDFA743",
+   "name": "PARADIS TECH LTD."
+  },
+  "PRSHCA91XXX": {
+   "address": "44 Chipman Hill",
+   "city": "Saint-John",
+   "country": "CA",
+   "lei": "5493000WV47FDC28QG89",
+   "name": "Pershing Securities Canada Limited"
+  },
+  "PSFICA82XXX": {
+   "address": "1321 BLANSHARD STREET",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "984500C82A80D553DF20",
+   "name": "PSTNET FINANCE CORP."
+  },
+  "PSPBCAMMXXX": {
+   "address": "1400-1250 Boul. Rene-Levesque O",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "3CCUJEU88P85MIG5R153",
+   "name": "PUBLIC SECTOR PENSION INVESTMENT BOARD"
+  },
+  "PTCOCA61XXX": {
+   "address": "2300 Jamieson Place, 308 4th Avenue South West",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "549300JR32EO2KGZQM55",
+   "name": "PETERS & CO. LIMITED"
+  },
+  "PUMLCA82XXX": {
+   "address": "1185 - 1771 Robson Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "984500JC4FB2E66B4E11",
+   "name": "PURSE MONEY PLATFORM LTD."
+  },
+  "PUTDCA82XXX": {
+   "address": "950-1188 W. GEORGIA STREET",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "98450069054CF501EB45",
+   "name": "PUREMTEK TRADING LTD."
+  },
+  "PUTFCA82XXX": {
+   "address": "300-1095 MCKENZIE AVE.",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "9845009C6C3CE54B4E64",
+   "name": "PURE TRANSFER LTD."
+  },
+  "PYCNCA82XXX": {
+   "address": "22420 DEWDNEY TRUNK ROAD, SUITE 300B",
+   "city": "MAPLE RIDGE",
+   "country": "CA",
+   "lei": "984500D9B40DDC76D653",
+   "name": "PAYWRX CONNECT LTD."
+  },
+  "PYCPCA82XXX": {
+   "address": "810 QUAYSIDE DR., UNIT #205",
+   "city": "NEW WESTMINSTER",
+   "country": "CA",
+   "lei": "5493009ESXVNAECXZT18",
+   "name": "PAYNOMAD CAPITAL LTD."
+  },
+  "PYFCCA82XXX": {
+   "address": "422 RICHARDS STREET, UNIT 170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "894500BK6WVYHFEM4S42",
+   "name": "VAULTZ CAPITAL LTD."
+  },
+  "PYFICA82XXX": {
+   "address": "1500 West Georgia",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "25490047WQ1DHZC83A17",
+   "name": "Paysimple Financial Inc"
+  },
+  "PYFNCA82XXX": {
+   "address": "1095 MCKENZIE AVE SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "549300XUVC0A1EQBO575",
+   "name": "XAMAX FINANCE LTD."
+  },
+  "QUERCA21XXX": {
+   "address": "5700 Yonge Street",
+   "city": "NORTH YORK",
+   "country": "CA",
+   "lei": "5493006DK8U1EWMPOA81",
+   "name": "QUESTRADE, INC."
+  },
+  "QUFNCA62XXX": {
+   "address": "490-1 BOW VALLEY SQ 3 255 5 AVE SW",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "98450046096A11A07710",
+   "name": "QUANT FINANCIAL LTD."
+  },
+  "RABOCATTXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RACRCAT1XXX": {
+   "address": "100 King Street West",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300FVD71D2Q9TVR77",
+   "name": "RADIN CAPITAL PARTNERS INC."
+  },
+  "RATCCA82XXX": {
+   "address": "422 RICHARDS STREET, SUITE 170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "984500N6G4897238C351",
+   "name": "RACKAN TECHNOLOGIES INC."
+  },
+  "RBDSCATRXXX": {
+   "address": "200 BAY ST.",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300QJJX6CVVUXLE15",
+   "name": "RBC DOMINION SECURITIES INC."
+  },
+  "RBITCAR1XXX": {
+   "address": "C/O Subsidiary Governance Office",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300U4H4BEJHJ27M83",
+   "name": "RBC Direct Investing Inc."
+  },
+  "RBRSCA8VXXX": {
+   "address": "Suite 2400, 745 Thurlow Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "5493002H8U24DJXQ4886",
+   "name": "RB Global, Inc"
+  },
+  "RCAACAT1XXX": {
+   "address": "55 University Avenue, Suite 904",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "98450064079F7B03EF65",
+   "name": "Ridgewood Capital Asset Management Inc."
+  },
+  "REEPCA82XXX": {
+   "address": "1095 MCKENZIE AVE SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "549300O3W2GY5M53PI68",
+   "name": "REEPAY FINANCE LTD."
+  },
+  "RENPCA82XXX": {
+   "address": "1834 OAK BAY AVE, SUITE 126",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "984500BA82F04140D610",
+   "name": "REM INTERNATIONAL PAYMENTS INC."
+  },
+  "REPDCAT2XXX": {
+   "address": "550 Burrard Street, 2900",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "9845004M61EFEBEB5D59",
+   "name": "REMITWARE PAYMENTS CANADA INC."
+  },
+  "RFTECAT2XXX": {
+   "address": "60 Adelaide Street East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900ON4GHT61RW3B98",
+   "name": "Relay Financial Technologies Inc."
+  },
+  "RGAMCAT1XXX": {
+   "address": "200 BAY STREET, 12TH FLOOR",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300GEP62IUCL05M64",
+   "name": "RBC Global Asset Management Inc."
+  },
+  "RHECCA82XXX": {
+   "address": "445 BANKS ROAD",
+   "city": "KELOWNA",
+   "country": "CA",
+   "lei": "254900I7IYPRWXOAU314",
+   "name": "REMITTANCES HUB ENTERPRISES CANADA LTD."
+  },
+  "RICXCAT2XXX": {
+   "address": "200-144 ST Front W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300D81ZB6SCFNSJ61",
+   "name": "VANTRY CAPITAL INC."
+  },
+  "RIMMCA2WXXX": {
+   "address": "2200 University Avenue, East",
+   "city": "Waterloo",
+   "country": "CA",
+   "lei": "549300HJD8NEGT71RF07",
+   "name": "BlackBerry Limited"
+  },
+  "RJAMCA81XXX": {
+   "address": "1200 Waterfront Centre",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300QR3RXJKWZMK182",
+   "name": "RAYMOND JAMES LTD."
+  },
+  "ROTRCATTXXX": {
+   "address": "200 BAY ST., 12TH FLOOR",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493002MUOV04NSPT571",
+   "name": "RBC Investor Services Trust"
+  },
+  "ROYCCAT2XXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "RPSICA61XXX": {
+   "address": "2400",
+   "city": "CALGARY",
+   "country": "CA",
+   "lei": "254900HO2XM8PQJX7K72",
+   "name": "Leede Financial Inc."
+  },
+  "RPSPCAT2XXX": {
+   "address": "22 St Clair Avenue East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "9845003E992EF0E46879",
+   "name": "REMOTE PAYMENTS SERVICES CANADA INC."
+  },
+  "RTEHCA82XXX": {
+   "address": "422 RICHARDS ST. SUITE 170 BC",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "8755005RGMSPM20DZL82",
+   "name": "RABAFAST TECHNOLOGIES INC"
+  },
+  "SATMCAM1XXX": {
+   "address": "1610-1010 Sherbrooke Street W",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "254900KAKORD58ODPG76",
+   "name": "Gestion D'actifs Sectoriels Inc."
+  },
+  "SBINCATXXXX": {
+   "address": "220 Bay Street, 10th Floor",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493001XCEF2PSOAOK24",
+   "name": "SBI Canada Bank"
+  },
+  "SBOSCATXXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SCMCCATTXXX": {
+   "address": "40 Temperance Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493009NLZXZGJDOPC94",
+   "name": "Scotia Capital Inc."
+  },
+  "SCPCCAT1XXX": {
+   "address": "220 Roncesvalles Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300OK9777B5RLCX22",
+   "name": "St. Stanislaus - St. Casimir's Polish Parishes Credit Union Limited"
+  },
+  "SECTCAT1XXX": {
+   "address": "2050 Derry Road West",
+   "city": "Mississauga",
+   "country": "CA",
+   "lei": "549300WMJF3H0USS3148",
+   "name": "SAMSUNG ELECTRONICS CANADA INC."
+  },
+  "SHBKCATTXXX": {
+   "address": "5140 Yonge Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300HXFQKKZG38VQ37",
+   "name": "Shinhan Bank Canada"
+  },
+  "SIIMCAT1XXX": {
+   "address": "161 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493006H3P7600LBU820",
+   "name": "SIONNA INVESTMENT MANAGERS INC."
+  },
+  "SLNCCAT2XXX": {
+   "address": "1 York Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300Y1FXTO6EZYWR82",
+   "name": "SUN LIFE INSURANCE (CANADA) LIMITED"
+  },
+  "SLOCCATTXXX": {
+   "address": "1 York Street - 31st floor",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493002BABWBYV2A7Q82",
+   "name": "Sun Life Assurance Company of Canada"
+  },
+  "SLPFCAT2XXX": {
+   "address": "1 York Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300OI8QSEKIEUHL63",
+   "name": "SLC Management Private Fixed Income Plus Fund"
+  },
+  "SLSTCAT2XXX": {
+   "address": "1 York Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493002BY31JV9UBWY92",
+   "name": "SLC Management Short Term Private Fixed Income Plus Fund"
+  },
+  "SMAPCAT2XXX": {
+   "address": "80 Birmingham St. C6",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500NGUI9RS54QRA50",
+   "name": "Simpaisa CA Ltd."
+  },
+  "SMTOCATTXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SNCLCAMMXXX": {
+   "address": "455 boul. René-Lévesque ouest",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "UL01OYG5OMLM5G6CFM03",
+   "name": "ATKINSRÉALIS GROUP INC."
+  },
+  "SNPNCAM2XXX": {
+   "address": "1600-1981 Avenue McGill College",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "254900N10VI2LALV9C66",
+   "name": "PineStone Asset Management Inc."
+  },
+  "SOPYCA82XXX": {
+   "address": "422 RICHARDS ST 170",
+   "city": "VANCOUVER",
+   "country": "CA",
+   "lei": "5493000DBHSLXQTBXT08",
+   "name": "RAS PAYMENT SYSTEMS LTD."
+  },
+  "SPHGCA82XXX": {
+   "address": "1095 MCKENZIE AVE, SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "984500084A97E4B3BE23",
+   "name": "USF TECH LIMITED"
+  },
+  "SPIUCAT1XXX": {
+   "address": "121 Richmond St. West, Suite 305",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "894500ZFNWNVY2EZJM13",
+   "name": "Sprung Investment Management Inc."
+  },
+  "SPNMCAT2XXX": {
+   "address": "181 University Avenue, Suite 1300",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300ZC4JWUMN5DD754",
+   "name": "SPRUCEGROVE INVESTMENT MANAGEMENT LTD."
+  },
+  "SRAMCAT1XXX": {
+   "address": "200 Bay Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493007M22KSTRPCA127",
+   "name": "Sprott Asset Management LP"
+  },
+  "SSQSCA21XXX": {
+   "address": "625 rue Jacques-Parizeau",
+   "city": "Quebec",
+   "country": "CA",
+   "lei": "549300IKYYXPGBS8SS38",
+   "name": "Beneva inc."
+  },
+  "STTNCAM1XXX": {
+   "address": "C/O LOUISE ANNE POIRIER",
+   "city": "MONTREAL",
+   "country": "CA",
+   "lei": "549300794VUW32RPXJ25",
+   "name": "STANTON ASSET MANAGEMENT INC."
+  },
+  "STVCCAT1XXX": {
+   "address": "3280 Bloor Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "254900IYSGRFQCQZUY47",
+   "name": "STARLIGHT INVESTMENTS CAPITAL LP"
+  },
+  "SUEECA66XXX": {
+   "address": "150 6th Avenue South West",
+   "city": "Calgary",
+   "country": "CA",
+   "lei": "549300JQCOHB4P575F76",
+   "name": "SUNCOR ENERGY SERVICES INC."
+  },
+  "SULFCAT1XXX": {
+   "address": "1 York Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300V040JZX5S66Z78",
+   "name": "Sun Life Financial Inc."
+  },
+  "SUPYCA82XXX": {
+   "address": "106-460 DOYLE ROAD",
+   "city": "KELOWNA",
+   "country": "CA",
+   "lei": "984500ZB6B62007A9E64",
+   "name": "SUN PAY LIMITED"
+  },
+  "TCACCAT1XXX": {
+   "address": "333 THIRD AVE N",
+   "city": "SASKATOON",
+   "country": "CA",
+   "lei": "5493009G8Z6HBT19MD41",
+   "name": "CONCENTRA BANK"
+  },
+  "TDOMCATTXXX": {
+   "address": "15FLR-66 ST Wellington W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "PT3QB789TSUIDF371261",
+   "name": "THE TORONTO-DOMINION BANK"
+  },
+  "TDSECAT1XXX": {
+   "address": "12th Floor",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493006RJSLS5DA4PD75",
+   "name": "TD SECURITIES INC./ VALEURS MOBILIERES TD INC."
+  },
+  "TGCACAM1XXX": {
+   "address": "2800-600 rue De La Gauchetiere O",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "5493008ZTQCAIW9XU219",
+   "name": "NATIONAL BANK TRUST INC."
+  },
+  "THTCCA22XXX": {
+   "address": "107 Dundas Street",
+   "city": "East Mississauga",
+   "country": "CA",
+   "lei": "549300E7ITIY79T1NL55",
+   "name": "THAMOR TRADING CORPORATION"
+  },
+  "TIAGCAT1XXX": {
+   "address": "1133 Yonge Street, 4th Floor",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300AZQPGR1UXKGU71",
+   "name": "Hazelview Securities Inc."
+  },
+  "TLMPCA82XXX": {
+   "address": "1095 MCKENZIE AVE SUITE 300",
+   "city": "VICTORIA",
+   "country": "CA",
+   "lei": "549300XLFVIW2BKIJW82",
+   "name": "TALIS MAN PAY LTD."
+  },
+  "TPCACAT1XXX": {
+   "address": "1 Toronto Street",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300LXVFYIVZLFL678",
+   "name": "TULLETT PREBON CANADA LIMITED"
+  },
+  "TRLACAMMXXX": {
+   "address": "1800 McGill College Avenue",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300NBYEV0UENWTV85",
+   "name": "Trans-Canada Capital Inc."
+  },
+  "TRLSCAT1XXX": {
+   "address": "1100-145 King Street W.",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300ZYCG2XOIQZ8258",
+   "name": "Sera Global Securities Canada LP"
+  },
+  "UBSWCATSXXX": {
+   "address": "PO Box 617",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300OQTBW7J6DYG658",
+   "name": "UBS Securities Canada Inc."
+  },
+  "UBSWCATTXXX": {
+   "address": "154 University Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300A0NSXDTEQJAR30",
+   "name": "UBS Bank (Canada)"
+  },
+  "UOVBCA8VXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "VAPYCAT2XXX": {
+   "address": "2ND FLOOR, 325 FRONT STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "213800B263DJ49BZMI48",
+   "name": "VENN SOFTWARE INC."
+  },
+  "VBAICAM2XXX": {
+   "address": "2510-600 De Maisonneuve Blvd.",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "254900M55A55X80IX402",
+   "name": "VAN BERKOM ET ASSOCIÉS INC."
+  },
+  "VBCECA82XXX": {
+   "address": "800 West Pender Street, Suite 120",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "549300EXJGTW5CHTEP63",
+   "name": "VANCOUVER BULLION AND CURRENCY EXCHANGE LTD."
+  },
+  "VEPYCA82XXX": {
+   "address": "810 QUAYSIDE DR #205",
+   "city": "NEW WESTMINSTER",
+   "country": "CA",
+   "lei": "5493000C1IXLKYR1OU98",
+   "name": "VEQTOR PAY LTD."
+  },
+  "VETCCAT1XXX": {
+   "address": "77 King Street West, Suite 4210",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300K2507QF5P5DT31",
+   "name": "VELOCITY TRADE CAPITAL LTD."
+  },
+  "VFESCAT1XXX": {
+   "address": "77 King Street West, Suite 4210",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300F83UMH3HLBVG23",
+   "name": "VELOCITY FOREIGN EXCHANGE SERVICES LTD."
+  },
+  "VLILCA22XXX": {
+   "address": "30Eglinton Avenue West",
+   "city": "Mississauga",
+   "country": "CA",
+   "lei": "9845000651E065A4B197",
+   "name": "Vellis Inc"
+  },
+  "VONBCA82XXX": {
+   "address": "14993 101 A Ave",
+   "city": "Surrey",
+   "country": "CA",
+   "lei": "254900EOQBQ5F1AEH658",
+   "name": "Vonban Ltd."
+  },
+  "WAVNCAT1XXX": {
+   "address": "125- 720 King St W, Suite 2000",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "98450006A5Q8BC268E66",
+   "name": "WADIAH VENTURES INC."
+  },
+  "WBASCAM1XXX": {
+   "address": "161 Bay Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "5493008NTORCQSL13M83",
+   "name": "STIFEL NICOLAUS CANADA INC."
+  },
+  "WEIECAT2XXX": {
+   "address": "201 - 80 Spadina Avenue",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300TFF7BEQMGPHG77",
+   "name": "Wealthsimple Investments Inc."
+  },
+  "WEWECA82XXX": {
+   "address": "2015 main street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "894500F4FY3HF9Q0LN94",
+   "name": "Wewire Technologies Inc."
+  },
+  "WIPYCA81XXX": {
+   "address": "4170 Still Creek Drive",
+   "city": "Burnaby",
+   "country": "CA",
+   "lei": "254900857QA40BZ67169",
+   "name": "Wirexend Payments Inc"
+  },
+  "WLVSCA81XXX": {
+   "address": "777 Dunsmuir Street",
+   "city": "Vancouver",
+   "country": "CA",
+   "lei": "5493006M6XIIT33FFZ26",
+   "name": "Wolverton Securities Ltd."
+  },
+  "WSCPCAT2XXX": {
+   "address": "150 King Street West",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "5493008MK05WZJY02D95",
+   "name": "Wellington Square Capital Partners Inc."
+  },
+  "WSFACAT1XXX": {
+   "address": "121 Yonge Street",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300FVL7Q2SY501K38",
+   "name": "EBIXCASH WORLD MONEY LIMITED"
+  },
+  "XLCOCAT2XXX": {
+   "address": "6 Gram St",
+   "city": "Vaughan",
+   "country": "CA",
+   "lei": "254900CRIWLK8E09K495",
+   "name": "XLENTPAY CORPORATION"
+  },
+  "XMOOCAM1XXX": {
+   "address": "1800-1190 AV. des Canadiens-de-Montréal CP 37",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "549300DKBYNOI0B1NP44",
+   "name": "MONTRÉAL EXCHANGE INC."
+  },
+  "XPHDCA82XXX": {
+   "address": "5577 153A Street",
+   "city": "Surrey",
+   "country": "CA",
+   "lei": "2549009FSHIQ7QHHSN37",
+   "name": "Xprowire Holdings Ltd."
+  },
+  "XTSECAT1XXX": {
+   "address": "300-100 ADELAIDE STREET WEST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "549300XIZLHUYFCPJH13",
+   "name": "TSX INC."
+  },
+  "YKSECAT1XXX": {
+   "address": "181 Bay Street, Brookfield Place 3200",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "549300JT4RK8VWKNUS94",
+   "name": "MARCHES FINANCIERS MACQUARIE CANADA LTEE."
+  },
+  "ZRCPCAT2XXX": {
+   "address": "91 King Street East",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "2549000P1WDRUBLULJ60",
+   "name": "ZYRIO CORPORATION"
+  }
+ },
+ "country": "CA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}
