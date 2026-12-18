@@ -1,5 +1,7 @@
 # Laravel Bank
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/outafrica/laravel-bank/badge)](https://scorecard.dev/viewer/?uri=github.com/outafrica/laravel-bank)
+
 Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel apps in PHP, Rust and Go, with the same answers in all three.
 
 This is a community package. It is not made or endorsed by Laravel.
