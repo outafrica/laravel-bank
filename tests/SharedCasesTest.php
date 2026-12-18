@@ -4,6 +4,8 @@ namespace Outafrica\Bank\Tests;
 
 use Outafrica\Bank\Bic;
 use Outafrica\Bank\Iban;
+use Outafrica\Bank\Requirement;
+use Outafrica\Bank\Requirements;
 use Outafrica\Bank\Routing;
 use PHPUnit\Framework\Attributes\Test;
 
@@ -34,6 +36,24 @@ class SharedCasesTest extends TestCase
         foreach (Routing::schemes() as $scheme) {
             $this->assertCases($scheme, fn (string $input) => Routing::check($scheme, $input)->toArray());
         }
+    }
+
+    #[Test]
+    public function the_fields_for_each_country_are_as_the_shared_cases_say(): void
+    {
+        /** @var list<array{country: string, expect: list<array<string, mixed>>|null, note?: string}> $cases */
+        $cases = json_decode((string) file_get_contents(__DIR__.'/../e2e/cases/requirements.json'), true);
+        $this->assertNotEmpty($cases);
+
+        $wrong = [];
+        foreach ($cases as $case) {
+            $fields = Requirements::international($case['country']);
+            $got = $fields === null ? null : array_map(fn (Requirement $field) => $field->toArray(), $fields);
+            if ($got !== $case['expect']) {
+                $wrong[] = json_encode($case['country']).': '.json_encode($got).', want '.json_encode($case['expect']);
+            }
+        }
+        $this->assertSame([], $wrong);
     }
 
     /**

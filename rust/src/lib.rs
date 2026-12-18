@@ -6,6 +6,7 @@ pub mod bic;
 pub mod iban;
 mod input;
 mod national;
+pub mod requirements;
 pub mod routing;
 
 pub use answer::{Answer, BankDetails, Confidence, Reason, Source, Warning};

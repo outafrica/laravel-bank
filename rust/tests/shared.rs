@@ -119,3 +119,18 @@ fn national_numbers_are_answered_as_the_shared_cases_say() {
 fn an_unknown_scheme_is_an_error() {
     assert!(laravel_bank::routing::check("xx_nothing", "1").is_err());
 }
+
+#[test]
+fn the_fields_for_each_country_are_as_the_shared_cases_say() {
+    let Some(cases) = read::<Vec<Value>>("cases/requirements.json") else { return };
+    assert!(!cases.is_empty());
+    let wrong: Vec<String> = cases
+        .iter()
+        .filter_map(|case| {
+            let country = case["country"].as_str().unwrap();
+            let got = serde_json::to_value(laravel_bank::requirements::international(country)).unwrap();
+            (got != case["expect"]).then(|| format!("{country:?}: {got}, want {}", case["expect"]))
+        })
+        .collect();
+    assert_eq!(wrong, Vec::<String>::new());
+}
