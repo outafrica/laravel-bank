@@ -1,0 +1,189 @@
+[
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-415",
+            "electronic": "31415",
+            "country": "KE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 5",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-415",
+            "electronic": "31415",
+            "country": "KE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-415",
+            "electronic": "31415",
+            "country": "KE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "314151",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 5,
+            "formatted": "31-415-1",
+            "electronic": "314151",
+            "country": "KE",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-41",
+            "electronic": "3141",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "",
+            "electronic": "",
+            "country": "KE",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "",
+            "electronic": "",
+            "country": "KE",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 5,
+            "formatted": "31-.41-5",
+            "electronic": "31.415",
+            "country": "KE",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 5,
+            "formatted": "31-é41-5",
+            "electronic": "31é415",
+            "country": "KE",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "A1415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 5,
+            "formatted": "A1-415",
+            "electronic": "A1415",
+            "country": "KE",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    }
+]

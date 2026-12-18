@@ -57,3 +57,22 @@ Rules, not data: how 23 countries compute the check digits inside the national p
 - **Banks with their own rule:** schwifty's bank lists name none for these 23 countries. Countries where banks choose their own rule, such as Germany, aren't checked.
 - **What a failure means:** the account number can't exist, so the IBAN isn't valid (`bad_national_check_digits`). schwifty only checks these when asked to; we always check them.
 - **Status:** approved with the IBAN table (2026-12-18).
+
+## Vocalink's UK modulus checking files
+
+- **Publisher:** Vocalink, a Mastercard company, for Pay.UK.
+- **Where:** [Vocalink's modulus checking page](https://www.vocalink.com/tools/modulus-checking/): the specification (PDF), the weight table (`valacdos.txt`) and the sorting code substitutions (`scsubtab.txt`). All are free to download.
+- **What they have:** which check, with which weights, applies to each sort code range, so that an app can tell whether a sort code and an account number can belong together.
+- **Version read:** specification 9.20, 4 November 2026; weight table valid from 5 December 2026.
+- **Licence:** none is given. The specification says "© Vocalink Limited 2026. All rights reserved", and that its information "shall only be used for the purpose for which it was originally provided". It grants no right to redistribute.
+- **Updates:** several times a year, as sort codes are added or removed.
+- **Decision (2026-12-18):** the package never ships these files. Each app's update command downloads them from Vocalink's own site, so the app uses them as Vocalink provides them and we redistribute nothing. Until an app has run the update, UK sort codes are checked for format only. The other options were our own table, checked against Vocalink's (the same risk as the IBAN table, and the rules change more often), and format only.
+- **Status:** approved as a download by each app, not as a file to ship.
+
+## National bank number layouts and check digits
+
+- **What:** `data/schemes.json`: for each national scheme, its country, its layout (n a digit, a a letter, c either, or a fixed character), how it is printed, and its check digit rule if it has one.
+- **Schemes:** US ABA routing numbers, UK sort codes, Australian BSBs, Canadian routing numbers (electronic form, 0 then institution and transit), Indian IFSCs, Kenyan bank and branch codes, Mexican CLABEs, Argentine CBUs and South African branch codes.
+- **Where the rules come from:** layouts are facts each country's banking body publishes. The three check digit rules (ABA, CLABE, CBU) were read from [python-stdnum](https://github.com/arthurdejong/python-stdnum) (LGPL 2.1). We copied no code: we wrote the rules ourselves and checked them on published numbers, such as the Federal Reserve Bank of Boston's routing number 011000015.
+- **Left out for now:** New Zealand's account check depends on the bank and needs the account number, and Nigeria's NUBAN needs the account number too. Both are checks of the account's form, not lookups, and can come later.
+- **UK:** sort codes are checked for format only until an app downloads Vocalink's files (see above).

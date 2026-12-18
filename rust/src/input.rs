@@ -11,12 +11,23 @@ pub(crate) static COUNTRIES: LazyLock<HashSet<String>> =
 /// such as the no-break space that copying from a page brings. Any letter outside a to z stays as
 /// it is: it is never part of bank details.
 pub(crate) fn electronic(input: &str) -> String {
-    input.chars().filter(|c| !c.is_whitespace()).map(|c| c.to_ascii_uppercase()).collect()
+    electronic_with(input, false)
+}
+
+/// The same, also leaving out hyphens if asked: national numbers are often written with them, such
+/// as a UK sort code 20-00-00.
+pub(crate) fn electronic_with(input: &str, hyphens: bool) -> String {
+    input.chars().filter(|&c| !c.is_whitespace() && !(hyphens && c == '-')).map(|c| c.to_ascii_uppercase()).collect()
 }
 
 /// The input cut into parts of the given lengths, counted in characters, joined by spaces. The last
 /// length repeats for whatever is left.
 pub(crate) fn grouped(text: &str, lengths: &[usize]) -> String {
+    grouped_with(text, " ", lengths)
+}
+
+/// The same with another separator.
+pub(crate) fn grouped_with(text: &str, separator: &str, lengths: &[usize]) -> String {
     let chars: Vec<char> = text.chars().collect();
     let mut parts = Vec::new();
     let mut rest = &chars[..];
@@ -27,7 +38,7 @@ pub(crate) fn grouped(text: &str, lengths: &[usize]) -> String {
         rest = &rest[n..];
         i += 1;
     }
-    parts.join(" ")
+    parts.join(separator)
 }
 
 pub(crate) fn only_letters_and_digits(text: &str) -> bool {

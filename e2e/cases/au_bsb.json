@@ -1,0 +1,206 @@
+[
+    {
+        "input": "062-000",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "062-000",
+            "electronic": "062000",
+            "country": "AU",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "Commonwealth Bank of Australia"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-159",
+            "electronic": "314159",
+            "country": "AU",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 59",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-159",
+            "electronic": "314159",
+            "country": "AU",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-159",
+            "electronic": "314159",
+            "country": "AU",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "3141591",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 6,
+            "formatted": "314-159-1",
+            "electronic": "3141591",
+            "country": "AU",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-15",
+            "electronic": "31415",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "",
+            "electronic": "",
+            "country": "AU",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "",
+            "electronic": "",
+            "country": "AU",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.4159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 6,
+            "formatted": "31.-415-9",
+            "electronic": "31.4159",
+            "country": "AU",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é4159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 6,
+            "formatted": "31é-415-9",
+            "electronic": "31é4159",
+            "country": "AU",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "A14159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 6,
+            "formatted": "A14-159",
+            "electronic": "A14159",
+            "country": "AU",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    }
+]

@@ -1,0 +1,223 @@
+[
+    {
+        "input": "SBIN0000300",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "SBIN0000300",
+            "electronic": "SBIN0000300",
+            "country": "IN",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "State Bank of India, Mumbai main branch"
+    },
+    {
+        "input": "BANK0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "BANK0314159",
+            "electronic": "BANK0314159",
+            "country": "IN",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "BA - NK 0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "BANK0314159",
+            "electronic": "BANK0314159",
+            "country": "IN",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "bank0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "BANK0314159",
+            "electronic": "BANK0314159",
+            "country": "IN",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "BANK03141591",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "BANK03141591",
+            "electronic": "BANK03141591",
+            "country": "IN",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "BANK031415",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "BANK031415",
+            "electronic": "BANK031415",
+            "country": "IN",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "B",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "B",
+            "electronic": "B",
+            "country": "IN",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "",
+            "electronic": "",
+            "country": "IN",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 11,
+            "formatted": "",
+            "electronic": "",
+            "country": "IN",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "BA.NK0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "BA.NK0314159",
+            "electronic": "BA.NK0314159",
+            "country": "IN",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "BAéNK0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "BAéNK0314159",
+            "electronic": "BAéNK0314159",
+            "country": "IN",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "1ANK0314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "1ANK0314159",
+            "electronic": "1ANK0314159",
+            "country": "IN",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"1\" where the layout has a letter"
+    },
+    {
+        "input": "BANK1314159",
+        "expect": {
+            "scheme": "in_ifsc",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 11,
+            "formatted": "BANK1314159",
+            "electronic": "BANK1314159",
+            "country": "IN",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "not the \"0\" the layout needs"
+    }
+]

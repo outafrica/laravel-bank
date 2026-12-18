@@ -174,3 +174,28 @@ func TestIBANsAreAnsweredAsTheSharedCasesSay(t *testing.T) {
 func TestBICsAreAnsweredAsTheSharedCasesSay(t *testing.T) {
 	checkCases(t, "bic", CheckBIC)
 }
+
+func TestNationalNumbersAreAnsweredAsTheSharedCasesSay(t *testing.T) {
+	var schemes map[string]json.RawMessage
+	readCases(t, "../data/schemes.json", &schemes)
+	if len(schemes) != len(RoutingSchemes()) {
+		t.Fatalf("%d schemes, want %d", len(RoutingSchemes()), len(schemes))
+	}
+	for _, name := range RoutingSchemes() {
+		t.Run(name, func(t *testing.T) {
+			checkCases(t, name, func(input string) Answer {
+				a, err := CheckRouting(name, input)
+				if err != nil {
+					t.Fatal(err)
+				}
+				return a
+			})
+		})
+	}
+}
+
+func TestAnUnknownSchemeIsAnError(t *testing.T) {
+	if _, err := CheckRouting("xx_nothing", "1"); err == nil {
+		t.Fatal("want an error")
+	}
+}

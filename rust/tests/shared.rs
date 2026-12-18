@@ -104,3 +104,18 @@ fn ibans_are_answered_as_the_shared_cases_say() {
 fn bics_are_answered_as_the_shared_cases_say() {
     check_cases("bic", laravel_bank::bic::check);
 }
+
+#[test]
+fn national_numbers_are_answered_as_the_shared_cases_say() {
+    let schemes: serde_json::Map<String, serde_json::Value> =
+        serde_json::from_str(include_str!("../schemes.json")).unwrap();
+    assert_eq!(schemes.keys().map(String::as_str).collect::<Vec<_>>(), laravel_bank::routing::schemes());
+    for scheme in laravel_bank::routing::schemes() {
+        check_cases(scheme, |input| laravel_bank::routing::check(scheme, input).unwrap());
+    }
+}
+
+#[test]
+fn an_unknown_scheme_is_an_error() {
+    assert!(laravel_bank::routing::check("xx_nothing", "1").is_err());
+}

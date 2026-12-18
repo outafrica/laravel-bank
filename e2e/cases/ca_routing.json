@@ -1,0 +1,206 @@
+[
+    {
+        "input": "031415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 15926",
+            "electronic": "031415926",
+            "country": "CA",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "03 - 14 15926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 15926",
+            "electronic": "031415926",
+            "country": "CA",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "031415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 15926",
+            "electronic": "031415926",
+            "country": "CA",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "0314159261",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "0314 15926 1",
+            "electronic": "0314159261",
+            "country": "CA",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "03141592",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 1592",
+            "electronic": "03141592",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "0",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0",
+            "electronic": "0",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "",
+            "electronic": "",
+            "country": "CA",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "",
+            "electronic": "",
+            "country": "CA",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "03.1415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "03.1 41592 6",
+            "electronic": "03.1415926",
+            "country": "CA",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "03é1415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "03é1 41592 6",
+            "electronic": "03é1415926",
+            "country": "CA",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "0A1415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "0A14 15926",
+            "electronic": "0A1415926",
+            "country": "CA",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    },
+    {
+        "input": "131415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 9,
+            "formatted": "1314 15926",
+            "electronic": "131415926",
+            "country": "CA",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "not the \"0\" the layout needs"
+    }
+]
