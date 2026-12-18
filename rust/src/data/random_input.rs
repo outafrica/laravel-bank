@@ -154,9 +154,11 @@ fn repeat<T: Debug>(
 ) -> u64 {
     let seed = random.seed;
     let seconds = std::env::var("FUZZ_SECONDS").ok().map(|s| s.parse::<u64>().expect("FUZZ_SECONDS is a whole number"));
-    let end = Instant::now() + Duration::from_secs(seconds.unwrap_or(1));
-    let (mut runs, mut good) = (0_u64, 0_u64);
-    while Instant::now() < end {
+    let time = Duration::from_secs(seconds.unwrap_or(1));
+    let (start, mut runs, mut good) = (Instant::now(), 0_u64, 0_u64);
+    // Until no good input has turned up, it goes on for up to ten times as long, as a slow debug
+    // build may otherwise try too few inputs for any to be good.
+    while start.elapsed() < time || (good == 0 && start.elapsed() < time * 10) {
         let input = make(random);
         match catch_unwind(AssertUnwindSafe(|| attempt(&input, random))) {
             Ok(ok) => good += u64::from(ok),
