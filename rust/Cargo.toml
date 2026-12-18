@@ -1,0 +1,18 @@
+[package]
+name = "laravel-bank"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel Rust, with the same answers as Laravel PHP and Go"
+license = "MIT"
+repository = "https://github.com/outafrica/laravel-bank"
+readme = "../README.md"
+keywords = ["laravel", "iban", "bic", "swift", "validation"]
+categories = ["parser-implementations", "finance"]
+include = ["src/**", "LICENSE", "Cargo.toml"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }

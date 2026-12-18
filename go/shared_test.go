@@ -1,0 +1,125 @@
+package bank
+
+import (
+	"bytes"
+	"encoding/json"
+	"os"
+	"reflect"
+	"testing"
+)
+
+// The cases in e2e/ that PHP and Rust must pass too.
+
+func readCases(t *testing.T, name string, into any) {
+	t.Helper()
+	data, err := os.ReadFile("../e2e/" + name)
+	if err != nil {
+		t.Skip("only the repository has e2e/" + name)
+	}
+	if err := json.Unmarshal(data, into); err != nil {
+		t.Fatal(err)
+	}
+}
+
+type codes struct {
+	Fields     []string `json:"fields"`
+	Bank       []string `json:"bank"`
+	Source     []string `json:"source"`
+	Confidence []string `json:"confidence"`
+	Reasons    []string `json:"reasons"`
+	Warnings   []string `json:"warnings"`
+}
+
+func strings[T ~string](values []T) []string {
+	out := make([]string, len(values))
+	for i, v := range values {
+		out[i] = string(v)
+	}
+	return out
+}
+
+func TestItKnowsExactlyTheSharedCodes(t *testing.T) {
+	var want codes
+	readCases(t, "codes.json", &want)
+	for name, got := range map[string][2][]string{
+		"confidence": {strings(Confidences), want.Confidence},
+		"reasons":    {strings(Reasons), want.Reasons},
+		"warnings":   {strings(Warnings), want.Warnings},
+	} {
+		if !reflect.DeepEqual(got[0], got[1]) {
+			t.Errorf("%s: %v, want %v", name, got[0], got[1])
+		}
+	}
+}
+
+// keys gives an object's keys in the order the JSON has them.
+func keys(t *testing.T, data []byte) []string {
+	t.Helper()
+	decoder := json.NewDecoder(bytes.NewReader(data))
+	if _, err := decoder.Token(); err != nil {
+		t.Fatal(err)
+	}
+	var out []string
+	for decoder.More() {
+		key, err := decoder.Token()
+		if err != nil {
+			t.Fatal(err)
+		}
+		out = append(out, key.(string))
+		var skip json.RawMessage
+		if err := decoder.Decode(&skip); err != nil {
+			t.Fatal(err)
+		}
+	}
+	return out
+}
+
+func TestAnAnswerHasExactlyTheSharedFields(t *testing.T) {
+	var want codes
+	readCases(t, "codes.json", &want)
+	length := 22
+	country := "GB"
+	confidence := ConfidenceBank
+	city := "London"
+	name := "A bank"
+	bic := "WESTGB2L"
+	answer := Answer{
+		Scheme: "iban", Valid: true, Complete: true, CanComplete: true, ExpectedLength: &length,
+		Formatted: "GB82 WEST 1234 5698 7654 32", Electronic: "GB82WEST12345698765432", Country: &country,
+		Confidence: &confidence, Bank: &BankDetails{Name: &name, BIC: &bic, City: &city},
+		Source: &Source{Name: "A list", Date: "2026-12-01"}, Warnings: []Warning{WarningTestBIC},
+	}
+	data, err := json.Marshal(answer)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := keys(t, data); !reflect.DeepEqual(got, want.Fields) {
+		t.Errorf("fields %v, want %v", got, want.Fields)
+	}
+	var decoded struct {
+		Bank       json.RawMessage `json:"bank"`
+		Source     json.RawMessage `json:"source"`
+		Confidence string          `json:"confidence"`
+		Reason     *string         `json:"reason"`
+		Warnings   []string        `json:"warnings"`
+	}
+	if err := json.Unmarshal(data, &decoded); err != nil {
+		t.Fatal(err)
+	}
+	if got := keys(t, decoded.Bank); !reflect.DeepEqual(got, want.Bank) {
+		t.Errorf("bank %v, want %v", got, want.Bank)
+	}
+	if got := keys(t, decoded.Source); !reflect.DeepEqual(got, want.Source) {
+		t.Errorf("source %v, want %v", got, want.Source)
+	}
+	if decoded.Confidence != "bank" || decoded.Reason != nil || !reflect.DeepEqual(decoded.Warnings, []string{"test_bic"}) {
+		t.Errorf("got %s", data)
+	}
+	// No warnings is an empty list, as in PHP and Rust, not null.
+	data, _ = json.Marshal(Answer{Scheme: "iban"})
+	var empty struct{ Warnings []string }
+	_ = json.Unmarshal(data, &empty)
+	if empty.Warnings == nil {
+		t.Errorf("warnings is null in %s", data)
+	}
+}
