@@ -4,19 +4,48 @@ Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel apps in PH
 
 This is a community package. It is not made or endorsed by Laravel.
 
-Not released yet. The design is being built in phases.
+## What it does
 
-## What it will do
-
-- **IBANs:** check the country's layout, the check digits and any national check digits, and name the bank where an open list has it.
-- **SWIFT/BIC codes:** check the format and country, and name the bank where an open list has it.
-- **National routing numbers:** US routing numbers, UK sort codes, Australian BSBs, Indian IFSCs and more, each with its own checks.
+- **IBANs:** checks the country's layout, the check digits and, for 23 countries, the national check digits inside, and names the bank where an open list has it.
+- **SWIFT/BIC codes:** checks the format and country, and names the bank where GLEIF's list has it.
+- **National bank numbers:** ten schemes, from US routing numbers to UK sort codes with account numbers.
 - **As the user types:** every check also answers for unfinished input, so a form can show the country, the bank and any mistake early.
 - **Fresh data:** the bank lists are rebuilt monthly into a signed file that apps refresh themselves.
 
-It never checks whether an account exists, and never touches payments.
+It never checks whether an account exists, and never touches payments. Every check gives the same answer in all three languages, described in [docs/answers.md](docs/answers.md).
 
-Every check gives the same answer in all three languages, described in [docs/answers.md](docs/answers.md).
+## What you need
+
+- **PHP:** 8.3 or later with the sodium and zlib extensions, and Laravel 12 or 13. `composer require outafrica/laravel-bank`
+- **Rust:** 1.99 or later. `cargo add laravel-bank`, with `--features update` to refresh the data.
+- **Go:** 1.27 or later. `go get github.com/outafrica/laravel-bank/go`
+
+## How far an answer can be trusted
+
+A valid answer says how far it was confirmed, in `confidence`:
+
+| Confidence | Means | When |
+|---|---|---|
+| `format` | The layout and every check digit are right. | At least this, always. It stays here when no list names the bank. |
+| `bank` | And the bank is in its central bank's list, or GLEIF's for a BIC. | The lists in the coverage table below. |
+
+`valid` never means the account exists or belongs to the person. Warnings add what an answer can't say: `bank_not_listed` for a valid number whose bank isn't in the list (it may be newer than the list), and `account_not_checked` for a UK account the modulus rules can't check. `stale` turns true once the data in use is more than 45 days old.
+
+## Coverage
+
+| What | Where | Checked | Bank named from |
+|---|---|---|---|
+| IBAN | 89 countries and territories, from SWIFT's IBAN registry | Layout and mod-97 check digits | Germany, Austria, Belgium, Spain: the central bank's list |
+| IBAN, national check digits | 23 countries: Belgium, Bosnia, Czechia, Estonia, Finland, France, Iceland, Italy, Kosovo, Mauritania, Monaco, Montenegro, North Macedonia, Norway, Poland, Portugal, San Marino, Serbia, Slovakia, Slovenia, Spain, Timor-Leste, Tunisia | The country's own rule | |
+| IBAN, UK account | United Kingdom | Vocalink's modulus checking, once the app has a copy | |
+| BIC | Every ISO 3166 country | Layout and country | GLEIF's BIC-to-LEI file |
+| `us_aba` | United States | Check digit | |
+| `mx_clabe` | Mexico | Check digit | Banco de México's list |
+| `ar_cbu` | Argentina | Check digits | |
+| `gb_account` | United Kingdom | Vocalink's modulus checking, once the app has a copy | |
+| `gb_sort_code`, `au_bsb`, `ca_routing`, `in_ifsc`, `ke_bank_branch`, `za_branch` | UK, Australia, Canada, India, Kenya, South Africa | Layout only | |
+
+Where each list and rule comes from, with its licence, is in [docs/data-sources.md](docs/data-sources.md). India's IFSC list is approved but can't be fetched automatically yet. [ROADMAP.md](ROADMAP.md) says what comes next.
 
 ## Contributing
 
@@ -67,7 +96,7 @@ answer := bank.CheckBIC("DEUTDEFF500")
 let answer = laravel_bank::bic::check("DEUTDEFF500");
 ```
 
-A BIC is checked against ISO 9362: 8 or 11 characters, letters or digits for the institution, a real country, then the location and the branch. Whether the bank exists comes with the bank lists, in a later version.
+A BIC is checked against ISO 9362: 8 or 11 characters, letters or digits for the institution, a real country, then the location and the branch. A BIC found in GLEIF's list gets the bank's name, address and town; an 8-character BIC is looked up with XXX added.
 
 ## National bank numbers
 
