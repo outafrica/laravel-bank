@@ -157,8 +157,10 @@ fn repeat<T: Debug>(
     let time = Duration::from_secs(seconds.unwrap_or(1));
     let (start, mut runs, mut good) = (Instant::now(), 0_u64, 0_u64);
     // Until no good input has turned up, it goes on for up to ten times as long, as a slow debug
-    // build may otherwise try too few inputs for any to be good.
-    while start.elapsed() < time || (good == 0 && start.elapsed() < time * 10) {
+    // build may otherwise try too few inputs for any to be good, but never more than ten minutes
+    // longer, so a long run stays within CI's time limit.
+    let longest = (time * 10).min(time + Duration::from_secs(600));
+    while start.elapsed() < time || (good == 0 && start.elapsed() < longest) {
         let input = make(random);
         match catch_unwind(AssertUnwindSafe(|| attempt(&input, random))) {
             Ok(ok) => good += u64::from(ok),

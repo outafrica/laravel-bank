@@ -1,5 +1,6 @@
 # Laravel Bank
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18346/badge)](https://www.bestpractices.dev/projects/18346)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/outafrica/laravel-bank/badge)](https://scorecard.dev/viewer/?uri=github.com/outafrica/laravel-bank)
 
 Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel apps in PHP, Rust and Go, with the same answers in all three.
