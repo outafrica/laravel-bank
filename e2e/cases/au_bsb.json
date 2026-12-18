@@ -187,6 +187,108 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "3",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 6 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 6 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314",
+            "electronic": "314",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 6 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-1",
+            "electronic": "3141",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 6 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-15",
+            "electronic": "31415",
+            "country": "AU",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 6 characters typed"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "au_bsb",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 6,
+            "formatted": "314-159",
+            "electronic": "314159",
+            "country": "AU",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 6 characters typed"
+    },
+    {
         "input": "A14159",
         "expect": {
             "scheme": "au_bsb",

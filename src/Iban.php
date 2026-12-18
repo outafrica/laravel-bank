@@ -62,13 +62,17 @@ final class Iban
                 return $answer(canComplete: false, length: $length, country: $country, reason: Reason::BadFormat);
             }
         }
-        if (strlen($electronic) < $length) {
+        // Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
+        // That is known as soon as both are typed.
+        $complete = strlen($electronic) === $length;
+        $digits = (int) substr($electronic, 2, 2);
+        if (strlen($electronic) >= 4 && ($digits < 2 || $digits > 98)) {
+            return $answer(complete: $complete, canComplete: false, length: $length, country: $country, reason: Reason::BadCheckDigits);
+        }
+        if (! $complete) {
             return $answer(length: $length, country: $country);
         }
-
-        // Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
-        $digits = (int) substr($electronic, 2, 2);
-        if ($digits < 2 || $digits > 98 || self::remainder($electronic) !== 1) {
+        if (self::remainder($electronic) !== 1) {
             return $answer(complete: true, canComplete: false, length: $length, country: $country, reason: Reason::BadCheckDigits);
         }
 

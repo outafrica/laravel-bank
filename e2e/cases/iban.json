@@ -320,6 +320,2390 @@
         "note": "check digits 01 leave the same remainder as the right ones, 98, but are never valid"
     },
     {
+        "input": "GB00",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "GB00",
+            "electronic": "GB00",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_check_digits"
+        },
+        "note": "check digits 00 are never valid, known as soon as they are typed"
+    },
+    {
+        "input": "GB99 W",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 22,
+            "formatted": "GB99 W",
+            "electronic": "GB99W",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_check_digits"
+        },
+        "note": "check digits 99 are never valid, known as soon as they are typed"
+    },
+    {
+        "input": "GB0",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB0",
+            "electronic": "GB0",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "one check digit typed: 01 to 09 are still possible"
+    },
+    {
+        "input": "G",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "G",
+            "electronic": "G",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 1 of 22 characters typed"
+    },
+    {
+        "input": "GB",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB",
+            "electronic": "GB",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 2 of 22 characters typed"
+    },
+    {
+        "input": "GB8",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB8",
+            "electronic": "GB8",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 3 of 22 characters typed"
+    },
+    {
+        "input": "GB82",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82",
+            "electronic": "GB82",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 4 of 22 characters typed"
+    },
+    {
+        "input": "GB82W",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 W",
+            "electronic": "GB82W",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 5 of 22 characters typed"
+    },
+    {
+        "input": "GB82WE",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WE",
+            "electronic": "GB82WE",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 6 of 22 characters typed"
+    },
+    {
+        "input": "GB82WES",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WES",
+            "electronic": "GB82WES",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 7 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST",
+            "electronic": "GB82WEST",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 8 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1",
+            "electronic": "GB82WEST1",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 9 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST12",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 12",
+            "electronic": "GB82WEST12",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 10 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 123",
+            "electronic": "GB82WEST123",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 11 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST1234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234",
+            "electronic": "GB82WEST1234",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 12 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST12345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5",
+            "electronic": "GB82WEST12345",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 13 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 56",
+            "electronic": "GB82WEST123456",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 14 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST1234569",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 569",
+            "electronic": "GB82WEST1234569",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 15 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST12345698",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698",
+            "electronic": "GB82WEST12345698",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 16 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST123456987",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 7",
+            "electronic": "GB82WEST123456987",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 17 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST1234569876",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 76",
+            "electronic": "GB82WEST1234569876",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 18 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST12345698765",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 765",
+            "electronic": "GB82WEST12345698765",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 19 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST123456987654",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 7654",
+            "electronic": "GB82WEST123456987654",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 20 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST1234569876543",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 7654 3",
+            "electronic": "GB82WEST1234569876543",
+            "country": "GB",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "GB: 21 of 22 characters typed"
+    },
+    {
+        "input": "GB82WEST12345698765432",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "GB82 WEST 1234 5698 7654 32",
+            "electronic": "GB82WEST12345698765432",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "GB: 22 of 22 characters typed"
+    },
+    {
+        "input": "D",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "D",
+            "electronic": "D",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 1 of 22 characters typed"
+    },
+    {
+        "input": "DE",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE",
+            "electronic": "DE",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 2 of 22 characters typed"
+    },
+    {
+        "input": "DE4",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE4",
+            "electronic": "DE4",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 3 of 22 characters typed"
+    },
+    {
+        "input": "DE43",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43",
+            "electronic": "DE43",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 4 of 22 characters typed"
+    },
+    {
+        "input": "DE431",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1",
+            "electronic": "DE431",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 5 of 22 characters typed"
+    },
+    {
+        "input": "DE4312",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 12",
+            "electronic": "DE4312",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 6 of 22 characters typed"
+    },
+    {
+        "input": "DE43123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 123",
+            "electronic": "DE43123",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 7 of 22 characters typed"
+    },
+    {
+        "input": "DE431234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234",
+            "electronic": "DE431234",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 8 of 22 characters typed"
+    },
+    {
+        "input": "DE4312345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5",
+            "electronic": "DE4312345",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 9 of 22 characters typed"
+    },
+    {
+        "input": "DE43123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 56",
+            "electronic": "DE43123456",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 10 of 22 characters typed"
+    },
+    {
+        "input": "DE431234567",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 567",
+            "electronic": "DE431234567",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 11 of 22 characters typed"
+    },
+    {
+        "input": "DE4312345678",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678",
+            "electronic": "DE4312345678",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 12 of 22 characters typed"
+    },
+    {
+        "input": "DE43123456789",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9",
+            "electronic": "DE43123456789",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 13 of 22 characters typed"
+    },
+    {
+        "input": "DE431234567890",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 90",
+            "electronic": "DE431234567890",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 14 of 22 characters typed"
+    },
+    {
+        "input": "DE4312345678901",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 901",
+            "electronic": "DE4312345678901",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 15 of 22 characters typed"
+    },
+    {
+        "input": "DE43123456789012",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012",
+            "electronic": "DE43123456789012",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 16 of 22 characters typed"
+    },
+    {
+        "input": "DE431234567890123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 3",
+            "electronic": "DE431234567890123",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 17 of 22 characters typed"
+    },
+    {
+        "input": "DE4312345678901234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 34",
+            "electronic": "DE4312345678901234",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 18 of 22 characters typed"
+    },
+    {
+        "input": "DE43123456789012345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 345",
+            "electronic": "DE43123456789012345",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 19 of 22 characters typed"
+    },
+    {
+        "input": "DE431234567890123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 3456",
+            "electronic": "DE431234567890123456",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 20 of 22 characters typed"
+    },
+    {
+        "input": "DE4312345678901234567",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 3456 7",
+            "electronic": "DE4312345678901234567",
+            "country": "DE",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "DE: 21 of 22 characters typed"
+    },
+    {
+        "input": "DE43123456789012345678",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "DE43 1234 5678 9012 3456 78",
+            "electronic": "DE43123456789012345678",
+            "country": "DE",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "DE: 22 of 22 characters typed"
+    },
+    {
+        "input": "F",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "F",
+            "electronic": "F",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 1 of 27 characters typed"
+    },
+    {
+        "input": "FR",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR",
+            "electronic": "FR",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 2 of 27 characters typed"
+    },
+    {
+        "input": "FR0",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR0",
+            "electronic": "FR0",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 3 of 27 characters typed"
+    },
+    {
+        "input": "FR07",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07",
+            "electronic": "FR07",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 4 of 27 characters typed"
+    },
+    {
+        "input": "FR071",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1",
+            "electronic": "FR071",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 5 of 27 characters typed"
+    },
+    {
+        "input": "FR0712",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 12",
+            "electronic": "FR0712",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 6 of 27 characters typed"
+    },
+    {
+        "input": "FR07123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 123",
+            "electronic": "FR07123",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 7 of 27 characters typed"
+    },
+    {
+        "input": "FR071234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234",
+            "electronic": "FR071234",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 8 of 27 characters typed"
+    },
+    {
+        "input": "FR0712345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5",
+            "electronic": "FR0712345",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 9 of 27 characters typed"
+    },
+    {
+        "input": "FR07123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 56",
+            "electronic": "FR07123456",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 10 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 567",
+            "electronic": "FR071234567",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 11 of 27 characters typed"
+    },
+    {
+        "input": "FR0712345678",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678",
+            "electronic": "FR0712345678",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 12 of 27 characters typed"
+    },
+    {
+        "input": "FR07123456789",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 9",
+            "electronic": "FR07123456789",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 13 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90",
+            "electronic": "FR071234567890",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 14 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A",
+            "electronic": "FR071234567890A",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 15 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1",
+            "electronic": "FR071234567890A1",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 16 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B",
+            "electronic": "FR071234567890A1B",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 17 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2",
+            "electronic": "FR071234567890A1B2",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 18 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C",
+            "electronic": "FR071234567890A1B2C",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 19 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3",
+            "electronic": "FR071234567890A1B2C3",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 20 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D",
+            "electronic": "FR071234567890A1B2C3D",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 21 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4",
+            "electronic": "FR071234567890A1B2C3D4",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 22 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4E",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4E",
+            "electronic": "FR071234567890A1B2C3D4E",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 23 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4E5",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4E5",
+            "electronic": "FR071234567890A1B2C3D4E5",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 24 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4E5F",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4E5 F",
+            "electronic": "FR071234567890A1B2C3D4E5F",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 25 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4E5F5",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4E5 F5",
+            "electronic": "FR071234567890A1B2C3D4E5F5",
+            "country": "FR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "FR: 26 of 27 characters typed"
+    },
+    {
+        "input": "FR071234567890A1B2C3D4E5F52",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 27,
+            "formatted": "FR07 1234 5678 90A1 B2C3 D4E5 F52",
+            "electronic": "FR071234567890A1B2C3D4E5F52",
+            "country": "FR",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "FR: 27 of 27 characters typed"
+    },
+    {
+        "input": "B",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "B",
+            "electronic": "B",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 1 of 29 characters typed"
+    },
+    {
+        "input": "BR",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR",
+            "electronic": "BR",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 2 of 29 characters typed"
+    },
+    {
+        "input": "BR5",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR5",
+            "electronic": "BR5",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 3 of 29 characters typed"
+    },
+    {
+        "input": "BR57",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57",
+            "electronic": "BR57",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 4 of 29 characters typed"
+    },
+    {
+        "input": "BR57A",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A",
+            "electronic": "BR57A",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 5 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1",
+            "electronic": "BR57A1",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 6 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B",
+            "electronic": "BR57A1B",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 7 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2",
+            "electronic": "BR57A1B2",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 8 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C",
+            "electronic": "BR57A1B2C",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 9 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3",
+            "electronic": "BR57A1B2C3",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 10 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D",
+            "electronic": "BR57A1B2C3D",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 11 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4",
+            "electronic": "BR57A1B2C3D4",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 12 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D41",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1",
+            "electronic": "BR57A1B2C3D41",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 13 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D412",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 12",
+            "electronic": "BR57A1B2C3D412",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 14 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 123",
+            "electronic": "BR57A1B2C3D4123",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 15 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D41234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234",
+            "electronic": "BR57A1B2C3D41234",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 16 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D412345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5",
+            "electronic": "BR57A1B2C3D412345",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 17 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 56",
+            "electronic": "BR57A1B2C3D4123456",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 18 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D41234567",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 567",
+            "electronic": "BR57A1B2C3D41234567",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 19 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D412345678",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678",
+            "electronic": "BR57A1B2C3D412345678",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 20 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456789",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9",
+            "electronic": "BR57A1B2C3D4123456789",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 21 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D41234567890",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 90",
+            "electronic": "BR57A1B2C3D41234567890",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 22 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D412345678901",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 901",
+            "electronic": "BR57A1B2C3D412345678901",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 23 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456789012",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012",
+            "electronic": "BR57A1B2C3D4123456789012",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 24 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D41234567890123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012 3",
+            "electronic": "BR57A1B2C3D41234567890123",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 25 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D412345678901234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012 34",
+            "electronic": "BR57A1B2C3D412345678901234",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 26 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456789012345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012 345",
+            "electronic": "BR57A1B2C3D4123456789012345",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 27 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456789012345E",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012 345E",
+            "electronic": "BR57A1B2C3D4123456789012345E",
+            "country": "BR",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "BR: 28 of 29 characters typed"
+    },
+    {
+        "input": "BR57A1B2C3D4123456789012345E5",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 29,
+            "formatted": "BR57 A1B2 C3D4 1234 5678 9012 345E 5",
+            "electronic": "BR57A1B2C3D4123456789012345E5",
+            "country": "BR",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "BR: 29 of 29 characters typed"
+    },
+    {
+        "input": "M",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "M",
+            "electronic": "M",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 1 of 31 characters typed"
+    },
+    {
+        "input": "MT",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT",
+            "electronic": "MT",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 2 of 31 characters typed"
+    },
+    {
+        "input": "MT2",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT2",
+            "electronic": "MT2",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 3 of 31 characters typed"
+    },
+    {
+        "input": "MT21",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21",
+            "electronic": "MT21",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 4 of 31 characters typed"
+    },
+    {
+        "input": "MT21A",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 A",
+            "electronic": "MT21A",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 5 of 31 characters typed"
+    },
+    {
+        "input": "MT21AB",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 AB",
+            "electronic": "MT21AB",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 6 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABC",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABC",
+            "electronic": "MT21ABC",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 7 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD",
+            "electronic": "MT21ABCD",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 8 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1",
+            "electronic": "MT21ABCD1",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 9 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 12",
+            "electronic": "MT21ABCD12",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 10 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 123",
+            "electronic": "MT21ABCD123",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 11 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD1234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234",
+            "electronic": "MT21ABCD1234",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 12 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5",
+            "electronic": "MT21ABCD12345",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 13 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A",
+            "electronic": "MT21ABCD12345A",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 14 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1",
+            "electronic": "MT21ABCD12345A1",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 15 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B",
+            "electronic": "MT21ABCD12345A1B",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 16 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2",
+            "electronic": "MT21ABCD12345A1B2",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 17 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C",
+            "electronic": "MT21ABCD12345A1B2C",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 18 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3",
+            "electronic": "MT21ABCD12345A1B2C3",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 19 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D",
+            "electronic": "MT21ABCD12345A1B2C3D",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 20 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4",
+            "electronic": "MT21ABCD12345A1B2C3D4",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 21 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E",
+            "electronic": "MT21ABCD12345A1B2C3D4E",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 22 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5",
+            "electronic": "MT21ABCD12345A1B2C3D4E5",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 23 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 24 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 25 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 26 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A1",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A1",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A1",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 27 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A1B",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A1B",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A1B",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 28 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A1B2",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A1B 2",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A1B2",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 29 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A1B2C",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A1B 2C",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A1B2C",
+            "country": "MT",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "MT: 30 of 31 characters typed"
+    },
+    {
+        "input": "MT21ABCD12345A1B2C3D4E5F6A1B2C3",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 31,
+            "formatted": "MT21 ABCD 1234 5A1B 2C3D 4E5F 6A1B 2C3",
+            "electronic": "MT21ABCD12345A1B2C3D4E5F6A1B2C3",
+            "country": "MT",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "MT: 31 of 31 characters typed"
+    },
+    {
+        "input": "N",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": null,
+            "formatted": "N",
+            "electronic": "N",
+            "country": null,
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 1 of 15 characters typed"
+    },
+    {
+        "input": "NO",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO",
+            "electronic": "NO",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 2 of 15 characters typed"
+    },
+    {
+        "input": "NO7",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO7",
+            "electronic": "NO7",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 3 of 15 characters typed"
+    },
+    {
+        "input": "NO71",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71",
+            "electronic": "NO71",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 4 of 15 characters typed"
+    },
+    {
+        "input": "NO711",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1",
+            "electronic": "NO711",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 5 of 15 characters typed"
+    },
+    {
+        "input": "NO7112",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 12",
+            "electronic": "NO7112",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 6 of 15 characters typed"
+    },
+    {
+        "input": "NO71123",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 123",
+            "electronic": "NO71123",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 7 of 15 characters typed"
+    },
+    {
+        "input": "NO711234",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234",
+            "electronic": "NO711234",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 8 of 15 characters typed"
+    },
+    {
+        "input": "NO7112345",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 5",
+            "electronic": "NO7112345",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 9 of 15 characters typed"
+    },
+    {
+        "input": "NO71123456",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 56",
+            "electronic": "NO71123456",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 10 of 15 characters typed"
+    },
+    {
+        "input": "NO711234567",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 567",
+            "electronic": "NO711234567",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 11 of 15 characters typed"
+    },
+    {
+        "input": "NO7112345678",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 5678",
+            "electronic": "NO7112345678",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 12 of 15 characters typed"
+    },
+    {
+        "input": "NO71123456789",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 5678 9",
+            "electronic": "NO71123456789",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 13 of 15 characters typed"
+    },
+    {
+        "input": "NO711234567890",
+        "expect": {
+            "scheme": "iban",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 5678 90",
+            "electronic": "NO711234567890",
+            "country": "NO",
+            "confidence": null,
+            "reason": null
+        },
+        "note": "NO: 14 of 15 characters typed"
+    },
+    {
+        "input": "NO7112345678903",
+        "expect": {
+            "scheme": "iban",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 15,
+            "formatted": "NO71 1234 5678 903",
+            "electronic": "NO7112345678903",
+            "country": "NO",
+            "confidence": "format",
+            "reason": null
+        },
+        "note": "NO: 15 of 15 characters typed"
+    },
+    {
         "input": "AD1112345678A1B2C3D4E5F6",
         "expect": {
             "scheme": "iban",

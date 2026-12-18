@@ -73,14 +73,16 @@ pub fn check(input: &str) -> Answer {
     if !bytes[2..].iter().zip(pattern.bytes()).all(|(&c, kind)| fits(kind, c)) {
         return stop(answer, Reason::BadFormat);
     }
-    if bytes.len() < layout.length {
+    answer.complete = bytes.len() == layout.length;
+    // Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
+    // That is known as soon as both are typed.
+    if bytes.len() >= 4 && !(2..=98).contains(&((bytes[2] - b'0') * 10 + (bytes[3] - b'0'))) {
+        return stop(answer, Reason::BadCheckDigits);
+    }
+    if !answer.complete {
         return answer;
     }
-
-    answer.complete = true;
-    // Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
-    let digits = (bytes[2] - b'0') * 10 + (bytes[3] - b'0');
-    if !(2..=98).contains(&digits) || remainder(bytes) != 1 {
+    if remainder(bytes) != 1 {
         return stop(answer, Reason::BadCheckDigits);
     }
     if let Some(rule) = &layout.national

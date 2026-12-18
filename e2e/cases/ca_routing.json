@@ -170,6 +170,159 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "0",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0",
+            "electronic": "0",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 9 characters typed"
+    },
+    {
+        "input": "03",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "03",
+            "electronic": "03",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 9 characters typed"
+    },
+    {
+        "input": "031",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "031",
+            "electronic": "031",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 9 characters typed"
+    },
+    {
+        "input": "0314",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314",
+            "electronic": "0314",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 9 characters typed"
+    },
+    {
+        "input": "03141",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 1",
+            "electronic": "03141",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 9 characters typed"
+    },
+    {
+        "input": "031415",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 15",
+            "electronic": "031415",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 9 characters typed"
+    },
+    {
+        "input": "0314159",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 159",
+            "electronic": "0314159",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "7 of 9 characters typed"
+    },
+    {
+        "input": "03141592",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 1592",
+            "electronic": "03141592",
+            "country": "CA",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "8 of 9 characters typed"
+    },
+    {
+        "input": "031415926",
+        "expect": {
+            "scheme": "ca_routing",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "0314 15926",
+            "electronic": "031415926",
+            "country": "CA",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "9 of 9 characters typed"
+    },
+    {
         "input": "0A1415926",
         "expect": {
             "scheme": "ca_routing",

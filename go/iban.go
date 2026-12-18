@@ -84,14 +84,18 @@ func CheckIBAN(input string) Answer {
 			return stop(ReasonBadFormat)
 		}
 	}
-	if len(electronic) < length {
+	a.Complete = len(electronic) == length
+	// Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
+	// That is known as soon as both are typed.
+	if len(electronic) >= 4 {
+		if digits := int(electronic[2]-'0')*10 + int(electronic[3]-'0'); digits < 2 || digits > 98 {
+			return stop(ReasonBadCheckDigits)
+		}
+	}
+	if !a.Complete {
 		return a
 	}
-
-	a.Complete = true
-	// Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
-	digits := int(electronic[2]-'0')*10 + int(electronic[3]-'0')
-	if digits < 2 || digits > 98 || ibanRemainder(electronic) != 1 {
+	if ibanRemainder(electronic) != 1 {
 		return stop(ReasonBadCheckDigits)
 	}
 	if layout.National != "" && !nationalCheckDigits(layout.National, electronic[4:]) {

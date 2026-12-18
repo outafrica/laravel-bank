@@ -187,6 +187,380 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "3",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 22 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 22 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "314",
+            "electronic": "314",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 22 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "3141",
+            "electronic": "3141",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 22 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415",
+            "electronic": "31415",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 22 characters typed"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "314159",
+            "electronic": "314159",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 22 characters typed"
+    },
+    {
+        "input": "3141592",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "3141592",
+            "electronic": "3141592",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "7 of 22 characters typed"
+    },
+    {
+        "input": "31415927",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927",
+            "electronic": "31415927",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "8 of 22 characters typed"
+    },
+    {
+        "input": "314159275",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5",
+            "electronic": "314159275",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "9 of 22 characters typed"
+    },
+    {
+        "input": "3141592753",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53",
+            "electronic": "3141592753",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "10 of 22 characters typed"
+    },
+    {
+        "input": "31415927535",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 535",
+            "electronic": "31415927535",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "11 of 22 characters typed"
+    },
+    {
+        "input": "314159275358",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5358",
+            "electronic": "314159275358",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "12 of 22 characters typed"
+    },
+    {
+        "input": "3141592753589",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589",
+            "electronic": "3141592753589",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "13 of 22 characters typed"
+    },
+    {
+        "input": "31415927535897",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 535897",
+            "electronic": "31415927535897",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "14 of 22 characters typed"
+    },
+    {
+        "input": "314159275358979",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5358979",
+            "electronic": "314159275358979",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "15 of 22 characters typed"
+    },
+    {
+        "input": "3141592753589793",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793",
+            "electronic": "3141592753589793",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "16 of 22 characters typed"
+    },
+    {
+        "input": "31415927535897932",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 535897932",
+            "electronic": "31415927535897932",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "17 of 22 characters typed"
+    },
+    {
+        "input": "314159275358979323",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5358979323",
+            "electronic": "314159275358979323",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "18 of 22 characters typed"
+    },
+    {
+        "input": "3141592753589793238",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238",
+            "electronic": "3141592753589793238",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "19 of 22 characters typed"
+    },
+    {
+        "input": "31415927535897932384",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 535897932384",
+            "electronic": "31415927535897932384",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "20 of 22 characters typed"
+    },
+    {
+        "input": "314159275358979323846",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 5358979323846",
+            "electronic": "314159275358979323846",
+            "country": "AR",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "21 of 22 characters typed"
+    },
+    {
+        "input": "3141592753589793238468",
+        "expect": {
+            "scheme": "ar_cbu",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 22,
+            "formatted": "31415927 53589793238468",
+            "electronic": "3141592753589793238468",
+            "country": "AR",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "22 of 22 characters typed"
+    },
+    {
         "input": "A141592753589793238468",
         "expect": {
             "scheme": "ar_cbu",

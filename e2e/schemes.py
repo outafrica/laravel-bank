@@ -155,6 +155,8 @@ def cases(scheme):
         case(scheme, number[:2] + '.' + number[2:], 'a full stop'),
         case(scheme, number[:2] + 'é' + number[2:], 'a letter outside a to z'),
     ]
+    # Typed one character at a time.
+    out += [case(scheme, number[:n], f'{n} of {len(number)} characters typed') for n in range(1, len(number) + 1)]
     for kind, wrong in (('n', 'A'), ('a', '1')):
         if kind in layout:
             i = layout.index(kind)

@@ -133,11 +133,14 @@ def answer(text):
     pattern = 'nn' + kinds(layout['bban'])
     if any(not fits(kind, char) for kind, char in zip(pattern, electronic[2:])):
         return stop('bad_format')
-    if len(electronic) < layout['length']:
-        return out
-    out['complete'] = True
+    out['complete'] = len(electronic) == layout['length']
     # Check digits run from 02 to 98, so 00, 01 and 99 are wrong even where the remainder is 1.
-    if not 2 <= int(electronic[2:4]) <= 98 or remainder(electronic) != 1:
+    # That is known as soon as both are typed.
+    if len(electronic) >= 4 and not 2 <= int(electronic[2:4]) <= 98:
+        return stop('bad_check_digits')
+    if not out['complete']:
+        return out
+    if remainder(electronic) != 1:
         return stop('bad_check_digits')
     rule = layout.get('national')
     if rule and not NATIONAL[rule](electronic[4:]):
@@ -200,7 +203,13 @@ def cases():
         case('\uff27\uff22', 'full-width letters'),
         case('GB82\x1fWEST', 'a control character that some languages count as a space'),
         case('GB01 WEST 1234 5698 7654 32', 'check digits 01 leave the same remainder as the right ones, 98, but are never valid'),
+        case('GB00', 'check digits 00 are never valid, known as soon as they are typed'),
+        case('GB99 W', 'check digits 99 are never valid, known as soon as they are typed'),
+        case('GB0', 'one check digit typed: 01 to 09 are still possible'),
     ]
+    # Typed one character at a time.
+    for iban in ('GB82WEST12345698765432', example('DE'), example('FR'), example('BR'), example('MT'), example('NO')):
+        out += [case(iban[:n], f'{iban[:2]}: {n} of {len(iban)} characters typed') for n in range(1, len(iban) + 1)]
     for country in sorted(LAYOUTS):
         iban = example(country)
         wrong = f'{iban[:2]}{(int(iban[2:4]) - 2 + 1) % 97 + 2:02d}{iban[4:]}'
