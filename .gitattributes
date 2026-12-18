@@ -2,6 +2,7 @@
 # on their own.
 /.github export-ignore
 /benchmarks export-ignore
+/data-build export-ignore
 /.gitattributes export-ignore
 /.gitignore export-ignore
 /e2e export-ignore

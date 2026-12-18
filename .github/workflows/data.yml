@@ -1,0 +1,147 @@
+name: Data
+
+# Builds the monthly bank data from the approved sources (docs/data-sources.md), waits for approval
+# at the release environment, signs it and publishes it as a release tagged data-YYYY.MM.DD.
+# docs/data-file.md describes what is published.
+
+on:
+  schedule:
+    - cron: '17 6 3 * *' # 06:17 UTC on the 3rd of each month
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the data
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: The build's own tests pass
+        run: python3 -I data-build/test_build.py
+
+      - name: Fetch last month's data, if there is any, and check its signature
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 100 --json tagName \
+            --jq '[.[].tagName | select(test("^data-[0-9]{4}\\.[0-9]{2}\\.[0-9]{2}$"))] | sort | last // empty')
+          if [ -z "$tag" ]; then
+            echo "No earlier data: every source starts fresh."
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/previous"
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP" \
+            --pattern bank-data.tar.gz --pattern manifest.json --pattern manifest.json.sig
+          python3 -I data-build/verify.py --key monthly --file "$RUNNER_TEMP/manifest.json" --signature "$RUNNER_TEMP/manifest.json.sig"
+          tar -xzf "$RUNNER_TEMP/bank-data.tar.gz" -C "$RUNNER_TEMP/previous"
+          cmp "$RUNNER_TEMP/manifest.json" "$RUNNER_TEMP/previous/manifest.json"
+          echo "PREVIOUS_DIR=$RUNNER_TEMP/previous" >> "$GITHUB_ENV"
+
+      - name: Build
+        run: |
+          python3 -I data-build/build.py --out "$RUNNER_TEMP/out" ${PREVIOUS_DIR:+--previous "$PREVIOUS_DIR"} | tee "$RUNNER_TEMP/report.txt"
+          date=$(python3 -I -c 'import json, sys; print(json.load(open(sys.argv[1]))["date"])' "$RUNNER_TEMP/out/manifest.json")
+          # The same files always give the same archive.
+          tar --sort=name --owner=0 --group=0 --numeric-owner --mtime="$date 00:00Z" -C "$RUNNER_TEMP/out" -cf - . \
+            | gzip -n -9 > bank-data.tar.gz
+          cp "$RUNNER_TEMP/out/manifest.json" manifest.json
+          {
+            echo "## Bank data of $date"
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/report.txt"
+            echo '```'
+            echo
+            echo "Approve the release environment to sign and publish it."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bank-data
+          path: |
+            bank-data.tar.gz
+            manifest.json
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: Sign and publish
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: release
+    permissions:
+      contents: write # Creates the data release
+      id-token: write # Signs with Sigstore, so no key is stored for it
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: bank-data
+
+      - name: Sign with the monthly key, and check the signature against the pinned key
+        env:
+          SIGNING_KEY: ${{ secrets.BANK_DATA_SIGNING_KEY }}
+        run: |
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::The release environment has no BANK_DATA_SIGNING_KEY secret. See docs/data-file.md."
+            exit 1
+          fi
+          umask 077
+          key="$RUNNER_TEMP/monthly.pem"
+          trap 'rm -f "$key"' EXIT
+          printf '%s\n' "$SIGNING_KEY" > "$key"
+          openssl pkeyutl -sign -inkey "$key" -rawin -in manifest.json -out manifest.json.sig
+          python3 -I data-build/verify.py --key monthly --file manifest.json --signature manifest.json.sig
+
+      - id: attest
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            bank-data.tar.gz
+            manifest.json
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+        run: |
+          cp "$BUNDLE" manifest.sigstore.json
+          date=$(python3 -I -c 'import json; print(json.load(open("manifest.json"))["date"])')
+          tag="data-${date//-/.}"
+          files=(bank-data.tar.gz manifest.json manifest.json.sig manifest.sigstore.json)
+          # A key change, signed by the offline key, travels with every release from the month it is made.
+          if [ -f data-build/key-change.json ]; then
+            python3 -I data-build/verify.py --key offline --file data-build/key-change.json --signature data-build/key-change.json.sig
+            files+=(data-build/key-change.json data-build/key-change.json.sig)
+          fi
+          python3 -I - "$date" > notes.md <<'EOF'
+          import json, sys
+          manifest = json.load(open('manifest.json'))
+          print(f'Bank data of {sys.argv[1]}. See docs/data-file.md for how to check it.\n')
+          print('| Source | Country | Records | Data of |')
+          print('|---|---|---|---|')
+          for s in manifest['sources']:
+              kept = ' (kept from last month)' if s.get('kept_previous') else ''
+              print(f"| {s['name']} | {s['country'] or 'all'} | {s['records']} | {s['date']}{kept} |")
+          print('\nNotices the sources ask for:\n')
+          for s in manifest['sources']:
+              print(f"- {s['notice']}")
+          EOF
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Bank data $date" \
+            --notes-file notes.md --latest=false "${files[@]}"
