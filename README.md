@@ -94,6 +94,42 @@ let answer = laravel_bank::routing::check("us_aba", "011000015")?;
 
 Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
 
+## Bank names and keeping the data fresh
+
+Each release carries the newest signed bank data: bank names, BICs and towns for Germany, Austria, Belgium, Spain and Mexico, and a BIC directory from GLEIF (see [docs/data-sources.md](docs/data-sources.md)). With it, answers name the bank:
+
+```php
+$answer = Iban::check('DE89 3704 0044 0532 0130 00');
+$answer->bank->name;     // 'Commerzbank'
+$answer->confidence;     // Confidence::Bank: the bank is in the list
+$answer->source->date;   // the list's date
+$answer->stale;          // true once the list is more than 45 days old
+```
+
+The bank shows as soon as its code is typed. A valid number whose bank isn't in the list is still valid: it gets `Confidence::Format` and the warning `bank_not_listed`, since the bank may be newer than the list.
+
+New data is published each month. To fetch it, schedule the update daily:
+
+```php
+// routes/console.php
+Schedule::command('bank:update')->daily();
+```
+
+It keeps the data in `storage/app/bank` (the `bank.path` config, or `BANK_DATA_PATH`), checks its Ed25519 signature against the keys pinned in the package, refuses data older than what it holds, and leaves the data as it was if anything fails. Go and Rust apps call the update from their own commands:
+
+```go
+bank.UseDataDir("/var/lib/myapp/bank")
+updated, err := bank.Update(ctx, "/var/lib/myapp/bank")
+```
+
+```rust
+// Cargo.toml: laravel-bank = { version = "…", features = ["update"] }
+laravel_bank::data::use_dir(Some("/var/lib/myapp/bank".into()));
+let updated = laravel_bank::data::update(Path::new("/var/lib/myapp/bank"))?;
+```
+
+[docs/data-file.md](docs/data-file.md) describes the data, its signing and exactly how it is checked.
+
 ## What to ask for when paying a country
 
 Given the country a payment goes to from abroad, `Requirements::international()` lists the fields a form needs and the check each one goes through:

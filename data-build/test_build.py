@@ -110,6 +110,8 @@ class DataBuild(unittest.TestCase):
             '37040044': {'name': 'Commerzbank', 'bic': 'COBADEFFXXX', 'city': 'Köln'}})
         self.assertEqual(self.json('a/banks/AT.json')['banks'], {'34000': {'name': 'Raiffeisenlandesbank Oberösterreich', 'bic': 'RZOOAT2LXXX', 'city': 'Linz'}})
         self.assertEqual(self.json('a/banks/AT.json')['date'], '2026-12-17')
+        self.assertEqual(self.json('a/banks/AT.json')['code_at'], {'iban': [4, 5]})
+        self.assertEqual(self.json('a/banks/MX.json')['code_at'], {'mx_clabe': [0, 3]})
         # A code the NBB marks unavailable belongs to no bank; one without a BIC still does.
         self.assertEqual(self.json('a/banks/BE.json')['banks'], {'001': {'name': 'BNP Paribas Fortis', 'bic': 'GEBABEBB'},
                                                                   '175': {'name': 'Systèmes Technologiques'}})
@@ -117,9 +119,11 @@ class DataBuild(unittest.TestCase):
         self.assertEqual(self.json('a/banks/ES.json')['banks'], {'2100': {'name': 'CAIXABANK, S.A.', 'city': 'VALENCIA'}})
         # A CLABE has the last three digits of Banxico's code.
         self.assertEqual(self.json('a/banks/MX.json')['banks'], {'012': {'name': 'BBVA MEXICO'}, '002': {'name': 'BANAMEX & CO'}})
-        bics = self.json('a/bics.json')
-        self.assertEqual(sorted(bics['bics']), ['CSCYNGLAXXX', 'LBTCUS44XXX'], 'an LEI that has lapsed is left out')
-        self.assertEqual(bics['date'], '2026-11-27')
+        # One file per country, by the BIC's own country code; an LEI that has lapsed is left out.
+        self.assertEqual(sorted(p.name for p in (self.root / 'a/bics').iterdir()), ['NG.json', 'US.json'])
+        self.assertEqual(list(self.json('a/bics/NG.json')['bics']), ['CSCYNGLAXXX'])
+        self.assertEqual(self.json('a/bics/US.json')['date'], '2026-11-27')
+        self.assertEqual(self.json('a/manifest.json')['format'], 2)
 
     def test_the_manifest_lists_every_file_and_source(self):
         (self.root / 'a').mkdir()
@@ -162,6 +166,25 @@ class DataBuild(unittest.TestCase):
         report = self.run_build('first')
         self.assertTrue(any(line.startswith('nbb: left out') for line in report), report)
         self.assertNotIn('banks/BE.json', self.json('first/manifest.json')['files'])
+
+    def test_bics_that_fail_keep_last_months_split_by_country_even_from_format_1(self):
+        (self.root / 'old').mkdir()
+        self.run_build('old', date='2026-11-18')
+        (self.root / 'sources/gleif.zip').write_bytes(b'not a zip')
+        (self.root / 'new').mkdir()
+        report = self.run_build('new', previous='old')
+        self.assertTrue(any(line.startswith('gleif: kept the data of 2026-11-27') for line in report), report)
+        self.assertEqual(self.json('new/bics/NG.json'), self.json('old/bics/NG.json'))
+        # Last month's data of format 1 had every BIC in one bics.json.
+        (self.root / 'v1').mkdir()
+        (self.root / 'v1/manifest.json').write_text(json.dumps({'date': '2026-11-18', 'format': 1, 'files': {},
+                                                               'sources': [self.json('old/manifest.json')['sources'][3]]}))
+        (self.root / 'v1/bics.json').write_text(json.dumps({'source': 'gleif', 'date': '2026-11-27',
+                                                           'bics': {'CSCYNGLAXXX': {'name': 'A bank'}}}))
+        (self.root / 'from1').mkdir()
+        self.run_build('from1', previous='v1')
+        self.assertEqual(self.json('from1/bics/NG.json')['bics'], {'CSCYNGLAXXX': {'name': 'A bank'}})
+        self.assertIn('bics/NG.json', self.json('from1/manifest.json')['files'])
 
     def test_the_data_must_be_newer_than_last_months(self):
         (self.root / 'old').mkdir()

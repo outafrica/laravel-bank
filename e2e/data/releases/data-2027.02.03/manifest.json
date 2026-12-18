@@ -1,0 +1,44 @@
+{
+ "date": "2027-02-03",
+ "files": {
+  "banks/DE.json": "676220d97ead26a090a41712ca5d9c1530dfb24ca304616ac897563f9b3a65b1",
+  "banks/MX.json": "512516bbc25de815b332768f499b9b84c8feadbe83e72dad07a470dc19a7badd",
+  "bics/DE.json": "ec2068e2aa93fcc5c7b2181c612c7424fc04d6776fa74f72098552e788382cc4"
+ },
+ "format": 2,
+ "sources": [
+  {
+   "country": "MX",
+   "date": "2027-02-02",
+   "id": "banxico",
+   "licence": "test",
+   "name": "Banco de México, listado de instituciones financieras",
+   "notice": "test data",
+   "records": 1,
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "url": "https://example.org/banxico"
+  },
+  {
+   "country": "DE",
+   "date": "2027-02-02",
+   "id": "bundesbank",
+   "licence": "test",
+   "name": "Deutsche Bundesbank, Bankleitzahlendatei",
+   "notice": "test data",
+   "records": 1,
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "url": "https://example.org/bundesbank"
+  },
+  {
+   "country": null,
+   "date": "2027-01-27",
+   "id": "gleif",
+   "licence": "test",
+   "name": "GLEIF, BIC-to-LEI relationship files",
+   "notice": "test data",
+   "records": 1,
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "url": "https://example.org/gleif"
+  }
+ ]
+}

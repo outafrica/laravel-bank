@@ -1,0 +1,196 @@
+[
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": false,
+   "updated": true
+  },
+  "held": [],
+  "note": "the first update takes the newest release",
+  "offered": [
+   "data-2026.12.01",
+   "data-2026.12.20"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2027-01-03",
+   "error": false,
+   "updated": true
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "a newer release replaces the data",
+  "offered": [
+   "data-2026.12.20",
+   "data-2027.01.03"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2027-01-03",
+   "error": false,
+   "updated": false
+  },
+  "held": [
+   "data-2027.01.03"
+  ],
+  "note": "nothing newer: nothing changes",
+  "offered": [
+   "data-2026.12.20",
+   "data-2027.01.03"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": false,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "an older release is not taken",
+  "offered": [
+   "data-2026.12.01"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "a file that does not match its SHA-256",
+  "offered": [
+   "data-2027.01.10"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "a manifest signed by a key not trusted",
+  "offered": [
+   "data-2027.01.11"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "a manifest whose date is not the tag",
+  "offered": [
+   "data-2027.01.12"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "an archive with a file the manifest does not list",
+  "offered": [
+   "data-2027.01.14"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "a manifest of format 1",
+  "offered": [
+   "data-2027.01.15"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "an archive missing a file the manifest lists",
+  "offered": [
+   "data-2027.01.16"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2026-12-20",
+   "error": true,
+   "updated": false
+  },
+  "held": [
+   "data-2026.12.20"
+  ],
+  "note": "an archive whose manifest is not the one signed",
+  "offered": [
+   "data-2027.01.17"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2027-02-03",
+   "error": false,
+   "updated": true
+  },
+  "held": [
+   "data-2027.01.03"
+  ],
+  "note": "a key change signed by the offline key",
+  "offered": [
+   "data-2027.02.03"
+  ]
+ },
+ {
+  "expect": {
+   "date": "2027-02-03",
+   "error": false,
+   "updated": false
+  },
+  "held": [
+   "data-2027.01.03",
+   "data-2027.02.03"
+  ],
+  "note": "after a key change, the data held still loads",
+  "offered": [
+   "data-2027.02.03"
+  ]
+ },
+ {
+  "expect": {
+   "date": null,
+   "error": true,
+   "updated": false
+  },
+  "held": [],
+  "note": "no data release at all",
+  "offered": []
+ }
+]

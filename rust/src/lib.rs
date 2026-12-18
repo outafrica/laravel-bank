@@ -3,6 +3,7 @@
 
 mod answer;
 pub mod bic;
+pub mod data;
 pub mod iban;
 mod input;
 mod national;

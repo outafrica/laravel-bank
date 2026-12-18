@@ -5,6 +5,13 @@ use crate::{Answer, Confidence, Reason, Warning};
 
 /// Checks a BIC, finished or still being typed.
 pub fn check(input: &str) -> Answer {
+    let mut answer = shape(input);
+    crate::data::add_bic(&mut answer);
+    answer
+}
+
+/// The answer from the BIC's format alone.
+fn shape(input: &str) -> Answer {
     let electronic = input::electronic(input);
     let length = electronic.chars().count();
     let mut answer = Answer {
