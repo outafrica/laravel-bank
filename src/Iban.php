@@ -10,20 +10,13 @@ final class Iban
     /** @var array<string, array{length: int, bban: string, national?: string}>|null */
     private static ?array $layouts = null;
 
-    /** @var array<string, true>|null */
-    private static ?array $countries = null;
-
     public static function check(string $input): Answer
     {
-        // Unicode's White_Space characters are spaces, such as the no-break space that copying from
-        // a page brings. Only a to z become capitals: any other letter is never part of an IBAN.
-        $stripped = preg_replace('/[\p{Z}\t\n\x0B\f\r\x{85}]+/u', '', $input);
-        $electronic = $stripped === null ? '' : strtoupper($stripped);
-        $formatted = implode(' ', array_map(implode(...), array_chunk(mb_str_split($electronic, 1, 'UTF-8'), 4)));
-        if ($stripped === null) {
-            // Not UTF-8 text at all.
+        $electronic = Input::electronic($input);
+        if ($electronic === null) {
             return new Answer('iban', false, false, false, null, '', '', reason: Reason::BadCharacters);
         }
+        $formatted = Input::grouped($electronic, [4]);
         $answer = fn (bool $valid = false, bool $complete = false, bool $canComplete = true, ?int $length = null, ?string $country = null, ?Reason $reason = null) => new Answer(
             scheme: 'iban',
             valid: $valid,
@@ -40,7 +33,7 @@ final class Iban
         if ($electronic === '') {
             return $answer(reason: Reason::Empty);
         }
-        if (preg_match('/[^A-Z0-9]/', $electronic)) {
+        if (! Input::onlyLettersAndDigits($electronic)) {
             return $answer(canComplete: false, reason: Reason::BadCharacters);
         }
         if (preg_match('/^.?\d/', substr($electronic, 0, 2))) {
@@ -51,7 +44,7 @@ final class Iban
         }
 
         $country = substr($electronic, 0, 2);
-        if (! isset(self::countries()[$country])) {
+        if (! Countries::exists($country)) {
             return $answer(canComplete: false, reason: Reason::UnknownCountry);
         }
         $layout = self::layouts()[$country] ?? null;
@@ -135,19 +128,5 @@ final class Iban
         $layouts = self::$layouts ??= json_decode((string) file_get_contents(__DIR__.'/../data/iban.json'), true);
 
         return $layouts;
-    }
-
-    /**
-     * @return array<string, true>
-     */
-    private static function countries(): array
-    {
-        if (self::$countries === null) {
-            /** @var list<string> $codes */
-            $codes = json_decode((string) file_get_contents(__DIR__.'/../data/countries.json'), true);
-            self::$countries = array_fill_keys($codes, true);
-        }
-
-        return self::$countries;
     }
 }

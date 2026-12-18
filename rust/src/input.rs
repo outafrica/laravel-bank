@@ -1,0 +1,35 @@
+//! How every check reads what was typed, the same in PHP, Rust and Go.
+
+use std::collections::HashSet;
+use std::sync::LazyLock;
+
+/// The two-letter ISO 3166-1 country codes, plus XK for Kosovo.
+pub(crate) static COUNTRIES: LazyLock<HashSet<String>> =
+    LazyLock::new(|| serde_json::from_str(include_str!("../countries.json")).expect("countries.json"));
+
+/// The input without spaces, with a to z as capitals. Spaces are Unicode's White_Space characters,
+/// such as the no-break space that copying from a page brings. Any letter outside a to z stays as
+/// it is: it is never part of bank details.
+pub(crate) fn electronic(input: &str) -> String {
+    input.chars().filter(|c| !c.is_whitespace()).map(|c| c.to_ascii_uppercase()).collect()
+}
+
+/// The input cut into parts of the given lengths, counted in characters, joined by spaces. The last
+/// length repeats for whatever is left.
+pub(crate) fn grouped(text: &str, lengths: &[usize]) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let mut parts = Vec::new();
+    let mut rest = &chars[..];
+    let mut i = 0;
+    while !rest.is_empty() {
+        let n = lengths[i.min(lengths.len() - 1)].min(rest.len());
+        parts.push(rest[..n].iter().collect::<String>());
+        rest = &rest[n..];
+        i += 1;
+    }
+    parts.join(" ")
+}
+
+pub(crate) fn only_letters_and_digits(text: &str) -> bool {
+    text.bytes().all(|c| c.is_ascii_uppercase() || c.is_ascii_digit())
+}

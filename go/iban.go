@@ -38,23 +38,8 @@ var loadIBAN = sync.OnceValues(func() (map[string]ibanLayout, map[string]bool) {
 
 // CheckIBAN checks an IBAN (ISO 13616), finished or still being typed.
 func CheckIBAN(input string) Answer {
-	// Unicode's White_Space characters are spaces, such as the no-break space that copying from a
-	// page brings. Only a to z become capitals: any other letter is never part of an IBAN.
-	electronic := strings.Map(func(c rune) rune {
-		switch {
-		case unicode.In(c, unicode.White_Space):
-			return -1
-		case c >= 'a' && c <= 'z':
-			return c - 'a' + 'A'
-		}
-		return c
-	}, input)
-	var groups []string
-	runes := []rune(electronic)
-	for i := 0; i < len(runes); i += 4 {
-		groups = append(groups, string(runes[i:min(i+4, len(runes))]))
-	}
-	a := Answer{Scheme: "iban", CanComplete: true, Formatted: strings.Join(groups, " "), Electronic: electronic}
+	electronic := electronic(input)
+	a := Answer{Scheme: "iban", CanComplete: true, Formatted: grouped(electronic, 4), Electronic: electronic}
 	stop := func(reason Reason) Answer {
 		a.CanComplete = false
 		a.Reason = &reason
@@ -66,10 +51,8 @@ func CheckIBAN(input string) Answer {
 		a.Reason = &reason
 		return a
 	}
-	for _, c := range electronic {
-		if !(c >= 'A' && c <= 'Z' || c >= '0' && c <= '9') {
-			return stop(ReasonBadCharacters)
-		}
+	if !onlyLettersAndDigits(electronic) {
+		return stop(ReasonBadCharacters)
 	}
 	for _, c := range electronic[:min(2, len(electronic))] {
 		if unicode.IsDigit(c) {

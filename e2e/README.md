@@ -5,6 +5,7 @@ The PHP, Go and Rust tests each read these files, so the three give the same ans
 - `codes.json`: the answer's fields, and every confidence, reason and warning code. Each language's tests check that it knows exactly these.
 - `cases/<scheme>.json`: inputs and what the check must answer, one file per scheme, such as `cases/iban.json`.
 - `iban.py` writes `cases/iban.json`. It works the answers out in Python from `data/iban.json`, apart from the PHP, Go and Rust code. Run `python3 -I e2e/iban.py` after changing either, and look at what changed.
+- `bic.py` writes `cases/bic.json` the same way, from ISO 9362 and `data/countries.json`.
 
 ## A case
 

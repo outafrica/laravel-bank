@@ -58,8 +58,8 @@ jobs:
           for file in iban.json countries.json; do
             cmp data/$file go/$file && cmp data/$file rust/$file
           done
-      - name: The IBAN cases come out the same when worked out again
-        run: python3 -I e2e/iban.py && git diff --exit-code e2e/cases
+      - name: The cases come out the same when worked out again
+        run: python3 -I e2e/iban.py && python3 -I e2e/bic.py && git diff --exit-code e2e/cases
 
   go:
     name: Go
