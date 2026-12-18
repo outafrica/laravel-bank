@@ -245,7 +245,7 @@ final class Data
     {
         $name = @file_get_contents($directory.'/current');
 
-        return is_string($name) && preg_match('/^data-\d{4}\.\d{2}\.\d{2}$/', trim($name)) ? $directory.'/'.trim($name) : null;
+        return is_string($name) && preg_match('/^data-\d{4}\.\d{2}\.\d{2}\z/', trim($name)) ? $directory.'/'.trim($name) : null;
     }
 
     /**
@@ -289,7 +289,7 @@ final class Data
         }
         $decoded = json_decode($manifest, true);
         if (! is_array($decoded) || ($decoded['format'] ?? null) !== 2 || ! is_string($decoded['date'] ?? null)
-            || ! preg_match('/^\d{4}-\d{2}-\d{2}$/', $decoded['date']) || ! is_array($decoded['files'] ?? null) || ! is_array($decoded['sources'] ?? null)) {
+            || ! preg_match('/^(\d{4})-(\d{2})-(\d{2})\z/', $decoded['date'], $day) || ! checkdate((int) $day[2], (int) $day[3], (int) $day[1]) || ! is_array($decoded['files'] ?? null) || ! is_array($decoded['sources'] ?? null)) {
             return null;
         }
         foreach ($decoded['files'] as $path => $digest) {

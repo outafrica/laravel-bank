@@ -62,6 +62,7 @@ struct SourceEntry {
 
 #[derive(Deserialize)]
 struct KeyChange {
+    format: u32,
     new: String,
     retires: String,
 }
@@ -376,20 +377,28 @@ fn verify(
         return None;
     }
     let change: KeyChange = serde_json::from_slice(change).ok()?;
-    if key(&change.retires)? != *monthly {
+    if change.format != 1 || key(&change.retires)? != *monthly {
         return None;
     }
     let new = key(&change.new)?;
     Some((check_manifest(manifest, signature, &new)?, new))
 }
 
-/// A manifest whose signature is good, whose format is 2 and whose date is a date.
+/// A manifest whose signature is good, whose format is 2, whose date is a date and whose files'
+/// paths stay within the data's folder.
 fn check_manifest(manifest: &[u8], signature: &[u8], key: &[u8; 32]) -> Option<Manifest> {
     if !signed(manifest, signature, key) {
         return None;
     }
     let manifest: Manifest = serde_json::from_slice(manifest).ok()?;
-    (manifest.format == 2 && days(&manifest.date).is_some()).then_some(manifest)
+    (manifest.format == 2 && days(&manifest.date).is_some() && manifest.files.keys().all(|path| safe_path(path)))
+        .then_some(manifest)
+}
+
+/// A relative path that stays within its folder: no part is empty, `.` or `..`, or holds a backslash or
+/// NUL.
+fn safe_path(path: &str) -> bool {
+    path.split('/').all(|part| !part.is_empty() && part != "." && part != ".." && !part.contains(['\\', '\0']))
 }
 
 fn signed(message: &[u8], signature: &[u8], key: &[u8; 32]) -> bool {
@@ -563,17 +572,22 @@ fn read_tar(tar: &[u8]) -> Result<HashMap<String, Vec<u8>>, String> {
         if header.iter().all(|&b| b == 0) {
             return Ok(files);
         }
+        // A text field: without the NULs that pad it.
         let field = |from: usize, to: usize| {
             let part = &header[from..to];
-            &part[..part.iter().position(|&b| b == 0).unwrap_or(part.len())]
+            &part[..part.iter().rposition(|&b| b != 0).map_or(0, |last| last + 1)]
         };
+        // A number field: 1 to 11 octal digits, padded with spaces and NULs.
         let octal = |from: usize, to: usize| -> Result<u64, String> {
-            let text = std::str::from_utf8(field(from, to)).map_err(|_| "a bad tar header")?;
-            let text = text.trim_matches(' ');
-            if text.is_empty() {
-                return Ok(0);
+            let part = &header[from..to];
+            let pad = |b: &u8| *b == b' ' || *b == 0;
+            let start = part.iter().position(|b| !pad(b)).unwrap_or(part.len());
+            let end = part.iter().rposition(|b| !pad(b)).map_or(start, |last| last + 1);
+            let digits = &part[start..end];
+            if !(1..=11).contains(&digits.len()) || !digits.iter().all(|b| (b'0'..=b'7').contains(b)) {
+                return Err("a bad tar header".into());
             }
-            u64::from_str_radix(text, 8).map_err(|_| "a bad tar header".to_owned())
+            Ok(digits.iter().fold(0, |n, &b| n * 8 + u64::from(b - b'0')))
         };
         let sum: u64 =
             header.iter().enumerate().map(|(i, &b)| if (148..156).contains(&i) { 32 } else { u64::from(b) }).sum();
@@ -603,10 +617,10 @@ fn read_tar(tar: &[u8]) -> Result<HashMap<String, Vec<u8>>, String> {
 }
 
 /// The name without a leading `./`, `None` for the archive's own folder `.`. Refuses absolute names
-/// and any with `..`.
+/// and any with `..`, a backslash or NUL.
 fn tar_path(name: &str) -> Result<Option<String>, String> {
     let bad = || format!("a bad name {name:?}");
-    if name.starts_with('/') || name.contains('\\') || name.split('/').any(|part| part == "..") {
+    if name.starts_with('/') || name.contains(['\\', '\0']) || name.split('/').any(|part| part == "..") {
         return Err(bad());
     }
     let path = name.strip_prefix("./").unwrap_or(name);
@@ -891,5 +905,7 @@ mod vocalink;
 
 pub(crate) use vocalink::SOURCE as VOCALINK_SOURCE;
 
+#[cfg(test)]
+mod random_input;
 #[cfg(test)]
 mod tests;

@@ -49,7 +49,7 @@ final class Modulus
     public static function check(string $sortCode, string $account): ?bool
     {
         $copy = self::copy();
-        if ($copy === null || ! preg_match('/^\d{6}$/', $sortCode) || ! preg_match('/^\d{8}$/', $account)) {
+        if ($copy === null || ! preg_match('/^\d{6}\z/', $sortCode) || ! preg_match('/^\d{8}\z/', $account)) {
             return null;
         }
 
@@ -57,10 +57,14 @@ final class Modulus
     }
 
     /**
+     * The check with the given tables.
+     *
+     * @internal
+     *
      * @param  list<array{int, int, string, list<int>, int}>  $rules
      * @param  array<string, string>  $substitutes
      */
-    private static function apply(array $rules, array $substitutes, string $sortCode, string $account): ?bool
+    public static function apply(array $rules, array $substitutes, string $sortCode, string $account): ?bool
     {
         $code = (int) $sortCode;
         $mine = [];
@@ -162,20 +166,20 @@ final class Modulus
         foreach (self::lines($text) as $fields) {
             $count = count($fields);
             if (($count !== 17 && $count !== 18)
-                || ! preg_match('/^\d{6}$/', $fields[0]) || ! preg_match('/^\d{6}$/', $fields[1]) || $fields[0] > $fields[1]
+                || ! preg_match('/^\d{6}\z/', $fields[0]) || ! preg_match('/^\d{6}\z/', $fields[1]) || $fields[0] > $fields[1]
                 || ! in_array($fields[2], ['MOD10', 'MOD11', 'DBLAL'], true)) {
                 return null;
             }
             $weights = [];
             foreach (array_slice($fields, 3, 14) as $weight) {
-                if (! preg_match('/^-?\d{1,3}$/', $weight)) {
+                if (! preg_match('/^-?\d{1,3}\z/', $weight)) {
                     return null;
                 }
                 $weights[] = (int) $weight;
             }
             $exception = 0;
             if ($count === 18) {
-                if (! preg_match('/^\d{1,2}$/', $fields[17]) || (int) $fields[17] < 1 || (int) $fields[17] > 14) {
+                if (! preg_match('/^\d{1,2}\z/', $fields[17]) || (int) $fields[17] < 1 || (int) $fields[17] > 14) {
                     return null;
                 }
                 $exception = (int) $fields[17];
@@ -200,7 +204,7 @@ final class Modulus
         }
         $substitutes = [];
         foreach (self::lines($text) as $fields) {
-            if (count($fields) !== 2 || ! preg_match('/^\d{6}$/', $fields[0]) || ! preg_match('/^\d{6}$/', $fields[1])) {
+            if (count($fields) !== 2 || ! preg_match('/^\d{6}\z/', $fields[0]) || ! preg_match('/^\d{6}\z/', $fields[1])) {
                 return null;
             }
             $substitutes[$fields[0]] = $fields[1];
@@ -238,7 +242,7 @@ final class Modulus
     {
         $json = @file_get_contents($directory.'/vocalink.json');
         $copy = is_string($json) ? json_decode($json, true) : null;
-        if (! is_array($copy) || ($copy['format'] ?? null) !== 1 || ! is_string($copy['date'] ?? null) || ! preg_match('/^\d{4}-\d{2}-\d{2}$/', $copy['date'])
+        if (! is_array($copy) || ($copy['format'] ?? null) !== 1 || ! is_string($copy['date'] ?? null) || ! preg_match('/^\d{4}-\d{2}-\d{2}\z/', $copy['date'])
             || ! is_string($copy['valacdos'] ?? null) || ! is_string($copy['scsubtab'] ?? null)) {
             return null;
         }

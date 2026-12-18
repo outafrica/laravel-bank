@@ -93,7 +93,7 @@ final class Updater
         $newest = null;
         foreach (is_array($releases) ? $releases : [] as $release) {
             $name = is_array($release) ? ($release['tag_name'] ?? null) : null;
-            if (! is_string($name) || ! preg_match('/^data-\d{4}\.\d{2}\.\d{2}$/', $name) || ($release['draft'] ?? true) !== false || ($release['prerelease'] ?? true) !== false) {
+            if (! is_string($name) || ! preg_match('/^data-\d{4}\.\d{2}\.\d{2}\z/', $name) || ($release['draft'] ?? true) !== false || ($release['prerelease'] ?? true) !== false) {
                 continue;
             }
             if ($newest === null || $name > $newest['name']) {

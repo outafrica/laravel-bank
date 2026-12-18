@@ -24,7 +24,7 @@ final class Tar
             if (trim($header, "\0") === '') {
                 break;
             }
-            $sum = octdec(trim(substr($header, 148, 8), " \0"));
+            $sum = self::octal(substr($header, 148, 8));
             $computed = array_sum(array_map(ord(...), str_split(substr($header, 0, 148).'        '.substr($header, 156))));
             if ($sum !== $computed) {
                 throw new UpdateFailed('The archive has a damaged header');
@@ -34,10 +34,10 @@ final class Tar
                 $prefix = rtrim(substr($header, 345, 155), "\0");
                 $name = $prefix === '' ? $name : $prefix.'/'.$name;
             }
-            $size = octdec(trim(substr($header, 124, 12), " \0"));
+            $size = self::octal(substr($header, 124, 12));
             $type = $header[156];
             $offset += 512;
-            if (! is_int($size) || $size < 0 || $offset + $size > $length) {
+            if ($size < 0 || $offset + $size > $length) {
                 throw new UpdateFailed('The archive is cut short');
             }
             $path = str_starts_with($name, './') ? substr($name, 2) : $name;
@@ -58,5 +58,15 @@ final class Tar
         }
 
         return $files;
+    }
+
+    /**
+     * A header's octal number, or -1 when the field holds anything else.
+     */
+    private static function octal(string $field): int
+    {
+        $digits = trim($field, " \0");
+
+        return preg_match('/^[0-7]{1,11}\z/', $digits) ? (int) octdec($digits) : -1;
     }
 }
