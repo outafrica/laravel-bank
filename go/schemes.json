@@ -2,6 +2,7 @@
     "ar_cbu": {"country": "AR", "layout": "n22", "groups": [8, 14], "separator": " ", "check": "cbu"},
     "au_bsb": {"country": "AU", "layout": "n6", "groups": [3, 3], "separator": "-"},
     "ca_routing": {"country": "CA", "layout": "0 n8", "groups": [4, 5], "separator": " "},
+    "gb_account": {"country": "GB", "layout": "n14", "groups": [6, 8], "separator": " ", "check": "uk_modulus"},
     "gb_sort_code": {"country": "GB", "layout": "n6", "groups": [2, 2, 2], "separator": "-"},
     "in_ifsc": {"country": "IN", "layout": "a4 0 c6", "groups": [11], "separator": ""},
     "ke_bank_branch": {"country": "KE", "layout": "n5", "groups": [2, 3], "separator": "-"},

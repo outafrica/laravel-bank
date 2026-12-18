@@ -92,7 +92,19 @@ answer, err := bank.CheckRouting("us_aba", "011000015")
 let answer = laravel_bank::routing::check("us_aba", "011000015")?;
 ```
 
-Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
+Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout.
+
+### UK account numbers
+
+`gb_account` checks a sort code and account number together, with Vocalink's modulus checking rules:
+
+```php
+Routing::check('gb_account', '200000 12345678');   // sort code, then the 8-digit account number
+```
+
+Vocalink doesn't allow its rule files to be passed on, so this package doesn't ship them. `php artisan bank:update` (`bank.UpdateVocalink` in Go, `data::update_vocalink` in Rust) fetches them from Vocalink's own site and keeps the last good copy. You can also keep your own copy, a folder holding `valacdos.txt` and `scsubtab.txt` as Vocalink publishes them, with `BANK_VOCALINK_PATH` (`bank.UseVocalinkCopy`, `data::use_vocalink_copy`). The newer copy is used.
+
+Until there is a copy, or for a sort code the rules don't cover, the answer is valid with the warning `account_not_checked`. With a copy, a GB IBAN whose account fails the rules isn't valid either. Pad 6 and 7 digit account numbers with zeros in front. See [UK account numbers](docs/uk-modulus.md).
 
 ## In Laravel
 

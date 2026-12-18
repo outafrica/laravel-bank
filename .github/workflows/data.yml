@@ -56,6 +56,7 @@ jobs:
           tar --sort=name --owner=0 --group=0 --numeric-owner --mtime="$date 00:00Z" -C "$RUNNER_TEMP/out" -cf - . \
             | gzip -n -9 > bank-data.tar.gz
           cp "$RUNNER_TEMP/out/manifest.json" manifest.json
+          python3 -I e2e/no_vocalink.py bank-data.tar.gz
           {
             echo "## Bank data of $date"
             echo

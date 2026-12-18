@@ -7,7 +7,7 @@ use std::sync::LazyLock;
 use serde::Deserialize;
 
 use crate::input;
-use crate::{Answer, Confidence, Reason};
+use crate::{Answer, Confidence, Reason, Source, Warning};
 
 #[derive(Deserialize)]
 struct Scheme {
@@ -93,6 +93,9 @@ fn shape(scheme: &str, input: &str) -> Result<Answer, UnknownScheme> {
         return Ok(answer);
     }
     answer.complete = true;
+    if spec.check.as_deref() == Some("uk_modulus") {
+        return Ok(uk_account(answer));
+    }
     if let Some(rule) = &spec.check
         && !check_digits(rule, electronic.as_bytes())
     {
@@ -101,6 +104,28 @@ fn shape(scheme: &str, input: &str) -> Result<Answer, UnknownScheme> {
     answer.valid = true;
     answer.confidence = Some(Confidence::Format);
     Ok(answer)
+}
+
+/// A complete UK sort code and account number, checked with Vocalink's rules when the app has a
+/// copy (docs/uk-modulus.md).
+fn uk_account(mut answer: Answer) -> Answer {
+    let (sort_code, account) = answer.electronic.split_at(6);
+    match crate::data::check_uk_account(sort_code, account) {
+        None => {
+            answer.valid = true;
+            answer.confidence = Some(Confidence::Format);
+            answer.warnings.push(Warning::AccountNotChecked);
+        }
+        Some((passes, date)) => {
+            answer.valid = passes;
+            answer.can_complete = passes;
+            answer.confidence = passes.then_some(Confidence::Format);
+            answer.stale = crate::data::stale(&date);
+            answer.source = Some(Source { name: crate::data::VOCALINK_SOURCE.into(), date });
+            answer.reason = (!passes).then_some(Reason::BadCheckDigits);
+        }
+    }
+    answer
 }
 
 /// `a4 0 c6` becomes a, a, a, a, 0, c, ...: a kind of character (n a digit, a a letter, c

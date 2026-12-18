@@ -53,5 +53,6 @@ Unfinished input has no reason while it can still complete. A missing bank is ne
 | `bank_not_listed` | The format is right, but the bank or branch isn't in the list of `source.date`. It may be new since then. |
 | `test_bic` | A BIC used only for testing (its location's second character is `0`). |
 | `passive_bic` | A BIC of a passive participant, which isn't connected to SWIFT directly (its location's second character is `1`). |
+| `account_not_checked` | A UK account number that couldn't be checked against its sort code: there is no copy of Vocalink's rules, or they don't cover it. See [UK account numbers](uk-modulus.md). |
 
 The fields and codes are listed for machines in [`e2e/codes.json`](../e2e/codes.json). Each language's tests check that its answers have exactly these fields and that it knows exactly these codes.

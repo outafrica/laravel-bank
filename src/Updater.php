@@ -195,10 +195,17 @@ final class Updater
         }
     }
 
-    private static function download(string $url): string
+    /**
+     * A URL's body, refused when larger than $limit bytes.
+     *
+     * @internal
+     *
+     * @throws UpdateFailed
+     */
+    public static function download(string $url, int $limit = self::MAX_DOWNLOAD): string
     {
         $context = stream_context_create(['http' => [
-            'header' => "User-Agent: outafrica-laravel-bank\r\nAccept: application/vnd.github+json, application/octet-stream\r\n",
+            'header' => "User-Agent: outafrica-laravel-bank\r\nAccept: application/vnd.github+json, application/octet-stream, */*;q=0.8\r\n",
             'timeout' => 60,
             'follow_location' => 1,
             'ignore_errors' => true,
@@ -208,7 +215,7 @@ final class Updater
             throw new UpdateFailed("Can't fetch {$url}");
         }
         try {
-            $body = stream_get_contents($stream, self::MAX_DOWNLOAD + 1);
+            $body = stream_get_contents($stream, $limit + 1);
             $headers = stream_get_meta_data($stream)['wrapper_data'] ?? [];
         } finally {
             fclose($stream);
@@ -222,8 +229,8 @@ final class Updater
         if ($status !== 200 || $body === false) {
             throw new UpdateFailed("{$url} answered ".($status ?? 'nothing'));
         }
-        if (strlen($body) > self::MAX_DOWNLOAD) {
-            throw new UpdateFailed("{$url} is larger than 64 MiB");
+        if (strlen($body) > $limit) {
+            throw new UpdateFailed("{$url} is larger than ".intdiv($limit, 1024 * 1024).' MiB');
         }
 
         return $body;

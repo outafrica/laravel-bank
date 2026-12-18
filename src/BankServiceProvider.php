@@ -21,6 +21,8 @@ class BankServiceProvider extends ServiceProvider
     {
         $path = config('bank.path');
         Data::useDirectory(is_string($path) && $path !== '' ? $path : null);
+        $vocalink = config('bank.sources.vocalink.path');
+        Modulus::useCopy(is_string($vocalink) && $vocalink !== '' ? $vocalink : null);
 
         $this->loadTranslationsFrom(__DIR__.'/../lang', 'bank');
         $this->callAfterResolving('validator', fn (Factory $validator) => $this->rules($validator));

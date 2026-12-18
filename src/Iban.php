@@ -81,7 +81,10 @@ final class Iban
             return $answer(complete: true, canComplete: false, length: $length, country: $country, reason: Reason::BadCheckDigits);
         }
 
-        if (isset($layout['national']) && ! NationalCheckDigits::check($layout['national'], substr($electronic, 4))) {
+        // A UK IBAN holds a sort code and account number, which Vocalink's rules check when the
+        // app has a copy (docs/uk-modulus.md).
+        if ((isset($layout['national']) && ! NationalCheckDigits::check($layout['national'], substr($electronic, 4)))
+            || ($country === 'GB' && Modulus::check(substr($electronic, 8, 6), substr($electronic, 14, 8)) === false)) {
             return $answer(complete: true, canComplete: false, length: $length, country: $country, reason: Reason::BadNationalCheckDigits);
         }
 

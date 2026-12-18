@@ -473,20 +473,25 @@ func dirStamp(dir string) (string, []byte) {
 
 // UseDataDir sets the directory Update fills, whose data is used when it is newer than the data
 // shipped with the module. An empty string means none. A directory that is missing or doesn't
-// verify is passed over. An update by another process is picked up within a minute.
+// verify is passed over. An update by another process is picked up within a minute. The same
+// directory holds the copy of Vocalink's files UpdateVocalink fetches.
 func UseDataDir(dir string) {
 	loaded.Lock()
-	defer loaded.Unlock()
 	loaded.dir = dir
 	loaded.refreshed, loaded.dirLoaded = nil, false
+	loaded.Unlock()
+	// The directory may hold a downloaded copy of Vocalink's files. Not under loaded's lock:
+	// vocalinkCopy takes loaded's lock inside its own.
+	forgetVocalink()
 }
 
 // resetData forgets everything loaded, for tests and after an update.
 func resetData() {
 	loaded.Lock()
-	defer loaded.Unlock()
 	loaded.shipped, loaded.shippedLoaded = nil, false
 	loaded.refreshed, loaded.dirLoaded = nil, false
+	loaded.Unlock()
+	forgetVocalink()
 }
 
 // shippedData gives the verified shipped data, or nil.

@@ -1,0 +1,1091 @@
+{
+    "date": "2027-01-02",
+    "cases": [
+        {
+            "scheme": "gb_account",
+            "input": "990000 12575329",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990000 12575329",
+                "electronic": "99000012575329",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "MOD10 passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990000 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990000 12345678",
+                "electronic": "99000012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "MOD10 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990100 12409030",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990100 12409030",
+                "electronic": "99010012409030",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "MOD11 passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990150 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990150 12345678",
+                "electronic": "99015012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "MOD11 fails, inside the range"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990299 13074226",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990299 13074226",
+                "electronic": "99029913074226",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "two rules, both pass, the end of the range"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990200 12480301",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990200 12480301",
+                "electronic": "99020012480301",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "two rules, the second fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990200 12377354",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990200 12377354",
+                "electronic": "99020012377354",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "two rules, the first fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990300 12369435",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990300 12369435",
+                "electronic": "99030012369435",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 1: 27 added"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990300 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990300 12345678",
+                "electronic": "99030012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 1 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990400 12401111",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990400 12401111",
+                "electronic": "99040012401111",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 2: a not 0, g not 9, first rule passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990400 12519896",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990400 12519896",
+                "electronic": "99040012519896",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 2: a not 0, g is 9"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990400 00016927",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990400 00016927",
+                "electronic": "99040000016927",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 2: a is 0, the table's weights"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990400 12369435",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990400 12369435",
+                "electronic": "99040012369435",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 2 fails, exception 9 passes with 309634"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990400 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990400 12345678",
+                "electronic": "99040012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exceptions 2 and 9 both fail"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990500 12638681",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990500 12638681",
+                "electronic": "99050012638681",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 3: c is 6 or 9, the second rule is skipped"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990500 12424868",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990500 12424868",
+                "electronic": "99050012424868",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 3: c not 6 or 9, the second rule fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990500 12456544",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990500 12456544",
+                "electronic": "99050012456544",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 3: c not 6 or 9, both pass"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990600 13232606",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990600 13232606",
+                "electronic": "99060013232606",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 4: the remainder is gh"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990600 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990600 12345678",
+                "electronic": "99060012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 4 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990700 12543653",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990700 12543653",
+                "electronic": "99070012543653",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5 passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990700 15814200",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990700 15814200",
+                "electronic": "99070015814200",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5: g is 0 and the remainder 0"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990701 14246238",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990701 14246238",
+                "electronic": "99070114246238",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5 with the sort code's substitute"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990750 12543653",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990750 12543653",
+                "electronic": "99075012543653",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5 with another substitute"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990700 12559491",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990700 12559491",
+                "electronic": "99070012559491",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5: the first check digit right, the second wrong"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990700 12472382",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990700 12472382",
+                "electronic": "99070012472382",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 5: the first check digit wrong, the second right"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990800 40117611",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990800 40117611",
+                "electronic": "99080040117611",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [
+                    "account_not_checked"
+                ],
+                "source": null,
+                "stale": false
+            },
+            "note": "exception 6: a foreign currency account, not checked"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990800 12480301",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990800 12480301",
+                "electronic": "99080012480301",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 6, a sterling account that passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990800 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990800 12345678",
+                "electronic": "99080012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 6, a sterling account that fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990900 12519896",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990900 12519896",
+                "electronic": "99090012519896",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 7: g is 9, u to b not weighted"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990900 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990900 12345678",
+                "electronic": "99090012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 7 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991000 12401111",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991000 12401111",
+                "electronic": "99100012401111",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 8: checked as 090126"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991000 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "991000 12345678",
+                "electronic": "99100012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 8 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991100 12488220",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991100 12488220",
+                "electronic": "99110012488220",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 10 passes, 11 fails"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991100 12448625",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991100 12448625",
+                "electronic": "99110012448625",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 10 fails, 11 passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991100 09337590",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991100 09337590",
+                "electronic": "99110009337590",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 10: ab is 09 or 99 and g is 9"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991100 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "991100 12345678",
+                "electronic": "99110012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exceptions 10 and 11 both fail"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991200 12432787",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991200 12432787",
+                "electronic": "99120012432787",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 12 passes, 13 fails, with a weight of -1"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991200 12511977",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991200 12511977",
+                "electronic": "99120012511977",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 12 fails, 13 passes"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991200 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "991200 12345678",
+                "electronic": "99120012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exceptions 12 and 13 both fail"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991300 12409030",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991300 12409030",
+                "electronic": "99130012409030",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 14 passes as it is"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991300 12480301",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991300 12480301",
+                "electronic": "99130012480301",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 14: h dropped and a 0 put in front"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991300 12401111",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "991300 12401111",
+                "electronic": "99130012401111",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 14 fails both ways"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991300 12535734",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "991300 12535734",
+                "electronic": "99130012535734",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "exception 14: h isn't 0, 1 or 9, so no second try"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991400 12464463",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991400 12464463",
+                "electronic": "99140012464463",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "a range of one sort code"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "991401 12345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "991401 12345678",
+                "electronic": "99140112345678",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [
+                    "account_not_checked"
+                ],
+                "source": null,
+                "stale": false
+            },
+            "note": "a sort code in no range: not checked"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "123456 98765432",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "123456 98765432",
+                "electronic": "12345698765432",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [
+                    "account_not_checked"
+                ],
+                "source": null,
+                "stale": false
+            },
+            "note": "another sort code in no range"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990000 12575329",
+            "today": "2027-02-17",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990000 12575329",
+                "electronic": "99000012575329",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": true
+            },
+            "note": "an old copy: stale, and still used"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990000 12345678",
+            "today": "2027-02-17",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "formatted": "990000 12345678",
+                "electronic": "99000012345678",
+                "confidence": null,
+                "reason": "bad_check_digits",
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": true
+            },
+            "note": "an old copy still fails an account"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "990000 12575329",
+            "today": "2027-02-16",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990000 12575329",
+                "electronic": "99000012575329",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "the copy is 45 days old: not yet stale"
+        },
+        {
+            "scheme": "gb_account",
+            "input": "99000012575329",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "formatted": "990000 12575329",
+                "electronic": "99000012575329",
+                "confidence": "format",
+                "reason": null,
+                "warnings": [],
+                "source": {
+                    "name": "Vocalink modulus checking",
+                    "date": "2027-01-02"
+                },
+                "stale": false
+            },
+            "note": "without the space"
+        },
+        {
+            "scheme": "iban",
+            "input": "GB81NWBK99010012409030",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "reason": null,
+                "warnings": []
+            },
+            "note": "a GB IBAN whose account passes"
+        },
+        {
+            "scheme": "iban",
+            "input": "GB87NWBK99010012345678",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": false,
+                "complete": true,
+                "can_complete": false,
+                "reason": "bad_national_check_digits",
+                "warnings": []
+            },
+            "note": "a GB IBAN whose account fails"
+        },
+        {
+            "scheme": "iban",
+            "input": "GB54NWBK99080040117611",
+            "today": "2027-01-10",
+            "expect": {
+                "valid": true,
+                "complete": true,
+                "can_complete": true,
+                "reason": null,
+                "warnings": []
+            },
+            "note": "a GB IBAN whose account can't be checked"
+        }
+    ]
+}

@@ -151,12 +151,27 @@ final class Data
         return null;
     }
 
-    private static function stale(string $date): bool
+    /**
+     * Whether data of this date is stale today.
+     *
+     * @internal
+     */
+    public static function stale(string $date): bool
     {
-        $today = self::$today !== null ? (self::$today)() : new DateTimeImmutable('today', new DateTimeZone('UTC'));
+        $today = self::today();
         $then = DateTimeImmutable::createFromFormat('!Y-m-d', $date, new DateTimeZone('UTC'));
 
         return $then === false || $then->modify('+'.self::STALE_DAYS.' days') < $today;
+    }
+
+    /**
+     * Today in UTC, or the day a test says.
+     *
+     * @internal
+     */
+    public static function today(): DateTimeImmutable
+    {
+        return self::$today !== null ? (self::$today)() : new DateTimeImmutable('today', new DateTimeZone('UTC'));
     }
 
     /**
@@ -374,5 +389,6 @@ final class Data
         self::$current = null;
         self::$loaded = false;
         self::$checkedAt = 0;
+        Modulus::forget();
     }
 }

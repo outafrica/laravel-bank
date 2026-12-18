@@ -1,0 +1,454 @@
+[
+    {
+        "input": "200000 12345678",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "200000 12345678",
+            "electronic": "20000012345678",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "account_not_checked"
+            ]
+        },
+        "note": "a Barclays sort code and a made-up account number"
+    },
+    {
+        "input": "31415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26535899",
+            "electronic": "31415926535899",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "account_not_checked"
+            ]
+        },
+        "note": "made up, fits the layout"
+    },
+    {
+        "input": "31 - 41 5926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26535899",
+            "electronic": "31415926535899",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "account_not_checked"
+            ]
+        },
+        "note": "with a space, a hyphen and a no-break space"
+    },
+    {
+        "input": "31415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26535899",
+            "electronic": "31415926535899",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "account_not_checked"
+            ]
+        },
+        "note": "lower case"
+    },
+    {
+        "input": "314159265358991",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 14,
+            "formatted": "314159 26535899 1",
+            "electronic": "314159265358991",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_length",
+            "warnings": []
+        },
+        "note": "one character too many"
+    },
+    {
+        "input": "3141592653589",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 2653589",
+            "electronic": "3141592653589",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "one character short, still being typed"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "the first character"
+    },
+    {
+        "input": "",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "",
+            "electronic": "",
+            "country": "GB",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "nothing typed"
+    },
+    {
+        "input": " - ",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "",
+            "electronic": "",
+            "country": "GB",
+            "confidence": null,
+            "reason": "empty",
+            "warnings": []
+        },
+        "note": "only separators"
+    },
+    {
+        "input": "31.415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 14,
+            "formatted": "31.415 92653589 9",
+            "electronic": "31.415926535899",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a full stop"
+    },
+    {
+        "input": "31é415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 14,
+            "formatted": "31é415 92653589 9",
+            "electronic": "31é415926535899",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_characters",
+            "warnings": []
+        },
+        "note": "a letter outside a to z"
+    },
+    {
+        "input": "3",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 14 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 14 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314",
+            "electronic": "314",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 14 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "3141",
+            "electronic": "3141",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 14 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "31415",
+            "electronic": "31415",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 14 characters typed"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159",
+            "electronic": "314159",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 14 characters typed"
+    },
+    {
+        "input": "3141592",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 2",
+            "electronic": "3141592",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "7 of 14 characters typed"
+    },
+    {
+        "input": "31415926",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26",
+            "electronic": "31415926",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "8 of 14 characters typed"
+    },
+    {
+        "input": "314159265",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 265",
+            "electronic": "314159265",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "9 of 14 characters typed"
+    },
+    {
+        "input": "3141592653",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 2653",
+            "electronic": "3141592653",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "10 of 14 characters typed"
+    },
+    {
+        "input": "31415926535",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26535",
+            "electronic": "31415926535",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "11 of 14 characters typed"
+    },
+    {
+        "input": "314159265358",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 265358",
+            "electronic": "314159265358",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "12 of 14 characters typed"
+    },
+    {
+        "input": "3141592653589",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 2653589",
+            "electronic": "3141592653589",
+            "country": "GB",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "13 of 14 characters typed"
+    },
+    {
+        "input": "31415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 14,
+            "formatted": "314159 26535899",
+            "electronic": "31415926535899",
+            "country": "GB",
+            "confidence": "format",
+            "reason": null,
+            "warnings": [
+                "account_not_checked"
+            ]
+        },
+        "note": "14 of 14 characters typed"
+    },
+    {
+        "input": "A1415926535899",
+        "expect": {
+            "scheme": "gb_account",
+            "valid": false,
+            "complete": false,
+            "can_complete": false,
+            "expected_length": 14,
+            "formatted": "A14159 26535899",
+            "electronic": "A1415926535899",
+            "country": "GB",
+            "confidence": null,
+            "reason": "bad_format",
+            "warnings": []
+        },
+        "note": "a \"A\" where the layout has a digit"
+    }
+]

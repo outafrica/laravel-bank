@@ -57,11 +57,15 @@ pub enum Warning {
     TestBic,
     /// A BIC of a passive participant, which isn't connected to SWIFT directly.
     PassiveBic,
+    /// A UK account number that couldn't be checked against its sort code: there is no copy of
+    /// Vocalink's rules, or they don't cover it.
+    AccountNotChecked,
 }
 
 impl Warning {
     /// Every warning, in the order of e2e/codes.json.
-    pub const ALL: &[Warning] = &[Warning::BankNotListed, Warning::TestBic, Warning::PassiveBic];
+    pub const ALL: &[Warning] =
+        &[Warning::BankNotListed, Warning::TestBic, Warning::PassiveBic, Warning::AccountNotChecked];
 }
 
 /// The bank or branch a list has for the input. Any part the list doesn't give is `None`.

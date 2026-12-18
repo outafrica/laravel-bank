@@ -15,4 +15,7 @@ enum Warning: string
 
     /** A BIC of a passive participant, which isn't connected to SWIFT directly. */
     case PassiveBic = 'passive_bic';
+
+    /** A UK account number that couldn't be checked against its sort code: there is no copy of Vocalink's rules, or they don't cover it. */
+    case AccountNotChecked = 'account_not_checked';
 }
