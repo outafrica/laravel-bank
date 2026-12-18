@@ -79,11 +79,11 @@ Rules, not data: how 23 countries compute the check digits inside the national p
 
 ## Bank lists: reviews for approval (2026-12-18)
 
-Each entry below was read on the publisher's own pages on 2026-12-18. The sentences that decide each verdict were checked word for word. No data file was downloaded for the reviews. **Status** is `proposed` until the user approves or turns down each source. The data build reads only sources marked `approved`.
+Each entry below was read on the publisher's own pages on 2026-12-18. The sentences that decide each verdict were checked word for word. No data file was downloaded for the reviews. **Status** is `proposed` until the user approves or turns down each source. The user approved all eight sources in the first group on 2026-12-18. The data build reads only sources marked `approved`.
 
 What we would do with each list: keep the bank code, the bank's name, the BIC and, where there is one, the branch and town. We would change the file format and leave out other columns, but never change a value. Each value keeps the name and date of its source, and the monthly data file carries every notice these terms ask for. Database rights that exist apart from these terms, such as the EU's, have not been reviewed by a lawyer.
 
-### Recommended: their terms allow our use
+### Approved: their terms allow our use
 
 **GLEIF's BIC-to-LEI relationship file** (built by SWIFT)
 - **Where:** [GLEIF's download page](https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files), a zipped CSV with a full file every month.
@@ -92,14 +92,14 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - Every copy, whole or in part, carries SWIFT's notice, with the file's month and year, word for word.
   - No trademark rights, so we never imply endorsement by SWIFT or GLEIF.
 - **Gives us:** the BIC for each LEI, so that a BIC can be linked to a bank's name and address.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **GLEIF's LEI records** (Golden Copy)
 - **Where:** [GLEIF's Golden Copy](https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy), in CSV, JSON or XML, three times a day.
 - **Licence:** the [LEI Data Terms of Use](https://www.gleif.org/en/meta/lei-data-terms-of-use): "provided under the CC0 licence".
 - **Conditions:** no GLEIF logo, no implied endorsement, and downloads only through GLEIF's own endpoints. Credit is a courtesy, not a requirement.
 - **Gives us:** the legal name and address for each BIC, through the file above.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **Deutsche Bundesbank's bank sort code file** (Bankleitzahlendatei)
 - **Where:** [the Bundesbank's download page](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/bankleitzahlen/download-bankleitzahlen-602592), in TXT, CSV or XML, four times a year.
@@ -109,7 +109,7 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - Every copy says "Quelle: Deutsche Bundesbank".
   - The online file is the Bundesbank's non-binding copy, and we say so.
 - **Gives us:** German bank codes, with bank names, BICs and towns.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **Oesterreichische Nationalbank's directories** (SEPA-Zahlungsverkehrs-Verzeichnis, Bankstellenverzeichnis)
 - **Where:** [OeNB's directories](https://www.oenb.at/daten-und-forschung/verzeichnisse/verzeichnisse-finanzinstitute.html), in CSV, updated daily.
@@ -119,7 +119,7 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - OeNB may ask for data it thinks is misused to be deleted.
   - Still to check when the first file is fetched: that it carries OeNB's copyright mark, which brings it under CC BY.
 - **Gives us:** Austrian bank codes, names, BICs and branches.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **National Bank of Belgium's bank identification codes**
 - **Where:** [NBB's page](https://www.nbb.be/en/payments-and-securities/payment-standards/bank-identification-codes), in XLSX or PDF, updated whenever something changes.
@@ -129,7 +129,7 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - Anyone who sells the data must first tell buyers it is free on nbb.be. The data file's notice passes this on to apps.
   - Still to check when the first file is fetched: an older page called the BICs in the list "for exploratory reasons only".
 - **Gives us:** Belgian bank codes, names and BICs.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **Banco de España's register of entities**
 - **Where:** [the register](https://www.bde.es/wbe/es/punto-informacion/contenidos/registros/registros-entidades/), in XLSX.
@@ -140,7 +140,7 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - The terms can change, so the data build checks them again each year.
   - Still to check: that the file carries the four-digit entity code that Spanish IBANs use.
 - **Gives us:** Spanish entity codes and names.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **Reserve Bank of India's IFSC list**
 - **Where:** [the RBI's bank-wise IFSC list](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009), one XLSX per bank, updated monthly.
@@ -151,14 +151,14 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - The RBI asks for permission before deep links, so the docs name the RBI without linking deep into its site.
 - **Gives us:** Indian IFSCs with bank, branch and town.
 - **Not the razorpay/ifsc dataset:** it calls its data public domain, but the data is copied from the RBI, NPCI and banks' sites, so their terms still apply. We would read the RBI's files directly.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 **Banco de México's list of financial institutions**
 - **Where:** [Banxico's list](https://www.banxico.org.mx/cep-scl/listaInstituciones.do), an HTML table of 5-digit codes and names. CLABEs use the last three digits.
 - **Licence:** Banxico's [usage policy](https://www.banxico.org.mx/footer-es/salvedad-politicas-uso-banco-.html) gives a general authorisation for its information to be reproduced or used.
 - **Conditions:** name the Banco de México as the source, with its web address, so others can check the data.
 - **Gives us:** Mexican bank codes and names.
-- **Status:** proposed.
+- **Status:** approved by the user, 2026-12-18.
 
 ### Not usable without the publisher's written permission
 
