@@ -151,7 +151,8 @@ jobs:
         run: python3 .github/coverage.py php.txt go-coverage rust-coverage | tee -a "$GITHUB_STEP_SUMMARY"
 
   # Damaged and random input for every parser, for a minute on each pull request and an hour before
-  # each release. A failure prints the input, and for PHP and Rust a FUZZ_SEED to repeat the run.
+  # each release. Each test has a job of its own, so its hour fits in the time limit. A failure
+  # prints the input, and for PHP and Rust a FUZZ_SEED to repeat the run.
   fuzz:
     name: Fuzz ${{ matrix.language }}
     runs-on: ubuntu-latest
@@ -170,7 +171,11 @@ jobs:
           - { language: Go manifests, folder: go, run: 'go test -run "^$" -fuzz "^FuzzManifest$" -fuzztime "${FUZZ_SECONDS}s" .' }
           - { language: Go Vocalink files, folder: go, run: 'go test -run "^$" -fuzz "^FuzzVocalinkFiles$" -fuzztime "${FUZZ_SECONDS}s" .' }
           - { language: Go Vocalink page, folder: go, run: 'go test -run "^$" -fuzz "^FuzzVocalinkPage$" -fuzztime "${FUZZ_SECONDS}s" .' }
-          - { language: Rust, folder: rust, run: 'cargo test --release --features update random -- --nocapture' }
+          - { language: Rust typed input, folder: rust, run: 'cargo test --release --features update random_typed_input -- --nocapture' }
+          - { language: Rust archives, folder: rust, run: 'cargo test --release --features update random_damaged_archives -- --nocapture' }
+          - { language: Rust manifests, folder: rust, run: 'cargo test --release --features update random_damaged_manifests -- --nocapture' }
+          - { language: Rust Vocalink files, folder: rust, run: 'cargo test --release --features update random_damaged_vocalink_files -- --nocapture' }
+          - { language: Rust Vocalink page, folder: rust, run: 'cargo test --release --features update random_vocalink_pages -- --nocapture' }
     env:
       FUZZ_SECONDS: ${{ inputs.fuzz_seconds || 60 }}
     steps:
@@ -190,7 +195,7 @@ jobs:
         with:
           go-version: stable
           cache: false
-      - if: matrix.language == 'Rust'
+      - if: startsWith(matrix.language, 'Rust')
         run: rustup toolchain install stable --profile minimal && rustup default stable
       - run: ${{ matrix.run }}
         working-directory: ${{ matrix.folder || '.' }}
