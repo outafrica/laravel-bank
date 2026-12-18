@@ -42,6 +42,6 @@ final class Input
 
     public static function onlyLettersAndDigits(string $electronic): bool
     {
-        return preg_match('/^[A-Z0-9]*$/', $electronic) === 1;
+        return preg_match('/^[A-Z0-9]*\z/', $electronic) === 1;
     }
 }

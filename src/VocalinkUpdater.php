@@ -90,7 +90,7 @@ final class VocalinkUpdater
             if (str_starts_with($href, '/') && ! str_starts_with($href, '//')) {
                 $href = self::SITE.$href;
             }
-            if (! str_starts_with($href, self::SITE.'/')) {
+            if (! str_starts_with($href, self::SITE.'/') || ! preg_match('/^[\x21-\x7e]+\z/', $href)) {
                 throw new UpdateFailed("The link to {$name} isn't on ".self::SITE.": {$href}");
             }
             $links[$href] = true;

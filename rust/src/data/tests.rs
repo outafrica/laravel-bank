@@ -8,7 +8,7 @@ use serde_json::Value;
 use super::*;
 
 /// The tests share the data in use, so they take turns.
-static TURN: Mutex<()> = Mutex::new(());
+pub(super) static TURN: Mutex<()> = Mutex::new(());
 
 fn e2e(path: &str) -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../e2e").join(path)

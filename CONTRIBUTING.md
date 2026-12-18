@@ -59,6 +59,24 @@ cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test
 
 CI also measures coverage and checks dependencies for known vulnerabilities.
 
+### Fuzzing
+
+Every parser gets damaged and random input: what users type, data archives, manifests and Vocalink's files. The usual test runs do this for a second each. CI does it for a minute on each pull request, and for an hour before each release. To run longer yourself:
+
+```bash
+FUZZ_SECONDS=60 vendor/bin/phpunit --filter RandomInput
+```
+
+```bash
+cd go && go test -run '^$' -fuzz '^FuzzCheck$' -fuzztime 60s .
+```
+
+```bash
+cd rust && FUZZ_SECONDS=60 cargo test --release --features update random -- --nocapture
+```
+
+A PHP or Rust failure prints a `FUZZ_SEED`; set it to repeat the run. Go saves the failing input under `go/testdata/fuzz`. A fix for a fuzzing failure adds that input to the tests, as for any bug.
+
 ## License
 
 By sending a change, you agree that it is published under the [MIT license](LICENSE).

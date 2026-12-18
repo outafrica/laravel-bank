@@ -146,7 +146,8 @@ func writeVocalink(dir string, data []byte) (err error) {
 
 var hrefPattern = regexp.MustCompile(`(?i)href\s*=\s*(?:"([^"]*)"|'([^']*)')`)
 
-// vocalinkLink gives the one link on the page to a file of this name, on Vocalink's own site.
+// vocalinkLink gives the one link on the page to a file of this name, on Vocalink's own site and
+// of visible ASCII only.
 func vocalinkLink(page, name string) (string, error) {
 	var links []string
 	for _, match := range hrefPattern.FindAllStringSubmatch(page, -1) {
@@ -162,7 +163,7 @@ func vocalinkLink(page, name string) (string, error) {
 		if strings.HasPrefix(href, "/") && !strings.HasPrefix(href, "//") {
 			href = vocalinkSite + href
 		}
-		if !strings.HasPrefix(href, vocalinkSite+"/") {
+		if !strings.HasPrefix(href, vocalinkSite+"/") || !visibleASCII(href) {
 			return "", fmt.Errorf("the link to %s isn't on %s: %s", name, vocalinkSite, href)
 		}
 		if !slices.Contains(links, href) {
@@ -173,6 +174,16 @@ func vocalinkLink(page, name string) (string, error) {
 		return "", fmt.Errorf("the page has %d links to %s, not one", len(links), name)
 	}
 	return links[0], nil
+}
+
+// visibleASCII says whether s holds only visible ASCII characters, 0x21 to 0x7E.
+func visibleASCII(s string) bool {
+	for i := range len(s) {
+		if s[i] < 0x21 || s[i] > 0x7e {
+			return false
+		}
+	}
+	return true
 }
 
 // asciiLower lower-cases A to Z only, as PHP's strtolower does.

@@ -138,6 +138,9 @@ func verifyManifest(data, sig []byte, key ed25519.PublicKey) (*manifest, error) 
 	if _, err := time.Parse(time.DateOnly, m.Date); err != nil {
 		return nil, errors.New("manifest.json: bad date")
 	}
+	if m.Files == nil || m.Sources == nil {
+		return nil, errors.New("manifest.json: no files or sources")
+	}
 	for name := range m.Files {
 		if !safePath(name) || name == "manifest.json" {
 			return nil, fmt.Errorf("manifest.json: bad file name %q", name)
@@ -156,6 +159,9 @@ func verifyKeyChange(data, sig []byte, offline, retires ed25519.PublicKey) (ed25
 	if err := json.Unmarshal(data, &change); err != nil {
 		return nil, nil, fmt.Errorf("key-change.json: %w", err)
 	}
+	if change.Format != 1 {
+		return nil, nil, fmt.Errorf("key-change.json: format %d, want 1", change.Format)
+	}
 	old, err := parseKey(change.Retires)
 	if err != nil || !old.Equal(retires) {
 		return nil, nil, errors.New("key-change.json: does not retire the key in use")
@@ -167,9 +173,9 @@ func verifyKeyChange(data, sig []byte, offline, retires ed25519.PublicKey) (ed25
 	return key, &change, nil
 }
 
-// safePath is a relative path with no empty, . or .. parts.
+// safePath is a relative path with no empty, . or .. parts, and no backslash or NUL, as in PHP.
 func safePath(name string) bool {
-	if name == "" || strings.HasPrefix(name, "/") || strings.Contains(name, "\\") {
+	if name == "" || strings.HasPrefix(name, "/") || strings.ContainsAny(name, "\\\x00") {
 		return false
 	}
 	for _, part := range strings.Split(name, "/") {
@@ -195,6 +201,7 @@ func readArchive(gz []byte) (map[string][]byte, error) {
 	limited := &io.LimitedReader{R: zr, N: maxUnpacked + 1}
 	tr := tar.NewReader(limited)
 	files := map[string][]byte{}
+	var unpacked int64 // the bytes of the files read, as a sparse file's holes don't pass through limited
 	for {
 		header, err := tr.Next()
 		if err == io.EOF {
@@ -205,6 +212,17 @@ func readArchive(gz []byte) (map[string][]byte, error) {
 		}
 		if limited.N <= 0 {
 			return nil, errors.New("bank-data.tar.gz: too large unpacked")
+		}
+		// Go reads PAX extended headers into the entry after them, where PHP refuses them as
+		// entries that aren't files or folders. They could also make a sparse file, whose holes
+		// unpack to zeros that the limit above never counts.
+		if len(header.PAXRecords) > 0 {
+			return nil, fmt.Errorf("bank-data.tar.gz: %q has a PAX header", header.Name)
+		}
+		// A GNU tar name over 100 bytes comes from a long-name entry, which PHP refuses as an
+		// entry that isn't a file or folder.
+		if header.Format&tar.FormatGNU != 0 && len(header.Name) > 100 {
+			return nil, fmt.Errorf("bank-data.tar.gz: %q has a long-name entry", header.Name)
 		}
 		name := header.Name
 		if strings.HasPrefix(name, "/") {
@@ -232,11 +250,12 @@ func readArchive(gz []byte) (map[string][]byte, error) {
 		if header.Size > maxUnpacked {
 			return nil, errors.New("bank-data.tar.gz: too large unpacked")
 		}
-		data, err := io.ReadAll(tr)
+		data, err := io.ReadAll(io.LimitReader(tr, maxUnpacked+1-unpacked))
 		if err != nil {
 			return nil, fmt.Errorf("bank-data.tar.gz: %w", err)
 		}
-		if limited.N <= 0 {
+		unpacked += int64(len(data))
+		if limited.N <= 0 || unpacked > maxUnpacked {
 			return nil, errors.New("bank-data.tar.gz: too large unpacked")
 		}
 		files[name] = data

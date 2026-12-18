@@ -78,7 +78,7 @@ Any other line, or a file over 4 MiB, means the file doesn't parse.
 ## Updating
 
 1. Fetch `https://www.vocalink.com/tools/modulus-checking/`.
-2. Find the links (`href` values) whose last path segment is `valacdos.txt`, and those whose last is `scsubtab.txt`, ignoring case. A link starting with `/` is on `https://www.vocalink.com`; any other such link must start with `https://www.vocalink.com/`, or the update fails. Each file must have exactly one link (the same link twice counts once).
+2. Find the links (`href` values) whose last path segment is `valacdos.txt`, and those whose last is `scsubtab.txt`, ignoring case. A link starting with `/` is on `https://www.vocalink.com`; any other such link must start with `https://www.vocalink.com/`, and a link may hold only visible ASCII characters (after HTML entities are decoded), or the update fails. Each file must have exactly one link (the same link twice counts once).
 3. Fetch both files and read them as above.
 4. If there is a downloaded copy, refuse a weight table with fewer than 90% of its lines.
 5. Write `vocalink.json` with today's date (UTC), through a temporary file renamed into place. It is updated when either file's text differs from the copy's.

@@ -7,7 +7,11 @@ on:
   schedule:
     - cron: '0 5 * * 1' # Every Monday, to catch new framework releases
   workflow_dispatch:
-  workflow_call: # release.yml runs these first
+  workflow_call: # release.yml runs these first, fuzzing for an hour
+    inputs:
+      fuzz_seconds:
+        type: number
+        default: 60
 
 permissions:
   contents: read
@@ -145,3 +149,48 @@ jobs:
           cargo llvm-cov --lcov --output-path ../rust-coverage/unit.lcov
       - name: Summary
         run: python3 .github/coverage.py php.txt go-coverage rust-coverage | tee -a "$GITHUB_STEP_SUMMARY"
+
+  # Damaged and random input for every parser, for a minute on each pull request and an hour before
+  # each release. A failure prints the input, and for PHP and Rust a FUZZ_SEED to repeat the run.
+  fuzz:
+    name: Fuzz ${{ matrix.language }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: PHP typed input, run: vendor/bin/phpunit --filter typed_input }
+          - { language: PHP archives, run: vendor/bin/phpunit --filter a_damaged_archive }
+          - { language: PHP manifests, run: vendor/bin/phpunit --filter a_damaged_manifest }
+          - { language: PHP Vocalink files, run: vendor/bin/phpunit --filter damaged_vocalink_files }
+          - { language: PHP Vocalink page, run: vendor/bin/phpunit --filter any_vocalink_page }
+          - { language: Go typed input, folder: go, run: 'go test -run "^$" -fuzz "^FuzzCheck$" -fuzztime "${FUZZ_SECONDS}s" .' }
+          - { language: Go archives, folder: go, run: 'go test -run "^$" -fuzz "^FuzzArchive$" -fuzztime "${FUZZ_SECONDS}s" .' }
+          - { language: Go manifests, folder: go, run: 'go test -run "^$" -fuzz "^FuzzManifest$" -fuzztime "${FUZZ_SECONDS}s" .' }
+          - { language: Go Vocalink files, folder: go, run: 'go test -run "^$" -fuzz "^FuzzVocalinkFiles$" -fuzztime "${FUZZ_SECONDS}s" .' }
+          - { language: Go Vocalink page, folder: go, run: 'go test -run "^$" -fuzz "^FuzzVocalinkPage$" -fuzztime "${FUZZ_SECONDS}s" .' }
+          - { language: Rust, folder: rust, run: 'cargo test --release --features update random -- --nocapture' }
+    env:
+      FUZZ_SECONDS: ${{ inputs.fuzz_seconds || 60 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - if: startsWith(matrix.language, 'PHP')
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.4'
+          extensions: sodium, zlib
+          coverage: none
+      - if: startsWith(matrix.language, 'PHP')
+        run: composer update --no-interaction --no-progress
+      - if: startsWith(matrix.language, 'Go')
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      - if: matrix.language == 'Rust'
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: ${{ matrix.run }}
+        working-directory: ${{ matrix.folder || '.' }}

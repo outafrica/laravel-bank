@@ -33,20 +33,20 @@ pub(crate) enum Method {
 /// A line of the weight table.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) struct Rule {
-    first: u32,
-    last: u32,
-    method: Method,
-    weights: [i64; 14],
+    pub(super) first: u32,
+    pub(super) last: u32,
+    pub(super) method: Method,
+    pub(super) weights: [i64; 14],
     /// 0 for none.
-    exception: u8,
+    pub(super) exception: u8,
 }
 
 /// A copy of the rules: the weight table and the substitutions, and the copy's date.
 #[derive(Debug)]
 pub(crate) struct Copy {
     pub(crate) date: String,
-    rules: Vec<Rule>,
-    substitutes: HashMap<String, String>,
+    pub(super) rules: Vec<Rule>,
+    pub(super) substitutes: HashMap<String, String>,
 }
 
 /// The downloaded copy, with the files' text.
@@ -351,7 +351,7 @@ fn link(page: &str, name: &str) -> Result<String, UpdateError> {
             continue;
         }
         let href = if href.starts_with('/') && !href.starts_with("//") { format!("{SITE}{href}") } else { href };
-        if !href.starts_with(&format!("{SITE}/")) {
+        if !href.starts_with(&format!("{SITE}/")) || !href.bytes().all(|c| (0x21..=0x7e).contains(&c)) {
             return fail(format!("the link to {name} isn't on {SITE}: {href}"));
         }
         if !links.contains(&href) {

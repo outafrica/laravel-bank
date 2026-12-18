@@ -393,6 +393,77 @@
             }
         },
         {
+            "note": "a link with a character outside visible ASCII",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc\u00e9/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc\u00e9/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a link with a space",
+            "today": "2027-01-10",
+            "before": {
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            },
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc 123/valacdos.txt\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc 123/valacdos.txt": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": true,
+                "updated": false,
+                "date": "2026-12-01",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
+            "note": "a link with an entity",
+            "today": "2027-01-10",
+            "before": null,
+            "responses": {
+                "https://www.vocalink.com/tools/modulus-checking/": "<html><body><h1>Modulus checking</h1><a href=\"/media/abc123/valacdos.txt?a=1&amp;b=2\">file</a><a href=\"/media/def456/scsubtab.txt\">file</a></body></html>",
+                "https://www.vocalink.com/media/abc123/valacdos.txt?a=1&b=2": {
+                    "text": "a"
+                },
+                "https://www.vocalink.com/media/def456/scsubtab.txt": {
+                    "text": "s"
+                }
+            },
+            "expect": {
+                "error": false,
+                "updated": true,
+                "date": "2027-01-10",
+                "valacdos": "a",
+                "scsubtab": "s"
+            }
+        },
+        {
             "note": "a relative link",
             "today": "2027-01-10",
             "before": {
