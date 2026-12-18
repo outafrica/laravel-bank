@@ -93,3 +93,16 @@ let answer = laravel_bank::routing::check("us_aba", "011000015")?;
 ```
 
 Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
+
+## Fast enough for every keystroke
+
+Every check works on unfinished input and needs no network, so a form can run one on each key press. On an Apple M-series laptop (2026):
+
+| Check | PHP 8.4 | Go | Rust |
+|---|---|---|---|
+| An IBAN | 6.8 µs | 0.8 µs | 1.4 µs |
+| An IBAN typed a key at a time (22 checks) | 76 µs | 9 µs | 21 µs |
+| A BIC | 2.2 µs | 0.3 µs | 0.7 µs |
+| A US routing number | 3.6 µs | 0.3 µs | 0.7 µs |
+
+Run them yourself with `php benchmarks/keystrokes.php`, `go test -run '^$' -bench . ./...` in `go/`, and `cargo run --release --example keystrokes` in `rust/`.

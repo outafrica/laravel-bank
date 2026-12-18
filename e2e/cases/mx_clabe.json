@@ -187,6 +187,312 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "3",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 18 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 18 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314",
+            "electronic": "314",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 18 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 1",
+            "electronic": "3141",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 18 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 15",
+            "electronic": "31415",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 18 characters typed"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159",
+            "electronic": "314159",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 18 characters typed"
+    },
+    {
+        "input": "3141592",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 2",
+            "electronic": "3141592",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "7 of 18 characters typed"
+    },
+    {
+        "input": "31415926",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26",
+            "electronic": "31415926",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "8 of 18 characters typed"
+    },
+    {
+        "input": "314159265",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 265",
+            "electronic": "314159265",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "9 of 18 characters typed"
+    },
+    {
+        "input": "3141592653",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 2653",
+            "electronic": "3141592653",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "10 of 18 characters typed"
+    },
+    {
+        "input": "31415926535",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535",
+            "electronic": "31415926535",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "11 of 18 characters typed"
+    },
+    {
+        "input": "314159265358",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 265358",
+            "electronic": "314159265358",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "12 of 18 characters typed"
+    },
+    {
+        "input": "3141592653589",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 2653589",
+            "electronic": "3141592653589",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "13 of 18 characters typed"
+    },
+    {
+        "input": "31415926535897",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897",
+            "electronic": "31415926535897",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "14 of 18 characters typed"
+    },
+    {
+        "input": "314159265358979",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 265358979",
+            "electronic": "314159265358979",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "15 of 18 characters typed"
+    },
+    {
+        "input": "3141592653589793",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 2653589793",
+            "electronic": "3141592653589793",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "16 of 18 characters typed"
+    },
+    {
+        "input": "31415926535897932",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932",
+            "electronic": "31415926535897932",
+            "country": "MX",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "17 of 18 characters typed"
+    },
+    {
+        "input": "314159265358979320",
+        "expect": {
+            "scheme": "mx_clabe",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 18,
+            "formatted": "314 159 26535897932 0",
+            "electronic": "314159265358979320",
+            "country": "MX",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "18 of 18 characters typed"
+    },
+    {
         "input": "A14159265358979320",
         "expect": {
             "scheme": "mx_clabe",

@@ -170,6 +170,91 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "3",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 5 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 5 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-4",
+            "electronic": "314",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 5 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-41",
+            "electronic": "3141",
+            "country": "KE",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 5 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "ke_bank_branch",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 5,
+            "formatted": "31-415",
+            "electronic": "31415",
+            "country": "KE",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 5 characters typed"
+    },
+    {
         "input": "A1415",
         "expect": {
             "scheme": "ke_bank_branch",

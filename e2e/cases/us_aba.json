@@ -221,6 +221,159 @@
         "note": "a letter outside a to z"
     },
     {
+        "input": "3",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "3",
+            "electronic": "3",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "1 of 9 characters typed"
+    },
+    {
+        "input": "31",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "31",
+            "electronic": "31",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "2 of 9 characters typed"
+    },
+    {
+        "input": "314",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314",
+            "electronic": "314",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "3 of 9 characters typed"
+    },
+    {
+        "input": "3141",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "3141",
+            "electronic": "3141",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "4 of 9 characters typed"
+    },
+    {
+        "input": "31415",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "31415",
+            "electronic": "31415",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "5 of 9 characters typed"
+    },
+    {
+        "input": "314159",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314159",
+            "electronic": "314159",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "6 of 9 characters typed"
+    },
+    {
+        "input": "3141592",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "3141592",
+            "electronic": "3141592",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "7 of 9 characters typed"
+    },
+    {
+        "input": "31415926",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": false,
+            "complete": false,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "31415926",
+            "electronic": "31415926",
+            "country": "US",
+            "confidence": null,
+            "reason": null,
+            "warnings": []
+        },
+        "note": "8 of 9 characters typed"
+    },
+    {
+        "input": "314159265",
+        "expect": {
+            "scheme": "us_aba",
+            "valid": true,
+            "complete": true,
+            "can_complete": true,
+            "expected_length": 9,
+            "formatted": "314159265",
+            "electronic": "314159265",
+            "country": "US",
+            "confidence": "format",
+            "reason": null,
+            "warnings": []
+        },
+        "note": "9 of 9 characters typed"
+    },
+    {
         "input": "A14159265",
         "expect": {
             "scheme": "us_aba",

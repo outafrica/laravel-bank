@@ -105,6 +105,8 @@ def cases():
         case('DEÜTDEFF', 'a letter outside a to z'),
         case('DEUTDEFF​', 'a zero-width space is a character, not a space'),
     ]
+    # Typed one character at a time.
+    out += [case('DEUTDEFF500'[:n], f'{n} of 11 characters typed') for n in range(1, 12)]
     return out
 
 

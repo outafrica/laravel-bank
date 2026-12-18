@@ -41,7 +41,7 @@ In JSON, and in the shared cases, the fields are written in `snake_case`. Each l
 | `unsupported_country` | A real country that doesn't use this scheme, such as an IBAN for a country without IBANs. |
 | `bad_length` | Too long, or complete but too short. |
 | `bad_format` | A character in a place where the country's layout doesn't allow it. |
-| `bad_check_digits` | The scheme's own check digits are wrong, such as an IBAN's mod-97 digits. |
+| `bad_check_digits` | The scheme's own check digits are wrong, such as an IBAN's mod-97 digits. Usually known only once the input is complete; an IBAN's check digits 00, 01 and 99 are never valid, so those are flagged as soon as both are typed. |
 | `bad_national_check_digits` | A national check inside the number is wrong, such as Belgium's inside an IBAN. |
 
 Unfinished input has no reason while it can still complete. A missing bank is never a reason: see `bank_not_listed`.
