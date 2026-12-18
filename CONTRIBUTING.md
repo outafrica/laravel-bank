@@ -57,7 +57,7 @@ In `rust`:
 cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test
 ```
 
-CI also measures coverage and checks dependencies for known vulnerabilities.
+CI also measures coverage, checks dependencies for known vulnerabilities, and scans the code with CodeQL and Semgrep.
 
 ### Fuzzing
 

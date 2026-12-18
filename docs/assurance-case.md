@@ -66,6 +66,7 @@ Whatever an app passes in, and whatever an attacker places on the network or in 
 - Releases come only from the release workflow, after every test has passed and each fuzz target has run for an hour, through the `release` environment that needs the maintainer's approval.
 - Each release is signed with Sigstore, and its tags with gitsign, as [SECURITY.md](../SECURITY.md) says how to check. crates.io publishing uses trusted publishing, with no stored token.
 - Dependencies are few: Laravel's own packages in PHP; the standard library alone in Go; and in Rust, `ed25519-dalek`, `flate2`, `serde`, `serde_json`, `sha2` and, behind the `update` feature, `ureq`. CI checks them with `composer audit`, `govulncheck` and `cargo audit` on every change and every week.
+- CI scans the code with CodeQL for Go, Rust and the workflows, and Semgrep for PHP, on every change and every week. OpenSSF Scorecard checks how the repository is kept.
 - Every workflow action is pinned to a commit, and workflows get read-only permissions unless a job needs more.
 - No Vocalink file is ever shipped: CI checks the repository, and the data workflow checks each archive, with `e2e/no_vocalink.py`.
 
