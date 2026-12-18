@@ -194,6 +194,32 @@ class DataBuild(unittest.TestCase):
             self.run_build('new', date='2026-12-18', previous='old')
 
 
+class UntrustedInput(unittest.TestCase):
+    def test_a_spreadsheet_with_a_doctype_is_refused(self):
+        bomb = ('<?xml version="1.0"?><!DOCTYPE lol [<!ENTITY a "aaaaaaaaaa">'
+                '<!ENTITY b "&a;&a;&a;&a;&a;&a;&a;&a;&a;&a;">]>'
+                '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>'
+                '<row r="1"><c r="A1" t="inlineStr"><is><t>&b;</t></is></c></row></sheetData></worksheet>')
+        out = io.BytesIO()
+        with zipfile.ZipFile(out, 'w') as book:
+            book.writestr('xl/worksheets/sheet1.xml', bomb)
+        with self.assertRaisesRegex(ValueError, 'DOCTYPE'):
+            build.xlsx_rows(out.getvalue())
+        utf16 = io.BytesIO()
+        with zipfile.ZipFile(utf16, 'w') as book:
+            book.writestr('xl/worksheets/sheet1.xml', bomb.replace('1.0"?>', '1.0" encoding="UTF-16"?>').encode('utf-16'))
+        with self.assertRaisesRegex(ValueError, 'DOCTYPE'):
+            build.xlsx_rows(utf16.getvalue())
+
+    def test_a_spreadsheet_without_one_is_read(self):
+        self.assertEqual(build.xlsx_rows(xlsx([['a', 'b']])), [{'A': 'a', 'B': 'b'}])
+
+    def test_only_https_is_downloaded(self):
+        for url in ('file:///etc/passwd', 'http://example.com/a.csv', 'ftp://example.com/a', 'HTTPS:/x'):
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, 'https'):
+                build.fetch(url)
+
+
 class Signatures(unittest.TestCase):
     def test_a_signature_verifies_only_with_its_key_and_its_file(self):
         with tempfile.TemporaryDirectory() as folder:

@@ -27,7 +27,9 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
+# Parsed only through parse_xml, which refuses a DOCTYPE first, as defusedxml would. The build
+# runs with the standard library alone.
+import xml.etree.ElementTree as ET  # nosemgrep: python.lang.security.use-defused-xml.use-defused-xml
 import zipfile
 
 USER_AGENT = 'laravel-bank-data-build (+https://github.com/outafrica/laravel-bank)'
@@ -38,9 +40,24 @@ SHRINK_LIMIT = 0.10
 # Reading the sources ---------------------------------------------------------------------------
 
 def fetch(url):
+    """Downloads over https only: links come from publishers' pages, and urllib would also open
+    file:// and ftp:// addresses."""
+    if urllib.parse.urlsplit(url).scheme != 'https' or not url.startswith('https://'):
+        raise ValueError(f'only https:// addresses are downloaded, not {url!r}')
     request = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept': '*/*'})
-    with urllib.request.urlopen(request, timeout=120) as response:
+    # The scheme is checked above.
+    with urllib.request.urlopen(request, timeout=120) as response:  # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
         return response.read()
+
+
+def parse_xml(data):
+    """Parses XML from a publisher's file, refusing any DOCTYPE. Spreadsheets never have one, and a
+    DOCTYPE is how entity expansion and external entities get in."""
+    if b'\x00' in data or data.startswith((b'\xfe\xff', b'\xff\xfe')):
+        raise ValueError('the file is not UTF-8, so its DOCTYPE cannot be checked')
+    if re.search(rb'<!DOCTYPE|<!ENTITY', data, re.IGNORECASE):
+        raise ValueError('the file has a DOCTYPE, which a spreadsheet never needs')
+    return ET.fromstring(data)
 
 
 def link_on_page(page_url, pattern):
@@ -61,10 +78,10 @@ def xlsx_rows(data):
     book = zipfile.ZipFile(io.BytesIO(data))
     shared = []
     if 'xl/sharedStrings.xml' in book.namelist():
-        for item in ET.fromstring(book.read('xl/sharedStrings.xml')).iter(SPREADSHEET + 'si'):
+        for item in parse_xml(book.read('xl/sharedStrings.xml')).iter(SPREADSHEET + 'si'):
             shared.append(''.join(t.text or '' for t in item.iter(SPREADSHEET + 't')))
     rows = []
-    for row in ET.fromstring(book.read('xl/worksheets/sheet1.xml')).iter(SPREADSHEET + 'row'):
+    for row in parse_xml(book.read('xl/worksheets/sheet1.xml')).iter(SPREADSHEET + 'row'):
         cells = {}
         for cell in row.iter(SPREADSHEET + 'c'):
             column = re.match(r'[A-Z]+', cell.get('r')).group()
