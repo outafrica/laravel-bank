@@ -669,3 +669,20 @@ fn dates_come_back_from_days() {
         assert_eq!(date(days(d).unwrap()), d);
     }
 }
+
+/// Run by the release workflow, with SHIPPED_DATA_DATE set, once it has put the newest data
+/// release in bankdata. The repository's bankdata files are empty, so elsewhere it passes at once.
+#[test]
+fn the_shipped_data_verifies_with_the_pinned_keys_and_is_used() {
+    let Ok(date) = std::env::var("SHIPPED_DATA_DATE") else { return };
+    let _turn = lock(&TURN);
+    reset();
+    let data = load_archive(SHIPPED_ARCHIVE, SHIPPED_SIGNATURE, &PINNED.monthly)
+        .expect("the shipped data verifies with the pinned monthly key");
+    assert_eq!(data.date(), date);
+    for path in data.files.keys() {
+        assert!(data.read(path).is_some(), "{path} is missing or doesn't match the manifest");
+    }
+    let answer = crate::iban::check("DE89 3704 0044 0532 0130 00");
+    assert_eq!(answer.confidence, Some(Confidence::Bank), "{answer:?}");
+}
