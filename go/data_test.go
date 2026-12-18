@@ -5,10 +5,7 @@ import (
 	"bytes"
 	"compress/gzip"
 	"context"
-	"crypto/ed25519"
-	"crypto/x509"
 	"encoding/json"
-	"encoding/pem"
 	"errors"
 	"io/fs"
 	"os"
@@ -361,21 +358,6 @@ func TestATamperedFileIsNotUsed(t *testing.T) {
 	}
 }
 
-// signer reads a test private key.
-func signer(t *testing.T, name string) ed25519.PrivateKey {
-	t.Helper()
-	data, err := os.ReadFile(testReleases + "keys/" + name + ".pem")
-	if err != nil {
-		t.Fatal(err)
-	}
-	block, _ := pem.Decode(data)
-	key, err := x509.ParsePKCS8PrivateKey(block.Bytes)
-	if err != nil {
-		t.Fatal(err)
-	}
-	return key.(ed25519.PrivateKey)
-}
-
 type tarEntry struct {
 	name     string
 	typeflag byte
@@ -414,15 +396,9 @@ func makeArchive(t *testing.T, entries ...tarEntry) []byte {
 func TestACountryMissingFromTheShippedDataIsFoundOnceRefreshed(t *testing.T) {
 	useTestData(t)
 	setToday(t, "2027-01-03")
-	// Shipped data with the German list only, as when a large list arrives with the first refresh.
-	german := readRelease(t, "data-2026.12.20", "manifest.json")
-	var m map[string]any
-	if err := json.Unmarshal(german, &m); err != nil {
-		t.Fatal(err)
-	}
-	files := m["files"].(map[string]any)
-	m["files"] = map[string]any{"banks/DE.json": files["banks/DE.json"]}
-	manifestJSON, _ := json.Marshal(m)
+	// Shipped data without the Mexican list, as when a large list arrives with the first refresh:
+	// the signed manifest lists it, but the archive leaves it out.
+	manifestJSON := readRelease(t, "data-2026.12.20", "manifest.json")
 	unpacked, err := readArchive(readRelease(t, "data-2026.12.20", "bank-data.tar.gz"))
 	if err != nil {
 		t.Fatal(err)
@@ -432,7 +408,7 @@ func TestACountryMissingFromTheShippedDataIsFoundOnceRefreshed(t *testing.T) {
 		tarEntry{name: "./banks/", typeflag: tar.TypeDir},
 		tarEntry{name: "./banks/DE.json", typeflag: tar.TypeReg, data: unpacked["banks/DE.json"]},
 		tarEntry{name: "./manifest.json", typeflag: tar.TypeReg, data: manifestJSON},
-	), ed25519.Sign(signer(t, "monthly"), manifestJSON))
+	), readRelease(t, "data-2026.12.20", "manifest.json.sig"))
 
 	if a := CheckIBAN(commerzbankIBAN); a.Bank == nil {
 		t.Fatalf("the shipped list isn't used: %+v", a)
