@@ -1,0 +1,22 @@
+{
+    "iban_territories": {
+        "AX": "FI",
+        "BL": "FR", "GF": "FR", "GP": "FR", "MF": "FR", "MQ": "FR", "NC": "FR", "PF": "FR", "PM": "FR", "RE": "FR", "WF": "FR", "YT": "FR",
+        "GG": "GB", "IM": "GB", "JE": "GB"
+    },
+    "sepa": [
+        "AD", "AL", "AT", "AX", "BE", "BG", "BL", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GB", "GF", "GG", "GI", "GP", "GR",
+        "HR", "HU", "IE", "IM", "IS", "IT", "JE", "LI", "LT", "LU", "LV", "MC", "MD", "ME", "MF", "MK", "MQ", "MT", "NL", "NO", "PL", "PM",
+        "PT", "RE", "RO", "RS", "SE", "SI", "SK", "SM", "VA", "YT"
+    ],
+    "national": {
+        "AR": [{"field": "account_number", "scheme": "ar_cbu", "required": true}],
+        "AU": [{"field": "bank_code", "scheme": "au_bsb", "required": true}],
+        "CA": [{"field": "bank_code", "scheme": "ca_routing", "required": true}],
+        "IN": [{"field": "bank_code", "scheme": "in_ifsc", "required": true}],
+        "KE": [{"field": "bank_code", "scheme": "ke_bank_branch", "required": false}],
+        "MX": [{"field": "account_number", "scheme": "mx_clabe", "required": true}],
+        "US": [{"field": "bank_code", "scheme": "us_aba", "required": true}],
+        "ZA": [{"field": "bank_code", "scheme": "za_branch", "required": false}]
+    }
+}

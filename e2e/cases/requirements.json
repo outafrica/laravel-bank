@@ -1,0 +1,3774 @@
+[
+ {
+  "country": "AC",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AD",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "AE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AF",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AI",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "AM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "ar_cbu",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "au_bsb",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AX",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "AZ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BA",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BB",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BD",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "BF",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BG",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "BH",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BJ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "BM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BQ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BT",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BY",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "ca_routing",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CC",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CD",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CF",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CH",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "CI",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CK",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CL",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CU",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CV",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CX",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CY",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "CZ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "DE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "DJ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "DM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "EC",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "EE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "EG",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "EH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ER",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ES",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "ET",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "FJ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GB",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GD",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GF",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GG",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GP",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GQ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "GT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GU",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HK",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HN",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "HT",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HU",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "ID",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "IL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IM",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "IN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "in_ifsc",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IQ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IS",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "IT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "JE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "JM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "JO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "JP",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KE",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "ke_bank_branch",
+    "required": false
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KI",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KP",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KW",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KZ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LB",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LC",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "LK",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "LU",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "LV",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "LY",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MC",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "MD",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "ME",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "MF",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "MG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "ML",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MN",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MP",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MQ",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "MR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "MU",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MV",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MX",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "mx_clabe",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NC",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NE",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NF",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "NO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "NP",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NU",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "OM",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PE",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PF",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "PM",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "PR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PS",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "PW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "QA",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "RO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "RS",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "RU",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SA",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SB",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SC",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SD",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "SG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SI",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "SJ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "SL",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SM",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "SN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SO",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SR",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ST",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SV",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SX",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TC",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TD",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TH",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TJ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TK",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TL",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TN",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TO",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TR",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TT",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TV",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "UA",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "UG",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "US",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "us_aba",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "UY",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "UZ",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VA",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "VC",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VE",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VG",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VI",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VN",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VU",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "WF",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "WS",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "XK",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "YE",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "YT",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ]
+ },
+ {
+  "country": "ZA",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "za_branch",
+    "required": false
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ZM",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ZW",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ke",
+  "expect": [
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "ke_bank_branch",
+    "required": false
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ],
+  "note": "lower case"
+ },
+ {
+  "country": "je",
+  "expect": [
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   },
+   {
+    "field": "bic",
+    "scheme": "bic",
+    "required": false
+   }
+  ],
+  "note": "lower case, a territory with GB IBANs"
+ },
+ {
+  "country": "ZZ",
+  "expect": null,
+  "note": "no such country"
+ },
+ {
+  "country": "",
+  "expect": null,
+  "note": "empty"
+ },
+ {
+  "country": "KEN",
+  "expect": null,
+  "note": "three letters"
+ },
+ {
+  "country": " KE",
+  "expect": null,
+  "note": "a space"
+ },
+ {
+  "country": "K",
+  "expect": null,
+  "note": "one letter"
+ },
+ {
+  "country": "ＫＥ",
+  "expect": null,
+  "note": "full-width letters"
+ }
+]

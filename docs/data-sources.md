@@ -77,6 +77,15 @@ Rules, not data: how 23 countries compute the check digits inside the national p
 - **Left out for now:** New Zealand's account check depends on the bank and needs the account number, and Nigeria's NUBAN needs the account number too. Both are checks of the account's form, not lookups, and can come later.
 - **UK:** sort codes are checked for format only until an app downloads Vocalink's files (see above).
 
+## What a payment to each country needs
+
+- **What:** `data/requirements.json`: the SEPA countries and territories, the territories that use another country's IBANs, and for countries without IBANs the national codes a payment from abroad needs.
+- **SEPA:** the European Payments Council's [EPC List of SEPA Scheme Countries](https://www.europeanpaymentscouncil.eu/document-library/other/epc-list-sepa-scheme-countries), EPC409-09 version 8.0 of 24 December 2025, read on 2026-12-18: 41 countries and the territories in its section 5, by the country codes their BICs use. Serbia's earliest start was May 2026. A list of facts, which we wrote out ourselves.
+- **Territories with another country's IBANs:** from the same EPC list (the IBAN column) and SWIFT's IBAN Registry: Åland (FI); French Guiana, Guadeloupe, Martinique, Mayotte, Réunion, Saint Barthélemy, Saint Martin, Saint Pierre and Miquelon (FR); New Caledonia, French Polynesia and Wallis and Futuna, which use FR IBANs outside SEPA; Guernsey, Isle of Man and Jersey (GB).
+- **National codes for payments from abroad:** US routing number, Australian BSB, Canadian routing number and Indian IFSC are required; the Kenyan bank and branch code and South African branch code are optional (South African banks have universal branch codes); Mexico's CLABE and Argentina's CBU take the account number's place. These are each country's own payment practice, to be confirmed with the user's bank partners before an app relies on them.
+- **Review:** approved by the maintainer on 2026-12-18; each entry is open to correction.
+- **Later:** payments within a country.
+
 ## Bank lists: reviews for approval (2026-12-18)
 
 Each entry below was read on the publisher's own pages on 2026-12-18. The sentences that decide each verdict were checked word for word. No data file was downloaded for the reviews. **Status** is `proposed` until the user approves or turns down each source. The user approved all eight sources in the first group on 2026-12-18. The data build reads only sources marked `approved`.

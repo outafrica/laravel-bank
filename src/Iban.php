@@ -124,6 +124,14 @@ final class Iban
     }
 
     /**
+     * Whether the country has IBANs of its own, such as 'DE'.
+     */
+    public static function hasCountry(string $code): bool
+    {
+        return isset(self::layouts()[$code]);
+    }
+
+    /**
      * @return array<string, array{length: int, bban: string, national?: string}>
      */
     private static function layouts(): array

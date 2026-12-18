@@ -18,6 +18,11 @@ struct Layout {
 static LAYOUTS: LazyLock<HashMap<String, Layout>> =
     LazyLock::new(|| serde_json::from_str(include_str!("../iban.json")).expect("iban.json"));
 
+/// Whether the country has IBANs of its own, such as `DE`.
+pub(crate) fn has_country(code: &str) -> bool {
+    LAYOUTS.contains_key(code)
+}
+
 /// Checks an IBAN, finished or still being typed.
 pub fn check(input: &str) -> Answer {
     let electronic = input::electronic(input);

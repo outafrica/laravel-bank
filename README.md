@@ -94,6 +94,32 @@ let answer = laravel_bank::routing::check("us_aba", "011000015")?;
 
 Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
 
+## What to ask for when paying a country
+
+Given the country a payment goes to from abroad, `Requirements::international()` lists the fields a form needs and the check each one goes through:
+
+```php
+use Outafrica\Bank\Requirements;
+
+Requirements::international('KE');
+// bic (required), bank_code ke_bank_branch (optional), account_number (required, not checked)
+Requirements::international('DE');
+// iban (required), bic (optional: within SEPA the IBAN is enough)
+Requirements::international('US');
+// bic, bank_code us_aba and account_number, all required
+Requirements::international('ZZ');   // null: no such country
+```
+
+```go
+fields := bank.InternationalRequirements("KE")
+```
+
+```rust
+let fields = laravel_bank::requirements::international("KE");
+```
+
+Each field has a `field` (`iban`, `bic`, `bank_code` or `account_number`), a `scheme` to check it with (`iban`, `bic`, a national scheme, or null when this package can't check it) and `required`. Countries with IBANs, and territories that use another country's, such as Jersey with GB IBANs, ask for an IBAN; the BIC is optional within SEPA. Elsewhere a form asks for the BIC and the account number, plus the national bank code where senders need one. Mexico's CLABE and Argentina's CBU take the account number's place. Payments within a country, which can need different fields (a UK sort code and account number rather than an IBAN), are not covered yet.
+
 ## Fast enough for every keystroke
 
 Every check works on unfinished input and needs no network, so a form can run one on each key press. On an Apple M-series laptop (2026):
