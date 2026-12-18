@@ -15,8 +15,9 @@ var ibanJSON []byte
 var countriesJSON []byte
 
 type ibanLayout struct {
-	Length int    `json:"length"`
-	BBAN   string `json:"bban"`
+	Length   int    `json:"length"`
+	BBAN     string `json:"bban"`
+	National string `json:"national"`
 }
 
 var loadIBAN = sync.OnceValues(func() (map[string]ibanLayout, map[string]bool) {
@@ -109,6 +110,9 @@ func CheckIBAN(input string) Answer {
 	digits := int(electronic[2]-'0')*10 + int(electronic[3]-'0')
 	if digits < 2 || digits > 98 || ibanRemainder(electronic) != 1 {
 		return stop(ReasonBadCheckDigits)
+	}
+	if layout.National != "" && !nationalCheckDigits(layout.National, electronic[4:]) {
+		return stop(ReasonBadNationalCheckDigits)
 	}
 	a.Valid = true
 	confidence := ConfidenceFormat

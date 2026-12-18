@@ -11,6 +11,7 @@ use crate::{Answer, Confidence, Reason};
 struct Layout {
     length: usize,
     bban: String,
+    national: Option<String>,
 }
 
 static LAYOUTS: LazyLock<HashMap<String, Layout>> =
@@ -86,6 +87,11 @@ pub fn check(input: &str) -> Answer {
     let digits = (bytes[2] - b'0') * 10 + (bytes[3] - b'0');
     if !(2..=98).contains(&digits) || remainder(bytes) != 1 {
         return stop(answer, Reason::BadCheckDigits);
+    }
+    if let Some(rule) = &layout.national
+        && !crate::national::check(rule, &bytes[4..])
+    {
+        return stop(answer, Reason::BadNationalCheckDigits);
     }
     answer.valid = true;
     answer.confidence = Some(Confidence::Format);
