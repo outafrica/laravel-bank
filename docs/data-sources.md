@@ -76,3 +76,105 @@ Rules, not data: how 23 countries compute the check digits inside the national p
 - **Where the rules come from:** layouts are facts each country's banking body publishes. The three check digit rules (ABA, CLABE, CBU) were read from [python-stdnum](https://github.com/arthurdejong/python-stdnum) (LGPL 2.1). We copied no code: we wrote the rules ourselves and checked them on published numbers, such as the Federal Reserve Bank of Boston's routing number 011000015.
 - **Left out for now:** New Zealand's account check depends on the bank and needs the account number, and Nigeria's NUBAN needs the account number too. Both are checks of the account's form, not lookups, and can come later.
 - **UK:** sort codes are checked for format only until an app downloads Vocalink's files (see above).
+
+## Bank lists: reviews for approval (2026-12-18)
+
+Each entry below was read on the publisher's own pages on 2026-12-18. The sentences that decide each verdict were checked word for word. No data file was downloaded for the reviews. **Status** is `proposed` until the user approves or turns down each source. The data build reads only sources marked `approved`.
+
+What we would do with each list: keep the bank code, the bank's name, the BIC and, where there is one, the branch and town. We would change the file format and leave out other columns, but never change a value. Each value keeps the name and date of its source, and the monthly data file carries every notice these terms ask for. Database rights that exist apart from these terms, such as the EU's, have not been reviewed by a lawyer.
+
+### Recommended: their terms allow our use
+
+**GLEIF's BIC-to-LEI relationship file** (built by SWIFT)
+- **Where:** [GLEIF's download page](https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files), a zipped CSV with a full file every month.
+- **Licence:** the BIC/LEI Mapping Table License Agreement, version 1.0 of 2017-12-21. It is a free, worldwide, sub-licensable licence "for any purpose whatsoever, including without limitation commercial" purposes.
+- **Conditions:**
+  - Every copy, whole or in part, carries SWIFT's notice, with the file's month and year, word for word.
+  - No trademark rights, so we never imply endorsement by SWIFT or GLEIF.
+- **Gives us:** the BIC for each LEI, so that a BIC can be linked to a bank's name and address.
+- **Status:** proposed.
+
+**GLEIF's LEI records** (Golden Copy)
+- **Where:** [GLEIF's Golden Copy](https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy), in CSV, JSON or XML, three times a day.
+- **Licence:** the [LEI Data Terms of Use](https://www.gleif.org/en/meta/lei-data-terms-of-use): "provided under the CC0 licence".
+- **Conditions:** no GLEIF logo, no implied endorsement, and downloads only through GLEIF's own endpoints. Credit is a courtesy, not a requirement.
+- **Gives us:** the legal name and address for each BIC, through the file above.
+- **Status:** proposed.
+
+**Deutsche Bundesbank's bank sort code file** (Bankleitzahlendatei)
+- **Where:** [the Bundesbank's download page](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/bankleitzahlen/download-bankleitzahlen-602592), in TXT, CSV or XML, four times a year.
+- **Licence:** the [website terms of use](https://www.bundesbank.de/de/startseite/benutzerhinweise/nutzungsbedingungen-fuer-den-allgemeinen-gebrauch-der-website-763554), section 4.1. They allow storing, passing on and copying the information "für Ihren persönlichen oder geschäftlichen Gebrauch" (for personal or business use).
+- **Conditions:**
+  - The information "darf nicht verändert oder verfälscht werden" (must not be altered or falsified). We keep every value as it is.
+  - Every copy says "Quelle: Deutsche Bundesbank".
+  - The online file is the Bundesbank's non-binding copy, and we say so.
+- **Gives us:** German bank codes, with bank names, BICs and towns.
+- **Status:** proposed.
+
+**Oesterreichische Nationalbank's directories** (SEPA-Zahlungsverkehrs-Verzeichnis, Bankstellenverzeichnis)
+- **Where:** [OeNB's directories](https://www.oenb.at/daten-und-forschung/verzeichnisse/verzeichnisse-finanzinstitute.html), in CSV, updated daily.
+- **Licence:** [Impressum und Haftung](https://www.oenb.at/serviceportal/impressum-und-haftung.html), section 2.2. OeNB data may be reused under CC BY 4.0, including for commercial purposes, without asking.
+- **Conditions:**
+  - Credit OeNB, link the licence and say we changed the format.
+  - OeNB may ask for data it thinks is misused to be deleted.
+  - Still to check when the first file is fetched: that it carries OeNB's copyright mark, which brings it under CC BY.
+- **Gives us:** Austrian bank codes, names, BICs and branches.
+- **Status:** proposed.
+
+**National Bank of Belgium's bank identification codes**
+- **Where:** [NBB's page](https://www.nbb.be/en/payments-and-securities/payment-standards/bank-identification-codes), in XLSX or PDF, updated whenever something changes.
+- **Licence:** [NBB's copyright and use information](https://www.nbb.be/en/disclaimer-and-legal-information/copyright-and-use-information): the information "may be distributed or reproduced, provided the integrity and accuracy thereof are maintained and the NBB is acknowledged as the source".
+- **Conditions:**
+  - Credit the NBB and keep values exact.
+  - Anyone who sells the data must first tell buyers it is free on nbb.be. The data file's notice passes this on to apps.
+  - Still to check when the first file is fetched: an older page called the BICs in the list "for exploratory reasons only".
+- **Gives us:** Belgian bank codes, names and BICs.
+- **Status:** proposed.
+
+**Banco de España's register of entities**
+- **Where:** [the register](https://www.bde.es/wbe/es/punto-informacion/contenidos/registros/registros-entidades/), in XLSX.
+- **Licence:** the [aviso legal](https://www.bde.es/wbe/es/pie/aviso-legal/). Its information may be distributed if done "fielmente, sin manipular ni alterar los contenidos" (faithfully, without altering the content), always citing the Banco de España.
+- **Conditions:**
+  - Credit the Banco de España and keep values exact.
+  - Anyone who sells the data must tell buyers it is free from bde.es.
+  - The terms can change, so the data build checks them again each year.
+  - Still to check: that the file carries the four-digit entity code that Spanish IBANs use.
+- **Gives us:** Spanish entity codes and names.
+- **Status:** proposed.
+
+**Reserve Bank of India's IFSC list**
+- **Where:** [the RBI's bank-wise IFSC list](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009), one XLSX per bank, updated monthly.
+- **Licence:** the RBI's [copyright policy](https://www.rbi.org.in/Scripts/Disclaimer.aspx): its material "may be reproduced accurately and without modification, subject to appropriate acknowledgement of the RBI as the source".
+- **Conditions:**
+  - Credit the RBI, keep values exact and imply no endorsement.
+  - Commercial use is neither allowed nor forbidden in so many words.
+  - The RBI asks for permission before deep links, so the docs name the RBI without linking deep into its site.
+- **Gives us:** Indian IFSCs with bank, branch and town.
+- **Not the razorpay/ifsc dataset:** it calls its data public domain, but the data is copied from the RBI, NPCI and banks' sites, so their terms still apply. We would read the RBI's files directly.
+- **Status:** proposed.
+
+**Banco de México's list of financial institutions**
+- **Where:** [Banxico's list](https://www.banxico.org.mx/cep-scl/listaInstituciones.do), an HTML table of 5-digit codes and names. CLABEs use the last three digits.
+- **Licence:** Banxico's [usage policy](https://www.banxico.org.mx/footer-es/salvedad-politicas-uso-banco-.html) gives a general authorisation for its information to be reproduced or used.
+- **Conditions:** name the Banco de México as the source, with its web address, so others can check the data.
+- **Gives us:** Mexican bank codes and names.
+- **Status:** proposed.
+
+### Not usable without the publisher's written permission
+
+| Source | Why | Who to ask |
+|---|---|---|
+| Betaalvereniging Nederland's BIC list (Netherlands) | Its [disclaimer](https://www.betaalvereniging.nl/en/disclaimer/) grants use only for personal, non-commercial purposes, and forbids passing it on without prior written consent | Betaalvereniging Nederland |
+| AusPayNet's BSB files (Australia) | Its website terms forbid reproducing, adapting or distributing material without prior written consent | AusPayNet |
+| Payments NZ's bank branch register (New Zealand) | Its [terms](https://www.paymentsnz.co.nz/terms-of-use/) allow personal use only; anything else needs written permission | Payments NZ |
+| BCRA's list of financial entities (Argentina) | Its [aviso legal](https://www.bcra.gob.ar/aviso-legal/) forbids commercial use without the BCRA's prior express authorisation | BCRA |
+| PASA's material (South Africa) | Commercial use needs prior written permission. No public branch list was found; the list now comes from PayInc | PASA or PayInc |
+| NIBSS's bank codes (Nigeria) | Its terms forbid copying its data without prior written permission | NIBSS |
+
+Until one of these says yes, those countries stay at `confidence: format`, and missing banks get `bank_not_listed` as everywhere else.
+
+### Unclear
+
+- **SIX's Swiss Bank Master:** its record description says the information "may be used freely". SIX's general website terms forbid reproducing content. The dataset's own statement is the more specific one, but it doesn't mention redistribution. We'd want SIX to confirm in writing.
+- **Kenya:** the Kenya Bankers Association's branch code PDF says "All Rights Reserved" and gives no reuse terms. The Central Bank of Kenya's site blocked automated reading, so its terms are unread.
+- **Nigeria, Central Bank of Nigeria:** its terms allow copying with credit and without changes, but no current list of NUBAN bank codes was found on its site.
