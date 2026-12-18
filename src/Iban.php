@@ -7,7 +7,7 @@ namespace Outafrica\Bank;
  */
 final class Iban
 {
-    /** @var array<string, array{length: int, bban: string}>|null */
+    /** @var array<string, array{length: int, bban: string, national?: string}>|null */
     private static ?array $layouts = null;
 
     /** @var array<string, true>|null */
@@ -79,6 +79,10 @@ final class Iban
             return $answer(complete: true, canComplete: false, length: $length, country: $country, reason: Reason::BadCheckDigits);
         }
 
+        if (isset($layout['national']) && ! NationalCheckDigits::check($layout['national'], substr($electronic, 4))) {
+            return $answer(complete: true, canComplete: false, length: $length, country: $country, reason: Reason::BadNationalCheckDigits);
+        }
+
         return $answer(valid: true, complete: true, length: $length, country: $country);
     }
 
@@ -123,11 +127,11 @@ final class Iban
     }
 
     /**
-     * @return array<string, array{length: int, bban: string}>
+     * @return array<string, array{length: int, bban: string, national?: string}>
      */
     private static function layouts(): array
     {
-        /** @var array<string, array{length: int, bban: string}> $layouts */
+        /** @var array<string, array{length: int, bban: string, national?: string}> $layouts */
         $layouts = self::$layouts ??= json_decode((string) file_get_contents(__DIR__.'/../data/iban.json'), true);
 
         return $layouts;

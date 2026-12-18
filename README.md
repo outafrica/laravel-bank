@@ -34,6 +34,7 @@ $answer->country;        // 'GB'
 
 Iban::check('GB82 WE')->canComplete;   // true: still being typed
 Iban::check('GB82 W3')->reason;        // Reason::BadFormat: a digit where a letter must be
+Iban::check('BE41 5390 0754 7035')->reason; // Reason::BadNationalCheckDigits: Belgium's own check fails
 ```
 
 ```go
