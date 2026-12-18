@@ -70,3 +70,32 @@ fn an_answer_has_exactly_the_shared_fields() {
     assert_eq!(value["reason"], Value::Null);
     assert_eq!(value["warnings"], serde_json::json!(["test_bic"]));
 }
+
+#[derive(Deserialize)]
+struct Case {
+    input: String,
+    expect: serde_json::Map<String, Value>,
+    #[serde(default)]
+    note: String,
+}
+
+/// Compares each answer with the fields its case names.
+fn check_cases(scheme: &str, check: impl Fn(&str) -> Answer) {
+    let Some(cases) = read::<Vec<Case>>(&format!("cases/{scheme}.json")) else { return };
+    assert!(!cases.is_empty());
+    let mut wrong = Vec::new();
+    for case in cases {
+        let got = serde_json::to_value(check(&case.input)).unwrap();
+        for (field, want) in &case.expect {
+            if &got[field] != want {
+                wrong.push(format!("{:?} ({}): {field} is {}, want {want}", case.input, case.note, got[field]));
+            }
+        }
+    }
+    assert!(wrong.is_empty(), "{}", wrong.join("\n"));
+}
+
+#[test]
+fn ibans_are_answered_as_the_shared_cases_say() {
+    check_cases("iban", laravel_bank::iban::check);
+}

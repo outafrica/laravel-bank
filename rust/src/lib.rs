@@ -2,5 +2,6 @@
 //! Go packages.
 
 mod answer;
+pub mod iban;
 
 pub use answer::{Answer, BankDetails, Confidence, Reason, Source, Warning};

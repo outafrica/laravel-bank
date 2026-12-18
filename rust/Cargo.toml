@@ -9,10 +9,11 @@ repository = "https://github.com/outafrica/laravel-bank"
 readme = "../README.md"
 keywords = ["laravel", "iban", "bic", "swift", "validation"]
 categories = ["parser-implementations", "finance"]
-include = ["src/**", "LICENSE", "Cargo.toml"]
+include = ["src/**", "iban.json", "countries.json", "LICENSE", "Cargo.toml"]
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 
 [dev-dependencies]
 serde_json = { version = "1", features = ["preserve_order"] }

@@ -21,3 +21,25 @@ Every check gives the same answer in all three languages, described in [docs/ans
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Security problems go to [SECURITY.md](SECURITY.md), not to issues.
+
+## IBANs
+
+```php
+use Outafrica\Bank\Iban;
+
+$answer = Iban::check('GB82 WEST 1234 5698 7654 32');
+$answer->valid;          // true
+$answer->formatted;      // 'GB82 WEST 1234 5698 7654 32'
+$answer->country;        // 'GB'
+
+Iban::check('GB82 WE')->canComplete;   // true: still being typed
+Iban::check('GB82 W3')->reason;        // Reason::BadFormat: a digit where a letter must be
+```
+
+```go
+answer := bank.CheckIBAN("GB82 WEST 1234 5698 7654 32")
+```
+
+```rust
+let answer = laravel_bank::iban::check("GB82 WEST 1234 5698 7654 32");
+```
