@@ -15,7 +15,9 @@
         "ext-sodium": "*",
         "ext-zlib": "*",
         "illuminate/console": "^12.0 || ^13.0",
-        "illuminate/support": "^12.0 || ^13.0"
+        "illuminate/support": "^12.0 || ^13.0",
+        "illuminate/translation": "^12.0 || ^13.0",
+        "illuminate/validation": "^12.0 || ^13.0"
     },
     "require-dev": {
         "orchestra/testbench": "^10.0 || ^11.0",
@@ -41,7 +43,10 @@
         "laravel": {
             "providers": [
                 "Outafrica\\Bank\\BankServiceProvider"
-            ]
+            ],
+            "aliases": {
+                "Bank": "Outafrica\\Bank\\Facades\\Bank"
+            }
         }
     },
     "config": {

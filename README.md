@@ -94,6 +94,36 @@ let answer = laravel_bank::routing::check("us_aba", "011000015")?;
 
 Spaces and hyphens are ignored. US routing numbers, Mexican CLABEs and Argentine CBUs have their check digits checked; the others are checked for their layout. UK sort codes get Vocalink's account checks once an app downloads Vocalink's files, in a later version.
 
+## In Laravel
+
+Validation rules for form requests. Each fails only when the check says the value isn't valid; the full answer is there for showing the bank's name.
+
+```php
+$request->validate([
+    'iban' => ['required', 'iban'],
+    'bic' => ['nullable', 'bic'],
+    'routing_number' => ['required', 'routing:us_aba'],   // any scheme from Routing::schemes()
+]);
+
+// Or as rule objects:
+use Outafrica\Bank\Rules\{Bic, Iban, Routing};
+['iban' => [new Iban], 'sort_code' => [new Routing('gb_sort_code')]];
+```
+
+The messages are translatable: publish them with `php artisan vendor:publish --tag=bank-lang`, or set `validation.iban` and the like in your own language files, which win.
+
+The `Bank` facade gives every check:
+
+```php
+use Outafrica\Bank\Facades\Bank;
+
+Bank::iban($input);                  // an Answer
+Bank::bic($input);
+Bank::routing('gb_sort_code', $input);
+Bank::requirements('KE');            // the fields a payment to Kenya needs
+Bank::dataDate();                    // the date of the bank data in use
+```
+
 ## Bank names and keeping the data fresh
 
 Each release carries the newest signed bank data: bank names, BICs and towns for Germany, Austria, Belgium, Spain and Mexico, and a BIC directory from GLEIF (see [docs/data-sources.md](docs/data-sources.md)). With it, answers name the bank:
