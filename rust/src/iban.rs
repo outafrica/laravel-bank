@@ -25,6 +25,13 @@ pub(crate) fn has_country(code: &str) -> bool {
 
 /// Checks an IBAN, finished or still being typed.
 pub fn check(input: &str) -> Answer {
+    let mut answer = shape(input);
+    crate::data::add_bank(&mut answer, "iban");
+    answer
+}
+
+/// The answer from the IBAN's format and check digits alone.
+fn shape(input: &str) -> Answer {
     let electronic = input::electronic(input);
     let formatted = input::grouped(&electronic, &[4]);
     let mut answer = Answer {

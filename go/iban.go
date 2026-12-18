@@ -36,8 +36,17 @@ var loadIBAN = sync.OnceValues(func() (map[string]ibanLayout, map[string]bool) {
 	return layouts, countries
 })
 
-// CheckIBAN checks an IBAN (ISO 13616), finished or still being typed.
+// CheckIBAN checks an IBAN (ISO 13616), finished or still being typed. With bank data in use, the
+// bank is looked up once its code is typed.
 func CheckIBAN(input string) Answer {
+	a := checkIBAN(input)
+	if a.Country != nil {
+		withBankList(&a, "iban", *a.Country)
+	}
+	return a
+}
+
+func checkIBAN(input string) Answer {
 	electronic := electronic(input)
 	a := Answer{Scheme: "iban", CanComplete: true, Formatted: grouped(electronic, 4), Electronic: electronic}
 	stop := func(reason Reason) Answer {

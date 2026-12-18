@@ -9,11 +9,19 @@ repository = "https://github.com/outafrica/laravel-bank"
 readme = "../README.md"
 keywords = ["laravel", "iban", "bic", "swift", "validation"]
 categories = ["parser-implementations", "finance"]
-include = ["src/**", "iban.json", "countries.json", "schemes.json", "requirements.json", "LICENSE", "Cargo.toml"]
+include = ["src/**", "iban.json", "countries.json", "schemes.json", "requirements.json", "keys.json", "bankdata/*", "LICENSE", "Cargo.toml"]
 
 [dependencies]
+ed25519-dalek = { version = "3", default-features = false }
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+sha2 = { version = "0.11", default-features = false }
+ureq = { version = "3.6", default-features = false, features = ["rustls"], optional = true }
 
 [dev-dependencies]
 serde_json = { version = "1", features = ["preserve_order"] }
+
+[features]
+# The update function, which downloads new data.
+update = ["dep:ureq"]

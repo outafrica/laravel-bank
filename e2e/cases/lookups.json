@@ -1,0 +1,343 @@
+[
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Köln",
+    "name": "Commerzbank"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "DE89370400440532013000",
+  "note": "a listed bank",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Köln",
+    "name": "Commerzbank"
+   },
+   "complete": false,
+   "confidence": null,
+   "source": {
+    "date": "2026-12-18",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": false,
+   "warnings": []
+  },
+  "input": "DE89 3704 0044",
+  "note": "the bank shows once its code is typed",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": null,
+   "source": null,
+   "valid": false,
+   "warnings": []
+  },
+  "input": "DE893704004",
+  "note": "not yet the whole bank code",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": true,
+   "warnings": [
+    "bank_not_listed"
+   ]
+  },
+  "input": "DE12500105170648489890",
+  "note": "a bank not in the list is still valid",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2027.01.03",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": "INGDDEFFXXX",
+    "branch": null,
+    "city": "Frankfurt am Main",
+    "name": "ING-DiBa"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2027-01-02",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "DE12500105170648489890",
+  "note": "the next month lists it",
+  "scheme": "iban",
+  "today": "2027-01-03"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Köln",
+    "name": "Commerzbank"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": true,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "DE89370400440532013000",
+  "note": "a list older than 45 days is stale",
+  "scheme": "iban",
+  "today": "2027-02-10"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "confidence": "bank",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": true
+  },
+  "input": "DE89370400440532013000",
+  "note": "45 days old is not yet stale",
+  "scheme": "iban",
+  "today": "2027-02-01"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": null,
+   "source": null,
+   "valid": false,
+   "warnings": []
+  },
+  "input": "DE00370400440532013000",
+  "note": "wrong check digits: nothing looked up",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": null,
+   "stale": false,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "GB82WEST12345698765432",
+  "note": "a country without a list",
+  "scheme": "iban",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2027.02.03",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Köln",
+    "name": "Commerzbank"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2027-02-02",
+    "name": "Deutsche Bundesbank, Bankleitzahlendatei"
+   },
+   "stale": false,
+   "valid": true
+  },
+  "input": "DE89370400440532013000",
+  "note": "data after a key change",
+  "scheme": "iban",
+  "today": "2027-02-03"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": null,
+    "bic": null,
+    "branch": null,
+    "city": null,
+    "name": "BANAMEX"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Banco de México, listado de instituciones financieras"
+   },
+   "stale": false,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "002180000118359710",
+  "note": "a listed CLABE bank",
+  "scheme": "mx_clabe",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": {
+    "date": "2026-12-18",
+    "name": "Banco de México, listado de instituciones financieras"
+   },
+   "valid": true,
+   "warnings": [
+    "bank_not_listed"
+   ]
+  },
+  "input": "032180000118359719",
+  "note": "a CLABE bank not in the list",
+  "scheme": "mx_clabe",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": null,
+   "valid": true
+  },
+  "input": "011000015",
+  "note": "a scheme without a list",
+  "scheme": "us_aba",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": "Kaiserstraße 16",
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Frankfurt am Main",
+    "name": "COMMERZBANK Aktiengesellschaft"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2026-11-27",
+    "name": "GLEIF, BIC-to-LEI relationship files"
+   },
+   "stale": false,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "COBADEFFXXX",
+  "note": "a listed BIC",
+  "scheme": "bic",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": {
+    "address": "Kaiserstraße 16",
+    "bic": "COBADEFFXXX",
+    "branch": null,
+    "city": "Frankfurt am Main",
+    "name": "COMMERZBANK Aktiengesellschaft"
+   },
+   "confidence": "bank",
+   "source": {
+    "date": "2026-11-27",
+    "name": "GLEIF, BIC-to-LEI relationship files"
+   },
+   "valid": true
+  },
+  "input": "COBADEFF",
+  "note": "an 8-character BIC is looked up with XXX",
+  "scheme": "bic",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": null,
+   "valid": true,
+   "warnings": []
+  },
+  "input": "DEUTDEFF",
+  "note": "a BIC GLEIF does not list: no warning",
+  "scheme": "bic",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": "format",
+   "source": null,
+   "valid": true
+  },
+  "input": "BARCGB22",
+  "note": "a BIC from a country without a file",
+  "scheme": "bic",
+  "today": "2026-12-20"
+ },
+ {
+  "data": "data-2026.12.20",
+  "expect": {
+   "bank": null,
+   "confidence": null,
+   "source": null,
+   "valid": false
+  },
+  "input": "COBADE",
+  "note": "a BIC being typed is not looked up",
+  "scheme": "bic",
+  "today": "2026-12-20"
+ }
+]

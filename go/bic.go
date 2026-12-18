@@ -2,8 +2,15 @@ package bank
 
 import "unicode/utf8"
 
-// CheckBIC checks a BIC, also called a SWIFT code (ISO 9362), finished or still being typed.
+// CheckBIC checks a BIC, also called a SWIFT code (ISO 9362), finished or still being typed. With
+// bank data in use, a valid BIC is looked up.
 func CheckBIC(input string) Answer {
+	a := checkBIC(input)
+	withBICList(&a)
+	return a
+}
+
+func checkBIC(input string) Answer {
 	electronic := electronic(input)
 	length := utf8.RuneCountInString(electronic)
 	expected := 8

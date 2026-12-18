@@ -3,7 +3,7 @@
 
     python3 -I data-build/build.py --out DIR [--previous DIR] [--date YYYY-MM-DD] [--from DIR]
 
---out       where to write the data: banks/<country>.json, bics.json and manifest.json.
+--out       where to write the data: banks/<country>.json, bics/<country>.json and manifest.json.
 --previous  last month's data, unpacked. A source that fails, fails its checks or shrinks by more
             than 10% keeps last month's data and date there.
 --date      the data's date, today in UTC by default.
@@ -31,6 +31,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 USER_AGENT = 'laravel-bank-data-build (+https://github.com/outafrica/laravel-bank)'
+FORMAT = 2
 SHRINK_LIMIT = 0.10
 
 
@@ -158,8 +159,11 @@ def banxico(data):
     return None, banks
 
 
+# Where each list's bank code sits, as [offset, length] in the electronic form of each scheme the
+# country uses: for Germany, characters 5 to 12 of the IBAN.
 SOURCES = {
     'bundesbank': {
+        'code_at': {'iban': [4, 8]},
         'country': 'DE', 'code': r'\d{8}', 'minimum': 2000, 'ext': 'csv', 'read': bundesbank,
         'page': 'https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/bankleitzahlen/download-bankleitzahlen-602592',
         'link': r'"[^"]*blz-aktuell-csv-data\.csv"',
@@ -168,6 +172,7 @@ SOURCES = {
         'notice': 'Quelle: Deutsche Bundesbank. The non-binding copy the Bundesbank publishes online; values unchanged, format changed.',
     },
     'oenb': {
+        'code_at': {'iban': [4, 5]},
         'country': 'AT', 'code': r'\d{5}', 'minimum': 300, 'ext': 'csv', 'read': oenb,
         'url': 'https://www.oenb.at/docroot/downloads_observ/sepa-zv-vz_gesamt.csv',
         'name': 'Oesterreichische Nationalbank, SEPA-Zahlungsverkehrs-Verzeichnis',
@@ -175,6 +180,7 @@ SOURCES = {
         'notice': 'Quelle: OeNB, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed: other columns and branches left out, format changed.',
     },
     'nbb': {
+        'code_at': {'iban': [4, 3]},
         'country': 'BE', 'code': r'\d{3}', 'minimum': 50, 'ext': 'xlsx', 'read': nbb,
         'url': 'https://www.nbb.be/doc/be/be/protocol/full_list_current.xlsx',
         'name': 'National Bank of Belgium, bank identification codes',
@@ -182,6 +188,7 @@ SOURCES = {
         'notice': 'Source: National Bank of Belgium. Values unchanged, format changed. This information is also available free of charge on the NBB\'s website, www.nbb.be.',
     },
     'bde': {
+        'code_at': {'iban': [4, 4]},
         'country': 'ES', 'code': r'\d{4}', 'minimum': 100, 'ext': 'xlsx', 'read': bde,
         'page': 'https://www.bde.es/wbe/es/punto-informacion/contenidos/registros/registros-entidades/informacion-otros-registros.html',
         'link': r'"[^"]*Registro_EntCredito\.xlsx"',
@@ -190,6 +197,7 @@ SOURCES = {
         'notice': 'Fuente: Banco de España. Values unchanged, format changed. This information is also available free of charge from www.bde.es.',
     },
     'banxico': {
+        'code_at': {'mx_clabe': [0, 3]},
         'country': 'MX', 'code': r'\d{3}', 'minimum': 40, 'ext': 'html', 'read': banxico,
         'url': 'https://www.banxico.org.mx/cep-scl/listaInstituciones.do',
         'name': 'Banco de México, listado de instituciones financieras',
@@ -274,6 +282,27 @@ def check(name, spec, banks):
     return None
 
 
+def bic_files(directory, source_date):
+    """One file per country, by the country code inside each BIC, so an app reads only the country
+    it checks."""
+    by_country = {}
+    for bic, entry in directory.items():
+        by_country.setdefault(bic[4:6], {})[bic] = entry
+    return {f'bics/{country}.json': dump({'source': 'gleif', 'date': source_date, 'country': country, 'bics': bics})
+            for country, bics in by_country.items()}
+
+
+def split_previous_bics(previous):
+    """Last month's BIC files, whether last month's data had them per country (format 2) or in one
+    bics.json (format 1)."""
+    if previous and (previous / 'bics').is_dir():
+        return {f'bics/{path.name}': path.read_bytes() for path in sorted((previous / 'bics').glob('*.json'))}
+    if previous and (previous / 'bics.json').exists():
+        old = json.loads((previous / 'bics.json').read_text())
+        return bic_files(old['bics'], old['date'])
+    return {}
+
+
 def build(out, previous, date, source_dir):
     previous_manifest = json.loads((previous / 'manifest.json').read_text()) if previous else {'sources': []}
     previous_sources = {s['id']: s for s in previous_manifest['sources']}
@@ -310,7 +339,8 @@ def build(out, previous, date, source_dir):
             keep_previous(source_id, path, why)
             continue
         source_date = source_date or date
-        files[path] = dump({'country': spec['country'], 'source': source_id, 'date': source_date, 'banks': banks})
+        files[path] = dump({'country': spec['country'], 'source': source_id, 'date': source_date,
+                            'code_at': spec['code_at'], 'banks': banks})
         sources.append({'id': source_id, 'country': spec['country'], 'name': spec['name'], 'url': url,
                         'licence': spec['licence'], 'notice': spec['notice'], 'date': source_date,
                         'records': len(banks), 'sha256': sha256(raw)})
@@ -322,21 +352,29 @@ def build(out, previous, date, source_dir):
             raise ValueError(f'only {len(directory)} BICs')
         if shrank('gleif', len(directory)):
             raise ValueError(f'it shrank from {previous_sources["gleif"]["records"]} to {len(directory)} BICs')
-        files['bics.json'] = dump({'source': 'gleif', 'date': source_date, 'bics': directory})
+        files.update(bic_files(directory, source_date))
         month = datetime.date.fromisoformat(source_date).strftime('%B %Y')
         sources.append({'id': 'gleif', 'country': None, 'name': GLEIF['name'], 'url': GLEIF['page'],
                         'licence': GLEIF['licence'], 'notice': GLEIF['notice'].format(month=month),
                         'date': source_date, 'records': len(directory), 'sha256': sha256(raw)})
         report.append(f'gleif: {len(directory)} BICs of {source_date}')
     except Exception as error:  # noqa: BLE001
-        keep_previous('gleif', 'bics.json', f'it failed: {type(error).__name__}: {error}')
+        why = f'it failed: {type(error).__name__}: {error}'
+        old = previous_sources.get('gleif')
+        kept = split_previous_bics(previous) if old else {}
+        if not kept:
+            report.append(f'gleif: left out, {why}, and there is no previous data')
+        else:
+            files.update(kept)
+            sources.append(old | {'kept_previous': why})
+            report.append(f'gleif: kept the data of {old["date"]}, {why}')
 
     if previous_manifest.get('date', '') >= date:
         raise SystemExit(f'the data must be newer than the previous data, of {previous_manifest["date"]}')
     for path, data in files.items():
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_bytes(data)
-    manifest = {'format': 1, 'date': date, 'sources': sorted(sources, key=lambda s: s['id']),
+    manifest = {'format': FORMAT, 'date': date, 'sources': sorted(sources, key=lambda s: s['id']),
                 'files': {path: sha256(data) for path, data in sorted(files.items())}}
     (out / 'manifest.json').write_bytes(dump(manifest))
     return report

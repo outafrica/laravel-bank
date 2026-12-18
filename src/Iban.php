@@ -12,6 +12,11 @@ final class Iban
 
     public static function check(string $input): Answer
     {
+        return Data::fill(self::answer($input));
+    }
+
+    private static function answer(string $input): Answer
+    {
         $electronic = Input::electronic($input);
         if ($electronic === null) {
             return new Answer('iban', false, false, false, null, '', '', reason: Reason::BadCharacters);

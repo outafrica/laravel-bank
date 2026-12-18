@@ -43,8 +43,17 @@ func RoutingSchemes() []string {
 }
 
 // CheckRouting checks a national bank number, such as a US routing number or a UK sort code,
-// finished or still being typed. It returns an error only if there is no such scheme.
+// finished or still being typed. It returns an error only if there is no such scheme. With bank
+// data in use, the bank is looked up once its code is typed.
 func CheckRouting(name, input string) (Answer, error) {
+	a, err := checkRoutingFormat(name, input)
+	if err == nil && a.Country != nil {
+		withBankList(&a, name, *a.Country)
+	}
+	return a, err
+}
+
+func checkRoutingFormat(name, input string) (Answer, error) {
 	schemes, _ := loadSchemes()
 	spec, ok := schemes[name]
 	if !ok {

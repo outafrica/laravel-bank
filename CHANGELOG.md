@@ -9,4 +9,6 @@
 - Checks national bank numbers for nine schemes: US routing numbers, UK sort codes, Australian BSBs, Canadian routing numbers, Indian IFSCs, Kenyan bank and branch codes, Mexican CLABEs, Argentine CBUs and South African branch codes, with the check digits where a scheme has them
 - A monthly data build, `data.yml`: bank names, BICs and towns for Germany, Austria, Belgium, Spain and Mexico, and a BIC directory from GLEIF. The data is signed with Ed25519 and Sigstore and published as `data-YYYY.MM.DD` releases (see docs/data-file.md)
 - Lists the fields a form needs to send money to a country from abroad, and the check for each: IBAN and BIC (optional within SEPA), or BIC, account number and the national bank code where one is needed
+- Answers name the bank from the signed bank data, with its source and date, and warn when a valid bank code isn't in the list; `php artisan bank:update`, `bank.Update` (Go) and `data::update` (Rust, `update` feature) fetch each month's data and keep the old data if anything fails
+- The data file is format 2: the BICs come in one file per country, and each bank list says where its code sits in an IBAN or CLABE
 - Flags an IBAN's check digits 00, 01 and 99 as soon as they are typed, since they are never valid

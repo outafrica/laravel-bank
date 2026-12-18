@@ -28,6 +28,11 @@ final class Routing
      */
     public static function check(string $scheme, string $input): Answer
     {
+        return Data::fill(self::answer($scheme, $input));
+    }
+
+    private static function answer(string $scheme, string $input): Answer
+    {
         $spec = self::all()[$scheme] ?? throw new InvalidArgumentException("No bank number scheme called {$scheme}");
         $places = self::places($spec['layout']);
         $length = count($places);

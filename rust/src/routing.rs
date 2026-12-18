@@ -44,6 +44,13 @@ impl std::error::Error for UnknownScheme {}
 ///
 /// [`UnknownScheme`] if there is no scheme called `scheme`.
 pub fn check(scheme: &str, input: &str) -> Result<Answer, UnknownScheme> {
+    let mut answer = shape(scheme, input)?;
+    crate::data::add_bank(&mut answer, scheme);
+    Ok(answer)
+}
+
+/// The answer from the number's format and check digits alone.
+fn shape(scheme: &str, input: &str) -> Result<Answer, UnknownScheme> {
     let spec = SCHEMES.get(scheme).ok_or_else(|| UnknownScheme(scheme.to_owned()))?;
     let places = places(&spec.layout);
     let electronic = input::electronic_with(input, true);
