@@ -150,6 +150,7 @@ What we would do with each list: keep the bank code, the bank's name, the BIC an
   - Commercial use is neither allowed nor forbidden in so many words.
   - The RBI asks for permission before deep links, so the docs name the RBI without linking deep into its site.
 - **Gives us:** Indian IFSCs with bank, branch and town.
+- **Can't be fetched automatically (found 2026-12-18):** rbi.org.in answers automated downloads with a bot check, a picture code to type. We don't get around bot checks, so the monthly build leaves India out. Asking the RBI for a way to fetch the list, or finding another approved source, would bring it back.
 - **Not the razorpay/ifsc dataset:** it calls its data public domain, but the data is copied from the RBI, NPCI and banks' sites, so their terms still apply. We would read the RBI's files directly.
 - **Status:** approved by the user, 2026-12-18.
 
