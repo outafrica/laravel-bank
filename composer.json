@@ -17,7 +17,8 @@
         "illuminate/console": "^12.0 || ^13.0",
         "illuminate/support": "^12.0 || ^13.0",
         "illuminate/translation": "^12.0 || ^13.0",
-        "illuminate/validation": "^12.0 || ^13.0"
+        "illuminate/validation": "^12.0 || ^13.0",
+        "outafrica/laravel-country-utils": "^0.5.1"
     },
     "require-dev": {
         "orchestra/testbench": "^10.0 || ^11.0",

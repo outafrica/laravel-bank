@@ -46,7 +46,7 @@ fn requirement(field: &str, scheme: Option<&str>, required: bool) -> Requirement
 pub fn international(country: &str) -> Option<Vec<Requirement>> {
     // Country codes come from a list the app shows, so only a missing shift is forgiven.
     let code = country.to_ascii_uppercase();
-    if code.len() != 2 || !COUNTRIES.contains(&code) {
+    if code.len() != 2 || !COUNTRIES.contains(code.as_str()) {
         return None;
     }
 

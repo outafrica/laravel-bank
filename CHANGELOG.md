@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Takes its country codes from laravel-country-utils 0.5.1 in PHP, Go and Rust, as laravel-momo does, instead of keeping a copy. The codes are the same 245, so every answer stays the same.
+
 ## 0.1.1
 
 The first release. Version 0.1.0 reached only crates.io, as its release run couldn't finish, and is yanked there.

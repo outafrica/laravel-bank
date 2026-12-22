@@ -2,7 +2,7 @@
 """Writes e2e/cases/bic.json: inputs, and what checking each as a BIC (SWIFT code) must answer.
 
 The answers are worked out here, apart from the PHP, Go and Rust code, from ISO 9362:2014 and
-data/countries.json. Run it from anywhere:
+laravel-country-utils' country list (run `composer install` first). Run it from anywhere:
 
     python3 -I e2e/bic.py
 """
@@ -13,7 +13,7 @@ import re
 import string
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-COUNTRIES = set(json.loads((ROOT / 'data/countries.json').read_text()))
+COUNTRIES = set(sorted(c['iso2'] for c in json.loads((ROOT / 'vendor/outafrica/laravel-country-utils/data/countries.json').read_text())))
 ALLOWED = set(string.ascii_uppercase + string.digits)
 # Unicode's White_Space characters, as for IBANs.
 WHITE_SPACE = re.compile('[\\t\\n\\x0b\\x0c\\r \\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]+')

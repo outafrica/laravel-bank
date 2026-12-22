@@ -17,7 +17,7 @@ import string
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAYOUTS = json.loads((ROOT / 'data/iban.json').read_text())
-COUNTRIES = set(json.loads((ROOT / 'data/countries.json').read_text()))
+COUNTRIES = set(sorted(c['iso2'] for c in json.loads((ROOT / 'vendor/outafrica/laravel-country-utils/data/countries.json').read_text())))
 ALLOWED = set(string.ascii_uppercase + string.digits)
 # Unicode's White_Space characters, such as the no-break space that copying from a page brings.
 # Python's own str.split() also splits on \x1c to \x1f, which aren't White_Space.

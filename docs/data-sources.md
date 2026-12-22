@@ -32,8 +32,8 @@ The options considered were: this table; asking SWIFT for permission; and checki
 
 ## Country codes
 
-- **What:** `data/countries.json`, the two-letter ISO 3166-1 codes, plus XK for Kosovo, which IBANs and BICs use.
-- **Where from:** laravel-country-utils' own list of 245 countries and territories (MIT, same maintainer).
+- **What:** the two-letter ISO 3166-1 codes, plus XK for Kosovo, which IBANs and BICs use.
+- **Where from:** laravel-country-utils' list of 245 countries and territories (MIT, same maintainer), which this package requires in PHP, Go and Rust, as laravel-momo does. It keeps no copy of its own.
 - **Status:** approved (our own data).
 
 ## National check digits inside IBANs
