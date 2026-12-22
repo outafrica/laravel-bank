@@ -1,6 +1,6 @@
 [package]
 name = "laravel-bank"
-version = "0.1.1"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel Rust, with the same answers as Laravel PHP and Go"
