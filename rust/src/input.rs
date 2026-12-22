@@ -3,9 +3,9 @@
 use std::collections::HashSet;
 use std::sync::LazyLock;
 
-/// The two-letter ISO 3166-1 country codes, plus XK for Kosovo.
-pub(crate) static COUNTRIES: LazyLock<HashSet<String>> =
-    LazyLock::new(|| serde_json::from_str(include_str!("../countries.json")).expect("countries.json"));
+/// The two-letter ISO 3166-1 country codes, plus XK for Kosovo, from laravel-country-utils.
+pub(crate) static COUNTRIES: LazyLock<HashSet<&'static str>> =
+    LazyLock::new(|| laravel_country_utils::all().iter().map(|country| country.iso2.as_str()).collect());
 
 /// The input without spaces, with a to z as capitals. Spaces are Unicode's White_Space characters,
 /// such as the no-break space that copying from a page brings. Any letter outside a to z stays as

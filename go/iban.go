@@ -6,13 +6,12 @@ import (
 	"strings"
 	"sync"
 	"unicode"
+
+	countryutils "github.com/outafrica/laravel-country-utils/go"
 )
 
 //go:embed iban.json
 var ibanJSON []byte
-
-//go:embed countries.json
-var countriesJSON []byte
 
 type ibanLayout struct {
 	Length   int    `json:"length"`
@@ -25,13 +24,11 @@ var loadIBAN = sync.OnceValues(func() (map[string]ibanLayout, map[string]bool) {
 	if err := json.Unmarshal(ibanJSON, &layouts); err != nil {
 		panic(err)
 	}
-	var codes []string
-	if err := json.Unmarshal(countriesJSON, &codes); err != nil {
-		panic(err)
-	}
-	countries := make(map[string]bool, len(codes))
-	for _, code := range codes {
-		countries[code] = true
+	// The country codes, ISO 3166-1 alpha-2 plus XK for Kosovo, from laravel-country-utils.
+	all := countryutils.All()
+	countries := make(map[string]bool, len(all))
+	for _, country := range all {
+		countries[country.ISO2] = true
 	}
 	return layouts, countries
 })

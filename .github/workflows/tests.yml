@@ -49,22 +49,29 @@ jobs:
         run: composer audit
 
   # The data is copied into the Go module and the Rust crate, which can't read files above their own
-  # folder once published. The copies must not drift, and the cases must be what e2e/ works out.
+  # folder once published. The copies must not drift, and the cases must be what e2e/ works out, from
+  # the country list in laravel-country-utils, which Composer brings.
   shared:
     name: Shared data and cases
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - run: |
-          for file in iban.json countries.json schemes.json requirements.json; do
+          for file in iban.json schemes.json requirements.json; do
             cmp data/$file go/$file && cmp data/$file rust/$file
           done
           cmp data-build/keys.json data/keys.json && cmp data-build/keys.json go/keys.json && cmp data-build/keys.json rust/keys.json
       - name: The data build's tests pass
         run: python3 -I data-build/test_build.py
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.4'
+          extensions: sodium, zlib
+          coverage: none
+      - run: composer update --no-interaction --no-progress
       - name: The cases come out the same when worked out again
         run: python3 -I e2e/iban.py && python3 -I e2e/bic.py && python3 -I e2e/schemes.py && python3 -I e2e/requirements.py && python3 -I e2e/data.py && python3 -I e2e/modulus.py && git diff --exit-code e2e
       - name: No Vocalink file is passed on

@@ -3,7 +3,7 @@
 there from abroad, and the check that each field goes through.
 
 The answers are worked out here, apart from the PHP, Go and Rust code, from data/requirements.json,
-data/iban.json and data/countries.json. Run it from anywhere:
+data/iban.json and laravel-country-utils' country list (run `composer install` first). Run it from anywhere:
 
     python3 -I e2e/requirements.py
 """
@@ -14,7 +14,7 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REQUIREMENTS = json.loads((ROOT / 'data/requirements.json').read_text())
 IBAN = json.loads((ROOT / 'data/iban.json').read_text())
-COUNTRIES = json.loads((ROOT / 'data/countries.json').read_text())
+COUNTRIES = sorted(c['iso2'] for c in json.loads((ROOT / 'vendor/outafrica/laravel-country-utils/data/countries.json').read_text()))
 
 
 def field(name, scheme, required):
