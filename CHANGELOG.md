@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - Takes its country codes from laravel-country-utils 0.5.1 in PHP, Go and Rust, as laravel-momo does, instead of keeping a copy. The codes are the same 245, so every answer stays the same.
 
