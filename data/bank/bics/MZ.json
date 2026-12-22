@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "ABMZMZMAXXX": {
+   "address": "Bairro da Sommerschield",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "2138004B6ZS1X5867V18",
+   "name": "Absa Bank Mocambique, SA"
+  },
+  "ABNGMZMAXXX": {
+   "address": "Rua Dos Desportistas N 480",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "254900LEOSX6Y17RPE51",
+   "name": "ACCESS BANK MOZAMBIQUE, SA"
+  },
+  "BDIGMZMAXXX": {
+   "address": "DISTRITO URBANO 1 - BAIRRO CENTRAL - AV. VLADIMIR LENINE, EDIFÍCIO MILLENIUM PARK, N.º 174 - BLOCO A - DIREITO - 11.º ANDAR",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "213800N6OUNPDR663I59",
+   "name": "BANCO BIG MOCAMBIQUE, S.A"
+  },
+  "BIMOMZMXXXX": {
+   "address": "Rua dos Desportistas 873/879, Bairro de Central",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "5299006MMI32KTCSSY64",
+   "name": "BIM - Banco Internacional de Moçambique S.A."
+  },
+  "BMOCMZMAXXX": {
+   "address": "AV. 25 DE SETEMBRO Nº1695",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "549300JHIZVM4UYRQQ16",
+   "name": "BANCO DE MOÇAMBIQUE"
+  },
+  "CGDIMZMAXXX": {
+   "address": "AVENUE 25 DE SETEMBRO, 04",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "549300EOJN4BEHRL0W82",
+   "name": "BANCO COMERCIAL E DE INVESTIMENTOS, SA"
+  },
+  "ECOCMZMPXXX": {
+   "address": "Vladimir Lenine N 210",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "25490019262YKP45AM56",
+   "name": "Ecobank Moçambique, SA"
+  },
+  "FRCGMZMAXXX": {
+   "address": "Kampfumo District, Bairro Central",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "54930068KMXVMZWEHC13",
+   "name": "First Capital Bank, S.A"
+  },
+  "MAISMZMAXXX": {
+   "address": "AVENIDA JULIUS NYERERE",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "549300NT3PLD3ZTLM664",
+   "name": "BANCO MAIS S.A."
+  },
+  "MOZAMZMAXXX": {
+   "address": "NUMBER 921 URBAN DISTRICT 1",
+   "city": "MAPUTO",
+   "country": "MZ",
+   "lei": "549300MH1CUE6VRR3922",
+   "name": "MOZA BANCO, SA"
+  },
+  "SBICMZMXXXX": {
+   "address": "Praca 25 de Junho, No. 1",
+   "city": "Maputo",
+   "country": "MZ",
+   "lei": "254900HGPMNT217PC798",
+   "name": "Standard Bank, S.A."
+  }
+ },
+ "country": "MZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

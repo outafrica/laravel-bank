@@ -1,0 +1,140 @@
+{
+ "bics": {
+  "AMNSLI22XXX": {
+   "address": "Gewerbeweg 15",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "391200RSIJXB63ZCVU19",
+   "name": "AMNIS Europe AG"
+  },
+  "BAIHLI21XXX": {
+   "address": "Alte Landstrasse 6",
+   "city": "Balzers",
+   "country": "LI",
+   "lei": "549300TNBK4BTW41KD58",
+   "name": "Baloise Life (Liechtenstein) AG"
+  },
+  "BCIRLI22XXX": {
+   "address": "INDUSTRIERING 40",
+   "city": "RUGGELL",
+   "country": "LI",
+   "lei": "213800796SX7ZILTTX83",
+   "name": "BANKING CIRCLE (LIECHTENSTEIN) AG"
+  },
+  "BFRILI22XXX": {
+   "address": "Landstrasse 14",
+   "city": "Balzers",
+   "country": "LI",
+   "lei": "529900RQOBT3ZJMDRK43",
+   "name": "Bank Frick AG"
+  },
+  "BLFLLI2XXXX": {
+   "address": "Herrengasse 12",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "7KDSOB6Z0X4S67TMX170",
+   "name": "LGT Bank AG"
+  },
+  "EFGBLI22XXX": {
+   "address": "Äulestrasse 30",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "529900Z355879WHNF139",
+   "name": "EFG BANK VON ERNST AG"
+  },
+  "EMCOLI21XXX": {
+   "address": "Pflugstrasse 20",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "391200IAOESC2R71C351",
+   "name": "EMCore AG"
+  },
+  "HILTLI22XXX": {
+   "address": "Feldkircherstrasse 100",
+   "city": "Schaan",
+   "country": "LI",
+   "lei": "529900J9F41PU70ANE36",
+   "name": "Hilti Aktiengesellschaft"
+  },
+  "HYIBLI22XXX": {
+   "address": "Schaaner Strasse 27",
+   "city": "Gamprin-Bendern",
+   "country": "LI",
+   "lei": "529900XB6RQ3XCELQO62",
+   "name": "BENDURA BANK AG"
+  },
+  "INUYLI21XXX": {
+   "address": "KIRCHSTRASSE 79",
+   "city": "VADUZ",
+   "country": "LI",
+   "lei": "2138001E2H4N16WY5L59",
+   "name": "INTEROGO TREASURY AG"
+  },
+  "LILALI2XXXX": {
+   "address": "Städtle 44",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "529900OE1FOAM50XLP72",
+   "name": "Liechtensteinische Landesbank Aktiengesellschaft"
+  },
+  "NBANLI22XXX": {
+   "address": "Marktgass 20",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "529900OLW8QPFMTBDC23",
+   "name": "NEUE BANK AG"
+  },
+  "OICELI22XXX": {
+   "address": "C/O FUNDATIONSANSTALT",
+   "city": "VADUZ",
+   "country": "LI",
+   "lei": "549300NS308NHMAH1C72",
+   "name": "OLAYAN INVESTMENTS COMPANY ESTABLISHMENT"
+  },
+  "SERBLI22XXX": {
+   "address": "Herrengasse 23",
+   "city": "Vaduz",
+   "country": "LI",
+   "lei": "529900DPOQPLDSF3R482",
+   "name": "KAISER PARTNER PRIVATBANK AG"
+  },
+  "SFBALI22XXX": {
+   "address": "AUSTRASSE 61",
+   "city": "VADUZ",
+   "country": "LI",
+   "lei": "549300KO1GDQ208GOP45",
+   "name": "Banque Havilland (Liechtenstein) AG"
+  },
+  "SWLCLI22XXX": {
+   "address": "INDUSTRIESTRASSE 56",
+   "city": "RUGGELL",
+   "country": "LI",
+   "lei": "549300L4ISXB74YTKM79",
+   "name": "SWISS LIFE (LIECHTENSTEIN) AG"
+  },
+  "TANTLI22XXX": {
+   "address": "Landstrasse 114",
+   "city": "Triesen",
+   "country": "LI",
+   "lei": "5299007SKHJM6AMDBH67",
+   "name": "Tantum AG"
+  },
+  "VOAGLI22XXX": {
+   "address": "Feldkircher Strasse 2",
+   "city": "Schaan",
+   "country": "LI",
+   "lei": "529900UHDH7QLRMEJQ86",
+   "name": "SIGMA Bank AG"
+  },
+  "VPBVLI2XXXX": {
+   "address": "ÄULESTRASSE 6",
+   "city": "VADUZ",
+   "country": "LI",
+   "lei": "MI3TLH1I0D58ORE24Q14",
+   "name": "VP BANK AG"
+  }
+ },
+ "country": "LI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

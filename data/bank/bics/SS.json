@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "QNBASSJBXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "SBICSSJBXXX": {
+   "address": "PO Box 30550",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "549300BEL47N4GGJM871",
+   "name": "Stanbic Bank Kenya Limited"
+  }
+ },
+ "country": "SS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

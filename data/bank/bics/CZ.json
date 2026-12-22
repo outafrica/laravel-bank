@@ -1,0 +1,721 @@
+{
+ "bics": {
+  "AGBACZPPXXX": {
+   "address": "VYSKOCILOVA 1442/1B",
+   "city": "PRAGUE",
+   "country": "CZ",
+   "lei": "I6USJ58BDV2BO5KP3C31",
+   "name": "MONETA MONEY BANK, A.S."
+  },
+  "AIRACZPPXXX": {
+   "address": "Evropská 2690/17",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000049662",
+   "name": "Air Bank a.s."
+  },
+  "AKCNCZP2XXX": {
+   "address": "Salvátorská 931/8",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000075270",
+   "name": "AKCENTA CZ a.s."
+  },
+  "AKCTCZ21XXX": {
+   "address": "Gočárova třída 312/52",
+   "city": "Hradec Králové",
+   "country": "CZ",
+   "lei": "31570010000000005042",
+   "name": "Československé úvěrní družstvo"
+  },
+  "AKINCZP1XXX": {
+   "address": "Slunná 547/25",
+   "city": "Praha 6",
+   "country": "CZ",
+   "lei": "315700ARBW7B6A49KP89",
+   "name": "AKRO investiční společnost, a.s."
+  },
+  "APORCZP2XXX": {
+   "address": "Ječná 2093/32a",
+   "city": "Nové Město",
+   "country": "CZ",
+   "lei": "98450004743E2K1E8B14",
+   "name": "ALTERNATIVE PAYMENT SOLUTIONS, s.r.o."
+  },
+  "ARTTCZPPXXX": {
+   "address": "Škrétova 490/12",
+   "city": "Praha 2",
+   "country": "CZ",
+   "lei": "315700JO74P7ADVLMZ03",
+   "name": "Artesa, spořitelní družstvo"
+  },
+  "ATAFCZP1XXX": {
+   "address": "Hvězdova 1716/2b",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "315700ZHDQ83EJ8HOS93",
+   "name": "AVANT Capital a.s."
+  },
+  "ATLKCZP1XXX": {
+   "address": "Sokolovská 700/113a",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "3157002EQLLEB7WM9A54",
+   "name": "ATLANTIK finanční trhy, a.s."
+  },
+  "AXILCZPPXXX": {
+   "address": "Evropská 810/136",
+   "city": "Praha 6",
+   "country": "CZ",
+   "lei": "31570010000000041126",
+   "name": "UNIQA investiční společnost, a.s."
+  },
+  "BACXCZPPXXX": {
+   "address": "Želetavská 1525/1",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "KR6LSKV3BTSJRD41IF75",
+   "name": "UniCredit Bank Czech Republic and Slovakia, a.s."
+  },
+  "BCIRCZ22XXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "BEORCZP2XXX": {
+   "address": "Purkyňova 74/2",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700HJFIFM29890471",
+   "name": "BESTPAY s.r.o."
+  },
+  "BKCHCZPPXXX": {
+   "address": "József nádor tér 7.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900L6M79Q98YVU182",
+   "name": "Bank of China (Közép-Kelet-Európa) Zártkörűen Működő Részvénytársaság"
+  },
+  "BNIBCZP1XXX": {
+   "address": "Václavské náměstí 1306/55",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "8945009GFJEOH4477947",
+   "name": "BANCIBO SE"
+  },
+  "BPKOCZPPXXX": {
+   "address": "WARSZAWA Świętokrzyska 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "P4GTT6GF1W40CVIMFR43",
+   "name": "POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA"
+  },
+  "BPORCZ22XXX": {
+   "address": "Korunni 2569/108",
+   "city": "Praha 10",
+   "country": "CZ",
+   "lei": "2549007VCODE9Z9DN335",
+   "name": "Beekash Payment Solution, s.r.o."
+  },
+  "BPPFCZP1XXX": {
+   "address": "1 BOULEVARD HAUSSMANN",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500VHT1ZNPVWOYF63",
+   "name": "BNP PARIBAS PERSONAL FINANCE"
+  },
+  "BREXCZPPXXX": {
+   "address": "WARSZAWA PROSTA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400DZXF7UJKK2AY35",
+   "name": "mBank Spółka Akcyjna"
+  },
+  "CEKOCZPPXXX": {
+   "address": "Radlická 333/150",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "Q5BP2UEQ48R75BOTCB92",
+   "name": "Československá obchodní banka, a. s."
+  },
+  "CEZCCZPPXXX": {
+   "address": "Duhová 2/1444",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "529900S5R9YHJHYKKG94",
+   "name": "ČEZ, a. s."
+  },
+  "CIIHCZP1XXX": {
+   "address": "Radlická 751/113e",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "213800BVHZ8XUCN63U23",
+   "name": "Citfin - Finanční trhy, a.s."
+  },
+  "CITFCZPPXXX": {
+   "address": "Radlická 751/113e",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "2138007WKF5CM2EUM824",
+   "name": "Citfin, spořitelní družstvo"
+  },
+  "CITICZPXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CLLSCZP1XXX": {
+   "address": "Evropská 2758/11",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000011250",
+   "name": "Czech Asset Investments, a.s."
+  },
+  "CNBACZPPXXX": {
+   "address": "Na Příkopě 864/28",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "549300DS86PEHLIYB473",
+   "name": "ČESKÁ NÁRODNÍ BANKA"
+  },
+  "COBACZPXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COMMCZPPXXX": {
+   "address": "Rohanské nábřeží 693/10",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "315700CAYR7MDC0A4Z80",
+   "name": "Bank of Communications Co., Ltd., Prague Branch odštěpný závod"
+  },
+  "COVGCZP1XXX": {
+   "address": "Rybná 682/14",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700VG7PTE9EJJRX01",
+   "name": "Conseq Investment Management, a.s."
+  },
+  "CSMVCZP1XXX": {
+   "address": "náměstí 14. října 642/17",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "315700Y8W3927PY41S46",
+   "name": "CARDUUS Asset Management, investiční společnost, a.s. v likvidaci"
+  },
+  "CSOBCZP1XXX": {
+   "address": "Radlická 333/150",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "31570010000000001647",
+   "name": "ČSOB Asset Management, a.s., investiční společnost"
+  },
+  "CTASCZ22XXX": {
+   "address": "Sokolovská 675/9",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "31570010000000004266",
+   "name": "Banka CREDITAS a.s."
+  },
+  "CYCFCZ21XXX": {
+   "address": "Jana Babáka 2733/11",
+   "city": "Brno",
+   "country": "CZ",
+   "lei": "31570010000000085552",
+   "name": "CYRRUS CORPORATE FINANCE, a.s."
+  },
+  "CYRRCZ21XXX": {
+   "address": "Veveří 3163/111",
+   "city": "Brno",
+   "country": "CZ",
+   "lei": "31570010000000043551",
+   "name": "CYRRUS, a.s."
+  },
+  "CZEECZPPXXX": {
+   "address": "Vodičkova 34 č.p. 701",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "DW6MQVZNJSSKVELT9F22",
+   "name": "Česká exportní banka, a.s."
+  },
+  "DEUTCZPXXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DFPSCZP2XXX": {
+   "address": "Pod dráhou 1636/1",
+   "city": "Praha 7",
+   "country": "CZ",
+   "lei": "315700REQ6Z7IC7QWZ07",
+   "name": "Direct Fidoo Payments s.r.o."
+  },
+  "DMORCZP1XXX": {
+   "address": "WARSZAWA MARSZAŁKOWSKA 78/80",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594003MRRL1L5OVRZ44",
+   "name": "DOM MAKLERSKI BANKU OCHRONY ŚRODOWISKA SPÓŁKA AKCYJNA"
+  },
+  "EBPBCZP2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EICOCZ21XXX": {
+   "address": "Vajnorská 100/B",
+   "city": "Bratislava - mestská časť Nové Mesto",
+   "country": "SK",
+   "lei": "097900BHLO0000087297",
+   "name": "European Investment Centre, o.c.p., a. s."
+  },
+  "EPHLCZPPXXX": {
+   "address": "Pařížská 130/26",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000090208",
+   "name": "Energetický a průmyslový holding, a.s."
+  },
+  "EQHOCZP1XXX": {
+   "address": "Pobřežní 297/14",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "3157000NLIUKNREM2B66",
+   "name": "Equity Holding, a.s."
+  },
+  "ESROCZP2XXX": {
+   "address": "Nové náměstí 1370/11",
+   "city": "Praha 10",
+   "country": "CZ",
+   "lei": "315700TOCKG41JECOY93",
+   "name": "E-STEPS s.r.o."
+  },
+  "EXSOCZP1XXX": {
+   "address": "Štefánikova 203/23",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "31570010000000104176",
+   "name": "EXCHANGE s.r.o."
+  },
+  "EZSRCZP1XXX": {
+   "address": "Jungmannova 745/24",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "529900VUUMY42WVLWW27",
+   "name": "Ezpada s.r.o."
+  },
+  "FFCSCZP1XXX": {
+   "address": "Vinohradská 2133/138",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "3157007RKKF2YPF41I55",
+   "name": "FAS finance company s.r.o."
+  },
+  "FIOBCZPPXXX": {
+   "address": "Na Florenci 2139/2",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000050244",
+   "name": "Fio banka, a.s."
+  },
+  "FNENCZP1XXX": {
+   "address": "Sokolovská 700/113a",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "315700E9POA724IWFP59",
+   "name": "J&T FINANCE GROUP SE"
+  },
+  "FNSECZP1XXX": {
+   "address": "Klimentská 1216/46",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "31570010000000050826",
+   "name": "42 Financial Services a.s."
+  },
+  "GAUDCZP1XXX": {
+   "address": "U vody 1402/3",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700X51PQJ4BAE2E89",
+   "name": "GAUDEA a.s."
+  },
+  "GEBACZPPXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GENOCZ21XXX": {
+   "address": "Kubelíkova 602/4",
+   "city": "Cheb",
+   "country": "CZ",
+   "lei": "315700SFHSCX7SDH9K89",
+   "name": "Volksbank Raiffeisenbank Nordoberpfalz eG pobočka Cheb"
+  },
+  "GIBACZPXXXX": {
+   "address": "Olbrachtova 1929/62",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "9KOGW2C2FCIOJQ7FF485",
+   "name": "Česká spořitelna, a.s."
+  },
+  "GNRLCZPPXXX": {
+   "address": "Na Pankráci 1720/123",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "315700MCPK8SSD93WF34",
+   "name": "Generali Investments CEE, investiční společnost, a.s."
+  },
+  "HIBRCZP1XXX": {
+   "address": "Vodičkova 710/31",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "315700EQ9568NHNXN222",
+   "name": "HighSky Brokers, a.s."
+  },
+  "HOIVCZP1XXX": {
+   "address": "Pařížská 130/26",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000093118",
+   "name": "EP Energy, a.s."
+  },
+  "ICBKCZPPXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "IDUSCZPPXXX": {
+   "address": "Sokolovská 675/9",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "3157005YMJSML7WXEK17",
+   "name": "CE Industries a.s."
+  },
+  "IGINCZP1XXX": {
+   "address": "Mariánské náměstí 159/4",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "549300XQZKTSBDYK2B72",
+   "name": "KK INVESTMENT PARTNERS, a.s."
+  },
+  "INGBCZPPXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INPKCZP1XXX": {
+   "address": "Rohanské nábřeží 693/10",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "31570010000000135216",
+   "name": "Amundi Czech Republic, investiční společnost, a.s."
+  },
+  "JTBPCZPPXXX": {
+   "address": "Sokolovská 700/113a",
+   "city": "Praha 8",
+   "country": "CZ",
+   "lei": "31570010000000043842",
+   "name": "J&T BANKA, a.s."
+  },
+  "KOLOCZP2XXX": {
+   "address": "Evropská 2758/11",
+   "city": "Praha 6",
+   "country": "CZ",
+   "lei": "315700NAZC7U4Q6CHH03",
+   "name": "European Securepay Center, s.r.o."
+  },
+  "KOMBCZPPXXX": {
+   "address": "Na Příkopě 33 čp. 969",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "IYKCAVNFR8QGF00HV840",
+   "name": "Komerční banka, a.s."
+  },
+  "KSOOCZ22XXX": {
+   "address": "Rohanské nábřeží 678/25",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700O79GO7SWNTPY27",
+   "name": "Kiwi.com s.r.o."
+  },
+  "MIDLCZPPXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "MPUBCZPPXXX": {
+   "address": "Celetná 969/40",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "31570010000000039380",
+   "name": "TRINITY BANK a.s."
+  },
+  "NROZCZPPXXX": {
+   "address": "Přemyslovská 2845/43",
+   "city": "Praha 3",
+   "country": "CZ",
+   "lei": "31570010000000034433",
+   "name": "Národní rozvojová banka, a.s."
+  },
+  "OBKLCZ2XXXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "RRUN0TCQ1K2JDV7MXO75",
+   "name": "Oberbank AG"
+  },
+  "PADICZPPXXX": {
+   "address": "Výmolova 353/3",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000009213",
+   "name": "Patria Finance, a.s."
+  },
+  "PAERCZP1XXX": {
+   "address": "Revolucni 724/7",
+   "city": "Prague",
+   "country": "CZ",
+   "lei": "254900T6IEHANRU51C93",
+   "name": "Payment Execution S.R.O."
+  },
+  "PANXCZP2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PAVSCZP1XXX": {
+   "address": "Türkova 2319/5b",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "31570010000000004072",
+   "name": "Partners investiční společnost, a.s."
+  },
+  "PMBPCZPPXXX": {
+   "address": "Evropská 2690/17",
+   "city": "Praha 6",
+   "country": "CZ",
+   "lei": "31570010000000036567",
+   "name": "PPF banka a.s."
+  },
+  "PTBNCZP2XXX": {
+   "address": "Türkova 2319/5b",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700J0QGFRKN11MF15",
+   "name": "Partners Banka, a.s."
+  },
+  "PYYMCZPPXXX": {
+   "address": "Rybná 682/14",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700TUIBLX0D69PS35",
+   "name": "PAYMASTER a.s. v likvidaci"
+  },
+  "RMHOCZP1XXX": {
+   "address": "Templová 654/6",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700A6KP1RG15HR454",
+   "name": "RMS Mezzanine, a.s."
+  },
+  "RMSYCZP1XXX": {
+   "address": "Na Florenci 2139/2",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "315700LLGSQEPNHIYH15",
+   "name": "RM-SYSTÉM, česká burza cenných papírů a.s."
+  },
+  "ROKECZP2XXX": {
+   "address": "Rohanské nábřeží 678/27",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "315700X54P0SM26YWK55",
+   "name": "Roklen360 a.s."
+  },
+  "RZBCCZPPXXX": {
+   "address": "Hvězdova 1716/2b",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "31570010000000004460",
+   "name": "Raiffeisenbank a.s."
+  },
+  "SAXPCZP1XXX": {
+   "address": "Philip Heymans Alle 15",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "549300TL5406IC1XKD09",
+   "name": "SAXO BANK A/S"
+  },
+  "SBFNCZP2XXX": {
+   "address": "Na příkopě 969/33",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "31570010000000059556",
+   "name": "SAB Finance a.s."
+  },
+  "SECTCZP1XXX": {
+   "address": "V PARKU 2323/14",
+   "city": "PRAGUE",
+   "country": "CZ",
+   "lei": "549300P683KIY097ZG79",
+   "name": "SAMSUNG ELECTRONICS CZECH AND SLOVAK, S.R.O."
+  },
+  "SEESCZP1XXX": {
+   "address": "Na příkopě 848/6",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "31570010000000009310",
+   "name": "BH Securities a.s."
+  },
+  "SGGMCZPPXXX": {
+   "address": "U Rustonky 714/1",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "3157007B1O27GFMD6034",
+   "name": "CSGM a.s."
+  },
+  "SKENCZ21XXX": {
+   "address": "Tr. Vaclava Klementa 869",
+   "city": "Mlada Boleslav",
+   "country": "CZ",
+   "lei": "5299000I8LOSWZDPTJ83",
+   "name": "ŠKO-ENERGO, s.r.o."
+  },
+  "SKOACZ21XXX": {
+   "address": "Tř. Václava Klementa 869",
+   "city": "Mladá Boleslav",
+   "country": "CZ",
+   "lei": "529900I8XOZDM4ZQSQ21",
+   "name": "ŠKODA AUTO a.s."
+  },
+  "SKTACZ22XXX": {
+   "address": "Emila Škody 2922/1",
+   "city": "Plzeň",
+   "country": "CZ",
+   "lei": "31570010000000031135",
+   "name": "ŠKODA TRANSPORTATION a.s."
+  },
+  "SMTLCZP2XXX": {
+   "address": "V jámě 699/1",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "3157004PXA2NQ34U0L17",
+   "name": "Platon Payments s.r.o."
+  },
+  "SUBACZPPXXX": {
+   "address": "Mlynské nivy 1",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "549300JB1P61FUTPEZ75",
+   "name": "Všeobecná úverová banka, a.s."
+  },
+  "TOSOCZP1XXX": {
+   "address": "Ke Stírce 1875/7",
+   "city": "Kobylisy",
+   "country": "CZ",
+   "lei": "9845003AAE4E096D7751",
+   "name": "TOTAL SOLUTIONS s.r.o."
+  },
+  "TRBDCZP1XXX": {
+   "address": "WARSZAWA PROSTA 67",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400AVUPSABLEXNT19",
+   "name": "XTB SPÓŁKA AKCYJNA"
+  },
+  "UNIYCZPPXXX": {
+   "address": "Rybná 682/14",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "315700LK78Z7C0WMIL03",
+   "name": "Centrální depozitář cenných papírů, a.s."
+  },
+  "USINCZ21XXX": {
+   "address": "VRATIMOVSKA 689/117",
+   "city": "OSTRAVA",
+   "country": "CZ",
+   "lei": "549300K4FEQB268PFW97",
+   "name": "LIBERTY OSTRAVA A.S."
+  },
+  "VBOECZ2XXXX": {
+   "address": "U Trezorky 921/2",
+   "city": "Praha 5",
+   "country": "CZ",
+   "lei": "31570010000000029583",
+   "name": "Sberbank CZ, a.s. v likvidaci"
+  },
+  "VPAYCZP2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WCISCZP1XXX": {
+   "address": "náměstí Republiky 1079/1a",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "315700YKWCELGVK14456",
+   "name": "WOOD & Company investiční společnost, a.s."
+  },
+  "WEUICZP1XXX": {
+   "address": "The Icon Vienna (Turm 24)",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "549300POR1VXCUOJ3V54",
+   "name": "WESTERN UNION INTERNATIONAL BANK GMBH"
+  },
+  "WOODCZPPXXX": {
+   "address": "náměstí Republiky 1079/1a",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "549300UYJKOXE3HB8L79",
+   "name": "WOOD & Company Financial Services, a.s."
+  },
+  "XPRACZP1XXX": {
+   "address": "Rybná 14/682",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "315700KVEWB12APT2364",
+   "name": "Burza cenných papírů Praha, a.s."
+  },
+  "ZENGCZPPXXX": {
+   "address": "U kabelovny 529/16",
+   "city": "Praha 10",
+   "country": "CZ",
+   "lei": "549300W0PZ7YSGIBGV07",
+   "name": "Zentiva Group, a.s."
+  },
+  "ZFPICZP1XXX": {
+   "address": "Antala Staška 2027/79",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "315700MRQFLW79Q88U58",
+   "name": "ZFP Investments, investiční společnost, a.s."
+  }
+ },
+ "country": "CZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

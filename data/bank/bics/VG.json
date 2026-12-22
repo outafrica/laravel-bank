@@ -1,0 +1,77 @@
+{
+ "bics": {
+  "ABVIVGVGXXX": {
+   "address": "C/o Conyers Trust Company (BVI) Limited",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "254900UWGLHORAFXLK14",
+   "name": "Bank of Asia (BVI) Limited"
+  },
+  "CHGLVGVGXXX": {
+   "address": "RITTER HOUSE, WICKHAMS CAY II",
+   "city": "ROAD TOWN",
+   "country": "VG",
+   "lei": "213800QV4EBMZW6Y2M48",
+   "name": "CHALHOUB GROUP LIMITED"
+  },
+  "CHNIVGV1XXX": {
+   "address": "P0 Box 3159",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "549300U916G5U3VC5279",
+   "name": "Chemium International Corp"
+  },
+  "GOAIVGV1XXX": {
+   "address": "PO Box 3169",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "549300LXKIU23ZDMYR50",
+   "name": "Goldman Sachs Services Limited"
+  },
+  "GOAJVGV1XXX": {
+   "address": "Commerce House, Wickhams Cay 1",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "5493002ICG7N85SG7116",
+   "name": "GOLDMAN SACHS (JAPAN) LTD."
+  },
+  "LAMFVGV1XXX": {
+   "address": "C/O INTERTRUST CORPORATE SERVICES (BVI) LIMITED",
+   "city": "ROAD TOWN",
+   "country": "VG",
+   "lei": "213800CFVO15RD8JO257",
+   "name": "LIM GLOBAL OPPORTUNITIES FUND INC."
+  },
+  "LAPTVGV1XXX": {
+   "address": "C/O INTERTRUST CORPORATE SERVICES (BVI) LIMITED",
+   "city": "ROAD TOWN",
+   "country": "VG",
+   "lei": "2138003R8H9EWXIWMJ77",
+   "name": "LIM ASIA SPECIAL SITUATIONS MASTER FUND LIMITED"
+  },
+  "PPMFVGV2XXX": {
+   "address": "C/O Harneys Corporate Services Limited",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "254900IEE72YGGQQKO86",
+   "name": "Parsec Plus Master Fund, Ltd."
+  },
+  "RBNKVGVGXXX": {
+   "address": "Wickhams Cay 1",
+   "city": "Road Town",
+   "country": "VG",
+   "lei": "549300VH1UQNCZSVGI82",
+   "name": "Scotiabank (British Virgin Islands) Ltd."
+  },
+  "VPBVVGV1XXX": {
+   "address": "3076 Sir Francis Drake's Highway , P.O. Box 3463",
+   "city": "Road Town, Tortola",
+   "country": "VG",
+   "lei": "5493006RC8WBL0CUBE87",
+   "name": "VP Bank (BVI) Limited"
+  }
+ },
+ "country": "VG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

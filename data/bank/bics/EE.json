@@ -1,0 +1,287 @@
+{
+ "bics": {
+  "ADMREE21XXX": {
+   "address": "MAAKRI TN 19/1-11",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "549300QE3BN5Y1FE7M41",
+   "name": "ADMIRAL MARKETS AS"
+  },
+  "AUASEE21XXX": {
+   "address": "Väike-Paala tn 2",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "549300HXOCTXFFW8RD19",
+   "name": "Everspring OÜ"
+  },
+  "BENIEE22XXX": {
+   "address": "Peterburi tee 53/008",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "485100HAI8YCYHN13X64",
+   "name": "Benedixus OÜ"
+  },
+  "BIGKEE2BXXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "CRVTEE21XXX": {
+   "address": "Maakri 19/1",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "549300F5Y4RLS5A76E46",
+   "name": "Aktsiaselts Cresco Väärtpaberid - in bankruptcy"
+  },
+  "CRWDEE22XXX": {
+   "address": "Narva mnt 7a",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "254900ZZM79Z7FFKW251",
+   "name": "Crowdestate AS"
+  },
+  "EEUHEE2XXXX": {
+   "address": "HARJU MAAKOND",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "549300ND1MQ8SNNYMJ22",
+   "name": "AS SEB PANK"
+  },
+  "EKRDEE22XXX": {
+   "address": "Maakri tn 30",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "549300EHNXQVOI120S55",
+   "name": "COOP PANK AS"
+  },
+  "EPBEEE2XCCB": {
+   "address": "Kesklinna linnaosa, Estonia pst 13",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "6YJ6OTG0PYO45FO7Q425",
+   "name": "Eesti Pank"
+  },
+  "EPBEEE2XXXX": {
+   "address": "Kesklinna linnaosa, Estonia pst 13",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "6YJ6OTG0PYO45FO7Q425",
+   "name": "Eesti Pank"
+  },
+  "EURCEE21XXX": {
+   "address": "Kesklinna linnaosa, Tornimäe tn 5",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "549300KOUXTTEDKLU491",
+   "name": "Eurex Capital OÜ"
+  },
+  "EVSEEE21XXX": {
+   "address": "Bulevardi 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700VK1NB8HRGTQH74",
+   "name": "Alisa Pankki Oyj"
+  },
+  "FNRKEE22XXX": {
+   "address": "Narva mnt 5",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "894500VKBGQ37WS8DX55",
+   "name": "Finora Bank UAB Eesti filiaal"
+  },
+  "GUIVEE22XXX": {
+   "address": "Parnu mnt 105",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "254900Y9LEVE5WQH3Z24",
+   "name": "G.U.S. Investments OÜ"
+  },
+  "HABAEE2XXXX": {
+   "address": "HARJU MAAKOND, TALLINN, KESKLINNA LINNAOSA",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "549300PHQZ4HL15HH975",
+   "name": "SWEDBANK AS"
+  },
+  "HOMMEE22XXX": {
+   "address": "Posti 30",
+   "city": "Haapsalu",
+   "country": "EE",
+   "lei": "25490087XKGBK7X97W87",
+   "name": "Holm Bank AS"
+  },
+  "IBBNEE21XXX": {
+   "address": "NIINE TN 11",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "2138005M92IEIQVEL297",
+   "name": "AS INBANK"
+  },
+  "IHPYEE22XXX": {
+   "address": "Valukoja tn 8/1",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "648825NKW56QTH575E23",
+   "name": "inHouse Pay AS"
+  },
+  "INHNEE21XXX": {
+   "address": "TARTU MNT 25",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "549300X4DLVDPFSS3246",
+   "name": "INTUS HOIU-LAENUÜHISTU"
+  },
+  "IPFDEE22XXX": {
+   "address": "Lõõtsa tn 5 // Sepapaja tn 4",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "984500650D127F436942",
+   "name": "IPF Digital AS"
+  },
+  "LHVBEE22XXX": {
+   "address": "Tartu mnt 2",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "529900GJOSVHI055QR67",
+   "name": "LHV Bank AS"
+  },
+  "LPEUEE22XXX": {
+   "address": "Pärnu mnt 110",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "6488O0OC79779MZX1E44",
+   "name": "Lightspark Payments Europe AS"
+  },
+  "MAEHEE21XXX": {
+   "address": "Jaani tn 2",
+   "city": "Järva-Jaani alev",
+   "country": "EE",
+   "lei": "64880I7I463DRZT83Y16",
+   "name": "Maaelu Edendamise Hoiu-laenuühistu"
+  },
+  "MOEXEE21XXX": {
+   "address": "PIRITA TEE 20-253",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "5493005DI6EYJY6QR845",
+   "name": "MONEYEXPRESS OÜ"
+  },
+  "MOMNEE22XXX": {
+   "address": "Telliskivi tn 60a/8",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "984500I6CF3C8BC0C913",
+   "name": "Monemon AS"
+  },
+  "NEUXEE22XXX": {
+   "address": "Rävala pst 8",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "984500EC6065ECA67367",
+   "name": "OÜ NeuroNext"
+  },
+  "OKOYEE2XXXX": {
+   "address": "Gebhardinaukio 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300NQ588N7RWKBP98",
+   "name": "OP Yrityspankki Oyj"
+  },
+  "PANXEE22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PARXEE22XXX": {
+   "address": "REPUBLIKAS LAUKUMS 2A",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "2138009Y59EAR7H1UO97",
+   "name": "CITADELE BANKA, AKCIJU SABIEDRĪBA"
+  },
+  "POHOEE22XXX": {
+   "address": "Pronksi 3",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "894500LOBVBNER930U52",
+   "name": "Eestihoius HLÜ"
+  },
+  "PUEFEE21XXX": {
+   "address": "Box 947",
+   "city": "Borås",
+   "country": "SE",
+   "lei": "529900BGZZZTLLBR1X49",
+   "name": "Avarda Bank AB"
+  },
+  "RIKOEE22XXX": {
+   "address": "LIIVALAIA TN 45",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "213800JD2L89GGG7LF07",
+   "name": "LUMINOR BANK AS"
+  },
+  "TAHLEE21XXX": {
+   "address": "Narva mnt 5",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "254900LUKDKTRGENLZ41",
+   "name": "Tallinna Hoiu-Laenuühistu"
+  },
+  "TAHUEE21XXX": {
+   "address": "Jakobi 34",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "64888J8TF7K52HS5U385",
+   "name": "Tartu Hoiu-laenuühistu"
+  },
+  "TALVEE21XXX": {
+   "address": "Talveaia tee 12",
+   "city": "Viimsi",
+   "country": "EE",
+   "lei": "5493001JHH3V8S7NJP79",
+   "name": "Aktsiaselts Talveaed"
+  },
+  "TOPCEE21XXX": {
+   "address": "A. H. Tammsaare tee 47",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "5493005TNODUKQB2WB63",
+   "name": "TOP Credit OÜ"
+  },
+  "UHISEE21XXX": {
+   "address": "Jakobi tn 34",
+   "city": "Tartu linn",
+   "country": "EE",
+   "lei": "6488T59HFX0H790KT773",
+   "name": "Ühisarveldused AS"
+  },
+  "VINEEE22XXX": {
+   "address": "Lõõtsa tn 1a",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "529900RYJA7G7WQNZW29",
+   "name": "Volkswagen International Estonia AS"
+  },
+  "WALLEE22XXX": {
+   "address": "Ahtri, 6",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "894500ZXDCT6CXD3SK63",
+   "name": "Wallester AS"
+  },
+  "XTALEE21XXX": {
+   "address": "Maakri 19/1",
+   "city": "Tallinn",
+   "country": "EE",
+   "lei": "549300WZWPKNRJ4PQD76",
+   "name": "Nasdaq Tallinn Aktsiaselts"
+  }
+ },
+ "country": "EE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

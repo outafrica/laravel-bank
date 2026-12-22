@@ -1,0 +1,168 @@
+{
+ "bics": {
+  "AFCPPRS2XXX": {
+   "address": "Cond. Atlantis, 404 Ave. Ponce De Leon",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "54930024GPIYHWUPSW72",
+   "name": "APPLIED FINANCE CAPITAL MANAGEMENT LLC"
+  },
+  "AICIPR22XXX": {
+   "address": "252 PONCE DE LEON AVENUE",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "2138009A2ADI4STS9925",
+   "name": "ALLIANCE CAPITAL INTERNATIONAL BANK, INC."
+  },
+  "AMTLPRSJXXX": {
+   "address": "VIG TOWER 1255 PONCE DE LEON AVENUE,",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "549300G7EOUXG5MFVT16",
+   "name": "American International Bank LLC"
+  },
+  "ARVBPRS2XXX": {
+   "address": "1250 Ponce de Leon Ave Ste 1005",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "9845009C956D68605P26",
+   "name": "ARIVAL BANK INTERNATIONAL CORP."
+  },
+  "BIPNPRSJXXX": {
+   "address": "221 PLAZA, AVENIDA PONCE DE LEON",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "213800G2GSNLFT2TMH60",
+   "name": "EASYBANK INTERNATIONAL, INC."
+  },
+  "BPPRPRSXXXX": {
+   "address": "Popular Center Building",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "OJH4M4RQMT1WXN2BNC32",
+   "name": "BANCO POPULAR DE PUERTO RICO"
+  },
+  "CBLBPRSJXXX": {
+   "address": "270 Plaza Building, Suite 330",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "9845003FAE94BUFY6096",
+   "name": "CB INTERNATIONAL BANK LLC"
+  },
+  "CFSUPRSJXXX": {
+   "address": "C/O Ernesto N. Mayoral (Entity)",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "5493007X0IO4CNW7W733",
+   "name": "BANCOLOMBIA PUERTO RICO INTERNACIONAL INC."
+  },
+  "CIBPPRSJXXX": {
+   "address": "C/O Jose Sosa Llorens",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "2549002QCUH9VKMEXE05",
+   "name": "BNC International Banking Corporation"
+  },
+  "CITIPRSJXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "FBPRPRSJXXX": {
+   "address": "1519 Ave",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "549300WWJ28EP3GZG107",
+   "name": "FIRSTBANK PUERTO RICO"
+  },
+  "FNTLPRSJXXX": {
+   "address": "259 RECINTO SUR STREET",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "2138007NPQWP4AU2MC83",
+   "name": "FAIRWINDS INTERNATIONAL BANK, LLC"
+  },
+  "IBIIPRSJXXX": {
+   "address": "33 Building Apt- 1A-33, Bolivia Street",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "549300B58BNDCGTQEI54",
+   "name": "ITALBANK INTERNATIONAL INC."
+  },
+  "ITTLPRS2XXX": {
+   "address": "270 PLAZA MUÑOZ RIVERA AVE.",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "9845005B6CD5TXA3V347",
+   "name": "FV BANK INTERNATIONAL INC."
+  },
+  "ITULPRSJXXX": {
+   "address": "c/o Fast Solutions, LLC, Citi Tower 252 Ponce de Leon Avenue, Floor 20",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "894500H1QMDYIJRQMN75",
+   "name": "International Union Bank LLC"
+  },
+  "MDICPRS2XXX": {
+   "address": "C/O Medici Bank International",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "549300D2L80WDXJTD812",
+   "name": "MEDICI BANK INTERNATIONAL LLC"
+  },
+  "MMGBPRSJXXX": {
+   "address": "250 Munoz Rivera Avenue",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "254900Y4QUP2NRBZ9348",
+   "name": "MMG BANK INTERNATIONAL, INC."
+  },
+  "MULNPRSJXXX": {
+   "address": "Metro Office Park 3 Calle 1, Suite #506",
+   "city": "GUAYNABO",
+   "country": "PR",
+   "lei": "5493006VLJBE8BIGKF85",
+   "name": "ARETI BANK INTERNATIONAL, INC."
+  },
+  "NDBKPRSJXXX": {
+   "address": "C/O CT CORPORATION SYSTEM",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "213800ZRRQ8OQ4BX6F75",
+   "name": "NODUS INTERNATIONAL BANK, INC."
+  },
+  "OBPRPRSJXXX": {
+   "address": "Oriental Center, Legal Department",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "549300ZLPU75MU7O0T38",
+   "name": "ORIENTAL BANK"
+  },
+  "PPURPRSJXXX": {
+   "address": "Popular Center Building, North Tower 4th Floor",
+   "city": "San Juan",
+   "country": "PR",
+   "lei": "984500A372C8152B8C87",
+   "name": "POPULAR ASSET MANAGEMENT LLC"
+  },
+  "SIECPRS2XXX": {
+   "address": "Metro Office Park 3",
+   "city": "Guaynabo",
+   "country": "PR",
+   "lei": "254900Q1ND7W1Q1SQW81",
+   "name": "Stern International Bank LLC"
+  },
+  "TOLTPRSJXXX": {
+   "address": "270 MUNOZ RIVERA AVE",
+   "city": "SAN JUAN",
+   "country": "PR",
+   "lei": "213800A916APXLJZFD29",
+   "name": "TOLOMEO BANK INTERNATIONAL, CORP."
+  }
+ },
+ "country": "PR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

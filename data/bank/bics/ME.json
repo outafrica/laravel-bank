@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "AZMNMEPGXXX": {
+   "address": "BULEVAR DŽORDŽA VAŠINGTONA BR. 98",
+   "city": "PODGORICA",
+   "country": "ME",
+   "lei": "747800W0FBD1K8XN1E81",
+   "name": "\"ADRIATIC BANK\" AD PODGORICA"
+  },
+  "CBCGMEPGXXX": {
+   "address": "SVETOG PETRA CETINJSKOG 6",
+   "city": "PODGORICA",
+   "country": "ME",
+   "lei": "5493002R4X8WZY3J8573",
+   "name": "CENTRALNA BANKA CRNE GORE"
+  },
+  "CKBCMEPGXXX": {
+   "address": "Bulevar revolucije br. 17",
+   "city": "Podgorica",
+   "country": "ME",
+   "lei": "529900RH4NV2ROQ0AJ85",
+   "name": "\"CRNOGORSKA KOMERCIJALNA BANKA\" A.D. PODGORICA"
+  },
+  "HAABMEPGXXX": {
+   "address": "Blvd Dzordza Vasingtona 98",
+   "city": "Podgorica",
+   "country": "ME",
+   "lei": "5299009K2NXNM3QKSN51",
+   "name": "Addiko Bank A.D. Podgorica"
+  },
+  "HBBAMEPGXXX": {
+   "address": "67 Josipa Broza Tita",
+   "city": "Podgorica",
+   "country": "ME",
+   "lei": "25490052WX0QM50N6M05",
+   "name": "Hipotekarna banka AD Podgorica"
+  },
+  "MNBAMEPGXXX": {
+   "address": "BULEVAR IVANA CRNOJEVICA 171",
+   "city": "Podgorica",
+   "country": "ME",
+   "lei": "48510000XGELJCANQJ14",
+   "name": "NLB BANKA AD PODGORICA"
+  },
+  "OPPOMEPGXXX": {
+   "address": "Arsenija Boljevića 2A",
+   "city": "Podgorica",
+   "country": "ME",
+   "lei": "529900R6VLFUQ3Q32F42",
+   "name": "ERSTE BANK AD PODGORICA"
+  },
+  "TCZBMEPGXXX": {
+   "address": "Slobode br.84",
+   "city": "PODGORICA",
+   "country": "ME",
+   "lei": "74780000RFDACJUWZI71",
+   "name": "ZIRAAT BANK MONTENEGRO AD"
+  },
+  "UNCBMEPGXXX": {
+   "address": "Stanka Dragojevica bb",
+   "city": "PODGORICA",
+   "country": "ME",
+   "lei": "74780000O0HH4F9TXU31",
+   "name": "UNIVERSAL CAPITAL BANK AD PODGORICA"
+  }
+ },
+ "country": "ME",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "CORIGWGWXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  },
+  "ECOCGWGWXXX": {
+   "address": "AVENUE AMILCAR CABRAL",
+   "city": "BISSAU",
+   "country": "GW",
+   "lei": "21380086ZK3JMKGYMG77",
+   "name": "ECOBANK GUINE BISSAU"
+  }
+ },
+ "country": "GW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

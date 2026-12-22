@@ -1,0 +1,189 @@
+{
+ "bics": {
+  "ABCOTNTTXXX": {
+   "address": "Bank ABC Building",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "2549009SLSAR134AYG98",
+   "name": "Arab Banking Corporation Tunisie"
+  },
+  "ALUBTNTTXXX": {
+   "address": "Avenue De La Bourse",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "5493001GUBWSFPGGSO22",
+   "name": "ALUBAF International Bank Tunis"
+  },
+  "ATBKTNTTXXX": {
+   "address": "RUE HEDI NOUIRA NO. 9",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "213800DS3JM6J5SUGS88",
+   "name": "ARAB TUNISIAN BANK"
+  },
+  "ATLDTNTTXXX": {
+   "address": "AVENUE MAITRE BEJI CAID ESSEBSI",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "4117345RMEJ5SZ3F9B19",
+   "name": "BANQUE TUNISO LIBYENNE"
+  },
+  "BCTNTNTTXXX": {
+   "address": "25 Rue Hedi Nouira- BP777",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "254900B5LFB16S9T2T11",
+   "name": "Banque Centrale De Tunisie"
+  },
+  "BEITTNTTXXX": {
+   "address": "88 HEDI CHAKER AVENUE",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "54930084D4GHY7VKB392",
+   "name": "AL BARAKA BANK TUNISIA"
+  },
+  "BHBKTNTTXXX": {
+   "address": "18 AVENUE MOHAMED V",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "254900QDE22PUWBL1N07",
+   "name": "BH BANK"
+  },
+  "BIATTNTTXXX": {
+   "address": "70-72 AVENUE HABIB BOURGUIBA",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "549300EZRO2TE67W7P49",
+   "name": "BANQUE INTERNATIONALE ARABE DE TUNISIE"
+  },
+  "BMIETNTTXXX": {
+   "address": "Immeuble Lilia",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "254900O1QRS54S3OJT40",
+   "name": "Banque Maghrébine d'Investissement et de Commerce Exterieur"
+  },
+  "BNTETNTTXXX": {
+   "address": "AVENUE MOHAMED V",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "254900JBCMJJIKQM1250",
+   "name": "BANQUE NATIONALE AGRICOLE"
+  },
+  "BTBKTNTTXXX": {
+   "address": "2, Turkey Street",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "254900MBTG0G2IX4ZV13",
+   "name": "BANQUE DE TUNISIE"
+  },
+  "BTEXTNTTXXX": {
+   "address": "Boulevard Beji Caid Essebsi - LOT AFH BC8",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "549300XCYNOLGSFEZI77",
+   "name": "BANQUE DE TUNISIE ET DES EMIRATS"
+  },
+  "BTQITNTTXXX": {
+   "address": "1 RUE CITÉ DES SCIENCES",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "213800D1L3R2MWV39G88",
+   "name": "QATAR NATIONAL BANK _TUNISIA"
+  },
+  "BZITTNTTXXX": {
+   "address": "2 Boulevard Qualité De La Vie",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "54930022SMEBRC9P0L64",
+   "name": "Banque Zitouna"
+  },
+  "CFCTTNTTXXX": {
+   "address": "Avenue Mohamed V",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "254900216QB7RNQPBT04",
+   "name": "AMEN BANK"
+  },
+  "CITITNTXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "NOAFTNTTXXX": {
+   "address": "PO BOX 485",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "549300ARVP81V3JVJD32",
+   "name": "NORTH AFRICA INTERNATIONAL BANK"
+  },
+  "STBKTNTTXXX": {
+   "address": "Rue Hedi Nouira",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "254900ZVFVXSGR01W972",
+   "name": "SOCIETE TUNISIENNE DE BANQUE"
+  },
+  "STICTNT1XXX": {
+   "address": "5 Rue du Yen, Les Jardins du Lac II",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "4117IB8J63IUO2SES575",
+   "name": "Tunisie Clearing"
+  },
+  "TSIDTNTTXXX": {
+   "address": "32 Rue Al-Hadi Al-Karai, P.O. Box 20",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "529900MHFD8FIIBWTK60",
+   "name": "TUNISIAN SAUDI BANK"
+  },
+  "TUIBTNTTXXX": {
+   "address": "18 AVENUE DES ETATS-UNIS D'AMÉRIQUE",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "213800DK2Y6OXICO2F34",
+   "name": "بنك تونس العالمي"
+  },
+  "TUNVTNT1XXX": {
+   "address": "Immeuble Integra",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "5493005ZQ99EH1QK6W56",
+   "name": "STE TUNISIE-VALEUR"
+  },
+  "UBCITNTTXXX": {
+   "address": "139, AVENUE DE LA LIBERTÉ",
+   "city": "TUNIS",
+   "country": "TN",
+   "lei": "213800SPKRBBB549EH83",
+   "name": "UNION BANCAIRE POUR LE COMMERCE ET L'INDUSTRIE"
+  },
+  "UIBKTNTTXXX": {
+   "address": "65 avenue Habib Bourguiba",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "549300WKCW12LEPUMV07",
+   "name": "Union Internationale de Banques"
+  },
+  "WKIBTNTTXXX": {
+   "address": "Habib Bourguiba Avenue",
+   "city": "Medenine",
+   "country": "TN",
+   "lei": "254900DBLJB0VHIVB825",
+   "name": "Wifak International Bank"
+  },
+  "XTUNTNT1XXX": {
+   "address": "34, Avenue de la Bourse",
+   "city": "Tunis",
+   "country": "TN",
+   "lei": "4117W6IV0WI0EKWA2P81",
+   "name": "Bourse des Valeurs Mobilieres de Tunis"
+  }
+ },
+ "country": "TN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

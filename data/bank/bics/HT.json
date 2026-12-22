@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BNPAHTP1XXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "CITIHTP1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  }
+ },
+ "country": "HT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

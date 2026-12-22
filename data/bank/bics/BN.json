@@ -1,0 +1,77 @@
+{
+ "bics": {
+  "BAIDBNBBXXX": {
+   "address": "1 JALAN GADONG",
+   "city": "BANDAR SERI BEGAWAN",
+   "country": "BN",
+   "lei": "549300UX2Z5WLYRV7O02",
+   "name": "BAIDURI BANK SENDIRIAN BERHAD"
+  },
+  "BDCBBNBBXXX": {
+   "address": "LEVEL 14",
+   "city": "BANDAR SERI BEGAWAN",
+   "country": "BN",
+   "lei": "549300TIOP6QYGNUVL12",
+   "name": "BRUNEI DARUSSALAM CENTRAL BANK"
+  },
+  "BIAGBNBSXXX": {
+   "address": "LEVEL 9, MINISTRY OF FINANCE AND ECONOMY BUILDING",
+   "city": "BANDAR SERI BEGAWAN",
+   "country": "BN",
+   "lei": "5493009WCP2M6GLMND26",
+   "name": "BRUNEI INVESTMENT AGENCY"
+  },
+  "BIBDBNBBXXX": {
+   "address": "Lot 159",
+   "city": "Bandar Seri Begawan",
+   "country": "BN",
+   "lei": "254900M3VM80WB4R1V15",
+   "name": "Bank Islam Brunei Darussalam Berhad"
+  },
+  "BKCHBNBBXXX": {
+   "address": "14/F BANK OF CHINA TOWER, NO 1 GARDEN RD",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "KNPC1X7GHDZW8U2ZSF89",
+   "name": "BANK OF CHINA (HONG KONG) LIMITED"
+  },
+  "MBBEBNBBXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "PTAIBNBBXXX": {
+   "address": "JALAN SULTAN OMAR ALI SAIFUDDIEN",
+   "city": "BANDAR SERI BEGAWAN",
+   "country": "BN",
+   "lei": "549300B0HF260P2JRS30",
+   "name": "PERBADANAN TABUNG AMANAH ISLAM BRUNEI"
+  },
+  "RHBBBNBBXXX": {
+   "address": "LEVEL 10",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300ZHRPSV7QIUJT80",
+   "name": "RHB BANK BERHAD"
+  },
+  "SCBLBNBBXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "UOVBBNBBXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  }
+ },
+ "country": "BN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

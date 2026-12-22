@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "ANZBSBSBXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "BOSPSBSBXXX": {
+   "address": "SECTION 34, ALLOTMENTS 6 & 7, KLINKI STREET, WAIGANI DRIVE, HOHOLA, PORT MORESBY",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300000S0LQCY5B370",
+   "name": "BSP FINANCIAL GROUP LIMITED"
+  },
+  "CBSISBSBXXX": {
+   "address": "P O BOX 634",
+   "city": "HONIARA",
+   "country": "SB",
+   "lei": "213800VEJNHTMJO2T519",
+   "name": "CENTRAL BANK OF SOLOMON ISLANDS"
+  }
+ },
+ "country": "SB",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,49 @@
+{
+ "bics": {
+  "ADBGGNG1XXX": {
+   "address": "24TH FLOOR, CCIA BUILDING",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "549300LNCLMO3ITVCU07",
+   "name": "AFRICAN DEVELOPMENT BANK"
+  },
+  "AFGNGNGNXXX": {
+   "address": "IMMEUBLE NIGER",
+   "city": "CONAKRY",
+   "country": "GN",
+   "lei": "549300H8NA7JBJ225007",
+   "name": "SOCIÉTÉ GÉNÉRALE GUINÉE"
+  },
+  "BICIGNCXXXX": {
+   "address": "SISE A LA COMMUNE DE KALOUM",
+   "city": "CONAKRY",
+   "country": "GN",
+   "lei": "2138002U29YTPPRF1O03",
+   "name": "BANQUE INTERNATIONALE POUR LE COMMERCE ET L'INDUSTRIE DE LA GUINÉE. - SA"
+  },
+  "CORIGNGNXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  },
+  "DIMMGNGNXXX": {
+   "address": "Immeuble SCF",
+   "city": "Conakry",
+   "country": "GN",
+   "lei": "254900EGRWJ18XJTG823",
+   "name": "Diama Bank SA"
+  },
+  "ECOCGNCNXXX": {
+   "address": "Avenue De La Republique",
+   "city": "Conakry",
+   "country": "GN",
+   "lei": "2549008N97YG7EEH3A85",
+   "name": "ECOBANK GUINEE SA"
+  }
+ },
+ "country": "GN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

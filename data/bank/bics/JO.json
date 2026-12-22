@@ -1,0 +1,189 @@
+{
+ "bics": {
+  "ABCJJOAMXXX": {
+   "address": "Jordan Amman",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "5586009NS6VRGXQPUK52",
+   "name": "Arab Banking Corporation Jordan"
+  },
+  "ABCVJOA1XXX": {
+   "address": "Jordan - Amman",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "558600W0F2U8Z7N9QX12",
+   "name": "Arab Co-operation for Financial Investments co ABC Investments"
+  },
+  "AJIBJOAXXXX": {
+   "address": "AJIB TOWER",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001VF705O1BV0047",
+   "name": "بنك الاستثمار العربي الاردني"
+  },
+  "AJSEJOA1XXX": {
+   "address": "2ND FLOOR",
+   "city": "OMAN",
+   "country": "JO",
+   "lei": "5493000H12Q00GSEQD14",
+   "name": "AJIAD SECURITIES"
+  },
+  "ALNEJOA1XXX": {
+   "address": "UM UTHINA SAED BIN ABBI WAQQAS STREET",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "549300O7Z28EIU8U5084",
+   "name": "AL WATANIEH FOR FINANCIAL SERVICES COMPANY"
+  },
+  "ARABJOAXXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "BJORJOAXXXX": {
+   "address": "Al-Shmeisani",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "254900XI5ZZJOK7NC049",
+   "name": "Bank of Jordan"
+  },
+  "BLOMJOAMXXX": {
+   "address": "PO BOX 930321",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "54930066X06YD4ZNGA14",
+   "name": "بنك لبنان والمهجر ش م ل- فرع"
+  },
+  "CAABJOAMXXX": {
+   "address": "ZARA BUILDING",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493009LYI2PRE3AIF02",
+   "name": "بنك القاهرة عمان"
+  },
+  "CBJOJOAXXXX": {
+   "address": "AMMAN KING HUSSEIN STREET",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "54930066F5LI0K6UNX85",
+   "name": "CENTRAL BANK OF JORDAN"
+  },
+  "CITIJOAXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CPIVJOA1XXX": {
+   "address": "Building No. 4",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "2549008LE2RUZQOLUU98",
+   "name": "Capital Investment and Brokerage - Jordan Ltd. Co"
+  },
+  "EFBKJOAMXXX": {
+   "address": "Suleiman Al Nabulsi Street",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "254900QEGJ6I54AKHK09",
+   "name": "بنك المال الاردني"
+  },
+  "HBHOJOAXXXX": {
+   "address": "The Housing Bank Head Office Building",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "25490080W5BR794FYW42",
+   "name": "بنك الإسكان للتجارة والتمويل"
+  },
+  "IIBAJOAMXXX": {
+   "address": "PO BOX 925802",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "549300BYU8UI37STTY19",
+   "name": "البنك العربي الاسلامي الدولي"
+  },
+  "JDIBJOAMXXX": {
+   "address": "Alnabulsi Street",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "894500LQ0Y8JBQHZSI59",
+   "name": "بنك صفوة الاسلامي"
+  },
+  "JGBAJOAMXXX": {
+   "address": "SHMEISANI - BURJ AREA, OMAN, 5203005",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "549300P475H9B1VU3K77",
+   "name": "البنك التجاري الأردني"
+  },
+  "JIBAJOAMXXX": {
+   "address": "الشميساني",
+   "city": "عمان",
+   "country": "JO",
+   "lei": "984500BE5CDVD47MCQ43",
+   "name": "البنك الاسلامي الاردني"
+  },
+  "JIFBJOAMXXX": {
+   "address": "Building 43, Abdel Hameed Sharaf Street",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "254900DTDIHVVRYKOB34",
+   "name": "البنك الاستثماري"
+  },
+  "JKBAJOAMXXX": {
+   "address": "Al Abdali",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "558600RJSKQ06MTHV135",
+   "name": "Jordan Kuwait Bank"
+  },
+  "JONBJOAXXXX": {
+   "address": "QUEEN NOOR STR. SHMEISANI",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "213800N5GBDVDJHAJK60",
+   "name": "البنك الاهلي الاردني"
+  },
+  "NAPSJOA1XXX": {
+   "address": "الشميساني 33 ش عصام العجلوني",
+   "city": "عمان",
+   "country": "JO",
+   "lei": "213800L1AVX6D5HBUK47",
+   "name": "المحفظة الوطنية للاوراق المالية"
+  },
+  "RJHIJOAMXXX": {
+   "address": "Al Rajhi Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600BQZS4Y1DTU8589",
+   "name": "Al Rajhi Bank"
+  },
+  "SECTJOA1XXX": {
+   "address": "AMMAN- JORDAN KING ABDULLA II STREET",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "549300YKPCCZO6Y5JD07",
+   "name": "سامسونج الكترونكس ليفانت/ الاردن"
+  },
+  "TADAJOA1XXX": {
+   "address": "Sherif Nasser Bin Jameel Street",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "558600X205M9DZ4C1658",
+   "name": "EFG HERMES JORDAN"
+  },
+  "UBSIJOAXXXX": {
+   "address": "AL SHMEISANI",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "213800MJ9751NRH6NG24",
+   "name": "بنك الاتحاد"
+  }
+ },
+ "country": "JO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

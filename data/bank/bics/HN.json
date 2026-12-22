@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "ATTDHNTEXXX": {
+   "address": "Boulevard Centroamercia",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "2549009CPNKKWPFS1K25",
+   "name": "Banco Atlantida, S.A."
+  },
+  "BCCEHNTEXXX": {
+   "address": "Torre Lafise Colonia San Carlos",
+   "city": "TEGUCIGALPA MDC",
+   "country": "HN",
+   "lei": "9845008811AC5561D935",
+   "name": "BANCO LAFISE (HONDURAS) SOCIEDAD ANONIMA"
+  },
+  "BCEHHNTEXXX": {
+   "address": "Government Civic Center",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "254900QMCI6LEQBEQO09",
+   "name": "Banco Central De Honduras"
+  },
+  "BCIEHNTEXXX": {
+   "address": "Boulevard Suyapa",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "549300OLDAMXBPSHIC05",
+   "name": "Banco Centroamericano de Integración Económica"
+  },
+  "BCVOHNT2XXX": {
+   "address": "Col. Lomas del Guijarro",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "894500N62P5L0WYZYL90",
+   "name": "BOLSA CENTROAMERICANA DE VALORES SOCIEDAD ANONIMA"
+  },
+  "BGAHHNTEXXX": {
+   "address": "Interseccion Boulevard Suyapa y Centroamerica",
+   "city": "Tegcucigalpa",
+   "country": "HN",
+   "lei": "9845005E48F9DD5GBB20",
+   "name": "BANCO DAVIVIENDA HONDURAS SOCIEDAD ANONIMA"
+  },
+  "FCOHHNTEXXX": {
+   "address": "Edificio Plaza Victoria",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "54930047X6CM2K865O26",
+   "name": "Banco Financiera Comercial Hondureña S.A."
+  },
+  "HONAHNT2XXX": {
+   "address": "Boulevard Suyapa",
+   "city": "Tegucigalpa",
+   "country": "HN",
+   "lei": "549300AWRXSFSCNDQZ04",
+   "name": "BANCO DE HONDURAS S.A."
+  },
+  "PISAHNTEXXX": {
+   "address": "Blvd. José Antonio Peraza",
+   "city": "San Pedro Sula",
+   "country": "HN",
+   "lei": "98450077F43687DF1G79",
+   "name": "BANCO DEL PAIS, SOCIEDAD ANONIMA"
+  }
+ },
+ "country": "HN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

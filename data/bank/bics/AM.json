@@ -1,0 +1,133 @@
+{
+ "bics": {
+  "AGCAAM22XXX": {
+   "address": "82-84, Aram Str., 89, 99, 100 premises",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "529900XZRBMAJ6ZKAR24",
+   "name": "Ակբա բանկ"
+  },
+  "ANIKAM22XXX": {
+   "address": "13, Vardanants Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "253400UYVFB24M90T690",
+   "name": "\"ԱյԴի Բանկ\" Փակ Բաժնետիրական Ընկերություն"
+  },
+  "ARECAM22XXX": {
+   "address": "23/1 AMIRYAN STREET",
+   "city": "YEREVAN",
+   "country": "AM",
+   "lei": "549300V275C7ETUJVM61",
+   "name": "“ՀԱՅԷԿՈՆՈՄԲԱՆԿ” ԲԲԸ"
+  },
+  "ARMCAM22XXX": {
+   "address": "87, Buzand Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "253400B7Q2QAJ5ARLX57",
+   "name": "ԱՐԱՐԱՏԲԱՆԿ բաց բաժնետիրական ընկերություն"
+  },
+  "ARMIAM22XXX": {
+   "address": "2 Vazgen Sargsyan Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "254900J7SBC0UJ0GQF17",
+   "name": "''Ամերիաբանկ'' փակ բաժնետիրական ընկերություն"
+  },
+  "ARMJAM22XXX": {
+   "address": "33/3, Manandyan Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "25340077S9WKUJJ9YT95",
+   "name": "\"VTB Bank (Armenia)\" Closed Joint-Stock Company"
+  },
+  "ARMNAM22XXX": {
+   "address": "48, Nalbandyana Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "253400RZEK1TUV0K0G53",
+   "name": "\"ՀԱՅԲԻԶՆԵՍԲԱՆԿ\" փակ բաժնետիրական ընկերություն"
+  },
+  "AROJAM22XXX": {
+   "address": "Hanrapetutyan 39",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "254900OBUFUPPQXDX353",
+   "name": "\"ROQ CAPITAL\" OPEN JOINT STOCK COMPANY"
+  },
+  "ARSJAM22XXX": {
+   "address": "VAZGEN SARGSYAN STREET 10",
+   "city": "YEREVAN",
+   "country": "AM",
+   "lei": "549300B33RBJLBXW4P53",
+   "name": "\"ARMSWISSBANK\" CLOSED JOINT-STOCK COMPANY"
+  },
+  "ASHBAM22XXX": {
+   "address": "13, Grigor Lusavorich str.",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "254900OG0Z1I0PSMK779",
+   "name": "Արդշինբանկ"
+  },
+  "CBRAAM22XXX": {
+   "address": "6 V. Sargsyan",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "5299000H77JSW90G7935",
+   "name": "Central Bank of the Republic of Armenia"
+  },
+  "CDAMAM22XXX": {
+   "address": "Vazgen Sargsyan Street 26/1",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "253400ML866V3CRYT079",
+   "name": "Central Depository of Armenia\" Open Joint Stock Company"
+  },
+  "COVBAM22XXX": {
+   "address": "26/1 Vazgen Sargisyan Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "5493007B2FR3CCMU7O30",
+   "name": "Converse Bank"
+  },
+  "FCAOAM22XXX": {
+   "address": "32/6 G. Hovsepyan str., Nork-Marash",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "894500AD87D7G5EHKK27",
+   "name": "Fast Bank CJSC"
+  },
+  "HXLCAM22XXX": {
+   "address": "KORYUN ST. / BLD / 7 / APT. 2 KENTRON",
+   "city": "YEREVAN",
+   "country": "AM",
+   "lei": "254900SOYGAE39VJHE11",
+   "name": "«ՀԵՔՍԱԳՈՆ» ՍՊԸ"
+  },
+  "INJSAM22XXX": {
+   "address": "17, Tumanyana Street",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "2534005Q5PQAXQ1U1X49",
+   "name": "Акционерное общество закрытого типа \"ИНЕКОБАНК\""
+  },
+  "PRMLAM22XXX": {
+   "address": "44/2 Hanrapetutyan str.",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "25490023CL6FR7B8Z532",
+   "name": "Էվոկաբանկ ԲԲԸ"
+  },
+  "UNIJAM22XXX": {
+   "address": "Number 1-5, Number 53",
+   "city": "Yerevan",
+   "country": "AM",
+   "lei": "25490058DZOU0ONFQQ26",
+   "name": "UNIBANK OJSC"
+  }
+ },
+ "country": "AM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

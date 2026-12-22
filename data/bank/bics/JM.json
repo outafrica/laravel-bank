@@ -1,0 +1,175 @@
+{
+ "bics": {
+  "BAJAJMKNXXX": {
+   "address": "NETHERSOLE PLACE",
+   "city": "KINGSTON",
+   "country": "JM",
+   "lei": "213800X6Q4DV5P6GQY25",
+   "name": "BANK OF JAMAICA"
+  },
+  "BAVSJMK1XXX": {
+   "address": "15 St. Lucia Way",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "254900Z9W73B09K4IV14",
+   "name": "Barita Investments Limited"
+  },
+  "CITIJMK1XXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CUFMJMK1XXX": {
+   "address": "2A Manhattan Road",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300CCXXYMZ7EPU633",
+   "name": "CUMAX WEALTH MANAGEMENT LIMITED"
+  },
+  "FCIBJMKNXXX": {
+   "address": "53 Knutsford Boulevard",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300PO4FKG60O2CH52",
+   "name": "CIBC Caribbean Bank (Jamaica) Limited"
+  },
+  "FILBJMKNXXX": {
+   "address": "28-48 Barbados Avenue",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300NOT0MVDZ12LG12",
+   "name": "First Global Bank Limited"
+  },
+  "GKCMJMK2XXX": {
+   "address": "73 Harbour Street",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300VQGJYXZB2MLB61",
+   "name": "GK Capital Management Limited"
+  },
+  "JCCUJMK1XXX": {
+   "address": "2a Manhattan Road",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "254900SL0OQYMZ4B4134",
+   "name": "Jamaica Co-operative Credit Union League Limited"
+  },
+  "JMJAJMKNXXX": {
+   "address": "6-8 Grenada Way",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300Y1ER96P65SWW07",
+   "name": "JMMB BANK (JAMAICA) LIMITED"
+  },
+  "JMMBJMK1XXX": {
+   "address": "6 HAUGHTON TERRACE",
+   "city": "SAINT ANDREW",
+   "country": "JM",
+   "lei": "213800QZ3DCH7RYKTE53",
+   "name": "JAMAICA MONEY MARKET BROKERS LIMITED"
+  },
+  "JNBSJMKNXXX": {
+   "address": "2-4 CONSTANT SPRING ROAD",
+   "city": "KINGSTON",
+   "country": "JM",
+   "lei": "213800N9IIJR149KZ535",
+   "name": "JN BANK LIMITED"
+  },
+  "JNCBJMKXXXX": {
+   "address": "32 TRAFALGAR ROAD, KINGSTON 10",
+   "city": "KINGSTON",
+   "country": "JM",
+   "lei": "549300XR1SIQ5DT33R37",
+   "name": "National Commercial Bank Jamaica Limited"
+  },
+  "MAYNJMK1XXX": {
+   "address": "1 1/2 Oxford Road",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "254900P5P6Q0ROWFMH47",
+   "name": "Mayberry Investments Ltd"
+  },
+  "MFSFJMK2XXX": {
+   "address": "SHOP #2, TRADE CENTRE BUILDING",
+   "city": "KINGSTON",
+   "country": "JM",
+   "lei": "5493001UZ6277M9EU114",
+   "name": "MICRO-FINANCING SOLUTIONS (MFS) LIMITED"
+  },
+  "MTINJMK2XXX": {
+   "address": "Fairview, Montego Bay #1",
+   "city": "Montego Bay",
+   "country": "JM",
+   "lei": "549300R8BLR4RYNNB891",
+   "name": "M-TWENTYFOUR INVESTMENTS LIMITED"
+  },
+  "NCCMJMK1XXX": {
+   "address": "32 Trafalgar Road",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "89450072CZGIMINOFM14",
+   "name": "NCB Capital Markets Limited"
+  },
+  "NOSCJMKNXXX": {
+   "address": "Scotiabank Centre",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "5493005VYNLTKY87Y404",
+   "name": "The Bank of Nova Scotia Jamaica Ltd."
+  },
+  "PWELJMK1XXX": {
+   "address": "7 Haining Road",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300CHDT9P405T3N03",
+   "name": "Proven Wealth Limited"
+  },
+  "SCDMJMK1XXX": {
+   "address": "Scotiabank Centre",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "5493005VYNLTKY87Y404",
+   "name": "The Bank of Nova Scotia Jamaica Ltd."
+  },
+  "SCNJJMKNXXX": {
+   "address": "Corner Duke & Port Royal Streets",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300JK865OUJRKJV94",
+   "name": "SCOTIA INVESTMENTS JAMAICA LIMITED"
+  },
+  "STEGJMK1XXX": {
+   "address": "40 Knutsford Boulevard",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "254900V67PAYG9VPB120",
+   "name": "Sterling Asset Management Limited"
+  },
+  "STJPJMK2XXX": {
+   "address": "19 1/2 St. James Street",
+   "city": "Montego Bay",
+   "country": "JM",
+   "lei": "549300FQRD4U11UVEN40",
+   "name": "St. James Plaza Distributors Limited"
+  },
+  "TAREJMK2XXX": {
+   "address": "81 Main St, Santa Cruz",
+   "city": "Santa Cruz",
+   "country": "JM",
+   "lei": "894500CWOGC8TFUQNN07",
+   "name": "Tarcap Enterprises Limited"
+  },
+  "VMBSJMKNXXX": {
+   "address": "8-10 Duke Street",
+   "city": "Kingston",
+   "country": "JM",
+   "lei": "549300ML5OJYXMGRK437",
+   "name": "The Victoria Mutual Building Society"
+  }
+ },
+ "country": "JM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

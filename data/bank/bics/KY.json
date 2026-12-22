@@ -1,0 +1,721 @@
+{
+ "bics": {
+  "ABCBKYKXXXX": {
+   "address": "Harbour Place",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300LY6TO4QO4YFR78",
+   "name": "BANCO ABC BRASIL S.A."
+  },
+  "ABFKKYKYXXX": {
+   "address": "C/O MAPLES CORPORATE SERVICES LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800I2S1GU26ART714",
+   "name": "ABC FINANCIAL MARKETS"
+  },
+  "ABFTKYKYXXX": {
+   "address": "PO Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300LTZQGEAJRFIU65",
+   "name": "AB Financial Markets Ltd."
+  },
+  "ABKKKYKYXXX": {
+   "address": "Walkers Corporate Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "635400MBNDARMWEBWE14",
+   "name": "ABK Cayman Island Limited"
+  },
+  "ADCBKYKYXXX": {
+   "address": "C/O INTERTRUST CORPORATE SERVICES (CAYMAN) LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800X631GMJVFDYU82",
+   "name": "ADCB MARKETS (CAYMAN) LIMITED"
+  },
+  "ADSRKYK1XXX": {
+   "address": "C/O INTERTRUST CORPORATE SERVICES (CAYMAN) LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "54930036X3S7R5L4QS58",
+   "name": "VR ADVISORY SERVICES LTD"
+  },
+  "AFSAKYK2XXX": {
+   "address": "P. O. Box 10085, Citrus Grove, 106 Goring Avenue",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300CX0YOWPNTQ2Z70",
+   "name": "Apex Fund Services (Cayman) Ltd."
+  },
+  "ARBGKYK1XXX": {
+   "address": "C/O Maples Corporate Services",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "O1XJOLUR1WM26WDL7V31",
+   "name": "CC Arbitrage, Ltd."
+  },
+  "ARMUKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "6J362NQ5BHY6GDZGQ456",
+   "name": "Arrowgrass Master Fund Ltd"
+  },
+  "ARNBKYKYXXX": {
+   "address": "C.O MAPLES CORPORARE SERVICES LIMITED",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "213800ULJZJ62U8HD929",
+   "name": "ANB GLOBAL MARKETS LIMITED"
+  },
+  "ARRFKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493003NRAW20JNPN296",
+   "name": "Arete Macro Fund"
+  },
+  "ASFOKYK1XXX": {
+   "address": "PO Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "8EU8ZMZ2E88YR971GW85",
+   "name": "ASSET FUNDING COMPANY IV LIMITED"
+  },
+  "AUGMKYKYXXX": {
+   "address": "P.O. Box 309, Ugland House, South Church Street",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "549300N6A0CYKU82WG04",
+   "name": "AUDI GLOBAL MARKETS LTD"
+  },
+  "BBDEKYKYXXX": {
+   "address": "NUC CIDADE DE DEUS S/N",
+   "city": "OSASCO",
+   "country": "BR",
+   "lei": "549300CTUU1RFXHQJE44",
+   "name": "BANCO BRADESCO S.A."
+  },
+  "BBONKYKYXXX": {
+   "address": "AV RAJA GABAGLIA 1143",
+   "city": "BELO HORIZONTE",
+   "country": "BR",
+   "lei": "549300UGXBLRF0KTKG41",
+   "name": "BANCO BS2 S.A."
+  },
+  "BCMRKYK1XXX": {
+   "address": "PASEO DE LA REFORMA 510",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300WIWQK5Q9MCUN92",
+   "name": "BBVA MEXICO SA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO BBVA MEXICO"
+  },
+  "BCXPKYKYXXX": {
+   "address": "C/O Harney Westwood & Riegels",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300QLBJA7LAIPED59",
+   "name": "Banco XP S.A."
+  },
+  "BESBKYKYXXX": {
+   "address": "HARBOUR PLACE 103 - SOUTH CHURCH ST. 5TH FLOOR",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493007FZINA577Q1Q53",
+   "name": "HAITONG BANCO DE INVESTIMENTO DO BRASIL S.A. - GRAND CAYMAN"
+  },
+  "BGOSKYKYXXX": {
+   "address": "C/O Cainvest Bank And Trust Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "FY6H55HKZCD6H09Z1Q81",
+   "name": "BANCO GENERAL (OVERSEAS), INC."
+  },
+  "BICBKYKYXXX": {
+   "address": "P.O. Box 1353",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "254900888UCSAN4N4Q57",
+   "name": "Bank Of China (Brasil) Banco Múltiplo S/A"
+  },
+  "BKCHKYKYXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BLOMKYKYXXX": {
+   "address": "190 Elgin Avenue",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "5493008ZZTG8ME51CI07",
+   "name": "BLOM SPV Ltd."
+  },
+  "BMRIKYKYXXX": {
+   "address": "Plaza Mandiri",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300RSKQN4Z5ZSGH94",
+   "name": "PT. Bank Mandiri (Persero) Tbk."
+  },
+  "BNCEKYKXXXX": {
+   "address": "PERIFERICO SUR 4333",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BL6VG3DH44",
+   "name": "BANCO NACIONAL DE COMERCIO EXTERIOR SNC"
+  },
+  "BNTBKYKYXXX": {
+   "address": "P.O. Box 705",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300MTQSPU91FZ6432",
+   "name": "BUTTERFIELD BANK (CAYMAN) LIMITED"
+  },
+  "BORIKYKYXXX": {
+   "address": "SP, situada na Rua Porto Uniao, n° 295, Brooklin Paulista",
+   "city": "sao paulo",
+   "country": "BR",
+   "lei": "8945002M2OUB2W5CAA54",
+   "name": "Banco Original S.A."
+  },
+  "BPABKYKGXXX": {
+   "address": "C/O Cainvest Bank abd Trust Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "2549002JHJ73KGETOK78",
+   "name": "Banco BTG Pactual S.A. Cayman Branch"
+  },
+  "BRASKYKYXXX": {
+   "address": "Q SAUN QUADRA 5 BLOCO B TORRE I, II, III",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "QE0Q0253K88YAGNPE356",
+   "name": "BANCO DO BRASIL SA"
+  },
+  "BRGSKYK1XXX": {
+   "address": "R CAPITAO MONTANHA",
+   "city": "PORTO ALEGRE",
+   "country": "BR",
+   "lei": "254900W2BN097WLYIM20",
+   "name": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA"
+  },
+  "BRINKYKXXXX": {
+   "address": "JL, Jend Sudirman Kav 44-46",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900HB6S4B12GBNP64",
+   "name": "Bank Rakyat Indonesia (Persero) Tbk, PT"
+  },
+  "BSBSKYKYXXX": {
+   "address": "103 South Church Street",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "25490050R7G2DGHI2N35",
+   "name": "BANCO SOFISA S.A CAYMAN BRANCH"
+  },
+  "BSCHKYKXXXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK, NO, 2041",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300D1H731B30TSI43",
+   "name": "BANCO SANTANDER (BRASIL) S.A."
+  },
+  "BSUIKYK1XXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "969500TJ5KRTCJQWXH05",
+   "name": "CREDIT AGRICOLE SA"
+  },
+  "CAHLKYK1XXX": {
+   "address": "C/O Intertrust Corporate Services (Cayman) Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "54930056FRYJ09RBO718",
+   "name": "3 Capital Holdings Ltd."
+  },
+  "CAUYKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "UNNSMVDGOK7RJKJZAU82",
+   "name": "GS Capital Funding Ltd"
+  },
+  "CAYIKYKYXXX": {
+   "address": "P. O. Box 2633",
+   "city": "Grand Cayman",
+   "country": "KY",
+   "lei": "213800QALON78XPT6322",
+   "name": "IRACE Digital Bank KY Ltd."
+  },
+  "CGRVKYK1XXX": {
+   "address": "PO BOX 309, UGLAND HOUSE",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "P5XEQYFJP74DYQX88M80",
+   "name": "CAPULA GLOBAL RELATIVE VALUE MASTER FUND LIMITED"
+  },
+  "CIBCKYKCXXX": {
+   "address": "PO Box 694",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493002EKOE9KVGSIG38",
+   "name": "CIBC Caribbean Bank and Trust Company (Cayman) Limited"
+  },
+  "CITCKYKYXXX": {
+   "address": "C/O CITCO TRUSTEES (CAYMAN) LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "254900602WOIDVUFDP09",
+   "name": "CITCO BANK AND TRUST COMPANY LIMITED"
+  },
+  "COBAKYKXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COBVKYKYXXX": {
+   "address": "P. O. Box 2382, Monaco Towers, 11 Dr. Roy's Drive",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "549300HZ0QH0BYNUF136",
+   "name": "CIBC Cayman Bank Limited"
+  },
+  "CPNTKYK2XXX": {
+   "address": "P.O. BOX 2510",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800VHZWBPB7NRJV20",
+   "name": "AP CAPITAL INVESTMENT LIMITED"
+  },
+  "CRVMKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "K6TGFVR08V0ZMUN5Y834",
+   "name": "CORNWALL INVESTMENTS LIMITED"
+  },
+  "CSIXKYKYXXX": {
+   "address": "Harbour Place",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "2549006795IEBDHHWM56",
+   "name": "Banco C6 S.A."
+  },
+  "CTRRKYK1XXX": {
+   "address": "C/O MAPLES CORPORATE SERVICES LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "29C7VLB4JHJG5S6I8Q07",
+   "name": "CAPULA TAIL RISK MASTER FUND LIMITED"
+  },
+  "DAYCKYKYXXX": {
+   "address": "Harbour Place",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "254900KZYBMWA8RUDL04",
+   "name": "Banco Daycoval S.A."
+  },
+  "DEUTKYKXXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DLCLKYKYXXX": {
+   "address": "c/o MAPLES CORPORATE SERVICES LIMITED, P. O. Box 309, Ugland House, South Church Street",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "529900D15DJKVN3RCO35",
+   "name": "DLocal Limited"
+  },
+  "DORVKYK1XXX": {
+   "address": "Ugland House",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "254900R778EUIT97AM37",
+   "name": "Double River Investments Limited"
+  },
+  "EBILKYKYXXX": {
+   "address": "C/O MAPLES CORPORATE SERVICES LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800U3E43JJDXJB778",
+   "name": "EMIRATES NBD GLOBAL MARKETS LLC"
+  },
+  "ECAAKYK2XXX": {
+   "address": "190 Elgin Avenue",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300OWD7I6F3PCJT62",
+   "name": "EAST COAST ASSET MANAGEMENT SEZC"
+  },
+  "EFGBKYKYXXX": {
+   "address": "BLEICHERWEG 8",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300TBS2M2ML45V909",
+   "name": "EFG BANK AG"
+  },
+  "ELCSKYK1XXX": {
+   "address": "C/O Intertrust Corporate Services (Cayman) Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493002GERPWEIRMCT61",
+   "name": "K2 EMSO LIQUID EMERGING MARKET OPPORTUNITIES MASTER FUND LTD."
+  },
+  "ELTNKYKYXXX": {
+   "address": "C/O Maples Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "1YTX3EVB2EG3PFFYOI09",
+   "name": "ELLIOTT INTERNATIONAL, L.P."
+  },
+  "EOMFKYK1XXX": {
+   "address": "C/O GENESIS TRUST & CORPORATE SERVICES LTD",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800FAC3RJ7V6Z1B20",
+   "name": "EVERETT OPPORTUNITIES MASTER FUND LP"
+  },
+  "EPMFKYKYXXX": {
+   "address": "C/O Walkers Corporate Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300APE0JGFJ9JMB36",
+   "name": "ExodusPoint Partners Master Fund, LP"
+  },
+  "FEMFKYK1XXX": {
+   "address": "C/O M&C Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "NE1PHO9ND2IW0GH2HN70",
+   "name": "FEROX MASTER FUND LIMITED"
+  },
+  "FIBIKYKYXXX": {
+   "address": "C/O CAINVEST BANK AND TRUST LIMITED",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "254900MQL67Z1YWJIC64",
+   "name": "BANCO FIBRA S.A. GRAND CAYMAN ISLAND BRANCH"
+  },
+  "GIMKKYKYXXX": {
+   "address": "C/O Maples Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5586001MFRGV0XD2SB47",
+   "name": "GIB Markets Limited"
+  },
+  "GLEEKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300UTDV8OSFRQYR06",
+   "name": "GOLDMAN SACHS GLOBAL SERVICES II LIMITED"
+  },
+  "GLSVKYK1XXX": {
+   "address": "PO Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300CO6TF8VF5OQZ16",
+   "name": "Goldman Sachs Global Services I Limited"
+  },
+  "GSIDKYK1XXX": {
+   "address": "P.O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493006LF5WTZ4268C56",
+   "name": "GOLDMAN SACHS RE INVESTMENTS HOLDINGS LIMITED"
+  },
+  "GULFKYK1XXX": {
+   "address": "AI-Dowali Building",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "558600JW2XPMLG97TV14",
+   "name": "Gulf International Bank B.S.C"
+  },
+  "GULFKYK2XXX": {
+   "address": "C/O Maples Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "55860046PU23E9MJG761",
+   "name": "GIB KSA Markets Limited"
+  },
+  "HBMFKYK1XXX": {
+   "address": "Willow House, Cricket Square, P. O. Box 10008",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "FEJVAWZKM2TUOXDMG690",
+   "name": "HBK MASTER FUND L.P."
+  },
+  "HELHKYK1XXX": {
+   "address": "P.O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300X5CGPF2D5OD320",
+   "name": "Henderson UK Equity Long Short Fund Limited"
+  },
+  "HIINKYK1XXX": {
+   "address": "Ugland House, South Church Street",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "GHB2MWKUGMC6CJY68K02",
+   "name": "Hilltop Investments Limited"
+  },
+  "HOFUKYK1XXX": {
+   "address": "P. O. Box 309, Ugland House, South Church Street",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "918BV8K2HQ7BO3PKY750",
+   "name": "Horizon Fund"
+  },
+  "IDVLKYKYXXX": {
+   "address": "PO 1353",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "549300GESKRJF6ZG5975",
+   "name": "Banco Voiter S.A"
+  },
+  "INVCKYKYXXX": {
+   "address": "P. O. Box 1111, Century Yard, Cricket Square",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "5493005VWKQH100PX433",
+   "name": "INVESTCORP TRADING LIMITED"
+  },
+  "JDMMKYKYXXX": {
+   "address": "P.O. Box 309, Ugland House, South Church Street",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "549300HVTWB0GJZ16V92",
+   "name": "JD.com, Inc."
+  },
+  "JLLLKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300PVTTOLMNI0GA40",
+   "name": "JLQ LLC"
+  },
+  "KMRAKYKYXXX": {
+   "address": "C/O MAPLESFS LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800NU93V2TQZQTV61",
+   "name": "KIMERA LIMITED"
+  },
+  "LIFDKYKYXXX": {
+   "address": "One Nexus Way",
+   "city": "Camana Bay, Grand Cayman",
+   "country": "KY",
+   "lei": "549300DV4DLC540WV917",
+   "name": "Licania Fund Ltd."
+  },
+  "LIJFKYK1XXX": {
+   "address": "C/O WALKERS CORPORATE LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800NHXXULT15OMC15",
+   "name": "LIM JAPAN EVENT FUND"
+  },
+  "LJMFKYK1XXX": {
+   "address": "C/O WALKERS CORPORATE LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800NC6RIJUZNF1D59",
+   "name": "LIM JAPAN EVENT MASTER FUND"
+  },
+  "MLBCKYKXXXX": {
+   "address": "P.O Box 1164",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "ZXTNNR37O4UOIGYDYY55",
+   "name": "MERRILL LYNCH BANK AND TRUST COMPANY (CAYMAN) LIMITED"
+  },
+  "MMCLKYKYXXX": {
+   "address": "PO Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300KHUXLS6Q30KT26",
+   "name": "Mizuho Markets Cayman LP"
+  },
+  "NBADKYKYXXX": {
+   "address": "C/O MAPLES CORPORATE SERVICES LIMITED",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800YEFD6DCPNNUK73",
+   "name": "FAB GLOBAL MARKETS (CAYMAN) LIMITED"
+  },
+  "NBFUKYKYXXX": {
+   "address": "c/o HARNEYS FIDUCIARY (CAYMAN) LIMITED",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300KYQM9VZAD08L54",
+   "name": "NBF Markets (Cayman) Limited"
+  },
+  "NBGCKYKYXXX": {
+   "address": "C/O Walkers Corporate Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300W5TZYJLCBU2T30",
+   "name": "NBK GDM (CAYMANS) LIMITED"
+  },
+  "NOSCKYKXXXX": {
+   "address": "18 Forum Lane",
+   "city": "Camana Bay",
+   "country": "KY",
+   "lei": "549300S1SYQJL97KAF87",
+   "name": "Scotiabank & Trust (Cayman) Ltd"
+  },
+  "PARHKYK1XXX": {
+   "address": "Sussex House",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "254900U2M6T2U3RA9E06",
+   "name": "Parhelion, Ltd."
+  },
+  "PBBRKYKYXXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK 1830",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300B3S9ENN2P5WM84",
+   "name": "BANCO PINE S/A"
+  },
+  "QNBAKYKYXXX": {
+   "address": "PO Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300UUFXSNDNQ6CC59",
+   "name": "QNB (DERIVATIVES) LIMITED"
+  },
+  "ROYCKYKYXXX": {
+   "address": "Royal Bank House",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300ZJ3TRNYZ63TS23",
+   "name": "RBC ROYAL BANK (CAYMAN) LIMITED"
+  },
+  "SAFRKYKYXXX": {
+   "address": "AV PAULISTA 2100",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "OWKQKLHXA6FSY7WZIY02",
+   "name": "BANCO SAFRA S A"
+  },
+  "SHECKYK1XXX": {
+   "address": "SUITE # 10, 2ND FLOOR, JACK & JILL BUILDING",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800R62T72K1N8TS35",
+   "name": "SHORELINE SECURITIES CORP."
+  },
+  "SICOKYKYXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "SMECKYK1XXX": {
+   "address": "P.O. Box 309, Ugland house, South Church Street",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "549300677ETU3TB33512",
+   "name": "SUNSET MESA FUND, LTD."
+  },
+  "SMFAKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493009HN53YN9OU8R24",
+   "name": "Squarepoint Master Fund Limited"
+  },
+  "SRPAKYK1XXX": {
+   "address": "P. O. Box 309",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300TY16GTNTOY0411",
+   "name": "Goldman Sachs Structured Products (Asia) Limited"
+  },
+  "SSCTKYK1XXX": {
+   "address": "1 Nexus Way, Suite #5203, Heliconia Courtyard",
+   "city": "Camana Bay",
+   "country": "KY",
+   "lei": "549300SRT3ET25W0WR75",
+   "name": "State Street Cayman Trust Company, Ltd."
+  },
+  "STIRKYK1XXX": {
+   "address": "ZEPHYR HOUSE 122",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300N4MN7QR0K4RO63",
+   "name": "TIR (Holdings) Limited"
+  },
+  "SUBRKYKYXXX": {
+   "address": "AVENIDA PAULISTA, 37",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300SMG06YR6LAWP96",
+   "name": "BANCO SUMITOMO MITSUI BRASILEIRO S A"
+  },
+  "SWEDKYK1XXX": {
+   "address": "C/O Swedbank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "M312WZV08Y7LYUC71685",
+   "name": "Swedbank AB"
+  },
+  "SYMFKYK1XXX": {
+   "address": "C/O Maples Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "5493008P9DJX0WNGA303",
+   "name": "Symmetry Master Fund Limited"
+  },
+  "TDGFKYK1XXX": {
+   "address": "C/O Campbell Corporate Services Limited",
+   "city": "George Town",
+   "country": "KY",
+   "lei": "549300IGYI0G23DXNH83",
+   "name": "TECH DATA GLOBAL FINANCE L.P."
+  },
+  "UBSWKYKYXXX": {
+   "address": "P. O. Box 852",
+   "city": "Grand Cayman",
+   "country": "KY",
+   "lei": "549300E78YO4UPWUBK86",
+   "name": "MUFG Alternative Fund Services (Cayman) Limited"
+  },
+  "VBTBKYKYXXX": {
+   "address": "PO Box 454, The Harbour Centre, 42 North Church Street",
+   "city": "George Town, Grand Cayman",
+   "country": "KY",
+   "lei": "549300EY33JZQC14T048",
+   "name": "VBT BANK & TRUST, LTD."
+  },
+  "VZCRKYKYXXX": {
+   "address": "Ave Alameda Edif Venezolano De Credito",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "2549000VZJASQT1J2W80",
+   "name": "VENEZOLANO DE CREDITO, S.A. BANCO UNIVERSAL"
+  },
+  "WAMCKYK1XXX": {
+   "address": "89 Nexus Way",
+   "city": "Camana Bay",
+   "country": "KY",
+   "lei": "549300BMTROG2VHYEV26",
+   "name": "WIM ASSET MANAGEMENT (CAYMAN) LTD."
+  }
+ },
+ "country": "KY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

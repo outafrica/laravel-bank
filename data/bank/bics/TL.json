@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "ANZBTLDIXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "BCTLTLDIXXX": {
+   "address": "AVENIDA XAVIER DO AMARAL",
+   "city": "DILI",
+   "country": "TL",
+   "lei": "549300SJ7CE6KN8F1Q37",
+   "name": "BANCO CENTRAL DE TIMOR-LESTE"
+  },
+  "BRINTLDDXXX": {
+   "address": "JL, Jend Sudirman Kav 44-46",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900HB6S4B12GBNP64",
+   "name": "Bank Rakyat Indonesia (Persero) Tbk, PT"
+  },
+  "CGDITLDIXXX": {
+   "address": "AVENIDA JOÃO XXI, Nº 63",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "TO822O0VT80V06K0FH57",
+   "name": "CAIXA GERAL DE DEPÓSITOS S.A."
+  }
+ },
+ "country": "TL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

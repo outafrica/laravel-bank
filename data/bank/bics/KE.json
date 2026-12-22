@@ -1,0 +1,350 @@
+{
+ "bics": {
+  "ABCLKENAXXX": {
+   "address": "P.O BOX 38610",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800LMZUA4SYKUZ262",
+   "name": "AFRICAN BANKING CORPORATION LIMITED"
+  },
+  "ABNGKENAXXX": {
+   "address": "CITY HALL WAY , , BUILDING: TRANSNATIONAL PLAZA",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "98450000361LA95C3A31",
+   "name": "ACCESS BANK (KENYA) PUBLIC LIMITED COMPANY"
+  },
+  "AFDBKEN1XXX": {
+   "address": "24TH FLOOR, CCIA BUILDING",
+   "city": "ABIDJAN",
+   "country": "CI",
+   "lei": "549300LNCLMO3ITVCU07",
+   "name": "AFRICAN DEVELOPMENT BANK"
+  },
+  "AFRIKENXXXX": {
+   "address": "P.O. Box 69562",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "6354006KNDDHIBAIZQ52",
+   "name": "BANK OF AFRICA KENYA LIMITED"
+  },
+  "BARBKENAXXX": {
+   "address": "90 MUTHITHI, BUILDING",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "2549003ZJNX6MDMSX187",
+   "name": "BANK OF BARODA (KENYA) LIMITED"
+  },
+  "BARCKENXXXX": {
+   "address": "Barclays Westend Building",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "2138006PDDMTP3WDX242",
+   "name": "Absa Bank Kenya PLC"
+  },
+  "BATSKEN1XXX": {
+   "address": "NO. 8, LIKONI ROAD",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800KAK8V384P1G580",
+   "name": "BRITISH AMERICAN TOBACCO KENYA PLC"
+  },
+  "BKIDKENAXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "CBAFKENXXXX": {
+   "address": "Mara and Ragati Rd",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "549300Q0QU26D7ZQ8N78",
+   "name": "NCBA BANK KENYA PLC"
+  },
+  "CBKEKENXXXX": {
+   "address": "CENTRAL BANK OF KENYA BUILDING",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "25490039BSO2ZF8JZ448",
+   "name": "CENTRAL BANK OF KENYA"
+  },
+  "CHFIKENXXXX": {
+   "address": "P.O BOX 18263 G.P.O NAIROBI",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "254900TF4XAJU1QUP670",
+   "name": "CHOICE MICROFINANCE BANK LIMITED"
+  },
+  "CITIKENAXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CONKKENAXXX": {
+   "address": "P.O BOX 40111",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "984500AAC1A50664EA86",
+   "name": "CONSOLIDATED BANK OF KENYA LIMITED"
+  },
+  "CRBTKENAXXX": {
+   "address": "WAIYAKI WAY, BUILDING: L.R NO. 1870/X/45",
+   "city": "WESTLANDS DISTRICT",
+   "country": "KE",
+   "lei": "894500HJL3KGT9JVXV84",
+   "name": "CREDIT BANK PLC"
+  },
+  "DEVKKENAXXX": {
+   "address": "FINANCE HOUSE, LOITA STREET",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "984500KF379BB1D06211",
+   "name": "DEVELOPMENT BANK OF KENYA LIMITED"
+  },
+  "DTKEKENAXXX": {
+   "address": "L.R No. 209/15663",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900X8NL84X4ONBP19",
+   "name": "Diamond Trust Bank Kenya Limited"
+  },
+  "DUIBKENAXXX": {
+   "address": "JUNCTION OF BUNYALA / LOWER HILL ROAD",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "254900WH9BDCGMKFVW46",
+   "name": "DIB BANK KENYA LIMITED"
+  },
+  "DYBRKEN1XXX": {
+   "address": "7th Floor",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900885O8EZ60NJ250",
+   "name": "DYER AND BLAIR INVESTMENT BANK LIMITED"
+  },
+  "EADBKEN1XXX": {
+   "address": "4 Nile Avenue, EADB Building",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "894500E3HXI81E315894",
+   "name": "East African Development Bank"
+  },
+  "ECOCKENAXXX": {
+   "address": "FORTIS OFFICE PARK",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "254900MVTR0ROBX07I72",
+   "name": "ECOBANK KENYA LIMITED"
+  },
+  "EFHKKEN1XXX": {
+   "address": "P.O Box 349 Parklands",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "2549004X9TN4AX1F5C38",
+   "name": "EFG HERMES KENYA LIMITED"
+  },
+  "EQBLKENAXXX": {
+   "address": "HOSPITAL ROAD, UPPER HILL",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "2549004UU5YYSKKYY479",
+   "name": "Equity Bank (Kenya) Limited"
+  },
+  "FABLKENAXXX": {
+   "address": "Family Bank Towers,",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "894500XCOCDK5Y3JBI11",
+   "name": "FAMILY BANK LIMITED"
+  },
+  "FASRKEN1XXX": {
+   "address": "P.O Box 45236",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900X6Q4JPOE810F42",
+   "name": "FAIDA INVESTMENT BANK LIMITED"
+  },
+  "FAUMKENAXXX": {
+   "address": "P.O Box 60240",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900546DTVV2038Z05",
+   "name": "FAULU MICROFINANCE BANK LIMITED"
+  },
+  "GAFRKENAXXX": {
+   "address": "BUILDING: GEMINIA INSURANCE PLAZA",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "254900HMCSYV1XUOLH30",
+   "name": "GULF AFRICAN BANK LIMITED"
+  },
+  "GTBIKENAXXX": {
+   "address": "P. O. Box 20613",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "2549006KK7LTI9G87P64",
+   "name": "Guaranty Trust Bank (Kenya) Ltd."
+  },
+  "GUARKENAXXX": {
+   "address": "P. O. Box 67437",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900T7HDMCG41SVI07",
+   "name": "Guardian Bank Ltd"
+  },
+  "HBZUKENAXXX": {
+   "address": "WEINBERGSTRASSE 59",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "2138004YBSJVUUIRA750",
+   "name": "HABIB BANK AG ZÜRICH"
+  },
+  "HFCOKENAXXX": {
+   "address": "Rehani House",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "9845004489BCWD009415",
+   "name": "HFCB LIMITED"
+  },
+  "IFCBKENAXXX": {
+   "address": "FCB MIHRAB BUILDING, PLOT NO. 1/1339",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "98450071A46373DYB917",
+   "name": "PREMIER BANK KENYA LIMITED"
+  },
+  "IMBLKENAXXX": {
+   "address": "P.O. BOX 30238, 1 PARK AVENUE, LR NO 209/21705",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800BIHR6TUQE4PB80",
+   "name": "I & M BANK LIMITED"
+  },
+  "KCBLKENXXXX": {
+   "address": "Moi Avenue",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900R1865V3E1ESD47",
+   "name": "KCB Bank Kenya Limited"
+  },
+  "KCEAKEN1XXX": {
+   "address": "PLOT LR. NO. 209/74/12, ORBIT PLACE",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800VII71629XRFF21",
+   "name": "KESTREL CAPITAL (EAST AFRICA) LIMITED"
+  },
+  "KCOOKENAXXX": {
+   "address": "P.O Box 48231",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900MXIMX8BQIGRM72",
+   "name": "THE CO-OPERATIVE BANK OF KENYA LIMITED"
+  },
+  "MIEKKENAXXX": {
+   "address": "MEBANK TOWER, JAKAYA KIKWETE ROAD",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "894500C4CQMJAC2R9P56",
+   "name": "MIDDLE EAST BANK KENYA LIMITED"
+  },
+  "MORBKENAXXX": {
+   "address": "KOINANGE STREET",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "254900W82NM2KYOD5S62",
+   "name": "M-ORIENTAL BANK LIMITED"
+  },
+  "NBKEKENXXXX": {
+   "address": "National Bank Building, Harambee Avenue P.O Box 72866-00200",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "98450017E0010D4B7E04",
+   "name": "NATIONAL BANK OF KENYA LIMITED"
+  },
+  "PAUTKENAXXX": {
+   "address": "P.O. Box 14001",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "254900OM76OCATA76D49",
+   "name": "Paramount Bank Limited"
+  },
+  "PRIEKENXXXX": {
+   "address": "L.R. 209/8890",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "549300Z7QC1FFRWQJR77",
+   "name": "Prime Bank Limited"
+  },
+  "RECYKEN1XXX": {
+   "address": "P.O BOX 3085 G.P.O NAIROBI",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "549300ADDUNZYPHT6496",
+   "name": "RENAISSANCE CAPITAL (KENYA) LIMITED"
+  },
+  "SBICKENXXXX": {
+   "address": "PO Box 30550",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "549300BEL47N4GGJM871",
+   "name": "Stanbic Bank Kenya Limited"
+  },
+  "SBMKKENAXXX": {
+   "address": "Riverside Mews",
+   "city": "Nairobi",
+   "country": "KE",
+   "lei": "2549000AVPAJ4T852T92",
+   "name": "SBM BANK (KENYA) LIMITED"
+  },
+  "SCBLKENXXXX": {
+   "address": "PO BOX 30003",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "549300RBHWW5EJIRG629",
+   "name": "STANDARD CHARTERED BANK KENYA LIMITED"
+  },
+  "SFARKENAXXX": {
+   "address": "Safaricom House, Waiyaki Way",
+   "city": "Westlands",
+   "country": "KE",
+   "lei": "984500A80B648A7B9717",
+   "name": "Safaricom PLC"
+  },
+  "SIDNKENAXXX": {
+   "address": "K-REP CENTER, KILIMANI",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800HQC9ZOHLR4G518",
+   "name": "SIDIAN BANK LIMITED"
+  },
+  "STSKKEN1XXX": {
+   "address": "KENYATTA AVENUE, BUILDING: PLOT NO 209/8287",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "549300QXLA6LSHVXQR44",
+   "name": "STANDARD INVESTMENT BANK LIMITED"
+  },
+  "UNAFKENAXXX": {
+   "address": "P.O BOX 34154",
+   "city": "WESTLANDS",
+   "country": "KE",
+   "lei": "549300FPV2EZMK6VYP96",
+   "name": "UBA KENYA BANK LIMITED"
+  },
+  "VICMKENAXXX": {
+   "address": "P.O.BOX 41114, VICTORIA TOWERS",
+   "city": "NAIROBI",
+   "country": "KE",
+   "lei": "213800Y98VED3KSXX710",
+   "name": "VICTORIA COMMERCIAL BANK PUBLIC LIMITED COMPANY"
+  }
+ },
+ "country": "KE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

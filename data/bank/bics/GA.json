@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "AFGGGALXXXX": {
+   "address": "714, AVENUE DU COLONEL PARANT",
+   "city": "LIBREVILLE",
+   "country": "GA",
+   "lei": "2138009RSHBBFY9NQA62",
+   "name": "BANQUE INTERNATIONALE POUR LE COMMERCE ET L'INDUSTRIE DU GABON"
+  },
+  "CITIGALXXXX": {
+   "address": "Boulevard Quaben 810 Rue Kringer",
+   "city": "Libreville",
+   "country": "GA",
+   "lei": "549300VCGUSH7TB4IS76",
+   "name": "Citibank Gabon SA"
+  },
+  "CORIGALIXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  }
+ },
+ "country": "GA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

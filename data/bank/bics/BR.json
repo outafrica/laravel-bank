@@ -1,0 +1,854 @@
+{
+ "bics": {
+  "AAGEBRSBXXX": {
+   "address": "AL SANTOS 2159",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "8945005GB9G2YJ96R762",
+   "name": "ASA ASSET MANAGEMENT LTDA"
+  },
+  "ABCBBRSPXXX": {
+   "address": "Rua Tenente Negrao, 100",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300K1V1WOTCGNSI96",
+   "name": "BANCO ABC BRASIL S.A."
+  },
+  "ABNABRSPXXX": {
+   "address": "Rua Fidencio Ramos",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900C8AHNB9PNIWL19",
+   "name": "BANCO ABN AMRO CLEARING S.A."
+  },
+  "ACUVBRS2XXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK, 1309",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900V3J2UI0K109T28",
+   "name": "AGORA CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A."
+  },
+  "AMABBRABXXX": {
+   "address": "AV PRESIDENTE VARGAS 800",
+   "city": "BELEM",
+   "country": "BR",
+   "lei": "98450043AFEBE904C840",
+   "name": "BANCO DA AMAZONIA SA"
+  },
+  "ANBRBRS2XXX": {
+   "address": "Avenida Faria Lima, 2179",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "2549005RR568P6TRQZ24",
+   "name": "BANCO ANDBANK (BRASIL) S.A."
+  },
+  "ARBBBRRJXXX": {
+   "address": "Avenida Niemeyer 2",
+   "city": "Rio de Janeiro",
+   "country": "BR",
+   "lei": "254900AVN2AK2AJFT302",
+   "name": "Banco Arbi S.A."
+  },
+  "ATVABRRJXXX": {
+   "address": "R Surubim 373",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "2549009KXVL256RSXX58",
+   "name": "ATIVA INVESTIMENTOS S/A CORRETORA DE TITULOS, CAMBIO E VALORES"
+  },
+  "AVSDBRS2XXX": {
+   "address": "R MARIA CAROLINA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "984500B799VDD9959D06",
+   "name": "AVENUE SECURITIES BANCO DE INVESTIMENTO S.A"
+  },
+  "BAGBBRSPXXX": {
+   "address": "Avenida Brigadeiro Faria Lima, No. 3900",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900S14V1Z7TZ06Z37",
+   "name": "Banco Credit Agricole Brasil S.A."
+  },
+  "BAVOBRSPXXX": {
+   "address": "AV DAS NACOES UNIDAS 14171",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "X2EUTZGMHS8RBQFIUS93",
+   "name": "BANCO VOTORANTIM S.A."
+  },
+  "BBDCBRS1XXX": {
+   "address": "Avenida Presidente Juscelino Kubitschek",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900PMNQLDJHII5239",
+   "name": "Bradesco SA Corretora de Títulos e Valores Mobiliários"
+  },
+  "BBDEBRSPXXX": {
+   "address": "NUC CIDADE DE DEUS S/N",
+   "city": "OSASCO",
+   "country": "BR",
+   "lei": "549300CTUU1RFXHQJE44",
+   "name": "BANCO BRADESCO S.A."
+  },
+  "BBINBRRJXXX": {
+   "address": "290 R EWERTON VISCO",
+   "city": "SALVADOR",
+   "country": "BR",
+   "lei": "TQFFKDBY0PPZVC5WE666",
+   "name": "BANCO BOCOM BBM S.A."
+  },
+  "BBMFBRSPXXX": {
+   "address": "R Joao Bricola, 59",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900KCXLJ5ZDC65K89",
+   "name": "BANCO B3 S.A."
+  },
+  "BBONBRSPXXX": {
+   "address": "AV RAJA GABAGLIA 1143",
+   "city": "BELO HORIZONTE",
+   "country": "BR",
+   "lei": "549300UGXBLRF0KTKG41",
+   "name": "BANCO BS2 S.A."
+  },
+  "BBVABRSPXXX": {
+   "address": "Av. Brig. Faria Lima, 4221 - 8º andar - Itaim Bibi",
+   "city": "São Paulo",
+   "country": "BR",
+   "lei": "959800XEQX65QVEGM339",
+   "name": "BBVA BRASIL BANCO DE INVESTIMENTO S.A."
+  },
+  "BCBRBRDFXXX": {
+   "address": "LOC EDIFICIO SEDE QD 3",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "AALGVYK6RWPEUC46UZ70",
+   "name": "BANCO CENTRAL DO BRASIL"
+  },
+  "BCIIBRSPXXX": {
+   "address": "287 EDIF SANTA CATARINA ANDAR 12 283 AV PAULISTA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300PE56BQM0D8FL40",
+   "name": "State Street Brasil S.A - Banco Comercial"
+  },
+  "BCITBRSPXXX": {
+   "address": "AVENIDA PRESIDENTE JUSCELINO KUBITSCHEK, 1327",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "213800CBOERFQH934Q10",
+   "name": "INTESA SANPAOLO BRASIL S.A. - BANCO MULTIPLO"
+  },
+  "BCMOBRS2XXX": {
+   "address": "Avenida Queiroz Filho 1700 BLOCO A CONJ 305",
+   "city": "São Paulo",
+   "country": "BR",
+   "lei": "9845006A7FC3911B8209",
+   "name": "BPY CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A."
+  },
+  "BCSIBRRSXXX": {
+   "address": "AV ASSIS BRAZIL,3940",
+   "city": "PORTO ALEGRE",
+   "country": "BR",
+   "lei": "213800I3REPPXE1XZ437",
+   "name": "BANCO COOPERATIVO SICREDI S.A."
+  },
+  "BCXPBRSPXXX": {
+   "address": "PR BOTAFOGO, 501",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "549300EFKGH6INYXWY64",
+   "name": "BANCO XP S.A"
+  },
+  "BDMGBRRBXXX": {
+   "address": "Rua Da Bahia 1600",
+   "city": "BELO HORIZONTE",
+   "country": "BR",
+   "lei": "5493009E7XP3JKNWEH27",
+   "name": "BANCO DE DESENVOLVIMENTO DE MINAS GERAIS S.A. - BDMG"
+  },
+  "BEPABRABXXX": {
+   "address": "AV PRESIDENTE VARGAS 251",
+   "city": "BELEM",
+   "country": "BR",
+   "lei": "254900ESU7CJMXC5EU20",
+   "name": "BANCO DO ESTADO DO PARA S A"
+  },
+  "BESBBRSPXXX": {
+   "address": "R LEOPOLDO COUTO MAGALHAES JR.",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300P2JSTCSHO5JG54",
+   "name": "HAITONG BANCO DE INVESTIMENTO DO BRASIL S.A."
+  },
+  "BEXSBRSPXXX": {
+   "address": "RUA GILBERTO SABINO 215",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300ME0BXGTWSKMK34",
+   "name": "EBURY BANCO DE CAMBIO S.A."
+  },
+  "BFATBRS1XXX": {
+   "address": "R DOUTOR RENATO PAES DE BARROS, 1017, ANDAR 12",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "54930045C7LFCFWRO654",
+   "name": "BANCO FATOR S/A"
+  },
+  "BGLDBRR1XXX": {
+   "address": "Avenida Almirante Barroso, No 52",
+   "city": "Rio De Janeiro",
+   "country": "BR",
+   "lei": "549300LAFD5QRROLSB17",
+   "name": "BGC LIQUIDEZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA"
+  },
+  "BIBRBRSPXXX": {
+   "address": "Pres. Juscelino Kubitschek Avenue",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300M0TV8E1AJVSE39",
+   "name": "BANCO INDUSTRIAL DO BRASIL S.A."
+  },
+  "BICBBRSPXXX": {
+   "address": "Alameda Santos",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900Y5QNMJ8Q7VRW72",
+   "name": "BANK OF CHINA (BRASIL) BANCO MULTIPLO S.A."
+  },
+  "BIGABRRJ045": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493009NOBCCL6BI4R68",
+   "name": "BANCO DE INVESTIMENTOS UBS (BRASIL) S.A."
+  },
+  "BIGABRRJHGF": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493009NOBCCL6BI4R68",
+   "name": "BANCO DE INVESTIMENTOS UBS (BRASIL) S.A."
+  },
+  "BIGABRRJSPO": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493009NOBCCL6BI4R68",
+   "name": "BANCO DE INVESTIMENTOS UBS (BRASIL) S.A."
+  },
+  "BIGABRRJXXX": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493009NOBCCL6BI4R68",
+   "name": "BANCO DE INVESTIMENTOS UBS (BRASIL) S.A."
+  },
+  "BKCOBRSPXXX": {
+   "address": "AV ENGENHEIRO LUIZ CARLOS BERRINI 105",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300ZIQFP7BVD4RG03",
+   "name": "BANCO TRAVELEX S.A."
+  },
+  "BLBCBRSPXXX": {
+   "address": "Rua Pascoal Pais",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900ZZTBGE8ZHGEM68",
+   "name": "BANCO LUSO BRASILEIRO S.A."
+  },
+  "BMAXBRRJXXX": {
+   "address": "Av. Atlântica, nº 1.130 9º andar (parte), Copacabana",
+   "city": "Rio de Janeiro",
+   "country": "BR",
+   "lei": "8945001GTD03XCNHXQ88",
+   "name": "BANCO MASTER S/A"
+  },
+  "BMBCBRSPXXX": {
+   "address": "Avenida Presidente Juscelino Kubitschek",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300IKNU8A627GPM07",
+   "name": "BANCO BMG S.A"
+  },
+  "BMBRBRRBXXX": {
+   "address": "Contorno Avenue 5,800",
+   "city": "Belo Horizonte",
+   "country": "BR",
+   "lei": "2549009ZNE72F6STVN76",
+   "name": "Banco Mercantil Do Brasil S.A."
+  },
+  "BNBRBRCFXXX": {
+   "address": "AV DR SILAS MUNGUBA, 5700",
+   "city": "FORTALEZA",
+   "country": "BR",
+   "lei": "254900VJWGYKL26WF806",
+   "name": "BANCO DO NORDESTE DO BRASIL SA"
+  },
+  "BNPABRSPXXX": {
+   "address": "1909, CONJ 91 - 101 - 111",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300DFOXLW8ZHSK740",
+   "name": "BANCO BNP PARIBAS BRASIL S.A."
+  },
+  "BORIBRSPXXX": {
+   "address": "SP, situada na Rua Porto Uniao, n° 295, Brooklin Paulista",
+   "city": "sao paulo",
+   "country": "BR",
+   "lei": "8945002M2OUB2W5CAA54",
+   "name": "Banco Original S.A."
+  },
+  "BOTKBRSXXXX": {
+   "address": "AV PAULISTA, 1274",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900PYFSB8L24QTW86",
+   "name": "BANCO MUFG BRASIL S.A."
+  },
+  "BPABBRRJXXX": {
+   "address": "PR BOTAFOGO",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "ZXLTQRYIK6IJH3R0IK66",
+   "name": "BANCO BTG PACTUAL S.A."
+  },
+  "BRASBRRJXXX": {
+   "address": "Q SAUN QUADRA 5 BLOCO B TORRE I, II, III",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "QE0Q0253K88YAGNPE356",
+   "name": "BANCO DO BRASIL SA"
+  },
+  "BRGSBRRSXXX": {
+   "address": "R CAPITAO MONTANHA",
+   "city": "PORTO ALEGRE",
+   "country": "BR",
+   "lei": "254900W2BN097WLYIM20",
+   "name": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA"
+  },
+  "BSBSBRSPXXX": {
+   "address": "Alameda Santos, 1496",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900K0JE828ROP3580",
+   "name": "BANCO SOFISA S.A."
+  },
+  "BSCHBRSPXXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK, NO, 2041",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300D1H731B30TSI43",
+   "name": "BANCO SANTANDER (BRASIL) S.A."
+  },
+  "BSOGBRSPXXX": {
+   "address": "AV PAULISTA 2300",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300NG5F8DSHWRWF86",
+   "name": "BANCO SOCIETE GENERALE BRASIL S.A."
+  },
+  "CAKCBRS1XXX": {
+   "address": "GOMES DE CARVALHO, 1195 4 ANDAR",
+   "city": "SÃO PAULO",
+   "country": "BR",
+   "lei": "213800LTKMGR9P864J31",
+   "name": "CM CAPITAL MARKETS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+  },
+  "CCVCBRS1XXX": {
+   "address": "Rua Sao Tome, 86",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300ZVZXBQ2TLODN54",
+   "name": "TULLETT PREBON BRASIL CORRETORA DE VALORES E CAMBIO LTDA"
+  },
+  "CEFXBRSPXXX": {
+   "address": "St Setor SBS",
+   "city": "Brasilia",
+   "country": "BR",
+   "lei": "254900EX2KZ57WQ1PL07",
+   "name": "Caixa Economica Federal"
+  },
+  "CGDIBRSPXXX": {
+   "address": "1830 Avenida Presidente Juscelino Kubitschek",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900ILPWQSE2D9U405",
+   "name": "BANCO CAIXA GERAL - BRASIL S.A."
+  },
+  "CGMBBRS1XXX": {
+   "address": "AV PAULISTA 1111 ANDAR 14 - PARTE",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300XWJNRZV6LZCC50",
+   "name": "CITIGROUP GLOBAL MARKETS BRASIL, CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A."
+  },
+  "CHASBRSPXXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 3729",
+   "city": "ITAIM BIBI",
+   "country": "BR",
+   "lei": "BMSV765KS3ZUWB7LXV33",
+   "name": "Banco J.P. Morgan S.A."
+  },
+  "CITIBRBRXXX": {
+   "address": "AV PAULISTA 1111 ANDAR 2 PARTE",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "1P0UUG7LC1S92QTNHG39",
+   "name": "BANCO CITIBANK S A"
+  },
+  "CITIBRSPXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CSIXBRSPXXX": {
+   "address": "AV NOVE DE JULHO 3186",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900XL7MO8ZIMM8D46",
+   "name": "Banco C6 S.A."
+  },
+  "DABEBRSXXXX": {
+   "address": "Avenida Alfred Jurzykowski, 562, Bairro Vila Pauliceia",
+   "city": "São Bernardo do Campo",
+   "country": "BR",
+   "lei": "5299005GFZN3PFMULG91",
+   "name": "Mercedes-Benz do Brasil Ltda."
+  },
+  "DAYCBRSPXXX": {
+   "address": "1793, AVENIDA PAULISTA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "2549006RWNEW44CYFF59",
+   "name": "BANCO DAYCOVAL S.A."
+  },
+  "DEUTBRSPXXX": {
+   "address": "AV BRIG FARIA LIMA, 3900, ANDAR 13, ITAIM BIBI",
+   "city": "São Paulo",
+   "country": "BR",
+   "lei": "529900S5HVA4QRKPS102",
+   "name": "Deutsche Bank S.A. - Banco Alemão"
+  },
+  "ENBRBRRJXXX": {
+   "address": "AV DAS NACOES UNIDAS, 14401",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300CNDFRI1MRPTB40",
+   "name": "ENEL BRASIL S.A."
+  },
+  "FIBIBRSPXXX": {
+   "address": "Avenida Doutora Ruth Cardoso, 8501",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900ELXNLZFLBLBY93",
+   "name": "BANCO FIBRA S.A."
+  },
+  "FLCEBRS1XXX": {
+   "address": "3400 CONJ 92 PARTE",
+   "city": "ITAIM BIBI",
+   "country": "BR",
+   "lei": "254900V729L8EIB4A492",
+   "name": "GENIAL INSTITUCIONAL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A."
+  },
+  "FRIPBRR1XXX": {
+   "address": "AV BARAO DE TEFE, 27 SALA 601 – GAMBOA",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "213800H4DHMU4YC8VG71",
+   "name": "FITCH RATINGS BRASIL LTDA"
+  },
+  "GAIVBRR1XXX": {
+   "address": "AV ATAULFO DE PAIVA 01100",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "549300BRZP1747NYWI06",
+   "name": "GAVEA INVESTIMENTOS LTDA"
+  },
+  "GOLDBRSPXXX": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "ITAIM BIBI",
+   "country": "BR",
+   "lei": "D320H52OX3ORPZL51H12",
+   "name": "GOLDMAN SACHS DO BRASIL BANCO MULTIPLO S.A."
+  },
+  "GRADBRS1XXX": {
+   "address": "5 E 6 Andares",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300073HM2ZFUVE190",
+   "name": "Gradual Corretora De Cambio, Titulos E Valores Mobiliarios S.A."
+  },
+  "GRAPBRS1XXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 3729",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493005CBZDLX481ZM09",
+   "name": "J.P. MORGAN CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A."
+  },
+  "GSBCBRSPXXX": {
+   "address": "R LEOPOLDO COUTO DE MAGALHAES JUNIOR 700",
+   "city": "ITAIM BIBI",
+   "country": "BR",
+   "lei": "549300TQXGXQ9IUEPP48",
+   "name": "GOLDMAN SACHS DO BRASIL CORRETORA DE TITULOS E VALORES MOBILIARIOS S/A"
+  },
+  "HCTVBRS1XXX": {
+   "address": "AVENIDA BRIGADEIRO FARIA LIMA, 3064 - 2º ANDAR",
+   "city": "SÃO PAULO",
+   "country": "BR",
+   "lei": "213800HYRR7B4WXK4L71",
+   "name": "BRADESCO-KIRTON CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A."
+  },
+  "HEDGBRS1XXX": {
+   "address": "Andar 11 (Parte)",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300DWRGGI0PDZC866",
+   "name": "Credit Suisse Hedging-Griffo Serviços Internacionais S.A."
+  },
+  "HSBNBRSSXXX": {
+   "address": "AVENIDA PRESIDENTE JUSCELINO KUBITSCHEK 1909",
+   "city": "SÃO PAULO",
+   "country": "BR",
+   "lei": "213800FQ8UOQOJFZTT95",
+   "name": "BANCO HSBC S.A."
+  },
+  "HVBKBRSPXXX": {
+   "address": "AV DAS NACOES UNIDAS 14171",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900T519LZIB0S0Z73",
+   "name": "BANCO WOORI BANK DO BRASIL S.A."
+  },
+  "ICBKBRSPXXX": {
+   "address": "3477 Av. Brigadeiro Faria Lima",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900ESV3LFL3BKUO14",
+   "name": "ICBC DO BRASIL BANCO MULTIPLO S.A"
+  },
+  "IFCOBRSPXXX": {
+   "address": "Rua Joaquim Floriano 413",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300XK9DIBEY64IY42",
+   "name": "BANCO STONEX S.A."
+  },
+  "ITAUBRSPXXX": {
+   "address": "PC ALFREDO EGYDIO DE SOUZA ARANHA, 100",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "BZO2P8KHO2O10H5QQ663",
+   "name": "ITAU UNIBANCO S.A."
+  },
+  "ITEMBRSPXXX": {
+   "address": "AV BARBACENA",
+   "city": "BELO HORIZONTE",
+   "country": "BR",
+   "lei": "254900WOPB382XD4D411",
+   "name": "BANCO INTER S.A."
+  },
+  "ITFDBRSPXXX": {
+   "address": "R JOAQUIM FLORIANO",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300LXTX6SNEHTF533",
+   "name": "STONEX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA."
+  },
+  "IVCCBRR1XXX": {
+   "address": "PR BOTAFOGO 00501",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "549300CO4Q7A6U0PDU26",
+   "name": "XP INVESTIMENTOS CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S/A"
+  },
+  "JODIBRS1XXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 3729",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493001LS7J56NZZ3G07",
+   "name": "J.P. MORGAN S.A. - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS"
+  },
+  "KODBBRSPXXX": {
+   "address": "Av Brigadeiro Faria Lima - 3400",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900BWGC6X23Q02285",
+   "name": "BANCO KDB DO BRASIL S/A"
+  },
+  "KOEXBRSPXXX": {
+   "address": "AV DR. CHUCRI ZAIDAN, 940",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "2549008DVKKPZI3BLG38",
+   "name": "BANCO KEB HANA DO BRASIL S.A."
+  },
+  "LICTBRS1XXX": {
+   "address": "AV BRIG FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300IZ2M67ED5XC477",
+   "name": "UBS BB CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A"
+  },
+  "MCBMBRSPXXX": {
+   "address": "Rua Joaquim Floriano, 1052, Cj. 71/72",
+   "city": "São Paulo, São Paulo",
+   "country": "BR",
+   "lei": "8945009HNRXDOS4ZV265",
+   "name": "Moneycorp Banco de Câmbio S.A."
+  },
+  "MHCBBRSPXXX": {
+   "address": "AV PRESIDENTE JUSCELINO KUBITSCHEK",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300PIL6WWOVND8E73",
+   "name": "BANCO MIZUHO DO BRASIL S.A."
+  },
+  "MIAEBRSPXXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 3900 ANDAR 4",
+   "city": "São Paulo",
+   "country": "BR",
+   "lei": "984500CAP6409DEFR633",
+   "name": "MIRAE ASSET (BRASIL) CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA."
+  },
+  "MLBOBRSPXXX": {
+   "address": "AV BRIG FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "KPTCWFWJ4GW0WZNEMH59",
+   "name": "Bank of America Merrill Lynch Banco Multiplo S.A."
+  },
+  "MLCVBRS1XXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300JRH86BT3KZUJ54",
+   "name": "MERRILL LYNCH S/A CORRETORA DE TITULOS E VALORES MOBILIARIOS"
+  },
+  "MOATBRS1XXX": {
+   "address": "Avenida Pres Juscelino Kubitschek 1455 Andar 8 Conj 82 Sala Mlbr Vila Nova Conceicao",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300KWQQIOY2F3L963",
+   "name": "MOODYS LOCAL BR AGENCIA DE CLASSIFICACAO DE RISCO LTDA."
+  },
+  "MSBOBRPRXXX": {
+   "address": "R BOM JESUS 212",
+   "city": "CURITIBA",
+   "country": "BR",
+   "lei": "549300XZU1BJGG07ES12",
+   "name": "BRAZA BANK S.A. BANCO DE CAMBIO"
+  },
+  "MSDWBRSPXXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 3600",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "O5N0L82GSC7BHP2MC052",
+   "name": "BANCO MORGAN STANLEY S.A."
+  },
+  "NACDBRRJXXX": {
+   "address": "ST SCS B QUADRA , 09",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "254900DCL95WTK6VYD35",
+   "name": "BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL"
+  },
+  "NACNBRSPXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  },
+  "NESNBRSXXXX": {
+   "address": "R DOUTOR RUBENS GOMES BUENO, 691",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300IUT8F6T4KV4469",
+   "name": "NESTLE BRASIL LTDA."
+  },
+  "NOFVBRS1XXX": {
+   "address": "C/O Alameda Santos, 960",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900EQUAO64BXDHU92",
+   "name": "NOVA FUTURA CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA."
+  },
+  "NOSCBRSPXXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493006BOR66ZCLIQG62",
+   "name": "SCOTIABANK BRASIL S.A. BANCO MULTIPLO"
+  },
+  "OURIBRSPXXX": {
+   "address": "AV PAULISTA, 1728",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "5493005E3ALF4VMMQH85",
+   "name": "OURIBANK S.A. BANCO MÚLTIPLO"
+  },
+  "OZCOBRS2XXX": {
+   "address": "Alameda Santos",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900A8SI8AQTG7ET32",
+   "name": "OZ SOCIEDADE CORRETORA DE CAMBIO S.A"
+  },
+  "PAULBRSPXXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 1355",
+   "city": "JARDIM PAULISTANO",
+   "country": "BR",
+   "lei": "549300DOHUCG0BDG1K90",
+   "name": "BANCO PAULISTA S.A."
+  },
+  "PBBRBRSPXXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK 1830",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300B3S9ENN2P5WM84",
+   "name": "BANCO PINE S/A"
+  },
+  "PINMBRSPXXX": {
+   "address": "AV BRIG FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "2549006RFM66R0TB5L80",
+   "name": "BR Partners Banco de Investimento S.A."
+  },
+  "PLURBRRJXXX": {
+   "address": "PR DE BOTAFOGO 228",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "254900JV5TOQFLFDYU94",
+   "name": "BANCO GENIAL S.A."
+  },
+  "PRBABRSPXXX": {
+   "address": "Guanahani 580",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100JDDBCKJJEJC067",
+   "name": "Banco De La Provincia De Buenos Aires"
+  },
+  "RABOBRSPXXX": {
+   "address": "Avenida Doutor Chucri Zaidan",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "5493005YWL4UW2ZLKR76",
+   "name": "BANCO RABOBANK INTERNATIONAL BRASIL S.A."
+  },
+  "RDTVBRS1XXX": {
+   "address": "AV BRIGADEIRO FARIA LIMA 949",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300E262HP3Y3PSP77",
+   "name": "WARREN RENA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA"
+  },
+  "RENDBRSPXXX": {
+   "address": "AV REBOUCAS 3970",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300DKIG5MWQDYHB52",
+   "name": "BANCO RENDIMENTO S/A"
+  },
+  "SAFRBRSPXXX": {
+   "address": "AV PAULISTA 2100",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "OWKQKLHXA6FSY7WZIY02",
+   "name": "BANCO SAFRA S A"
+  },
+  "SBCTBRS2XXX": {
+   "address": "AV BRIG FARIA LIMA",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "54930093SS0TRRLNHY60",
+   "name": "SCOTIABANK BRASIL SA CORRETORA DE TITULOS E VALORES MOBILIARIOS"
+  },
+  "SCBRBRS1XXX": {
+   "address": "AVENIDA PAULISTA, 37",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300SMG06YR6LAWP96",
+   "name": "BANCO SUMITOMO MITSUI BRASILEIRO S A"
+  },
+  "SCHRBRS1XXX": {
+   "address": "Avenida Brigadeiro Faria Lima 3144",
+   "city": "SÃO PAULO",
+   "country": "BR",
+   "lei": "213800UUJ4VGSW9RGK75",
+   "name": "SCHRODERS BRAZIL LTDA"
+  },
+  "SSSBBRSPXXX": {
+   "address": "R AMADOR BUENO 474 1 ANDAR BLOCO D",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "549300V0DV8746LDV709",
+   "name": "SANTANDER CACEIS BRASIL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A"
+  },
+  "SUBRBRSPXXX": {
+   "address": "AVENIDA PAULISTA, 37",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300SMG06YR6LAWP96",
+   "name": "BANCO SUMITOMO MITSUI BRASILEIRO S A"
+  },
+  "TEGIBRR1XXX": {
+   "address": "AV BORGES DE MEDEIROS 3407 AP 501",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "549300OV6H94Z8XLJW55",
+   "name": "TESE CONSULTORIA FINANCEIRA LTDA"
+  },
+  "TIDTBRS2XXX": {
+   "address": "R JOAQUIM FLORIANO",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900ZY7JQZ22I95Y76",
+   "name": "TERRA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA"
+  },
+  "TOPZBRRSXXX": {
+   "address": "Rua 18 de Novembro, 273",
+   "city": "Porto Alegre",
+   "country": "BR",
+   "lei": "254900A1DC4R90ALZ503",
+   "name": "BANCO TOPAZIO S.A."
+  },
+  "TROCBRS2XXX": {
+   "address": "Avenida Paulista",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lei": "254900MOWJN64C61SW92",
+   "name": "INTEX BANK BANCO DE CAMBIO S.A."
+  },
+  "TRWIBRS2XXX": {
+   "address": "R GIRASSOL 555",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "254900KW4WIEGIX4PE52",
+   "name": "WISE BRASIL CORRETORA DE CAMBIO LTDA."
+  },
+  "VWBRBRSPXXX": {
+   "address": "EST MARGINAL. DA VIA ANCHIETA KM 23,5",
+   "city": "São Bernardo do Campo",
+   "country": "BR",
+   "lei": "529900UGKXOYCF05KK20",
+   "name": "Volkswagen do Brasil Indústria de Veículos Automotores Ltda."
+  },
+  "XBMFBRSPXXX": {
+   "address": "PC ANTONIO PRADO 48, ANDAR 7",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "4GTK5S46E6H318LMDS44",
+   "name": "B3 S.A. - BRASIL, BOLSA, BALCAO"
+  }
+ },
+ "country": "BR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

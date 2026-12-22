@@ -1,0 +1,1204 @@
+{
+ "bics": {
+  "ABLPLT21XXX": {
+   "address": "Juozo Balčikonio g. 3",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450048CED1FEB7FP14",
+   "name": "Akcinė bendrovė Lietuvos paštas"
+  },
+  "AGBLLT2XXXX": {
+   "address": "LIIVALAIA TN 45",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "213800JD2L89GGG7LF07",
+   "name": "LUMINOR BANK AS"
+  },
+  "AIMULT22XXX": {
+   "address": "Vakarų g. 2",
+   "city": "Didžiosios Riešės k.",
+   "country": "LT",
+   "lei": "984500104A9FDADDBE12",
+   "name": "AIM invest, UAB"
+  },
+  "AKKULT21XXX": {
+   "address": "Verslo g. 15",
+   "city": "Kaunas",
+   "country": "LT",
+   "lei": "254900B2HX7IOQ0PZ153",
+   "name": "Akademinė kredito unija"
+  },
+  "AMLULT22XXX": {
+   "address": "Gynėjų g. 14-65",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500B8AK968B54FB72",
+   "name": "\"Alende Marketplace (Lithuania)\" UAB"
+  },
+  "AMPULT22XXX": {
+   "address": "Svitrigailos str. 11C",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "875500ONK4E5XGIP7O24",
+   "name": "Newrails, UAB"
+  },
+  "AUKULT21XXX": {
+   "address": "Laisvės a. 4",
+   "city": "Panevėžio r. sav. Ramygala",
+   "country": "LT",
+   "lei": "2138005YUU5EFETQ1257",
+   "name": "Aukštaitijos kredito unija"
+  },
+  "AWXLLT22XXX": {
+   "address": "KONSTITUCIJOS PR. 21B",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "2549001FA0EM5A6OAV71",
+   "name": "AWX Lithuania, UAB"
+  },
+  "BAXXLT22XXX": {
+   "address": "Mėnulio g. 11-101",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500LOH7JV49N5O219",
+   "name": "Finci, UAB"
+  },
+  "BBBELT22XXX": {
+   "address": "J. Jasinskio g. 16",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "6488IXOM741U9M6Z0978",
+   "name": "Black Banx (Baltic) AB"
+  },
+  "BEMULT22XXX": {
+   "address": "Konstitucijos Pr. 15-93",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900G53P0OLCVM5A98",
+   "name": "BENKER UAB"
+  },
+  "BFSVLT21XXX": {
+   "address": "Bajorų gatvė 3",
+   "city": "Riešė",
+   "country": "LT",
+   "lei": "894500MOTKGLPCGH3G40",
+   "name": "UAB \"Bendras finansavimas\""
+  },
+  "BIGKLT21XXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "BIKNLT21XXX": {
+   "address": "J. Janonio g. 2-2",
+   "city": "Birzai",
+   "country": "LT",
+   "lei": "254900QYAJLN5JIZNE80",
+   "name": "Biržų kredito unija"
+  },
+  "BLSELT21XXX": {
+   "address": "NAUJAKIEMIO ST. 6",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "213800R8KE944LTNSO68",
+   "name": "UAB \"PROBANX SOLUTIONS\""
+  },
+  "BZENLT22XXX": {
+   "address": "Konstitucijos pr. 18B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500A5TTTCZE08L223",
+   "name": "UAB ZEN.COM"
+  },
+  "CBNULT2VXXX": {
+   "address": "Senasis Ukmergės kel. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C51BC564WB9A70",
+   "name": "CBI Money UAB"
+  },
+  "CBSBLT26XXX": {
+   "address": "Tilžės g. 149",
+   "city": "Šiauliai",
+   "country": "LT",
+   "lei": "549300TK038P6EV4YU51",
+   "name": "AB Artea bankas"
+  },
+  "CBVILT2XXXX": {
+   "address": "KONSTITUCIJOS PR. 24",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "549300SBPFE9JX7N8J82",
+   "name": "AB SEB BANKAS"
+  },
+  "CDSVLT21XXX": {
+   "address": "Jonavos g. 254A",
+   "city": "Kaunas",
+   "country": "LT",
+   "lei": "984500F09DEFE05EB772",
+   "name": "UAB CREDIT SERVICE"
+  },
+  "CLUALT22XXX": {
+   "address": "Upės g. 23",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500F9A6EAA3E8A013",
+   "name": "Clearshift UAB"
+  },
+  "CNUALT21XXX": {
+   "address": "Algirdo g. 38",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500E4A005BB1EE404",
+   "name": "UAB \"ConnectPay\""
+  },
+  "CRHBLT21XXX": {
+   "address": "Vito Gerulaicio G. 1-1001",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "2549004KZ5LTHMEFUI47",
+   "name": "Creditstar Lithuania, UAB"
+  },
+  "CRUBLT22XXX": {
+   "address": "Vilnius Upes g. 23",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "259400QDEXS78CE2EV22",
+   "name": "Crius LT, UAB"
+  },
+  "CRUGLT21XXX": {
+   "address": "Senasis Ukmergės kel. 4,",
+   "city": "Užubalių k.",
+   "country": "LT",
+   "lei": "21380014S3KYPM6DSP95",
+   "name": "Kredito unija \"Saulėgrąža\""
+  },
+  "CRVULT21XXX": {
+   "address": "Lvivo g. 105A",
+   "city": "Viļņa",
+   "country": "LT",
+   "lei": "894500HR4PH33CPZ0626",
+   "name": "Corporate Services UAB"
+  },
+  "CUEULT22XXX": {
+   "address": "JASINSKIO G. 12",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "98450055D8D3FBD0D019",
+   "name": "CURVE EUROPE UAB"
+  },
+  "DFGBLT22XXX": {
+   "address": "Lviv st. 25-701",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "875500PUWP8AMJ1ZFL96",
+   "name": "DelfinGroup LT, UAB"
+  },
+  "DIUALT22XXX": {
+   "address": "Lvivo g. 25-104",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900YGOYYWQAIZCI33",
+   "name": "DiPocket UAB"
+  },
+  "DMVOLT22XXX": {
+   "address": "Jogailos g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C89EA7749EAE84",
+   "name": "Demivolt, UAB"
+  },
+  "DVINLT21XXX": {
+   "address": "Lenktoji g. 34",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300GRB2L2PD7VJD35",
+   "name": "UAB FMĮ OSUM Securities"
+  },
+  "EBPBLT22XXX": {
+   "address": "LVIVO G. 21-101",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "9845005DCFF6D0F78784",
+   "name": "EBURY PARTNERS LITHUANIA UAB"
+  },
+  "EDINLT22XXX": {
+   "address": "Antano Tumėno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500DC41F2E7BUF032",
+   "name": "UAB EDS INVEST 2"
+  },
+  "EDIVLT22XXX": {
+   "address": "Antano Tumėno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845007C69050B7DAZ07",
+   "name": "UAB EDS INVEST 3"
+  },
+  "EUEBLT22XXX": {
+   "address": "Gedimino Pr. 35",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900TRQWSAA6UDK962",
+   "name": "European Merchant Bank UAB"
+  },
+  "EVIULT2VXXX": {
+   "address": "Pilaitės pr. 16",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "5299009E21OGG8K3Y756",
+   "name": "\"Paysera LT\", UAB"
+  },
+  "EVSELT21XXX": {
+   "address": "Bulevardi 21 A",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "743700VK1NB8HRGTQH74",
+   "name": "Alisa Pankki Oyj"
+  },
+  "EVUFLT21XXX": {
+   "address": "Konstitucijos pr. 15-98",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900O2KRU9OB0TAD23",
+   "name": "Evernord UAB FMĮ"
+  },
+  "EXUALT22XXX": {
+   "address": "Vilniaus g. 31",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845001BO1561A2FBA85",
+   "name": "TT Express UAB"
+  },
+  "FIUBLT22XXX": {
+   "address": "Vytauto pr. 43A-67",
+   "city": "Kaunas",
+   "country": "LT",
+   "lei": "984500DI67BF9DHEC290",
+   "name": "GO24, UAB"
+  },
+  "FJORLT21XXX": {
+   "address": "Rinktinės g. 5",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845004E0E10867HE985",
+   "name": "AB \"Fjord Bank\""
+  },
+  "FLUALT22XXX": {
+   "address": "Konstitucijos ave. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "8945007JR8MTV8BSSU77",
+   "name": "FlorioFinance UAB"
+  },
+  "FNCULT22XXX": {
+   "address": "A. Smetonos g. 2",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500E91AF9696F2A46",
+   "name": "FinCause, UAB"
+  },
+  "FNRKLT22XXX": {
+   "address": "Žalgirio g. 90-100",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450054B3A4E77E8918",
+   "name": "Finora Bank UAB"
+  },
+  "FUNALT22XXX": {
+   "address": "Aukštaičių g. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500ON6QEGFU9B4D30",
+   "name": "Fundvest UAB"
+  },
+  "GFSLLT21XXX": {
+   "address": "J. JASINSKIO G. 16C",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "549300UZ8KWDDJ65GE68",
+   "name": "UAB \"G4S LIETUVA\""
+  },
+  "GLUALT22XXX": {
+   "address": "Spaudos g. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500LDB7CC86861F40",
+   "name": "Payswix, UAB"
+  },
+  "GRFNLT21XXX": {
+   "address": "Ukmergės g. 322-1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300GGZN1RFPRZS880",
+   "name": "UAB GF bankas"
+  },
+  "GSVKLT21XXX": {
+   "address": "Verslo g. 6",
+   "city": "Kumpiai",
+   "country": "LT",
+   "lei": "254900DJ2HE6HIZZU625",
+   "name": "Kredito unija \"Litas\""
+  },
+  "GUPULT22XXX": {
+   "address": "Basanavičiaus g. 24",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "8945001QCPUPOJJYX760",
+   "name": "UAB Guru Pay"
+  },
+  "HABALT22XXX": {
+   "address": "KONSTITUCIJOS PR. 20A",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "549300GH3DFCXVNBHE59",
+   "name": "\"SWEDBANK\", AB"
+  },
+  "HAWKLT22XXX": {
+   "address": "Gedimino Pr. 20",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900SJ7KYW5MBJV108",
+   "name": "Payhawk Financial Services UAB"
+  },
+  "IBIULT2XXXX": {
+   "address": "Šeimyniškių g. 19B-701",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845005FA3C2ACF2E744",
+   "name": "ibsettle UAB"
+  },
+  "IBNNLT22XXX": {
+   "address": "Didžioji g. 18",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450097E4473BBC7985",
+   "name": "UAB \"Iban Online\""
+  },
+  "IGKULT21XXX": {
+   "address": "Vasario 16-osios st. 10-6",
+   "city": "Ignalina",
+   "country": "LT",
+   "lei": "254900K5R2LH4YUEB494",
+   "name": "IGNALINOS KREDITO UNIJA"
+  },
+  "INBHLT21XXX": {
+   "address": "Katrinartun 2",
+   "city": "Reykjavik",
+   "country": "IS",
+   "lei": "254900WR3I1Z9NPC7D84",
+   "name": "Kvika banki hf."
+  },
+  "IVFILT21XXX": {
+   "address": "Gynėjų g. 14",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "5299005I3MGZVBQXY833",
+   "name": "UAB FMĮ “INVL Financial Advisors”"
+  },
+  "JCKULT21XXX": {
+   "address": "Ukmergės g. 223-4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900WRGB5SQ6J5AA39",
+   "name": "Jungtinė centrinė kredito unija"
+  },
+  "JOKULT21XXX": {
+   "address": "S. Dariaus ir S. Gireno g. 70",
+   "city": "Joniskis",
+   "country": "LT",
+   "lei": "254900KGEKIDF2ZQZF15",
+   "name": "Joniškio kredito unija"
+  },
+  "JUKULT21XXX": {
+   "address": "Dariaus ir Girėno g. 81A",
+   "city": "Jurbarkas",
+   "country": "LT",
+   "lei": "213800I1CALWZMPA5V05",
+   "name": "JURBARKO KREDITO UNIJA"
+  },
+  "KEKULT21XXX": {
+   "address": "Dariaus ir Gireno st. 21A",
+   "city": "Kelme",
+   "country": "LT",
+   "lei": "254900BQV426Q50ZXQ82",
+   "name": "Kelmės kredito unija"
+  },
+  "KRUALT21XXX": {
+   "address": "Kalvarijų g. 140",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845004F84807Z50D082",
+   "name": "Kredito unija \"Taupa\""
+  },
+  "KRUELT21XXX": {
+   "address": "Jogailos gatvė 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500OZT9FESBBERW48",
+   "name": "Kredito unija \"Neris\""
+  },
+  "KRUZLT21XXX": {
+   "address": "Baznycios G. 11-12",
+   "city": "Sakiai",
+   "country": "LT",
+   "lei": "25490082V879FSTYT315",
+   "name": "Kredito Unija Zanavykų Bankelis"
+  },
+  "KUKTLT21XXX": {
+   "address": "Vytauto g. 9-2",
+   "city": "Kupiskis",
+   "country": "LT",
+   "lei": "254900907EF6ASV4D876",
+   "name": "Kredito unija \"Kupiškėnų taupa\""
+  },
+  "KUPRLT21XXX": {
+   "address": "Pušų g. 6",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100IPU0DSJP7VIS58",
+   "name": "Kredito unija \"Magnus\""
+  },
+  "KUSRLT24XXX": {
+   "address": "S. Moniuskos G. 27",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900YVGU26JCGZZC63",
+   "name": "AB \"Mano Bankas\""
+  },
+  "LCKULT22XXX": {
+   "address": "SAVANORIU PR. 363B-201",
+   "city": "KAUNAS",
+   "country": "LT",
+   "lei": "2138009QCHFQV9RC4R40",
+   "name": "LIETUVOS CENTRINĖ KREDITO UNIJA"
+  },
+  "LIABLT2XXXX": {
+   "address": "Gedimino pr. 6",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "5299002QI7G5XEIYAO60",
+   "name": "Lietuvos bankas"
+  },
+  "LIPYLT22XXX": {
+   "address": "Savanorių pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C5104B392BED12",
+   "name": "UAB \"Lux International Payment System\""
+  },
+  "LTKULT21XXX": {
+   "address": "SPORTO STR. 18",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "213800RMACLIXKKOY866",
+   "name": "LTL KREDITO UNIJA"
+  },
+  "MAABLT21XXX": {
+   "address": "Vilniaus m. sav. Mėsinių g. 5",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500FC50EA47A66F97",
+   "name": "Majestic Financial UAB"
+  },
+  "MBSULT21XXX": {
+   "address": "Klaipedos g. 7-18",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "4851007PQEXX8PA29M60",
+   "name": "\"Metasite Business Solutions\", UAB"
+  },
+  "MDBALT22XXX": {
+   "address": "Konstitucijos pr. 18B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "529900F2SC8ANS0A2T76",
+   "name": "Uždaroji akcinė bendrovė Urbo bankas"
+  },
+  "MFRLLT22XXX": {
+   "address": "Lukiškių g. 2",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "529900F7Y171QF1RSU09",
+   "name": "LIETUVOS RESPUBLIKOS FINANSŲ MINISTERIJA"
+  },
+  "MIEGLT21XXX": {
+   "address": "Rinktines g. 5-101",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "529900AY51EPQTW2K067",
+   "name": "\"Secure Nordic Payments\", UAB"
+  },
+  "MNNELT21XXX": {
+   "address": "Žalgirio g. 92-510",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500MA7AHNVRNZIN11",
+   "name": "UAB \"Maneuver LT\""
+  },
+  "MOGOLT21XXX": {
+   "address": "Laisvės pr. 10A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "39120022FMEDWPAHAI87",
+   "name": "UAB \"mogo LT\""
+  },
+  "MYTULT22XXX": {
+   "address": "Konstitucijos pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450093CAE68B5C3C70",
+   "name": "myTU credit, UAB"
+  },
+  "NEUALT21XXX": {
+   "address": "Žalgirio g. 90-100",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "6488ZP32XVB91O0F0803",
+   "name": "UAB NexPay"
+  },
+  "NIKULT22XXX": {
+   "address": "Konstitucijos pr. 21C",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500AS9496REE3CA58",
+   "name": "Nikulipe UAB"
+  },
+  "NODCLT21XXX": {
+   "address": "J. Jasinskio g. 14B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "875500MVQK7VQXUUJE62",
+   "name": "UAB Nordecum"
+  },
+  "NSPTLT22XXX": {
+   "address": "Architektų g. 56-101",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845004A055C1F939302",
+   "name": "UAB \"Neosportas\""
+  },
+  "NSPYLT22XXX": {
+   "address": "Vašingtono a. 1-62",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C90CA2E8EA0473",
+   "name": "UAB \"NS Pay\""
+  },
+  "OKEOLT22XXX": {
+   "address": "Gedimino pr. 20",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500X1LK1A0XW9SE37",
+   "name": "Okeo Payments UAB"
+  },
+  "OKOYLT2XXXX": {
+   "address": "Gebhardinaukio 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300NQ588N7RWKBP98",
+   "name": "OP Yrityspankki Oyj"
+  },
+  "OPTULT22XXX": {
+   "address": "Konstitucijos pr. 21A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500B9VBRYS7CWAD94",
+   "name": "Opal Transfer EU, UAB"
+  },
+  "PAKULT21XXX": {
+   "address": "Klevų g. 1",
+   "city": "Avižienių k",
+   "country": "LT",
+   "lei": "254900KDD0T7YHBAZC52",
+   "name": "Vilniaus krašto kredito unija"
+  },
+  "PANXLT22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PAUALT22XXX": {
+   "address": "Lvivo g. 25-701",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845004FA655EFB98302",
+   "name": "UAB \"Paystrax\""
+  },
+  "PAUBLT22XXX": {
+   "address": "Ukmergės g. 126",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C1EF5B396Q0D48",
+   "name": "SumUp Systems UAB"
+  },
+  "PEPGLT21XXX": {
+   "address": "OLIMPIECIU STREET 15-1",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "549300RX8EDHA2HIW345",
+   "name": "UAB \"PERLAS FINANCE\""
+  },
+  "PFLFLT21XXX": {
+   "address": "Vilniaus g. 31",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900C6G1V2EUN5Q397",
+   "name": "Palden Finance OU Lietuvos filialas"
+  },
+  "PMNTLT2VXXX": {
+   "address": "Šeimyniškių g. 19B-701",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500ET1VC42TX6RA32",
+   "name": "Paymont UAB"
+  },
+  "PYYRLT22XXX": {
+   "address": "Lvivo g. 25-702",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C7DA9DE92D9B69",
+   "name": "PayRay Bank, UAB"
+  },
+  "REVBLT22XXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845001DE7E84FF54124",
+   "name": "Revolut Securities Europe UAB"
+  },
+  "REVOLT23XXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100FX5Y9YLAQLNP12",
+   "name": "Revolut Holdings Europe, UAB"
+  },
+  "RILALT22XXX": {
+   "address": "UKMERGES G. 126",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "549300VDSXMAERRE0J80",
+   "name": "RIA LITHUANIA UAB"
+  },
+  "ROBRLT21XXX": {
+   "address": "Konstitucijos pr. 20A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300D1777S8BEGUJ59",
+   "name": "Swedbank Investiciju valdymas, UAB"
+  },
+  "RVUALT2VXXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100NUOK3CEDCUTW40",
+   "name": "Revolut Bank UAB"
+  },
+  "SESOLT21XXX": {
+   "address": "A. Goštauto g. 40-1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845009AE3FAE1E86986",
+   "name": "UAB \"Seven Seas Europe\""
+  },
+  "SIKILT21XXX": {
+   "address": "J.Basanaviciaus str. 13",
+   "city": "Silale",
+   "country": "LT",
+   "lei": "254900MK79I5QZK3BV03",
+   "name": "Šilalės kredito unija"
+  },
+  "SONCLT21XXX": {
+   "address": "A. Goštauto g. 8-227",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450007DDB07C94D517",
+   "name": "UAB \"SONECT Europe\""
+  },
+  "STUALT21XXX": {
+   "address": "Upės g. 21-1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500AEBB94DYE54827",
+   "name": "SatchelPay, UAB"
+  },
+  "SUPULT22XXX": {
+   "address": "Ukmergės g. 126",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845008059ADD64DFS46",
+   "name": "SumUp EU Payments UAB"
+  },
+  "SWLULT22XXX": {
+   "address": "Konstitucijos pr. 20A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500FB0CC7DBA47U64",
+   "name": "\"Swedbank lizingas\", UAB"
+  },
+  "TBFULT21XXX": {
+   "address": "Konstitucijos pr. 21A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "391200C6S3V2OO5NXK14",
+   "name": "TBF FINANCE, UAB"
+  },
+  "TEUALT22XXX": {
+   "address": "J. Jasinskio g. 16",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500E5468B65R8D057",
+   "name": "UAB TeslaPay"
+  },
+  "TFBFLT22XXX": {
+   "address": "Box 947",
+   "city": "Borås",
+   "country": "SE",
+   "lei": "529900BGZZZTLLBR1X49",
+   "name": "Avarda Bank AB"
+  },
+  "TRLULT21XXX": {
+   "address": "PALANGOS G. 4",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "213800PMAHB6CM2JKS72",
+   "name": "UAB \"TRANSFERGO LITHUANIA\""
+  },
+  "UAAALT22XXX": {
+   "address": "Gynėjų g. 4-333",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500BA3E866F83D741",
+   "name": "UAB Hokodo"
+  },
+  "UAAMLT21XXX": {
+   "address": "Tuskulėnų g. 33C-55",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500K2EV4FBF5BF375",
+   "name": "Contomobile UAB"
+  },
+  "UABDLT22XXX": {
+   "address": "VILNIUS AUKŠTAIČIŲ G. 7",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "259400P9K73EP4XNK437",
+   "name": "UAB Axiology DLT"
+  },
+  "UABELT22XXX": {
+   "address": "Mėsinių g. 5",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "2549008KYFU2FBT45859",
+   "name": "UAB \"BEBAWA\""
+  },
+  "UABKLT22XXX": {
+   "address": "Mindaugo g. 4-1",
+   "city": "Mažeikiai",
+   "country": "LT",
+   "lei": "9845009D7L3943712E70",
+   "name": "UAB Baltijos koncernas"
+  },
+  "UABLLT22XXX": {
+   "address": "J.Basanaviciaus G. 26",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "2549001XTCSAG6QXSM10",
+   "name": "UAB BLENDER LITHUANIA F1"
+  },
+  "UABLLT23XXX": {
+   "address": "J. Basanaviciaus str",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900SG214GMIH6RD28",
+   "name": "UAB BLENDER LITHUANIA F2"
+  },
+  "UABNLT22XXX": {
+   "address": "Ukmergės g. 124",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300CSKRXD3WQG3Y09",
+   "name": "UAB ILTE"
+  },
+  "UACALT22XXX": {
+   "address": "V. Nagevičiaus g. 3",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500577E6EE78C7B51",
+   "name": "UAB Craftsoft"
+  },
+  "UACWLT22XXX": {
+   "address": "Kareivių gatvė 11B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500RQ7D6FLLSIGK48",
+   "name": "UAB Crowdpear"
+  },
+  "UADELT21XXX": {
+   "address": "Juozo Balčikonio g. 9",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450004C9J042C45164",
+   "name": "UAB \"deVere E-Money\""
+  },
+  "UAEILT21XXX": {
+   "address": "Antano Tumėno g. 4-104",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500PCCFE50AA00B25",
+   "name": "UAB EDS INVEST"
+  },
+  "UAELLT22XXX": {
+   "address": "Paikiškių g. 16",
+   "city": "Marijampolės",
+   "country": "LT",
+   "lei": "98450003783FKCAA5F04",
+   "name": "UAB \"Šeili\""
+  },
+  "UAENLT22XXX": {
+   "address": "Antano Tumėno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500B3FEEL59FE4638",
+   "name": "UAB EDS INVEST 5"
+  },
+  "UAEVLT22XXX": {
+   "address": "Antano Tumėno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845005WAZ3A2CF58545",
+   "name": "UAB EDS INVEST 4"
+  },
+  "UAFBLT22XXX": {
+   "address": "Gabijos g. 42-30",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500PSG9K7IUOYH922",
+   "name": "UAB \"Finbro\""
+  },
+  "UAFMLT22XXX": {
+   "address": "Ukmergės g. 126",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500ME084DE2A1C955",
+   "name": "UAB \"FinoMark\""
+  },
+  "UAINLT21XXX": {
+   "address": "Konstitucijos pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "2549006GXQ1JLB44T390",
+   "name": "UAB \"NIUM EU\""
+  },
+  "UAIRLT22XXX": {
+   "address": "Kauno g. 22-501",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500998CECE49A7C70",
+   "name": "UAB Inrento"
+  },
+  "UAKRLT22XXX": {
+   "address": "J. Basanavičiaus g. 26",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500A73A96DFBB2B18",
+   "name": "UAB Kredus"
+  },
+  "UALELT22XXX": {
+   "address": "Antano Tumeno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900XFMACGD0L7AI73",
+   "name": "UAB BLUE EMI LT"
+  },
+  "UAMALT21XXX": {
+   "address": "UPĖS G. 21",
+   "city": "VILNIUS",
+   "country": "LT",
+   "lei": "5493009I2UKNSA77R396",
+   "name": "UAB FMĮ \"Myriad capital\""
+  },
+  "UAMMLT21XXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450000C3OBC3QA5764",
+   "name": "UAB \"Pace App\""
+  },
+  "UAMOLT22XXX": {
+   "address": "Konstitucijos pr. 21A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845006E1A6FB7708314",
+   "name": "UAB Monavate"
+  },
+  "UAMTLT22XXX": {
+   "address": "Antano Tumėno g. 4-15",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C5D93759E71387",
+   "name": "UAB Uniqum capital"
+  },
+  "UANELT22XXX": {
+   "address": "Saulėtekio al. 15-1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500010C6A73UEJ623",
+   "name": "UAB NomuPay Europe"
+  },
+  "UANFLT21XXX": {
+   "address": "A. Vivulskio st. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100T1T8JVOQPCVU64",
+   "name": "NEO Finance, AB"
+  },
+  "UANILT22XXX": {
+   "address": "Antano Tumėno g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500AD4EE70BCF8706",
+   "name": "UAB Nandi Finance"
+  },
+  "UANOLT22XXX": {
+   "address": "Ulonų g. 2-101",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500F4VC06LRAD2B29",
+   "name": "AlphaPay, UAB"
+  },
+  "UAOSLT22XXX": {
+   "address": "M. K. Paco g. 4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500M6YKRJNI6H7178",
+   "name": "UAB OPAY solutions"
+  },
+  "UAPELT22XXX": {
+   "address": "Gedimino pr. 5-3",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100P4ERVOQ70LY070",
+   "name": "UAB \"Pervesk\""
+  },
+  "UAPPLT21XXX": {
+   "address": "Švitrigailos g. 11M",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300ZCLJ2XMVGEHV31",
+   "name": "UAB \"PHOENIX PAYMENTS\""
+  },
+  "UASALT22XXX": {
+   "address": "Antano Tumėno g. 4-16",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500CUEFV367E75648",
+   "name": "UAB Goway"
+  },
+  "UASNLT22XXX": {
+   "address": "Žalgirio g. 94-1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845006CN8E2E13FJD87",
+   "name": "Saldo Bank UAB"
+  },
+  "UATULT22XXX": {
+   "address": "Konstitucijos av.7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100HA7YKC9KBWBM55",
+   "name": "UAB Travel Union"
+  },
+  "UAWALT22XXX": {
+   "address": "Žalgirio g. 92-222",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450078668DN2AD9345",
+   "name": "UAB \"Walletto\""
+  },
+  "UDBSLT22XXX": {
+   "address": "Kauno g. 16-304",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100USD3SGPQPJRF92",
+   "name": "DeRISK Business Solutions, UAB"
+  },
+  "UDRULT22XXX": {
+   "address": "J. Basanavičiaus g. 24",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500A1699B0YIC0E86",
+   "name": "UAB EXCHANGELT"
+  },
+  "UDVPLT22XXX": {
+   "address": "J. Galvydžio g. 3",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450054B6156D806A77",
+   "name": "UAB \"DV Payment\""
+  },
+  "UFBVLT22XXX": {
+   "address": "Vilniaus gatvė 4-10",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "8945004TJ3I0ERCUX850",
+   "name": "UAB \"Finansų bitė verslui\""
+  },
+  "UFOSLT22XXX": {
+   "address": "Konstitucijos pr. 18B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300YCM16J7EW34I61",
+   "name": "UAB FMĮ \"Orion securities\""
+  },
+  "UFPOLT21XXX": {
+   "address": "Pilaitės pr. 16",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500DMB41WF7AF9E92",
+   "name": "UAB \"Finansinės paslaugos \"Contis\""
+  },
+  "UIAMLT21XXX": {
+   "address": "Gynėjų g. 14",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "213800V716ZRVKB1GS80",
+   "name": "UAB \"INVL Asset Management\""
+  },
+  "UIPULT2VXXX": {
+   "address": "Barboros Radvilaitės g. 1",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500D90FBAIA6A6969",
+   "name": "UAB \"International Payment Union\""
+  },
+  "USDFLT22XXX": {
+   "address": "Antano Tumėno g. 4-15",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845005757A65BA03A74",
+   "name": "UAB SME Bank"
+  },
+  "USPELT2VXXX": {
+   "address": "Lvivo g. 37-101",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "98450051077A1B43R580",
+   "name": "UAB \"Nuvei\""
+  },
+  "USTILT2VXXX": {
+   "address": "Konstitucijos pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "64885GQP01O501Q9OG07",
+   "name": "UAB STANHOPE FINANCIAL"
+  },
+  "VAAALT21XXX": {
+   "address": "Vilnius, Konstitucijos pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500CSD8YQXYM4C643",
+   "name": "ValorPay, UAB"
+  },
+  "VAUALT21XXX": {
+   "address": "Gedimino pr. 44A-201",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500C5D86EB2D9F823",
+   "name": "Valyuz UAB"
+  },
+  "VEPALT21XXX": {
+   "address": "Gedimino pr. 20",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "9845009CE4B7866ECD08",
+   "name": "Verified Payments, UAB"
+  },
+  "VFUALT22XXX": {
+   "address": "Minsko pl. 9",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "64881LID5BC4F183H411",
+   "name": "VFS LT UAB"
+  },
+  "VIKULT21XXX": {
+   "address": "Ulonu 5",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "254900L3G4X4AS89PM52",
+   "name": "VILNIAUS KREDITO UNIJA"
+  },
+  "VIPULT22XXX": {
+   "address": "Konstitucijos pr. 7",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "4851008DLVQBVTMX1Y86",
+   "name": "UAB \"Vialet\""
+  },
+  "VIVGLT22XXX": {
+   "address": "Lukiškių g. 2",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500J595A5FH589E15",
+   "name": "Uždaroji akcinė bendrovė Valstybės investicijų valdymo agentūra"
+  },
+  "VPLALT21XXX": {
+   "address": "S. Moniuskos g. 27-4",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500A698H674BEF312",
+   "name": "UAB Etapay"
+  },
+  "VRKULT21XXX": {
+   "address": "J.Jasinskio 14A-105",
+   "city": "VILNIAUS R.",
+   "country": "LT",
+   "lei": "213800Q3LL8GBWJG4S51",
+   "name": "RATO bankas, UAB"
+  },
+  "VTEKLT22XXX": {
+   "address": "Vilniaus g. 27",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "984500DE6C86DBB8ED95",
+   "name": "Vyriausioji tarnybinės etikos komisija"
+  },
+  "WAUALT21XXX": {
+   "address": "Vilniaus g. 28-201",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "875500GJIOHMUU6CIC57",
+   "name": "Wallter, UAB"
+  },
+  "WIGULT22XXX": {
+   "address": "Jogailos g. 9",
+   "city": "Vilnius m. sav.",
+   "country": "LT",
+   "lei": "984500EA12D8D8D7BA38",
+   "name": "WITTY GLOBAL UAB"
+  },
+  "WIUALT22XXX": {
+   "address": "A. Goštauto St. 12A",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "894500J9C5YBMGFIWI73",
+   "name": "Wittix, UAB"
+  },
+  "XLITLT21XXX": {
+   "address": "Konstitucijos pr. 29",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "549300JGFH6L45DLE408",
+   "name": "AB Nasdaq Vilnius"
+  }
+ },
+ "country": "LT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

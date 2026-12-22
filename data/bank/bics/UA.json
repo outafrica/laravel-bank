@@ -1,0 +1,399 @@
+{
+ "bics": {
+  "ACJCUA2NXXX": {
+   "address": "вулиця Курсантська, 24",
+   "city": "Дніпро",
+   "country": "UA",
+   "lei": "254900AZX7088XLPKU82",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ВСТ БАНК\""
+  },
+  "AGRIUAUKXXX": {
+   "address": "вул. Євгена Чикаленка, 42/год.",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900R8KQ5EDNRHKY17",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО “КРЕДІ АГРІКОЛЬ БАНК”"
+  },
+  "ALJSUAUKXXX": {
+   "address": "вулиця Січових, будинок 50",
+   "city": "м.Київ",
+   "country": "UA",
+   "lei": "253400MWL1GZ0BN1HX63",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БАНК АЛЬЯНС\""
+  },
+  "ARULUAU2XXX": {
+   "address": "вул. Протасів Яр, буд. 8",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500WGNE5VDTGN7X45",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АРТ-КАПІТАЛ КАСТОДІ\""
+  },
+  "AVALUAUKXXX": {
+   "address": "Generala Almazova Street 4a",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "529900VMNWSPL2QX6926",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"РАЙФФАЙЗЕН БАНК АВАЛЬ\""
+  },
+  "AVGDUAUKXXX": {
+   "address": "вулиця Шолуденка, будинок 3",
+   "city": "м. Київ",
+   "country": "UA",
+   "lei": "549300ZEFHS6C560GZ38",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БАНК АВАНГАРД\""
+  },
+  "BKVKUAUKXXX": {
+   "address": "вул. Кирилівська, 25",
+   "city": "м. Київ",
+   "country": "UA",
+   "lei": "54930050GOSPXKOWLL34",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БАНК 3/4\""
+  },
+  "BTOLUAU2XXX": {
+   "address": "Vasilya Lipkivskogo, 37b/4",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "2549004KUH807UVUOD86",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БТС БРОКЕР\""
+  },
+  "CILCUAU1XXX": {
+   "address": "Observatorna 23",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "391200QVCTCZ0PD0RC76",
+   "name": "CAPITALIUM LLC"
+  },
+  "CITIUAUKXXX": {
+   "address": "вул. Ділова, 16-Г",
+   "city": "м. Київ",
+   "country": "UA",
+   "lei": "549300E0ROTI7ACBZH02",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"СІТІБАНК\""
+  },
+  "CLHSUAUXXXX": {
+   "address": "Вулиця Борисоглібська, будинок 5А",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500G8XK6UDWKGOL22",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"БАНК КД\""
+  },
+  "COSBUAUKXXX": {
+   "address": "вул. Госпітальна, 12Г",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900A6T6YMJ08HT755",
+   "name": "Акціонерне товариство \"Державний ощадний банк України\""
+  },
+  "DEUTUAUKXXX": {
+   "address": "vul. Lavrska 20",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "5299006FEUM0TNPY9T06",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ДОЙЧЕ БАНК ДБУ\""
+  },
+  "DRCPUAU1XXX": {
+   "address": "вул. Саксаганського, 36Д",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "2549006L4JDWZU8JBG94",
+   "name": "СПІЛЬНЕ ПІДПРИЄМСТВО ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ДРАГОН КАПІТАЛ\""
+  },
+  "EACPUAU2XXX": {
+   "address": "Кловський узвіз, 7",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500HRQVO5NA1HMB39",
+   "name": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"ІВЕКС КАПІТАЛ\""
+  },
+  "ESSEUAUKXXX": {
+   "address": "вулиця Михайлівська, 7",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300KEYHJ10QGWYW66",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"СЕБ КОРПОРАТИВНИЙ БАНК\""
+  },
+  "EXBSUAUXXXX": {
+   "address": "ВУЛИЦЯ АНТОНОВИЧА 127",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900R5STMV7BZYC307",
+   "name": "Акціонерне товариство \"Державний експортно-імпортний банк України\""
+  },
+  "FAPCUAU1XXX": {
+   "address": "VOLODYMYRSKA STREET 10",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "39120014P88IXAKUJL18",
+   "name": "FANAK CAPITAL LLC"
+  },
+  "FBHLUAUKXXX": {
+   "address": "вулиця Шовковична, 42-44",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900DQ8RIP8YI3BG73",
+   "name": "Акціонерне Товариство \"НЕКСЕНТ БАНК\""
+  },
+  "FKELUA22XXX": {
+   "address": "BAIDY VYSHNEVETSKOGO STREET, 37 OFFICE 401",
+   "city": "CHERKASY",
+   "country": "UA",
+   "lei": "894500KO00XGKSXM6M76",
+   "name": "FC DELTA LIMITED LIABILITY COMPANY"
+  },
+  "FUIBUA2XXXX": {
+   "address": "Андріївська, 4",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900LOKSXM7IC0SA30",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ПЕРШИЙ УКРАЇНСЬКИЙ МІЖНАРОДНИЙ БАНК\""
+  },
+  "GLIBUA22XXX": {
+   "address": "пров. Куренівський, б.19/5",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300MCUSUATEP12F94",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"КОМЕРЦІЙНИЙ БАНК \"ГЛОБУС\""
+  },
+  "ICBIUAUKXXX": {
+   "address": "Білоруська, 11",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900S20CVZ33LOX002",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ПІРЕУС БАНК МКБ\""
+  },
+  "ICULUAU2XXX": {
+   "address": "19-21 BOGDAN KHMELNYTSKY STREET",
+   "city": "KIEV",
+   "country": "UA",
+   "lei": "549300ZVZV7G7BU5SK03",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНВЕСТИЦІЙНИЙ КАПІТАЛ УКРАЇНА\""
+  },
+  "IILLUAU2XXX": {
+   "address": "вул. Зелена, буд. 151",
+   "city": "Lviv",
+   "country": "UA",
+   "lei": "894500Q25H5KQOHCPA11",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНВІНТУМ\""
+  },
+  "IINBUAUKXXX": {
+   "address": "вул. Лаврська, 16",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300RIZEQX18I6OZ67",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"МІЖНАРОДНИЙ ІНВЕСТИЦІЙНИЙ БАНК\""
+  },
+  "INGBUAUKXXX": {
+   "address": "ВУЛИЦЯ СПАСЬКА, будинок **-А",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "3912007J6OL3AMCAZJ72",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ІНГ БАНК УКРАЇНА\""
+  },
+  "IPLLUAU2XXX": {
+   "address": "Kazymira Malevycha Street",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "2549009JHLRZKJKZXD59",
+   "name": "IP SECURITIES LLC"
+  },
+  "IVLCUAU2XXX": {
+   "address": "Khmelnytskoho Bohdana str.",
+   "city": "Kiev",
+   "country": "UA",
+   "lei": "2549004HQRTM88ES4D15",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВIДПОВIДАЛЬНIСТЮ І-НВЕСТ"
+  },
+  "KHABUA2KXXX": {
+   "address": "2/12, ANDRIIVSKA STREET",
+   "city": "KYIV",
+   "country": "UA",
+   "lei": "2138007RMZJ9ZLEO9N66",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"\"УКРСИББАНК\"\""
+  },
+  "LCSTUA22XXX": {
+   "address": "Malogoloskivska str., 12 B",
+   "city": "Lviv",
+   "country": "UA",
+   "lei": "894500WJQ1TO7Z4FAS49",
+   "name": "LIMITED LIABILITY COMPANY “STOCK TRADING “FIRST GLOBAL INITIATIVE”"
+  },
+  "LVIVUA2XXXX": {
+   "address": "вул. Сербська, 1",
+   "city": "Львів",
+   "country": "UA",
+   "lei": "894500DIJKB9GSPLKK15",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО АКЦІОНЕРНО-КОМЕРЦІЙНИЙ БАНК \"ЛЬВІВ\""
+  },
+  "MIFCUAUKXXX": {
+   "address": "пр. Берестейський, 107a",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "89450087S9HL9ZD0GF91",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ПРОКРЕДИТ БАНК\""
+  },
+  "MTBAUA2DXXX": {
+   "address": "28 Mury avenue",
+   "city": "Chornomorsk",
+   "country": "UA",
+   "lei": "8945005M0CRHKUGPYQ53",
+   "name": "ПУБЛІЧНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"МТБ БАНК\""
+  },
+  "MTLGUA2NXXX": {
+   "address": "ALCHEVSKYKH STREET, 30",
+   "city": "KHARKIV",
+   "country": "UA",
+   "lei": "549300JS165WZ2MDFW17",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"МЕГАБАНК\""
+  },
+  "MUNIUA22XXX": {
+   "address": "Симона Петлюри, 30",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500DLRYUDVEN2B731",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ТАСКОМБАНК\""
+  },
+  "NADUUAUKXXX": {
+   "address": "вулиця Якубенківська, 7-Г",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500QCRQPZUXB7U963",
+   "name": "Національний депозитарій України"
+  },
+  "NBUAUAUXXXX": {
+   "address": "Інститутська 9 вул",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900V6U1GCBZZAUS26",
+   "name": "Національний банк України"
+  },
+  "OTPVUAUKXXX": {
+   "address": "Жилянська, 43",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "5299003XXPWL6O33R633",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ОТП БАНК\""
+  },
+  "PBANUA2XXXX": {
+   "address": "вулиця Грушевського, будинок, 1д",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "8945005WHA3OZKWIGJ69",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО КОМЕРЦІЙНИЙ БАНК \"ПРИВАТБАНК\""
+  },
+  "PLICUA22XXX": {
+   "address": "Перемоги,39",
+   "city": "Чернігів",
+   "country": "UA",
+   "lei": "984500B903C2CN2EFF22",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО 'ПОЛІКОМБАНК'"
+  },
+  "PRAVUAUKXXX": {
+   "address": "Кловський узвіз, 9/2",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300OP3ZTC2ZENVK65",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО «ІНТЕЗА САНПАОЛО БАНК»"
+  },
+  "RADAUA2NXXX": {
+   "address": "вул. Володимира Мономаха, буд. 5",
+   "city": "Дніпро",
+   "country": "UA",
+   "lei": "98450001BGS0408F0668",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"АКЦІОНЕРНИЙ БАНК \"РАДАБАНК\""
+  },
+  "SENSUAUKXXX": {
+   "address": "вулиця Велика Васильківська, 100",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300UJJWR7V7RCM192",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"СЕНС БАНК\""
+  },
+  "SLAPUAU1XXX": {
+   "address": "AM BELVEDERE 1",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "549300HUKIA1IZQHFZ83",
+   "name": "ERSTE BANK DER OESTERREICHISCHEN SPARKASSEN AG"
+  },
+  "STLOUAU2XXX": {
+   "address": "KOSTYANTYNIVSKA street, 2-A building",
+   "city": "KYIV",
+   "country": "UA",
+   "lei": "894500A37SSV26C3GV90",
+   "name": "STANDART"
+  },
+  "TILLUAU2XXX": {
+   "address": "Велика Васильківська вулиця, 1-3/2",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "8945009EVSQ09N9D2R84",
+   "name": "ОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ТІ-ІНВЕСТ»"
+  },
+  "UCTBUAUKXXX": {
+   "address": "ВУЛИЦЯ Д. ЩЕРБАКІВСЬКОГО, будинок 35",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "984500F3F115F6696F22",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"НоваБанк\""
+  },
+  "UGASUAUKXXX": {
+   "address": "Єреванська 1 вул.",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "254900M9927XDGPXJ562",
+   "name": "Публічне акціонерне товариство Акціонерний банк \"Укргазбанк\""
+  },
+  "UKRDUAUKXXX": {
+   "address": "вул. Троїцько-Кирилівська, 4",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "8945009X7Q9D2331IQ81",
+   "name": "Акціонерне товариство \"Український банк реконструкції та розвитку\""
+  },
+  "UNAPUAU2XXX": {
+   "address": "Україні Київ Голосіївський Регіон 59 Жилянська вулиця",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "2549006JW3A2OTXXV772",
+   "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ УНІВЕР КАПІТАЛ"
+  },
+  "UNJSUAUKXXX": {
+   "address": "вул. Оленівська,23",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "549300730CCEAA3YTM11",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УНІВЕРСАЛ БАНК\""
+  },
+  "UNJTUAUKXXX": {
+   "address": "вул. Васильківська, буд. 14",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "894500QWH909KJJRLF32",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ЮНЕКС БАНК\""
+  },
+  "USINUA21XXX": {
+   "address": "ВУЛ. ОРДЖОНІКІДЗЕ, 1",
+   "city": "КРИВИЙ РІГ",
+   "country": "UA",
+   "lei": "549300YXOFR1ZL7VP044",
+   "name": "ПУБЛІЧНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"АРСЕЛОРМІТТАЛ КРИВИЙ РІГ\""
+  },
+  "WUCBUA2XXXX": {
+   "address": "Сахарова, 78",
+   "city": "Львів",
+   "country": "UA",
+   "lei": "894500RWTPSG1SZBLF76",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО \"КРЕДОБАНК\""
+  },
+  "XUKRUAU1XXX": {
+   "address": "Mezhygirska street, #1 building",
+   "city": "Kyiv",
+   "country": "UA",
+   "lei": "8945008LSD9GJMTZF349",
+   "name": "UNIVERSAL COMMODITY EXCHANGE \"HOUSE OF CONTRACTS UICE\""
+  }
+ },
+ "country": "UA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

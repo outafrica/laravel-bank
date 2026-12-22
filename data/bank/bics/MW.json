@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "ECOCMWMWXXX": {
+   "address": "CNR VICTORIA AVENUE & HENDERSON STREET",
+   "city": "BLANTYRE",
+   "country": "MW",
+   "lei": "2549004QFK5ZBBM34V55",
+   "name": "ECOBANK MALAWI LIMITED"
+  },
+  "FRCGMWMWXXX": {
+   "address": "LIVINGSTONE TOWERS",
+   "city": "BLANTYRE",
+   "country": "MW",
+   "lei": "5493007J1T78NWSULR22",
+   "name": "FIRST CAPITAL BANK PLC"
+  },
+  "RBMAMWMWXXX": {
+   "address": "CONVENTION DRIVE CITY CENTRE, BOX 30063",
+   "city": "LILONGWE 3",
+   "country": "MW",
+   "lei": "21380037PNZOFQCZY486",
+   "name": "RESERVE BANK OF MALAWI"
+  },
+  "SBICMWMXXXX": {
+   "address": "Standard Bank Centre",
+   "city": "Lilongwe",
+   "country": "MW",
+   "lei": "254900QSNQ05XHAZ7R36",
+   "name": "Standard Bank Public Limited Company"
+  }
+ },
+ "country": "MW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

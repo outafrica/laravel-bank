@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "BGGEGQGQXXX": {
+   "address": "BP 686",
+   "city": "MALABO",
+   "country": "GQ",
+   "lei": "549300BKKCO12VBQBO45",
+   "name": "SOCIÉTÉ GÉNÉRALE DE BANQUES EN GUINÉE EQUATORIALE"
+  },
+  "ECOCGQGQXXX": {
+   "address": "AVENUE OF INDEPENDENCE POSTAL BOX 268",
+   "city": "MALABO",
+   "country": "GQ",
+   "lei": "2549001J1GXRMS93SD78",
+   "name": "ECOBANK GUINEA ECUATORIAL"
+  },
+  "NAGCGQGQXXX": {
+   "address": "AVDA. NACIONES UNIDAS 28",
+   "city": "MALABO",
+   "country": "GQ",
+   "lei": "9598001N1Z4ZR7D6DB67",
+   "name": "BANCO NACIONAL DE GUINEA ECUATORIAL"
+  }
+ },
+ "country": "GQ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

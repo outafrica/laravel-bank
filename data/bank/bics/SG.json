@@ -1,0 +1,2702 @@
+{
+ "bics": {
+  "ABCOSGSGXXX": {
+   "address": "9 RAFFLES PLACE, #40-01, REPUBLIC PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300MUUU8K18347O59",
+   "name": "ARAB BANKING CORPORATION (B.S.C) SINGAPORE BRANCH"
+  },
+  "ABFMSGS1XXX": {
+   "address": "7 STRAITS VIEW, #23-04, MARINA ONE EAST TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300FVV8VHKPMMRT38",
+   "name": "ABRDN ASIA LIMITED"
+  },
+  "ABNASGF1XXX": {
+   "address": "1 Raffles Quay",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300KHB4GQQCIN1X35",
+   "name": "UBS Futures Singapore Ltd."
+  },
+  "ABNCSGSGXXX": {
+   "address": "77 ROBINSON ROAD, #32-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "9845007B73AD75B53807",
+   "name": "ABN AMRO CLEARING SINGAPORE PTE. LTD."
+  },
+  "ABOCSGSGXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "AFAPSGS2XXX": {
+   "address": "1 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900FG1UJXYQQUNH79",
+   "name": "Angsana Fund Management Pte. Ltd."
+  },
+  "AFCMSGSGXXX": {
+   "address": "8 Marina View, #10-02, Asia Square Tower 1",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300TEDZW3EZZBTR75",
+   "name": "RESONA MERCHANT BANK ASIA LIMITED"
+  },
+  "AFETSGS2XXX": {
+   "address": "80 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900X17Q0HT8RQQ134",
+   "name": "Amstel Financial Services (S) Pte. Ltd."
+  },
+  "AFMPSGS1XXX": {
+   "address": "21 MERCHANT ROAD, #02-01, ROYAL MERUKH S.E.A",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300E1KGVH7NXGZN39",
+   "name": "VULPES INVESTMENT MANAGEMENT PRIVATE LIMITED"
+  },
+  "AGRISG2XXXX": {
+   "address": "QUAI GÉNÉRAL-GUISAN 4",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300D12H7JTV5GQM89",
+   "name": "CA INDOSUEZ (SWITZERLAND) SA"
+  },
+  "AIACSGSGXXX": {
+   "address": "1 ROBINSON ROAD, #13-00, AIA TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138001E2ZEL8AVW7O94",
+   "name": "AIA SINGAPORE PRIVATE LIMITED"
+  },
+  "AIAPSGSGXXX": {
+   "address": "1 ROBINSON ROAD, #08-00, AIA TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300QTIFOG2JQJDQ51",
+   "name": "AIA INVESTMENT MANAGEMENT PRIVATE LIMITED"
+  },
+  "AIEPSGSGXXX": {
+   "address": "80 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900RT6N9Q5Z153X23",
+   "name": "APRIL International Enterprise Pte. Ltd."
+  },
+  "AIGPSGSGXXX": {
+   "address": "1 Wallich Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549009SAXGSK9CVT972",
+   "name": "AZALEA INVESTMENT MANAGEMENT PTE. LTD."
+  },
+  "AIHPSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300O4DODKF0NGEX65",
+   "name": "ASIA INVESTING HOLDINGS PTE. LTD."
+  },
+  "ALHPSGS2XXX": {
+   "address": "1 NORTH BRIDGE ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800IVCUDUM5RO3820",
+   "name": "ALPHAGREP PTE. LTD."
+  },
+  "ALLFSGSGXXX": {
+   "address": "PADRES DOMINICOS 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005844330",
+   "name": "ALLFUNDS BANK, S.A."
+  },
+  "ANTPSGSGXXX": {
+   "address": "128 Beach Road #21-01 Guoco Midtown Office",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493003E32FDOOJPT835",
+   "name": "ANEXT BANK PTE. LTD."
+  },
+  "ANZBSGSXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "AOPTSGSGXXX": {
+   "address": "36 Robinson Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300RR2DDKUVF3MR77",
+   "name": "AGODA COMPANY PTE. LTD."
+  },
+  "APATSGS2XXX": {
+   "address": "133 CECIL STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300HKUUXZWI5S5047",
+   "name": "ATLANTIC PARTNERS ASIA (SG) PTE. LTD."
+  },
+  "APPTSGS2XXX": {
+   "address": "158 CECIL STREET, #09-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "98450004D80A5SCDEC79",
+   "name": "ASPIRE FT PTE. LTD."
+  },
+  "APSMSGS1XXX": {
+   "address": "3 ANSON ROAD, #23-01, SPRINGLEAF TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300GQZVOFMMC77O33",
+   "name": "APS ASSET MANAGEMENT PTE LTD"
+  },
+  "ARABSGSGXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ARGPSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "9F7FYEMEKZYO6PH0TT88",
+   "name": "J. ARON & COMPANY (SINGAPORE) PTE."
+  },
+  "AROESGS2XXX": {
+   "address": "2 Battery Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549002W9XHPJUH9Z717",
+   "name": "AROHI ASSET MANAGEMENT PTE. LTD."
+  },
+  "ASEDSGS2XXX": {
+   "address": "128 Beach Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900WMK5K2PHUGQ743",
+   "name": "AISG E-Commerce Private Limited"
+  },
+  "ASGPSGS1XXX": {
+   "address": "10 Collyer Quay",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "25490029NMSQ5BZRJA38",
+   "name": "AT ASSET MANAGEMENT PTE. LTD."
+  },
+  "ATMTSGS2XXX": {
+   "address": "21 MERCHANT ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500969EF7CAFA3E12",
+   "name": "ALOFT TECHNOLOGY COMPANY PTE. LTD."
+  },
+  "AXISSGSGXXX": {
+   "address": "TRISHUL, 3RD FLOOR",
+   "city": "AHMEDABAD",
+   "country": "IN",
+   "lei": "549300HVNWMJPOFVNI41",
+   "name": "AXIS BANK LIMITED"
+  },
+  "BAERSGSGXXX": {
+   "address": "7 STRAITS VIEW",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900995QZI3T80Z744",
+   "name": "BANK JULIUS BAER & CO. LTD."
+  },
+  "BARBSGSGXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCSGSGXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BATSSG21XXX": {
+   "address": "8 MARINA BOULEVARD, #10-01, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138008BB2VS8R2PF621",
+   "name": "BRITISH-AMERICAN TOBACCO (SINGAPORE) PRIVATE LIMITED"
+  },
+  "BATSSGS1XXX": {
+   "address": "8 MARINA BOULEVARD, #10-01, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800E5ZQJAC73GUG91",
+   "name": "BRITISH-AMERICAN TOBACCO MARKETING (SINGAPORE) PRIVATE LIMITED"
+  },
+  "BBDASGSXXXX": {
+   "address": "10 MARINA BOULEVARD, #48-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800H1KRMV1NY4OQ86",
+   "name": "HSBC INSTITUTIONAL TRUST SERVICES (SINGAPORE) LIMITED"
+  },
+  "BBETSGSGXXX": {
+   "address": "3 TEMASEK AVENUE, #32-02, CENTENNIAL TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300WI2WY2ADKAXQ87",
+   "name": "B.B. ENERGY (ASIA) PTE LTD"
+  },
+  "BBVASGSGXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCITSGSGXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BEASSGSGXXX": {
+   "address": "10 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "CO6GC26LCGGRTUESIP55",
+   "name": "THE BANK OF EAST ASIA, LIMITED"
+  },
+  "BIIPSGS1XXX": {
+   "address": "1 Raffles Link #07-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300ZJN237XZZ40234",
+   "name": "BEEP INVESTMENTS (SINGAPORE) PTE. LTD."
+  },
+  "BKCHSGSGXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDSGSGXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BKKBSGSGXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BKTWSGSGXXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BLFLSGSGXXX": {
+   "address": "3 TEMASEK AVENUE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300E0VQWXTZ82FM65",
+   "name": "LGT BANK (SINGAPORE) LTD."
+  },
+  "BMRISGSGXXX": {
+   "address": "Plaza Mandiri",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300RSKQN4Z5ZSGH94",
+   "name": "PT. Bank Mandiri (Persero) Tbk."
+  },
+  "BNINSGSGXXX": {
+   "address": "30 Cecil Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "25490091VAQ4MS89HN05",
+   "name": "PT Bank Negara Indonesia (Persero) Tbk, Singapore Branch"
+  },
+  "BNORSGSGXXX": {
+   "address": "20 CECIL STREET, #02-06, PLUS",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300PXLLK5QCF1XC81",
+   "name": "BDO UNIBANK, INC. (SINGAPORE BRANCH)"
+  },
+  "BNPASGSGXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNPTSGSGXXX": {
+   "address": "20 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800TEMPHBTH8XQT25",
+   "name": "BNP PARIBAS TRUST SERVICES SINGAPORE LIMITED"
+  },
+  "BOFASG2XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOFASG3XEMG": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VA9A2N6HFS91CU3OYI58",
+   "name": "BANK OF AMERICA SINGAPORE LIMITED"
+  },
+  "BOFASG3XJVC": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VA9A2N6HFS91CU3OYI58",
+   "name": "BANK OF AMERICA SINGAPORE LIMITED"
+  },
+  "BOFASG3XTRY": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VA9A2N6HFS91CU3OYI58",
+   "name": "BANK OF AMERICA SINGAPORE LIMITED"
+  },
+  "BOFASG3XXXX": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VA9A2N6HFS91CU3OYI58",
+   "name": "BANK OF AMERICA SINGAPORE LIMITED"
+  },
+  "BORDSGSXXXX": {
+   "address": "138 MARKET STREET, #14-00 CAPITAGREEN",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007CWLKYJKJW6X63",
+   "name": "BORDIER & CIE (SINGAPORE) LTD."
+  },
+  "BOTKSGSXXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPIDSGS2XXX": {
+   "address": "260 ORCHARD ROAD, #14-02, THE HEEREN",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493002FMNS26Y5BKC80",
+   "name": "BROAD PEAK INVESTMENT ADVISERS PTE. LTD."
+  },
+  "BPIISGSAXXX": {
+   "address": "10 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900N9U5P416SI9D19",
+   "name": "BPI WEALTH SINGAPORE PTE. LTD."
+  },
+  "BPSISGSGXXX": {
+   "address": "7 STRAITS VIEW",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300S6ZINNW7Y1NP62",
+   "name": "BP SINGAPORE PTE. LIMITED"
+  },
+  "BRINSGSGXXX": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900ZXPJ8NDEYV2777",
+   "name": "PT BANK RAKYAT INDONESIA (PERSERO) TBK SINGAPORE BRANCH"
+  },
+  "BSCHSGSGXXX": {
+   "address": "PASEO DE PEREDA 9-12",
+   "city": "SANTANDER",
+   "country": "ES",
+   "lei": "5493006QMFDDMYWIAM13",
+   "name": "BANCO SANTANDER S.A."
+  },
+  "BSIHSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300018409NF0LTO45",
+   "name": "BROAD STREET INVESTMENTS HOLDING (SINGAPORE) PTE. LTD."
+  },
+  "BSIISGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300XZQ3TVN21XDG88",
+   "name": "BROAD STREET INVESTMENTS (SINGAPORE) PTE. LTD."
+  },
+  "BSSLSGS1XXX": {
+   "address": "9 STRAITS VIEW",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493007PKIT1P8UHLH29",
+   "name": "MACQUARIE CAPITAL SECURITIES (SINGAPORE) PTE. LIMITED"
+  },
+  "BSTHSGSGXXX": {
+   "address": "18 TAI SENG STREET #08-08 18 TAI SENG",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5299001O837NU3SNKN73",
+   "name": "SIVANTOS PTE. LTD."
+  },
+  "BTSPSGS1XXX": {
+   "address": "6 EU TONG SEN STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800G73Y7F1IY53188",
+   "name": "BTIG SINGAPORE PTE. LTD."
+  },
+  "BVIPSGS1XXX": {
+   "address": "58, Chai Chee Drive",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300QLFCFZC6JADP03",
+   "name": "Bullion Ventura Investment Pte. Ltd."
+  },
+  "BWMASGSGXXX": {
+   "address": "10 PASIR PANJANG ROAD, #18-01, MAPLETREE BUSINESS CITY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ST8FVI0WO6M153",
+   "name": "BW MARITIME PTE. LTD."
+  },
+  "CATPSGS1XXX": {
+   "address": "1 HARBOURFRONT AVENUE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "635400DTQASBAOH7IR77",
+   "name": "CHARTERED ASSET MANAGEMENT PTE LTD"
+  },
+  "CBPVSGS2XXX": {
+   "address": "1 IRVING PLACE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500FC5DDA539BX698",
+   "name": "CBIPAY PRIVATE LIMITED"
+  },
+  "CCBCSGSGXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CDPLSGSGXXX": {
+   "address": "2 SHENTON WAY",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300CMH3J8ASUM8N29",
+   "name": "THE CENTRAL DEPOSITORY (PTE) LIMITED"
+  },
+  "CEGSSGS2XXX": {
+   "address": "12 MARINA VIEW, #20-01 ASIA SQUARE TOWER 2",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300S826PE5GR56O46",
+   "name": "CRESCENT ASSET MANAGEMENT ASIA PTE. LTD."
+  },
+  "CHASSGSGXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHBASGSGXXX": {
+   "address": "中央区千葉港1番2号",
+   "city": "千葉県 千葉市",
+   "country": "JP",
+   "lei": "FGJPAKKCTZVSKZXNBS63",
+   "name": "株式会社 千葉銀行"
+  },
+  "CHGKSGSGXXX": {
+   "address": "16 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "98450074IUEC3BF15E85",
+   "name": "THE CHUGOKU BANK, LTD. SINGAPORE BRANCH"
+  },
+  "CHNFSGSGXXX": {
+   "address": "淡马锡1号美年大厦18-08",
+   "city": "新加坡",
+   "country": "SG",
+   "lei": "30030028OJKB56K1LV05",
+   "name": "中金汇理商业保理 (新加坡）有限公司"
+  },
+  "CIBBSGSGXXX": {
+   "address": "30 RAFFLES PLACE, #04-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300PLDYJMOW8QKZ45",
+   "name": "CIMB BANK BERHAD"
+  },
+  "CIBCSGSGXXX": {
+   "address": "81 BAY ST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "2IGI19DL77OX0HC3ZE78",
+   "name": "Canadian Imperial Bank of Commerce"
+  },
+  "CIDVSGSGXXX": {
+   "address": "9 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900BPLPJS0RJ72373",
+   "name": "CITY DEVELOPMENTS LIMITED"
+  },
+  "CIEVSGSGXXX": {
+   "address": "1 RAFFLES QUAY, #30-02",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300WICWOUG12T9L17",
+   "name": "COMPETROL INTERNATIONAL INVESTMENTS PRIVATE LIMITED"
+  },
+  "CITISG21XXX": {
+   "address": "3 CHANGI BUSINESS PARK CRESCENT, #08-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VGB4JDQHF6JTNV02DJ20",
+   "name": "CITIBANK SINGAPORE LIMITED"
+  },
+  "CITISGSGGCB": {
+   "address": "3 CHANGI BUSINESS PARK CRESCENT, #08-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VGB4JDQHF6JTNV02DJ20",
+   "name": "CITIBANK SINGAPORE LIMITED"
+  },
+  "CITISGSGXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITISGSLXXX": {
+   "address": "3 CHANGI BUSINESS PARK CRESCENT, #08-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "VGB4JDQHF6JTNV02DJ20",
+   "name": "CITIBANK SINGAPORE LIMITED"
+  },
+  "CLIPSGSGXXX": {
+   "address": "88 MARKET STREET, #21-47",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300NZIBOZBYW6UL69",
+   "name": "CLARENCY SINGAPORE PTE. LTD."
+  },
+  "CLSSSGSGXXX": {
+   "address": "2 CENTRAL BOULEVARD, #33-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138007HCL683ZPDD829",
+   "name": "CITIC SECURITIES SINGAPORE PTE. LTD."
+  },
+  "CMBCSGSGXXX": {
+   "address": "深南大道7088号招商银行大厦",
+   "city": "深圳市",
+   "country": "CN",
+   "lei": "549300MKO5B60FFIHF58",
+   "name": "招商银行股份有限公司"
+  },
+  "CMCISGSGXXX": {
+   "address": "6 AVENUE DE PROVENCE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "N4JDFKKH2FTD8RKFXO39",
+   "name": "CREDIT INDUSTRIEL ET COMMERCIAL"
+  },
+  "CMCKSGS2XXX": {
+   "address": "2 CENTRAL BOULEVARD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493008HHIT5YWYXVP80",
+   "name": "CMC Markets Singapore Pte. Ltd."
+  },
+  "CMSESGSGXXX": {
+   "address": "MARKET STREET 88",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300TBPC52LF1UWQ47",
+   "name": "J.P. MORGAN (S.E.A.) LIMITED"
+  },
+  "CNORSGSGXXX": {
+   "address": "50 S La Salle St",
+   "city": "Chicago",
+   "country": "US",
+   "lei": "6PTKHDJ8HDUF78PFWH30",
+   "name": "The Northern Trust Company"
+  },
+  "CNSPSGS2XXX": {
+   "address": "1 RAFFLES PLACE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500A7FF8B4B73BC60",
+   "name": "CCB INTERNATIONAL (SINGAPORE) PTE. LTD"
+  },
+  "COBASGSXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COMMSGSGXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "CPYTSGSGXXX": {
+   "address": "21 TANJONG PAGAR ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "984500DB97EF65F4J761",
+   "name": "CODA PAYMENTS PTE. LTD."
+  },
+  "CRLYSGSGXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CTBASGSGXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTCBSGSGXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CZNBSGSGXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 26 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300XXMOJSIW8P4769",
+   "name": "(주) 국민은행"
+  },
+  "DASMSGSGXXX": {
+   "address": "7 STRAITS VIEW, #16-05/06, MARINA ONE EAST TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493004MMLPCDNEW7I49",
+   "name": "DAIWA CAPITAL MARKETS SINGAPORE LIMITED"
+  },
+  "DASPSGS1XXX": {
+   "address": "10 Collyer Quay",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549009O6K3BQU1F0387",
+   "name": "RHB Securities Singapore Pte. Ltd."
+  },
+  "DBGHSGSGXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007FKT78NKPM5V55",
+   "name": "DBS GROUP HOLDINGS LTD"
+  },
+  "DBSESGSGXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300O3J3YO6S614573",
+   "name": "DBS VICKERS SECURITIES (SINGAPORE) PTE LTD"
+  },
+  "DBSSSGSGXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DCAGSGSGXXX": {
+   "address": "1 GATEWAY DRIVE #15-08 WESTGATE TOWER SINGAPORE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "529900WXQHJ0H1LO4939",
+   "name": "MERCEDES-BENZ SINGAPORE PTE. LTD."
+  },
+  "DEUTSGSGXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DKSHSGSGXXX": {
+   "address": "238A, THOMSON ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800ENC4GWMKBPHQ58",
+   "name": "DKSH MANAGEMENT PTE. LTD."
+  },
+  "DMACSGS1XXX": {
+   "address": "1 TEMASEK AVENUE, #11-01, MILLENIA TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493000868HCJJGJR568",
+   "name": "DYMON ASIA CAPITAL (SINGAPORE) PTE. LTD."
+  },
+  "DYSNSGSGXXX": {
+   "address": "3 SENTOSA GATEWAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800LRQ1STUE7BNS89",
+   "name": "DYSON TREASURY SERVICES PTE. LTD."
+  },
+  "EBILSGSGXXX": {
+   "address": "PO BOX 777",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "54930029BCN8HF3B1286",
+   "name": "بنك المارات دبي الوطني (ش.م.ع)"
+  },
+  "ECMPSGS1XXX": {
+   "address": "260 ORCHARD ROAD #12-06 THE HEEREN",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300MOD6Y2YZTUAI37",
+   "name": "EFFISSIMO CAPITAL MANAGEMENT PTE. LTD."
+  },
+  "EFGBSGSGXXX": {
+   "address": "12 Marina View, #15-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300LG353H35323B05",
+   "name": "BSI BANK LIMITED"
+  },
+  "ESINSGS2XXX": {
+   "address": "7 STRAITS VIEW #09-01 MARINA ONE EAST TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300T0KLGA41EVVR68",
+   "name": "EASTSPRING INVESTMENTS (SINGAPORE) LIMITED"
+  },
+  "ESSESGSGXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "ESUNSGSGXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "EXIKSGSGXXX": {
+   "address": "88 Market Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900Y1GRSEACZL7X25",
+   "name": "Kexim Global (Singapore) Ltd."
+  },
+  "FANLSGSGXXX": {
+   "address": "438 ALEXANDRA ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900OL25S8ZMW51013",
+   "name": "Fraser And Neave, Limited"
+  },
+  "FCBKSGSGXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FCPLSGSGXXX": {
+   "address": "438 Alexandra Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900IDI7TIHU0J2Q58",
+   "name": "Frasers Property Limited"
+  },
+  "FFMCSGSGXXX": {
+   "address": "3 FRASER STREET, #18-28, DUO TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300XCMHTPSU485O55",
+   "name": "FULLERTON FUND MANAGEMENT COMPANY LTD."
+  },
+  "FGBMSGSGXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "FIISSGS1XXX": {
+   "address": "8 Marina View",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300TYKCOUG5UGOB04",
+   "name": "FIL Investment Management (Singapore) Limited"
+  },
+  "FLEISGSGXXX": {
+   "address": "1 KALLANG PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300EAQH74YHD07T53",
+   "name": "FLEX LTD."
+  },
+  "FLPESGS2XXX": {
+   "address": "2 CENTRAL BOULEVARD, #10-02A, IOI CENTRAL BOULEVARD TOWERS",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "9845003794BN47F4EX12",
+   "name": "FLEXM PTE. LTD."
+  },
+  "FNTPSGS2XXX": {
+   "address": "209 SOUTH BRIDGE ROAD, #3-00",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "98450089696D278E0507",
+   "name": "FINMO TECH PTE. LTD."
+  },
+  "FOMPSGS2XXX": {
+   "address": "140 ROBINSON ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500F8BAA59T7CCA87",
+   "name": "FOMO PAY PTE. LTD."
+  },
+  "FRIPSGS1XXX": {
+   "address": "1 WALLICH STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800TBJD9OS7B4BW78",
+   "name": "FITCH RATINGS SINGAPORE PTE. LTD."
+  },
+  "FRSESGS1XXX": {
+   "address": "4 SHENTON WAY #13-01 SGX CENTRE II",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493002NVX7JSAMGVE42",
+   "name": "KGI SECURITIES (SINGAPORE) PTE. LTD."
+  },
+  "FXMPSGSGXXX": {
+   "address": "1 RAFFLES PLACE #28-61, ONE RAFFLES PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300MVF4DRUKXGGO87",
+   "name": "FIXED & MOBILE PTE. LTD."
+  },
+  "GAOPSGSGXXX": {
+   "address": "1 FUSIONOPOLIS PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300FNX8TUIVCQQT73",
+   "name": "GARENA ONLINE PRIVATE LIMITED"
+  },
+  "GCSPSGS1XXX": {
+   "address": "8 CROSS STREET, #17-04, MANULIFE TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138009W8HFNXTP6DG27",
+   "name": "IQ EQ FUND MANAGEMENT (SINGAPORE) PRIVATE LIMITED"
+  },
+  "GELASGSGXXX": {
+   "address": "1 PICKERING STREET, #16-01, GREAT EASTERN CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "XILNWRPRTWRS0ELWD465",
+   "name": "THE GREAT EASTERN LIFE ASSURANCE COMPANY LIMITED"
+  },
+  "GENOSGSGXXX": {
+   "address": "Platz der Republik",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "529900HNOAA1KXQJUQ27",
+   "name": "DZ BANK AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main"
+  },
+  "GKGTSGS1XXX": {
+   "address": "10 MARINA BOULEVARD, #10-01, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800SKEP4JH8FNEL05",
+   "name": "CGS INTERNATIONAL SECURITIES SINGAPORE PTE. LTD."
+  },
+  "GLDTSGSGXXX": {
+   "address": "20 PASIR PANJANG ROAD #07-25-28",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493008MWFV1JP9RI663",
+   "name": "GREEN LINK DIGITAL BANK PTE. LTD."
+  },
+  "GOOGSGS1XXX": {
+   "address": "38 BEACH ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "RXU43ANVI3MGLXA9UI89",
+   "name": "GOOGLE ASIA PACIFIC PTE. LTD."
+  },
+  "GRIOSGS2XXX": {
+   "address": "1 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900N4UK2DCBCWWJ63",
+   "name": "Graviton Research Capital (Singapore) Pte. Ltd."
+  },
+  "GRTPSGS1XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "6354004HB4CUEDLMXY86",
+   "name": "SP GROUP TREASURY PTE. LTD."
+  },
+  "GSENSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493000J1IOGQZDF2J72",
+   "name": "GOLDMAN SACHS ASSET MANAGEMENT (SINGAPORE) PTE. LTD."
+  },
+  "GSFESGS1XXX": {
+   "address": "1 Raffles Link, #07-01, One Raffles Link",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "UWZVXQ7RYVASQWHGSK83",
+   "name": "GOLDMAN SACHS FOREIGN EXCHANGE (SINGAPORE) LLP"
+  },
+  "GSFSSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "JAK0ZABYQXDI5R26CX11",
+   "name": "GOLDMAN SACHS FUTURES PTE LTD"
+  },
+  "GSHISGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300M5HOPPLR3SJW75",
+   "name": "GOLDMAN SACHS HOLDINGS (SINGAPORE) PTE. LTD."
+  },
+  "GSICSGSGXXX": {
+   "address": "168 ROBINSON ROAD, #37-01, CAPITAL TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "BG8P3GI5QU6LUUX5HI38",
+   "name": "GIC PRIVATE LIMITED"
+  },
+  "GSSCSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300YCD0BJVYXVO019",
+   "name": "GOLDMAN SACHS ASIA STRATEGIC PTE. LTD."
+  },
+  "GSSGSGSGXXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "YIC3WZ4VO0ZQ38Z36K22",
+   "name": "GOLDMAN SACHS (SINGAPORE) PTE."
+  },
+  "GTMGSGS1XXX": {
+   "address": "9 RAFFLES PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493001DWI5L4FOVLK98",
+   "name": "Invesco Asset Management Singapore Ltd"
+  },
+  "GTNSSGS2XXX": {
+   "address": "10 COLLYER QUAY #05-06",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "984500A1A795OEM3ED37",
+   "name": "GTN ASIA FINANCIAL SERVICES (PTE.) LTD."
+  },
+  "GTPESGSGXXX": {
+   "address": "150 Beach Road, #22-01/08, Gateway West",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "529900BUNGU9IUXTO132",
+   "name": "GITI TIRE PTE. LTD."
+  },
+  "GUAPSGS2XXX": {
+   "address": "1 Wallich Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300PATUOZBNCEYK80",
+   "name": "JIA INVESTMENT ALLIANCE PTE. LTD."
+  },
+  "HABBSGSGXXX": {
+   "address": "3 PHILLIP STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500FA9ERS2F1D3E68",
+   "name": "HABIB BANK LIMITED"
+  },
+  "HABKSGSGXXX": {
+   "address": "9 RAFFLES PLACE #17-02",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "984500CB6E59F8C4B603",
+   "name": "HACHIJUNI NAGANO BANK, LTD. SINGAPORE BRANCH"
+  },
+  "HAFPSGSGXXX": {
+   "address": "30 Pasir Panjang Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300JNUWJPM2KO7L98",
+   "name": "HAFNIA SG PTE. LTD."
+  },
+  "HAMASGS2XXX": {
+   "address": "みなとみらい3丁目1番1号",
+   "city": "神奈川県 横浜市西区",
+   "country": "JP",
+   "lei": "5493005DJ3JFDBOF7R79",
+   "name": "株式会社横浜銀行"
+  },
+  "HDFCSGSGXXX": {
+   "address": "HDFC BANK HOUSE SENAPATI BAPAT MARG , LOWER PAREL (WEST)",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "335800ZQ6I4E2JXENC50",
+   "name": "HDFC BANK LIMITED"
+  },
+  "HESISGS1XXX": {
+   "address": "1 Depot Close",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300JL0QLIQC7NEN29",
+   "name": "HP SINGAPORE (PRIVATE) LIMITED"
+  },
+  "HIEESGSGXXX": {
+   "address": "111 NORTH BRIDGE ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900K42LP0HIWJXD21",
+   "name": "INTERNATIONAL EXCHANGE CO (SINGAPORE) PTE. LTD."
+  },
+  "HITPSGS2XXX": {
+   "address": "1 Keong Saik Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300B5VEYO8OWBDZ32",
+   "name": "HITPAY PAYMENT SOLUTIONS PTE. LTD."
+  },
+  "HJCSSGSGXXX": {
+   "address": "10 MARINA BOULEVARD, #48-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800DQZ468OUMHM676",
+   "name": "HSBC SECURITIES (SINGAPORE) PTE LIMITED"
+  },
+  "HLBBSGSGXXX": {
+   "address": "LEVEL 30, MENARA HONG LEONG",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300BUPYUQGB5BFX94",
+   "name": "HONG LEONG BANK BERHAD"
+  },
+  "HNBKSGSGXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HSBCSGS2XXX": {
+   "address": "10 MARINA BOULEVARD, #48-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493001CVW70R02NX475",
+   "name": "HSBC BANK (SINGAPORE) LIMITED"
+  },
+  "HSBCSGSGXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSMSSGS1XXX": {
+   "address": "10 MARINA BOULEVARD, #48-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800DP1WJ8UNVBHC67",
+   "name": "HSBC GLOBAL ASSET MANAGEMENT (SINGAPORE) LIMITED"
+  },
+  "HSSPSGS1XXX": {
+   "address": "450 Alexandra Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300Y364WLODHG3072",
+   "name": "Hewlett-Packard Singapore (Sales) Pte. Ltd."
+  },
+  "HVBKSGSGXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HVPASGS1XXX": {
+   "address": "1 George Street, #10-01 ONE GEORGE STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "875500Q58HP5YQQH4682",
+   "name": "Havenport Investments Pte. Ltd."
+  },
+  "IBKRSGSGXXX": {
+   "address": "1 Harbourfront Place, #12-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493005PDCY2CE5VCF84",
+   "name": "INTERACTIVE BROKERS SINGAPORE PTE. LTD."
+  },
+  "ICBCSGSGXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKSGSGXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICICSGSGXXX": {
+   "address": "ICICI BANK TOWER, NEAR CHAKLI CIRCLE, OLD PADRA ROAD NA",
+   "city": "VADODARA",
+   "country": "IN",
+   "lei": "R7RX8ER1V4666J8D1I38",
+   "name": "ICICI BANK LIMITED"
+  },
+  "ICIPSGSGXXX": {
+   "address": "6 BATTERY ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300FKHU9M1PAGIO86",
+   "name": "ICE CLEAR SINGAPORE PTE. LTD."
+  },
+  "IDIBSGSGXXX": {
+   "address": "254-260, AVVAI SHANMUGAN SALAI",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "5493008JR8FCVQ6FJL94",
+   "name": "INDIAN BANK"
+  },
+  "IGLUSGSGXXX": {
+   "address": "1 RAFFLES PLACE, #18-61",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500C5005644B14P13",
+   "name": "STONEX FINANCIAL PTE. LTD."
+  },
+  "IICPSGSGXXX": {
+   "address": "250 North Bridge Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900U4JSL4NXW63G67",
+   "name": "IVF Investment and Credit Pte. Ltd."
+  },
+  "IIFLSGS1XXX": {
+   "address": "12-11",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900XZEVPP0E37KP12",
+   "name": "IIFL SECURITIES PTE. LTD."
+  },
+  "IISTSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "H4L0GO2EO3KH91N1E506",
+   "name": "GOLDMAN SACHS INDIA INVESTMENTS (SINGAPORE) PTE. LTD."
+  },
+  "INGBSGSGXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INGPSGSGXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493002HXPWNWONL4B16",
+   "name": "BANK OF SINGAPORE LIMITED"
+  },
+  "IOBASGSGXXX": {
+   "address": "762/763, IOB, ANNA SALAI,",
+   "city": "CHENNAI",
+   "country": "IN",
+   "lei": "335800QFIPQ9AFX1CS84",
+   "name": "INDIAN OVERSEAS BANK"
+  },
+  "IPIDSGS2XXX": {
+   "address": "80 ROBINSON ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "9845001B5E604808D618",
+   "name": "INTERNATIONAL PAYMENTS IDENTITY (IPID) PTE. LTD."
+  },
+  "IRVTSGSXXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "ISAESGSGXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "ISOSSGSGXXX": {
+   "address": "8 CHANGI BUSINESS PARK AVENUE 1",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300XPBOS5SDRV2B24",
+   "name": "AEA INTERNATIONAL HOLDINGS PTE. LTD."
+  },
+  "ISPTSGSGXXX": {
+   "address": "168 Robinson Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549001M1QCD7NV2FL63",
+   "name": "NIUM PTE. LTD."
+  },
+  "ISSPSGS1XXX": {
+   "address": "10 MARINA BOULEVARD, #36-02, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493008VCV0WOYJD2O16",
+   "name": "INSTINET SINGAPORE SERVICES PRIVATE LIMITED"
+  },
+  "IVCPSGS1XXX": {
+   "address": "80 ROBINSON ROAD #02-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493005Z8DS34VX6U481",
+   "name": "HIGHER PARK PTE. LIMITED"
+  },
+  "IVHPSGS1XXX": {
+   "address": "Suntec Tower Two",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300CQKSICKUF2ZG18",
+   "name": "Invenio Holdings Pte. Ltd."
+  },
+  "IYOBSGSGXXX": {
+   "address": "8 MARINA VIEW #15-02",
+   "city": "Singapore ASIA SQUARE TOWER 1",
+   "country": "SG",
+   "lei": "5493002WB720ELK1SI36",
+   "name": "THE IYO BANK,LTD.SINGAPORE BRANCH"
+  },
+  "JEJPSGSGXXX": {
+   "address": "2 Corporation Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900DHWOZ32SMCYQ10",
+   "name": "Jebsen & Jessen Pte. Ltd."
+  },
+  "JPMSSGS1XXX": {
+   "address": "88 MARKET STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300JC6II4Z5801517",
+   "name": "J.P. MORGAN SECURITIES ASIA PRIVATE LIMITED"
+  },
+  "JPSESGS1XXX": {
+   "address": "88 MARKET STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "R4JP3Q69EBZT5QTDBY11",
+   "name": "J.P. MORGAN SECURITIES SINGAPORE PRIVATE LIMITED"
+  },
+  "JTPPSGS1XXX": {
+   "address": "8 MARINA VIEW, #38-01, ASIA SQUARE TOWER 1",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300NJ14K1JD7ET710",
+   "name": "JUMP TRADING PACIFIC PTE. LTD."
+  },
+  "KARPSGS2XXX": {
+   "address": "25 UBI ROAD 4, #03-05",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500E9853D1B2CAF18",
+   "name": "OPAL FINTECH PTE. LTD."
+  },
+  "KEPCSGSGXXX": {
+   "address": "1 HARBOURFRONT AVENUE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900SQ7IPDOY6IDW33",
+   "name": "KEPPEL LTD."
+  },
+  "KEPPSGS1XXX": {
+   "address": "18 CHURCH STREET, #01-00 OCBC CENTRE SOUTH",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZU1ZJHRIQ9WM35",
+   "name": "OCBC SECURITIES PRIVATE LIMITED"
+  },
+  "KEPSSGS1XXX": {
+   "address": "18 CHURCH STREET, #01-00 OCBC CENTRE SOUTH",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZU1ZJHRIQ9WM35",
+   "name": "OCBC SECURITIES PRIVATE LIMITED"
+  },
+  "KEYISGS2XXX": {
+   "address": "10 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "984500A449F1BB5WB444",
+   "name": "KEYSTONE INVESTORS PTE. LTD."
+  },
+  "KHPLSGSGXXX": {
+   "address": "83 CLEMENCEAU AVENUE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800I6BGT38Q6V2G26",
+   "name": "UOB KAY HIAN PRIVATE LIMITED"
+  },
+  "KODBSGSGXXX": {
+   "address": "138 MARKET STREET, #35-02/03, CAPITAGREEN",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300XPNL3J2VYAWN77",
+   "name": "THE KOREA DEVELOPMENT BANK"
+  },
+  "KOEXSGSGXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KREDSGSXXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KRTHSGSGXXX": {
+   "address": "35 SUKHUMVIT ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930007ZQMYCRFQGE36",
+   "name": "บริษัท ธนาคารกรุงไทย จำกัด (มหาชน)"
+  },
+  "KSIGSGSGXXX": {
+   "address": "8 WILKIE ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300OVKIM4QTWASP03",
+   "name": "KEYSIGHT TECHNOLOGIES SINGAPORE (HOLDINGS) PTE. LTD."
+  },
+  "KUSPSGSGXXX": {
+   "address": "23A SERANGOON NORTH AVENUE 5, #01-01 K&S CORPORATE HEADQUARTERS",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493002XRNQ2MJOYB628",
+   "name": "KULICKE & SOFFA PTE. LTD."
+  },
+  "KWHKSGSGXXX": {
+   "address": "61-65 Des Voeux Road",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "54930034UPFJV0NHXV95",
+   "name": "China CITIC Bank International Limited"
+  },
+  "LBOTSGSGXXX": {
+   "address": "No. 46",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300RSNEVPCE8HET83",
+   "name": "臺灣土地銀行股份有限公司"
+  },
+  "LHIVSGL1XXX": {
+   "address": "30, CECIL STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900S50359R33L2H44",
+   "name": "Lianhe Investments Pte Ltd"
+  },
+  "LIMTSGS1XXX": {
+   "address": "16 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "213800GMUK1ZLZPLGI29",
+   "name": "LIM & TAN SECURITIES LTD"
+  },
+  "LOCYSGSGXXX": {
+   "address": "9 RAFFLES PLACE, #46-02, REPUBLIC PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493008V7RCLD02Z2B97",
+   "name": "LOMBARD ODIER (SINGAPORE) LTD."
+  },
+  "LPPTSGSGXXX": {
+   "address": "10 Pasir Panjang Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900U9N2WHOBKRHI03",
+   "name": "BW LPG PTE. LTD."
+  },
+  "MACQSGSGXXX": {
+   "address": "Level 1, 1 Elizabeth Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "4ZHCHI4KYZG2WVRT8631",
+   "name": "MACQUARIE BANK LIMITED"
+  },
+  "MASGSGSGXXX": {
+   "address": "MAS Building",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "54930035WQZLGC45RZ35",
+   "name": "The Monetary Authority of Singapore"
+  },
+  "MBBESGS2XXX": {
+   "address": "2 BATTERY ROAD, #01-01, MAYBANK TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300TVTVALJC1NA695",
+   "name": "MAYBANK SINGAPORE LIMITED"
+  },
+  "MCAPSGSGXXX": {
+   "address": "20 Cecil Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "21380061THWMIVRMCB05",
+   "name": "Conduit Securities Pte. Ltd."
+  },
+  "MDCPSGSGXXX": {
+   "address": "15 PLAYFAIR ROAD #02-01 FGA @ PLAYFAIR",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "89450022IQ3T098O6Q36",
+   "name": "M-DAQ PAYMENT SOLUTIONS PTE. LTD."
+  },
+  "MDGPSG22XXX": {
+   "address": "16 RAFFLES QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900Q4R3ALSWXUX114",
+   "name": "MHC DIGITAL GLOBAL SG PTE. LTD."
+  },
+  "MEMCSGS2XXX": {
+   "address": "168 ROBINSON ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500DCDC755383B122",
+   "name": "METACOMP PTE. LTD."
+  },
+  "MFCTSGSGXXX": {
+   "address": "8 CROSS STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300VVEYXR2MC40W44",
+   "name": "MANULIFE (SINGAPORE) PTE. LTD."
+  },
+  "MHCBSGSGXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MHSCSGSGXXX": {
+   "address": "12 MARINA VIEW",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900TGGUA6ILFKUV36",
+   "name": "Mizuho Securities (Singapore) Pte. Ltd."
+  },
+  "MIGTSGS1XXX": {
+   "address": "1 RAFFLES LINK",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300E9I71W06SQ9H40",
+   "name": "MERCER INVESTMENTS (SINGAPORE) PTE. LTD."
+  },
+  "MKEESGS1XXX": {
+   "address": "50 NORTH CANAL #03-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138004J5VSRWX5VMN77",
+   "name": "MAYBANK SECURITIES PTE. LTD."
+  },
+  "MLFSSGS1XXX": {
+   "address": "1 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300ECECGRGY7HDR54",
+   "name": "MERRILL LYNCH MARKETS SINGAPORE PTE. LTD."
+  },
+  "MLSSSGSGXXX": {
+   "address": "50 COLLYER QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "R1HZTRVJIPINQ3O52818",
+   "name": "MERRILL LYNCH (SINGAPORE) PTE. LTD."
+  },
+  "MMETSGSGXXX": {
+   "address": "12 MARINA VIEW",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "213800S7UF5OC3RWR533",
+   "name": "MERCANTILE & MARITIME ENERGY PTE. LTD."
+  },
+  "MNPESGS2XXX": {
+   "address": "345 GEYLANG ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900917WTXX451VA48",
+   "name": "Moneycierge Pte. Ltd."
+  },
+  "MNPTSGSGXXX": {
+   "address": "8 Cross Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900B0ESW03G1Z6Z95",
+   "name": "MONFX PTE. LTD."
+  },
+  "MPITSGSGXXX": {
+   "address": "10, PASIR PANJANG ROAD, #13-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300UIHIOJWSZRIF14",
+   "name": "MAPLETREE INVESTMENTS PTE LTD"
+  },
+  "MRPESGSGXXX": {
+   "address": "1 HARBOURFRONT AVENUE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500PE969F681AA144",
+   "name": "MARKETNODE PTE. LTD."
+  },
+  "MRSPSGS1XXX": {
+   "address": "1 Raffles Quay #10-04",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "529900GFVFMKAFCMT075",
+   "name": "MARKETAXESS SINGAPORE PTE. LIMITED"
+  },
+  "MSAMSGSXXXX": {
+   "address": "1 MARINA BOULEVARD, #28-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300MC5BM16HUYWI17",
+   "name": "MORGAN STANLEY INVESTMENT MANAGEMENT COMPANY"
+  },
+  "MSMNSGS1XXX": {
+   "address": "8 CROSS STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300KQBXAI1XD5BD24",
+   "name": "MANULIFE INVESTMENT MANAGEMENT (SINGAPORE) PTE. LTD."
+  },
+  "MSMPSGSGXXX": {
+   "address": "50 COLLYER QUAY #04-06 OUE BAYFRONT",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300PI1IMVNJ8GOS22",
+   "name": "MAYWOOD ASSET MANAGEMENT PTE. LTD."
+  },
+  "MSSASGSGXXX": {
+   "address": "30th Floor",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "549300OX8NDYIQ4DB571",
+   "name": "摩根士丹利銀行亞洲有限公司"
+  },
+  "MTBCSGSGXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "JBONEPAGQXF4QP29B387",
+   "name": "三菱UFJ信託銀行株式会社"
+  },
+  "MTSXSGSGXXX": {
+   "address": "3 Fraser Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900HD1WEG3KI5PY71",
+   "name": "MASTERCARD TRANSACTION SERVICES (SINGAPORE) PTE. LTD."
+  },
+  "NATASGSGXXX": {
+   "address": "LEVEL 28, 395 BOURKE STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "F8SB4JFBSYQFRQEH3Z21",
+   "name": "NATIONAL AUSTRALIA BANK LIMITED"
+  },
+  "NATXSGSGXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NBOKSGSGXXX": {
+   "address": "P.O. BOX NO. 95",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300NB7FE83IH6BW96",
+   "name": "بنك الكويت الوطني / مساهمة العامة"
+  },
+  "NCBKSGSGXXX": {
+   "address": "6 BATTERY ROAD, #37-03",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "9845003CE8143C4AO327",
+   "name": "THE SAUDI NATIONAL BANK SINGAPORE BRANCH"
+  },
+  "NCBTSGS1XXX": {
+   "address": "麹町六丁目1番地1",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "X0XUGKC9FD2CYUQNC010",
+   "name": "株式会社あおぞら銀行"
+  },
+  "NFTPSGS1XXX": {
+   "address": "9 RAFFLES PLACE #06-00 REPUBLIC PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "875500EAJG600ZFMWP37",
+   "name": "NOVUM FINANCIAL TECHNOLOGIES PTE. LTD."
+  },
+  "NGTPSGS1XXX": {
+   "address": "8 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "54930068XS4I41SLX384",
+   "name": "NIKE Global Trading Pte. Ltd."
+  },
+  "NIICSGS1XXX": {
+   "address": "75 Bras Basah Road Income Centre",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "H0DVMU0L02TWMCXB1I98",
+   "name": "INCOME INSURANCE LIMITED"
+  },
+  "NKSCSGSGXXX": {
+   "address": "88 Market Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900CPLB7LMXV0HM42",
+   "name": "SMBC NIKKO SECURITIES (SINGAPORE) PTE. LTD."
+  },
+  "NLGISGS2XXX": {
+   "address": "138 MARKET STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500BT1DAA6AE09907",
+   "name": "NIPPON LIFE GLOBAL INVESTORS SINGAPORE LIMITED"
+  },
+  "NOCMSGSGXXX": {
+   "address": "10 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300MY6SBXNB0USK41",
+   "name": "Nomura Asset Management Singapore Limited"
+  },
+  "NOCUSGSGXXX": {
+   "address": "大手町一丁目２番１号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493007VSMFZCPV1NB83",
+   "name": "農林中央金庫"
+  },
+  "NOEPSGS1XXX": {
+   "address": "150 BEACH ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007RJ7YS5OTAFD45",
+   "name": "COFCO INTERNATIONAL SINGAPORE PTE. LTD."
+  },
+  "NOISSGSGXXX": {
+   "address": "10 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300S6ONUHIO7CPV56",
+   "name": "NOMURA INVESTMENTS (SINGAPORE) PTE. LTD."
+  },
+  "NOMSSGS1XXX": {
+   "address": "10 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300BA0DVBLVWQFO12",
+   "name": "NOMURA SECURITIES SINGAPORE PTE. LTD."
+  },
+  "NOSCSGSGXXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "OAMLSGSGXXX": {
+   "address": "65 CHULIA STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300QFMJD8HIPYYG60",
+   "name": "Lion Global Investors Limited"
+  },
+  "OCBCSGS1XXX": {
+   "address": "18 CHURCH STREET, #01-00 OCBC CENTRE SOUTH",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZU1ZJHRIQ9WM35",
+   "name": "OCBC SECURITIES PRIVATE LIMITED"
+  },
+  "OCBCSGSGXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OCMASGS2XXX": {
+   "address": "1 MARINA BOULEVARD, #28-00, ONE MARINA BOULEVARD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300RZHLK2X6YP5T52",
+   "name": "OCM ASIA CREDIT I PTE. LTD."
+  },
+  "OCSESGS1XXX": {
+   "address": "18 CHURCH STREET, #01-00 OCBC CENTRE SOUTH",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZU1ZJHRIQ9WM35",
+   "name": "OCBC SECURITIES PRIVATE LIMITED"
+  },
+  "OCSPSGSGXXX": {
+   "address": "18 CHURCH STREET, #01-00 OCBC CENTRE SOUTH",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZU1ZJHRIQ9WM35",
+   "name": "OCBC SECURITIES PRIVATE LIMITED"
+  },
+  "OFTTSGS2XXX": {
+   "address": "160 Robinson Rd #14-04",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "875500A618LDA2CUU715",
+   "name": "Offsetpay PTE LTD"
+  },
+  "OLAISGSGXXX": {
+   "address": "7 STRAITS VIEW, #14-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "33D7DTWH8BNIUWE0IF81",
+   "name": "OLAM INTERNATIONAL LIMITED"
+  },
+  "OMACSGS2XXX": {
+   "address": "1 MARINA BOULEVARD, #28-00, ONE MARINA BOULEVARD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300GCXSGKRE1V3767",
+   "name": "OMERS CAPITAL MARKETS ASIA HOLDINGS PTE. LTD."
+  },
+  "ONCTSGS2XXX": {
+   "address": "20 Collyer Quay",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900AK72ZT65LWAB60",
+   "name": "Onchain Custodian Pte. Ltd."
+  },
+  "ONXPSGSGXXX": {
+   "address": "7 Straits View",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549009YXOX7RF5WJZ03",
+   "name": "OCEAN NETWORK EXPRESS PTE. LTD."
+  },
+  "OTSPSGS1XXX": {
+   "address": "2 Central Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493000ON08MFYK4XP20",
+   "name": "Tradition Singapore Pte. Ltd."
+  },
+  "PAMASGS1XXX": {
+   "address": "43 Duxton Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "529900OOZBCK1VPASP27",
+   "name": "PHEIM ASSET MANAGEMENT (ASIA) PTE LTD"
+  },
+  "PANASGS1XXX": {
+   "address": "202 BEDOK SOUTH AVENUE 1 #02-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500D68AA11MEAA541",
+   "name": "PANASONIC ASIA PACIFIC PTE. LTD."
+  },
+  "PBOCSGSGXXX": {
+   "address": "80 Raffles Place,U0B Plaza #08-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300XXCF4R2V3AU684",
+   "name": "中国华新投资有限公司"
+  },
+  "PCBCSGSGXXX": {
+   "address": "9 RAFFLES PLACE",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300783I27FCDFB052",
+   "name": "CHINA CONSTRUCTION BANK CORPORATION SINGAPORE BRANCH"
+  },
+  "PHCMSGS1XXX": {
+   "address": "250 North Bridge Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549007Y8MPAOTHT7X38",
+   "name": "Phillip Capital Management (S) Ltd"
+  },
+  "PHFUSGS1XXX": {
+   "address": "250 NORTH BRIDGE ROAD, #06-00, RAFFLES CITY TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300RHULME9WP8CG46",
+   "name": "PHILLIP NOVA PTE. LTD."
+  },
+  "PHSESGS1XXX": {
+   "address": "250 NORTH BRIDGE ROAD, #06-00, RAFFLES CITY TOWER",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300XGHOLJHVP8DS88",
+   "name": "PHILLIP SECURITIES PTE LTD"
+  },
+  "PICTSGSGXXX": {
+   "address": "Route des Acacias 60",
+   "city": "Carouge",
+   "country": "CH",
+   "lei": "4LCYDN74UCFU5VPM4774",
+   "name": "Banque Pictet & Cie SA"
+  },
+  "PIPPSGSGXXX": {
+   "address": "1 Raffles Quay",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900GOZXJZOURL5231",
+   "name": "PIPO (SG) Pte. Ltd."
+  },
+  "PNBMSGSGXXX": {
+   "address": "PNB Financial Center",
+   "city": "Pasay City",
+   "country": "PH",
+   "lei": "549300AFS0UU6SDK2K95",
+   "name": "Philippine National Bank"
+  },
+  "POWASGS1XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "635400GIJMVHO4MDQI52",
+   "name": "SP POWERASSETS LIMITED"
+  },
+  "PRYLSGS1XXX": {
+   "address": "50 RAFFLES PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300J8JKCZBPXJRS07",
+   "name": "TP ICAP (SINGAPORE) PTE. LTD."
+  },
+  "PSMNSGS2XXX": {
+   "address": "10 COLLYER QUAY #40-30/31 OCEAN FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300XTNDL4NYEGVH13",
+   "name": "PERSEVERANCE ASSET MANAGEMENT INTERNATIONAL (SINGAPORE) PTE. LTD."
+  },
+  "PYPTSGS2XXX": {
+   "address": "5 TEMASEK BOULEVARD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZO4GNVXIBGHK94",
+   "name": "PAYPAL PTE. LTD."
+  },
+  "QNBASGSGXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "RAAPSGS1XXX": {
+   "address": "9 RAFFLES PLACE, #14-05, REPUBLIC PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "222100S7ZQ6Q5KYE7B10",
+   "name": "NIPPON LIFE INDIA ASSET MANAGEMENT (SINGAPORE) PTE. LTD."
+  },
+  "RABOSGSGXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RANTSGS1XXX": {
+   "address": "6 Shenton Way",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900XIR1YA3XTVGA96",
+   "name": "RHB ASSET MANAGEMENT PTE. LTD."
+  },
+  "RAPYSGS2XXX": {
+   "address": "NEIL ROAD 89",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "98450058A9EDD6AH5053",
+   "name": "RAPYD HOLDINGS PTE. LTD."
+  },
+  "RBOSSGSGXXX": {
+   "address": "36 ST ANDREW SQUARE",
+   "city": "EDINBURGH",
+   "country": "GB",
+   "lei": "RR3QWICWWIPCS8A4S074",
+   "name": "NATWEST MARKETS PLC"
+  },
+  "REHPSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900ZVJ7X5FOMDXV92",
+   "name": "SP REAL ESTATE HOLDINGS PTE. LTD."
+  },
+  "RHBBSGSGXXX": {
+   "address": "90 Cecil Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549002ZJFR82IL68010",
+   "name": "RHB BANK BERHAD"
+  },
+  "ROYCSGSGXXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "RSPTSGSGXXX": {
+   "address": "20 Tuas South Avenue 14",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900ZUZBPFM4BQH847",
+   "name": "REC Solar Pte. Ltd."
+  },
+  "RTSLSGS1XXX": {
+   "address": "FIVE CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "549300SDDJE84DDJNB30",
+   "name": "REFINITIV TRANSACTION SERVICES LIMITED"
+  },
+  "RVCASGS2XXX": {
+   "address": "16 RAFFLES QUAY",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "54930017POV7W8QB7R44",
+   "name": "RV CAPITAL MANAGEMENT PRIVATE LTD."
+  },
+  "RZBASGS1XXX": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "SALISGSGXXX": {
+   "address": "138 MARKET STREET",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300C2RYIE3KRC4N44",
+   "name": "SCHRODER & CO. (ASIA) LIMITED"
+  },
+  "SAPTSGS1XXX": {
+   "address": "80 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300BJPGQYMIQ3E581",
+   "name": "Khattar Capital International Pte. Ltd."
+  },
+  "SARASGSGXXX": {
+   "address": "ELISABETHENSTR. 62",
+   "city": "BASEL",
+   "country": "CH",
+   "lei": "5493008LFIYZKT5TJ445",
+   "name": "BANK J. SAFRA SARASIN AG"
+  },
+  "SBINSGSGXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBOSSGSXXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SBSASGSGXXX": {
+   "address": "20 Gresham Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "F01VVKN4DRF2NWKGQ283",
+   "name": "ICBC STANDARD BANK PLC"
+  },
+  "SBSPSGS1XXX": {
+   "address": "3 Changi Business Park Crescent, #08-00",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300WNR5RT8JSG8M73",
+   "name": "CITIGROUP GLOBAL MARKETS SINGAPORE PTE. LTD."
+  },
+  "SBSTSGSGXXX": {
+   "address": "1 RAFFLES PLACE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "98450087QN1F5DDEFY72",
+   "name": "SBI SECURITIES (SINGAPORE) PTE. LTD."
+  },
+  "SCBLSG21XXX": {
+   "address": "7 CHANGI BUSINESS PARK CRESCENT #03-00",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493000IU0CBJKTUDO68",
+   "name": "RAFFLES NOMINEES (PTE.) LIMITED"
+  },
+  "SCBLSG22XXX": {
+   "address": "8 MARINA BOULEVARD, #27-01, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300MDYVVHJ8D1DW28",
+   "name": "STANDARD CHARTERED BANK (SINGAPORE) LIMITED"
+  },
+  "SCNISGS2XXX": {
+   "address": "6 Battery Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900SQ2FRMBA1PW841",
+   "name": "Springs Capital Management (Singapore) Pte. Ltd."
+  },
+  "SCSBSGSGXXX": {
+   "address": "NO. 2, SEC. 1, MINQUAN E. ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300TLB5ALPCGBHN23",
+   "name": "SHANGHAI COMMERCIAL AND SAVINGS BANK CO., LTD"
+  },
+  "SDCASGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549003FU06Q8U2G9H58",
+   "name": "SINGAPORE DISTRICT COOLING AMK PTE. LTD."
+  },
+  "SDCESGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900QR1Z2GKGINUQ04",
+   "name": "SDC PROMENADE PTE. LTD."
+  },
+  "SDCLSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900F9TXENWTCRHG36",
+   "name": "SDC Tampines Pte. Ltd."
+  },
+  "SDCSSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "25490099R3TAY2DYU649",
+   "name": "SDC Science Park Pte. Ltd."
+  },
+  "SDIOSGS2XXX": {
+   "address": "10 Shenton Way",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900PE2SPJGUL3AL33",
+   "name": "Singapore Deposit Insurance Corporation Limited"
+  },
+  "SECTSGS1XXX": {
+   "address": "30 Pasir Panjang Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549000XVVQ6RVZWX334",
+   "name": "SAMSUNG ASIA PTE. LTD."
+  },
+  "SENDSGSGXXX": {
+   "address": "30 Hill Street",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900J0FF14U6TPQM96",
+   "name": "SEMBCORP INDUSTRIES LTD"
+  },
+  "SEPPSGS1XXX": {
+   "address": "9 NORTH BUONA VISTA DRIVE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300FANMRSXVBK4S64",
+   "name": "SHELL SINGAPORE PTE. LTD."
+  },
+  "SGBTSGS1XXX": {
+   "address": "11, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "TPS0Q8GFSZF45ZZFL873",
+   "name": "Société Générale Luxembourg"
+  },
+  "SGOPSGS2XXX": {
+   "address": "2 SHENTON WAY",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493008CGJPP4TAR4925",
+   "name": "SGX GENERAL COUNTERPARTY PTE. LTD."
+  },
+  "SGPLSGSGXXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549008C5VU11VLIEP08",
+   "name": "Singapore Power Limited"
+  },
+  "SGSESGSGXXX": {
+   "address": "8 MARINA BOULEVARD #12-01 MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "43U1NIQRM6SPUNJX1U78",
+   "name": "SG SECURITIES (SINGAPORE) PTE. LTD."
+  },
+  "SGXBSGS2XXX": {
+   "address": "2 SHENTON WAY",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300L1LYV2VEI08P16",
+   "name": "SGX BOND TRADING PTE. LTD."
+  },
+  "SHBKSGSGXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SHIZSGSGXXX": {
+   "address": "呉服町一丁目１０番地",
+   "city": "静岡県 静岡市葵区",
+   "country": "JP",
+   "lei": "549300TJ1GRR4PX8GJ82",
+   "name": "株式会社静岡銀行"
+  },
+  "SIBASGSGXXX": {
+   "address": "Otto-Hahn-Ring 6",
+   "city": "München",
+   "country": "DE",
+   "lei": "529900UY9ICRQLT2PN79",
+   "name": "Siemens Bank GmbH"
+  },
+  "SICOSGSGXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "SILFSGSGXXX": {
+   "address": "5 STRAITS VIEW",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300D1GVBLNBQJNP96",
+   "name": "SINGAPORE LIFE LTD."
+  },
+  "SIMNSGSGXXX": {
+   "address": "138 MARKET STREET #23-01 CAPITAGREEN",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300BOW6WEM3N6ZW20",
+   "name": "SCHRODER INVESTMENT MANAGEMENT (SINGAPORE) LTD."
+  },
+  "SIOTSGS2XXX": {
+   "address": "138 CECIL STREET",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "98450000F6D07FY88D72",
+   "name": "SINGX SINGAPORE PTE. LTD."
+  },
+  "SLIESGSGXXX": {
+   "address": "250, NORTH BRIDGE ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "222100RNOYDH6A6BB422",
+   "name": "SWISS LIFE (SINGAPORE) PTE. LTD."
+  },
+  "SLTTSGS2XXX": {
+   "address": "160 Robinson Road, #14-04",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500J248AUE7637430",
+   "name": "SLEEK TECH (PTE. LTD.)"
+  },
+  "SMBCSGSGXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SNOMSGSGXXX": {
+   "address": "10 Marina Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "5493002W629SO69TA530",
+   "name": "NOMURA SINGAPORE LIMITED"
+  },
+  "SOLASGSGXXX": {
+   "address": "Am Hauptbahnhof 2",
+   "city": "Stuttgart",
+   "country": "DE",
+   "lei": "B81CK4ESI35472RHJ606",
+   "name": "Landesbank Baden-Württemberg"
+  },
+  "SPDBSGSGXXX": {
+   "address": "12 MARINA BOULEVARD, #34-01, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493000UMGG5FY3JYJ61",
+   "name": "SHANGHAI PUDONG DEVELOPMENT BANK CO., LTD. SINGAPORE BRANCH"
+  },
+  "SPLPSGS1XXX": {
+   "address": "2 KALLANG SECTOR",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900UF5U1H5HBPE024",
+   "name": "SINGAPORE POWER INTERNATIONAL PTE LTD"
+  },
+  "SPVPSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900XLPVTQ29TIR997",
+   "name": "SPIEI VIETNAM PTE. LTD."
+  },
+  "SPWPSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900WWSGRIR7NG5F21",
+   "name": "SP POWERINTERCONNECT PTE. LTD."
+  },
+  "SSGASG21XXX": {
+   "address": "168 ROBINSON ROAD #33-01",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300EHK4N5BM3GPC35",
+   "name": "STATE STREET GLOBAL ADVISORS SINGAPORE LIMITED"
+  },
+  "SSIVSG21XXX": {
+   "address": "9 Raffles Place",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300IXBPBVL5LE2350",
+   "name": "SWISS-ASIA FINANCIAL SERVICES PTE. LTD."
+  },
+  "SSPISGSGXXX": {
+   "address": "1 Rochester Park",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300VT9YUPDGZ3Y654",
+   "name": "MARIBANK SINGAPORE PRIVATE LIMITED"
+  },
+  "STBCSGSGXXX": {
+   "address": "丸の内一丁目4番1号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "5493006GGLR4BTEL8O61",
+   "name": "三井住友信託銀行株式会社"
+  },
+  "STDNSGSGXXX": {
+   "address": "1 Wallich Street #15-01 Guoco Tower",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "875500UD8EBMDH2VFY72",
+   "name": "THE STRAITS TRADING COMPANY LIMITED"
+  },
+  "STNGSGSGXXX": {
+   "address": "1, ANG MO KIO ELECTRONICS PARK ROAD, 07-01, ST ENGINEERING HUB",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900OEXGGWCR24DG90",
+   "name": "SINGAPORE TECHNOLOGIES ENGINEERING LTD"
+  },
+  "SUJRSGSGXXX": {
+   "address": "38 CLEANTECH LOOP",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "25490072XNI1Y4MA3656",
+   "name": "SURBANA JURONG PRIVATE LIMITED"
+  },
+  "SUNPSGS2XXX": {
+   "address": "2 Kallang Sector",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "2549000VHWC18I2KUX06",
+   "name": "SP SUSTAINABILITY & ENGINEERING PTE. LTD."
+  },
+  "SVSTSGS2XXX": {
+   "address": "2 KALLANG SECTOR",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900P0R1KU9SOCNH19",
+   "name": "SPIEI VIETNAM SOLAR PTE. LTD."
+  },
+  "SWHQSGSGXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SWRESGS1XXX": {
+   "address": "MYTHENQUAI 60",
+   "city": "ZURICH",
+   "country": "CH",
+   "lei": "549300WZRVQERM819Z90",
+   "name": "SCHWEIZERISCHE RÜCKVERSICHERUNGS-GESELLSCHAFT AG"
+  },
+  "SYMESGSGXXX": {
+   "address": "1 KIM SENG PROMENADE, #10-11/12",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500F360CI55DF3878",
+   "name": "SYNERGY MARINE PTE. LTD."
+  },
+  "SYMHSGS1XXX": {
+   "address": "9 RAFFLES PLACE, #27-04",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "2138008BI2R18ERUEV19",
+   "name": "SYMPHONY FINANCIAL PARTNERS (SINGAPORE) PTE. LTD."
+  },
+  "TACBSGSGXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TAZCSGS2XXX": {
+   "address": "8 TEMASEK BOULEVARD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500A9F8EE39F2B904",
+   "name": "TAZAPAY PTE. LTD."
+  },
+  "TDOMSG2SXXX": {
+   "address": "1 TEMASEK AVENUE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007JKBFR7XIL4S98",
+   "name": "TORONTO DOMINION (SOUTH EAST ASIA) LIMITED"
+  },
+  "TDOMSGSGXXX": {
+   "address": "15FLR-66 ST Wellington W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "PT3QB789TSUIDF371261",
+   "name": "THE TORONTO-DOMINION BANK"
+  },
+  "TESVSGS2XXX": {
+   "address": "1 Coleman Street, #10-06",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900S3ZK4XAAGQX924",
+   "name": "TechCreate Solution Private Limited"
+  },
+  "THPLSGSGXXX": {
+   "address": "60B ORCHARD ROAD, #06-18, THE ATRIUM @ ORCHARD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300YECLPQ2ECYHN24",
+   "name": "FULLERTON (PRIVATE) LIMITED"
+  },
+  "TIMISGSGXXX": {
+   "address": "2 Central Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "7AYVD3NQFQ1OTZURH567",
+   "name": "TEMPLETON ASSET MANAGEMENT LTD"
+  },
+  "TMAJSGS1XXX": {
+   "address": "20 CECIL STREET, #03-11/12 PLUS",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "254900IPG5SEMHBOGJ37",
+   "name": "TOKIO MARINE ASSET MANAGEMENT INTERNATIONAL PTE. LTD."
+  },
+  "TMLISGS1XXX": {
+   "address": "20 MCCALLUM STREET, #07-01, TOKIO MARINE CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493006PQKJMYXO1H004",
+   "name": "TOKIO MARINE LIFE INSURANCE SINGAPORE PTE. LTD."
+  },
+  "TPBKSGSGXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TPSVSGSGXXX": {
+   "address": "112 ROBINSON ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900J6EXUYRAJLL874",
+   "name": "TERRA PAYMENT SERVICES (SINGAPORE) PTE. LTD."
+  },
+  "TRBUSGSGXXX": {
+   "address": "77 ROBINSON ROAD, #25-00 ROBINSON 77",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493003N52BWAHUJ4G33",
+   "name": "TRUST BANK SINGAPORE LIMITED"
+  },
+  "TRFGSGSGXXX": {
+   "address": "10 COLLYER QUAY, #29-01/05",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300HJ8VS88NIO3006",
+   "name": "TRAFIGURA GROUP PTE. LTD."
+  },
+  "TRLFSGS2XXX": {
+   "address": "7500A BEACH ROAD #15-301",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "875500J0L1BGTCJ73H97",
+   "name": "TRANSFERCLEAR PTE LTD"
+  },
+  "TRPVSGS2XXX": {
+   "address": "29 Media Circle, #02-06",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "8945005TEF4C7YAXDE41",
+   "name": "TRANSWAP PRIVATE LIMITED"
+  },
+  "TRWISGSGXXX": {
+   "address": "1St Floor",
+   "city": "London",
+   "country": "GB",
+   "lei": "213800U4GNTXRFYZKG18",
+   "name": "WISE PAYMENTS LIMITED"
+  },
+  "TSIBSGSGXXX": {
+   "address": "1ST FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300ZFPYDS135LU078",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "TTPTSGS2XXX": {
+   "address": "160 ROBINSON ROAD",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500DA4B5DE9599547",
+   "name": "TRIPLE A TECHNOLOGIES PTE. LTD."
+  },
+  "UBAFSGSXXXX": {
+   "address": "2 AVENUE GAMBETTA",
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "lei": "9695003L8X241KRTAG54",
+   "name": "UNION DE BANQUES ARABES ET FRANCAISES"
+  },
+  "UBPGSGSXXXX": {
+   "address": "1 RAFFLES QUAY, #38-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300VC6IRQ4ONXWV33",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA"
+  },
+  "UBSASGSGXXX": {
+   "address": "9 PENANG ROAD",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300ZJ8PJOED45HZ43",
+   "name": "UBS ASSET MANAGEMENT (SINGAPORE) LTD."
+  },
+  "UBSWSGSGXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UCBASGSGXXX": {
+   "address": "10, BIPLABI TRAILOKYA MAHARAJ",
+   "city": "SARANI",
+   "country": "IN",
+   "lei": "549300LJX4CMNFEQEJ54",
+   "name": "UCO BANK"
+  },
+  "UOBFSGS1XXX": {
+   "address": "80 RAFFLES PLACE UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493005OHTWG8AUKVX64",
+   "name": "UOB BULLION AND FUTURES LIMITED"
+  },
+  "UOVBSGSGXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UQTPSGS2XXX": {
+   "address": "55 AYER RAJAH CRESCENT",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "9845004CA5B4BZ6AA480",
+   "name": "UQPAY PTE. LTD."
+  },
+  "UWCBSGSGXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  },
+  "VTALSGS1XXX": {
+   "address": "33 JOO KOON CIRCLE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300VPY67YFJV8N204",
+   "name": "VOLVO TREASURY ASIA LTD"
+  },
+  "VTOASGSGXXX": {
+   "address": "128 BEACH ROAD, #28-01, GUOCO MIDTOWN OFFICE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "XSEIVPHR09PO48CVIT31",
+   "name": "VITOL ASIA PTE LTD"
+  },
+  "WEPPSGS1XXX": {
+   "address": "9 Temasek Boulevard",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "254900F7E7N1VYBZQ222",
+   "name": "ALTI WEALTH MANAGEMENT (SINGAPORE) PTE. LTD."
+  },
+  "WFAPSGS1XXX": {
+   "address": "128 BEACH ROAD #20-01",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "549300G1HRHO27VGH361",
+   "name": "WORLD FIRST ASIA PTE. LTD."
+  },
+  "WILMSGSGXXX": {
+   "address": "28 Biopolis Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300H2EAI4YRLWBB20",
+   "name": "Wilmar International Limited"
+  },
+  "WOTPSGS2XXX": {
+   "address": "150 BEACH ROAD #28-01 02",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "984500598EDD1DFLEE37",
+   "name": "WOTRANSFER PTE. LTD."
+  },
+  "WPACSGSGXXX": {
+   "address": "C/O WESTPAC GROUP",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "EN5TNI6CI43VEPAMHL14",
+   "name": "WESTPAC BANKING CORPORATION"
+  },
+  "WSSPSGS1XXX": {
+   "address": "9 Penang Road",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300OODOO0QOU3BT85",
+   "name": "UBS SECURITIES PTE. LTD."
+  },
+  "XSESSGS2XXX": {
+   "address": "2 SHENTON WAY #02-02",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300IQ650PPXM76X03",
+   "name": "SINGAPORE EXCHANGE LIMITED"
+  },
+  "XSIMSGSGXXX": {
+   "address": "2 SHENTON WAY #02-02",
+   "city": "Singapore",
+   "country": "SG",
+   "lei": "549300ZLWT3FK3F0FW61",
+   "name": "SINGAPORE EXCHANGE DERIVATIVES CLEARING LIMITED"
+  }
+ },
+ "country": "SG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

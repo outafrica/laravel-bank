@@ -1,0 +1,175 @@
+{
+ "bics": {
+  "AIFNPEPLXXX": {
+   "address": "Av. El Derby Nro. 250 Int. 201 (Piso 2 Otros Torre 2)",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "254900DWQBENJKW77Z12",
+   "name": "ALFIN BANCO S.A."
+  },
+  "BANCPEPLXXX": {
+   "address": "Av. Javier Prado Este 2499 San Borja",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "254900MOU0XLYGY9ID96",
+   "name": "BANCO DE LA NACION"
+  },
+  "BATSPE31XXX": {
+   "address": "AV. EL DERBY NRO. 55 DPTO. 405 RES.",
+   "city": "SANTIAGO DE SURCO",
+   "country": "PE",
+   "lei": "549300L6VFT40METCL65",
+   "name": "BRITISH AMERICAN TOBACCO DEL PERU HOLDINGS S.A."
+  },
+  "BATSPEP1XXX": {
+   "address": "AV. EL DERBY NRO. 055 INT. 405 RES",
+   "city": "SANTIAGO DE SURCO",
+   "country": "PE",
+   "lei": "549300PFKNLAYCVJJZ66",
+   "name": "BRITISH AMERICAN TOBACCO DEL PERU S.A.C."
+  },
+  "BCONPEPLXXX": {
+   "address": "AV. REPUBLICA DE PANAMA NRO. 3055 URB. EL PALOMAR",
+   "city": "SAN ISIDRO",
+   "country": "PE",
+   "lei": "549300H1JNU0HLNFU552",
+   "name": "BANCO BBVA PERU"
+  },
+  "BCPLPEPLXXX": {
+   "address": "JR. CENTENARIO NRO. 156 URB.",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "549300EQYQ8SCQZ4BY14",
+   "name": "BANCO DE CREDITO DEL PERU"
+  },
+  "BELPPEPLXXX": {
+   "address": "Av. Felipe Pardo Y Aliaga",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "549300WQ41SAC0F5MZ89",
+   "name": "CETCO S.A."
+  },
+  "BIFSPEPLXXX": {
+   "address": "AV. RICARDO RIVERA NAVARRETE NRO. 600",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "G6RQYH0IRIK3ZW7ADP84",
+   "name": "BANCO INTERAMERICANO DE FINANZAS"
+  },
+  "BINPPEPLXXX": {
+   "address": "AV. CARLOS VILLARAN NRO. 140 URB. SANTA CATALINA LIMA",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "5493001TRCGXJLRLHN14",
+   "name": "BANCO INTERNACIONAL DEL PERU-INTERBANK"
+  },
+  "BSAPPEPLXXX": {
+   "address": "AV. RICARDO RIVERA NAVARRETE NRO.",
+   "city": "SAN ISIDRO",
+   "country": "PE",
+   "lei": "549300T1KWXIS1JJ7Q76",
+   "name": "BANCO SANTANDER PERU S.A."
+  },
+  "BSUDPEPLXXX": {
+   "address": "AV. CANAVAL Y MOREYRA NRO. 522",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "5493001E54CPRG5J5Q41",
+   "name": "SCOTIABANK PERU SAA"
+  },
+  "CAFCPEPLXXX": {
+   "address": "Torre CAF",
+   "city": "Caracas",
+   "country": "VE",
+   "lei": "UKZ46SXGNYCZK0UOZE76",
+   "name": "Corporación Andina de Fomento"
+  },
+  "CAPOPEPLXXX": {
+   "address": "AV. EL DERBY NRO. 250",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "5493008B0STMH3JFSW17",
+   "name": "CAMPOSOL S.A."
+  },
+  "CBOLPEP1XXX": {
+   "address": "AV. EL DERBY NRO. 055 URB.",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "549300O0W8N1WJ6NCG08",
+   "name": "Credicorp Capital Sociedad Agente de Bolsa S.A."
+  },
+  "CCSTPEP1XXX": {
+   "address": "Avenida Santo Toribio Nro 173",
+   "city": "San Isidro",
+   "country": "PE",
+   "lei": "549300S3EENGNTY1Q631",
+   "name": "BTG PACTUAL PERU S.A. SOCIEDAD AGENTE DE BOLSA"
+  },
+  "CHASPEPLXXX": {
+   "address": "AV. MIGUEL DASSO NRO. 104 (PISO 8)",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "549300YVLVD8MONBCM37",
+   "name": "J.P. MORGAN BANCO DE INVERSIÓN"
+  },
+  "CITIPEPLXXX": {
+   "address": "AV. CANAVAL Y MOREYRA NRO. 480 INT. 301",
+   "city": "SAN ISIDRO",
+   "country": "PE",
+   "lei": "MYTK5NHHP1G8TVFGT193",
+   "name": "CITIBANK DEL PERU S.A"
+  },
+  "COFDPEPLXXX": {
+   "address": "JR. AUGUSTO TAMAYO NRO. 160 URB.",
+   "city": "CHACARILLA SANTA CRUZ",
+   "country": "PE",
+   "lei": "254900BOM7T4MG6T0J30",
+   "name": "CORPORACION FINANCIERA DE DESARROLLO S.A ."
+  },
+  "CRPEPEPLXXX": {
+   "address": "JR. SANTA ROSA NRO. 445",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "549300UM1EVTYXVS1166",
+   "name": "BANCO CENTRAL DE RESERVA DEL PERU"
+  },
+  "CVLIPEPLXXX": {
+   "address": "AV. JORGE BASADRE GROHMANN NRO. 347 INT. 801 URB. ORRANTIA SAN ISIDRO 347 Piso 8",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "959800K9WHQ0MGL8XU52",
+   "name": "CAVALI S.A. I.C.L.V."
+  },
+  "FINAPEPLXXX": {
+   "address": "AV. RICARDO PALMA NRO. 278 RES.",
+   "city": "MIRAFLORES",
+   "country": "PE",
+   "lei": "9845006811IA4CP46C09",
+   "name": "BANCO PICHINCHA"
+  },
+  "HBPEPEPLXXX": {
+   "address": "Piso 25 Y 26",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "549300FIUH0UZ2OG4358",
+   "name": "Banco Gnb Peru S.A."
+  },
+  "ICBKPEPLXXX": {
+   "address": "Calle Las Orquideas 585",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "254900R2CHVJSZUDXF47",
+   "name": "ICBC Peru Bank"
+  },
+  "SCSGPEP1XXX": {
+   "address": "Calle Amador Merino Reyna 267",
+   "city": "Lima",
+   "country": "PE",
+   "lei": "254900BWIMJ4JS1FDK25",
+   "name": "Seminario Y Cia. Sociedad Agente De Bolsa S.A."
+  }
+ },
+ "country": "PE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

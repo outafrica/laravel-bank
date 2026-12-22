@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "AFFSSTSTXXX": {
+   "address": "KWAME N'KRUMAH",
+   "city": "SAO TOME",
+   "country": "ST",
+   "lei": "254900LWTLCUQXWPC521",
+   "name": "AFRILAND FIRST BANK STP, S.A."
+  },
+  "CSTPSTSTXXX": {
+   "address": "Avenida Marginal 12 de Julho",
+   "city": "Sao Tome",
+   "country": "ST",
+   "lei": "2549005KDAZEEI1LEY31",
+   "name": "BANCO CENTRAL DE S. TOMÉ E PRÍNCIPE"
+  }
+ },
+ "country": "ST",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

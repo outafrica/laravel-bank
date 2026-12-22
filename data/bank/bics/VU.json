@@ -1,0 +1,49 @@
+{
+ "bics": {
+  "ANZBVUVXXXX": {
+   "address": "ANZ HOUSE, KUMUL HIGHWAY",
+   "city": "PORT VILA",
+   "country": "VU",
+   "lei": "549300JMNZL6MTGJFW72",
+   "name": "ANZ BANK (VANUATU) LIMITED"
+  },
+  "BOSPVUVXXXX": {
+   "address": "SECTION 34, ALLOTMENTS 6 & 7, KLINKI STREET, WAIGANI DRIVE, HOHOLA, PORT MORESBY",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300000S0LQCY5B370",
+   "name": "BSP FINANCIAL GROUP LIMITED"
+  },
+  "MGCBVUVVXXX": {
+   "address": "1st FLOOR, B&P HOUSE, KUMUL HIGHWAY",
+   "city": "PORT VILA",
+   "country": "VU",
+   "lei": "894500MRFLH3MK4M7M83",
+   "name": "MG Commercial Bank Limited"
+  },
+  "PPBLVUVUXXX": {
+   "address": "C/O PAUL DE MONTGOLFIER ET ASSOCIES LIMITED",
+   "city": "PORT VILA",
+   "country": "VU",
+   "lei": "789000O8ECT10W21OO36",
+   "name": "Pacific Private Bank Limited"
+  },
+  "RBVAVUVUXXX": {
+   "address": "PMB 9062, Brunnet Street",
+   "city": "Port Vila",
+   "country": "VU",
+   "lei": "894500EBC3ZTUBF0XE83",
+   "name": "Reserve Bank of Vanuatu"
+  },
+  "WEMTVUVUXXX": {
+   "address": "LEVEL 2 TANA RUSSET PLAZA",
+   "city": "PORT VILA",
+   "country": "VU",
+   "lei": "549300L0NC8SF6OQIR89",
+   "name": "WESTMINSTER BANK LIMITED"
+  }
+ },
+ "country": "VU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

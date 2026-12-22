@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "AMDHMRMRXXX": {
+   "address": "Avenue Mamadou Konate",
+   "city": "Nouakchott",
+   "country": "MR",
+   "lei": "254900LW5J93ADRTDV53",
+   "name": "Banque El Amana-SA"
+  },
+  "BAAWMRMRXXX": {
+   "address": "758 Avenue 22-018",
+   "city": "Nouakchott",
+   "country": "MR",
+   "lei": "254900DMQ38P9RITTE36",
+   "name": "BANQUE AL WAVA MAURITANIENNE ISLAMIQUE"
+  },
+  "BCEMMRMRXXX": {
+   "address": "Avenue de l'independance",
+   "city": "Nouakchott",
+   "country": "MR",
+   "lei": "254900V08MUQ7UKE2T96",
+   "name": "Banque Centrale de Mauritanie"
+  },
+  "BIIMMRMRXXX": {
+   "address": "BP 5085",
+   "city": "NOUAKCHOTT",
+   "country": "MR",
+   "lei": "549300XOHLO9G78P6819",
+   "name": "SOCIÉTÉ GÉNÉRALE MAURITANIE (SGM)"
+  }
+ },
+ "country": "MR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

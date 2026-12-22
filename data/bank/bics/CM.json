@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "ABNGCMCXXXX": {
+   "address": "Akwa, Rue 1178 Boulevard De La Liberte",
+   "city": "Douala",
+   "country": "CM",
+   "lei": "2549004MEK1WJ9QK3L74",
+   "name": "ACCESS BANK CAMEROON PLC"
+  },
+  "BEACCMCXXXX": {
+   "address": "736 AVENUE MONSEIGNEUR VOGT",
+   "city": "YAOUNDE",
+   "country": "CM",
+   "lei": "213800O4EMKOXXZY9130",
+   "name": "BANQUE DES ETATS DE L'AFRIQUE CENTRALE"
+  },
+  "BQCMCMCXXXX": {
+   "address": "PO BOX 4042",
+   "city": "DOUALA",
+   "country": "CM",
+   "lei": "549300PN3O3XXR1NHB27",
+   "name": "SOCIETE GENERALE CAMEROUN"
+  },
+  "CCEICMCXXXX": {
+   "address": "Independence Square",
+   "city": "Yaounde",
+   "country": "CM",
+   "lei": "254900G65YN2XLDO4T06",
+   "name": "Afriland First Bank S.A"
+  },
+  "CITICMCXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "ECOCCMCXXXX": {
+   "address": "Immeuble Champagne Plaza",
+   "city": "Douala",
+   "country": "CM",
+   "lei": "254900Z1GV5NBZ96KU09",
+   "name": "ECOBANK CAMEROUN SA"
+  },
+  "ETCSCMC2XXX": {
+   "address": "486, RUE DOUALA MANGA BELL",
+   "city": "DOUALA",
+   "country": "CM",
+   "lei": "549300WTRWBU83IPFN70",
+   "name": "ETC SURETY SA"
+  }
+ },
+ "country": "CM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "BFCOYTYTXXX": {
+   "address": "58 RUE ALEXIS DE VILLENEUVE",
+   "city": "SAINT-DENIS",
+   "country": "FR",
+   "lei": "969500K8IQ975QPQKN89",
+   "name": "BANQUE FRANCAISE COMMERCIALE OCEAN INDIEN"
+  }
+ },
+ "country": "YT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

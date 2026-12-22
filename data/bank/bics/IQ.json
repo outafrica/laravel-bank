@@ -1,0 +1,203 @@
+{
+ "bics": {
+  "ABCOIQB1XXX": {
+   "address": "BUILDING 152, ROAD 1703",
+   "city": "MANAMA",
+   "country": "BH",
+   "lei": "213800NCSKH968YFDB88",
+   "name": "المؤسسة العربيه المصرفيه ش.م.ب"
+  },
+  "ABDIIQBAXXX": {
+   "address": "PO Box 313",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "5493006DOLY8O98XHD74",
+   "name": "Abu Dhabi Islamic Bank"
+  },
+  "ARABIQBAXXX": {
+   "address": "Al Jaderiehe",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900ZRD8YCNIAI8J96",
+   "name": "ARAB BANK IRAQ"
+  },
+  "BABIIQBAXXX": {
+   "address": "17 STREET",
+   "city": "BAGHDAD",
+   "country": "IQ",
+   "lei": "549300OEJUJZFNLTKO69",
+   "name": "شركة مصرف بغداد- مساهمة خاصة"
+  },
+  "BBACIQBAXXX": {
+   "address": "250 Clemenceau Street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "254900FZS47RFFBGHN44",
+   "name": "BBAC S.A.L"
+  },
+  "BJORIQBAXXX": {
+   "address": "Salman Faeq Street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900SXJY156OE0Y704",
+   "name": "BANK OF JORDAN - IRAQ"
+  },
+  "BTFHIQBAXXX": {
+   "address": "İnkılap Mah. , Dr. Adnan Büyükdeniz Caddesi, Albaraka Türk Sitesi 1. Blok, No:6 İç Kapı No:6 Ümraniye",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000EJPSW14F8KVG81",
+   "name": "Albaraka Türk Katılım Bankası Anonim Şirketi"
+  },
+  "BYBAIQBAXXX": {
+   "address": "BYBLOS BANK TOWER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300K8PLPY0Y3RE011",
+   "name": "بنك بيبلوس ش.م.ل"
+  },
+  "CBIRIQBAXXX": {
+   "address": "P.O. Box 64",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "2549004N3P710UQ9X454",
+   "name": "البنك المركزي العراقي"
+  },
+  "ECOVIQBAXXX": {
+   "address": "Amirat Street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "25490080FCCI6EWCDR23",
+   "name": "Economy Bank for Investment and Finance"
+  },
+  "ELAFIQBAXXX": {
+   "address": "Hai Alwedha, Kahramana Square",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900A4OGUD9ENXE223",
+   "name": "Elaf Islamic Bank"
+  },
+  "GUCEIQBAXXX": {
+   "address": "Bldg#27 St#99",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900POIOBFZ6I1MZ96",
+   "name": "Gulf Commercial Bank"
+  },
+  "IDBQIQBAXXX": {
+   "address": "Karrada - Hay Babil Dist. 929",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "2549001T72VRU0W37E62",
+   "name": "International Development Bank for Investment and Finance"
+  },
+  "IMEBIQBAXXX": {
+   "address": "Building No. 14, Head office Arasat",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900IHHI3J18VSWO85",
+   "name": "مصرف الشرق الاوسط العراقي للاستثمار"
+  },
+  "IRAQIQBAXXX": {
+   "address": "BAGHDAD - AL KARADA",
+   "city": "BAGHDAD",
+   "country": "IQ",
+   "lei": "549300SX0NC1HQWB2932",
+   "name": "المصرف الدولي الاسلامي"
+  },
+  "IRIBIQBAXXX": {
+   "address": "14 Ramadan Street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900ZJBMAJVDFOUA08",
+   "name": "IRAQI ISLAMIC BANK FOR INVESTMENT AND DEVELOPMENT"
+  },
+  "ISBKIQBAXXX": {
+   "address": "İŞ KULELERİ BEŞİKTAŞ/İSTANBUL",
+   "city": "İSTANBUL",
+   "country": "TR",
+   "lei": "789000FIRX9MDN0KTM91",
+   "name": "TÜRKİYE İŞ BANKASI ANONİM ŞİRKETİ"
+  },
+  "IVBIIQBAXXX": {
+   "address": "Hay Al Wahda",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900Q43WZN84NXUI50",
+   "name": "Investment Bank of Iraq"
+  },
+  "MEABIQBAXXX": {
+   "address": "MEAB BUILDING, ADNAN EL-HAKIM STREET, JNAH",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "21380097KEMGO7TV4I35",
+   "name": "مياب ش.م.ل"
+  },
+  "MEDLIQBAXXX": {
+   "address": "BANKMED CENTER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "21380033UO9CD6G1C848",
+   "name": "بنك البحر المتوسط ش.م.ل"
+  },
+  "MELIIQB1XXX": {
+   "address": "FERDOWSI AVE N 140",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "549300DK3GGPVDIPPV39",
+   "name": "BANK MELLI IRAN"
+  },
+  "NBIQIQBAXXX": {
+   "address": "Saadoon St. near Furdos square",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900FJSRWZPDBJGT87",
+   "name": "National Bank of Iraq"
+  },
+  "RASEIQB1XXX": {
+   "address": "904/17/3",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900HFF32FZVNMAX31",
+   "name": "Rabee Securities"
+  },
+  "SCBLIQBDXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SUCIIQBAXXX": {
+   "address": "Uqba Bin",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "254900LYAX0S892SYA14",
+   "name": "Sumer Commercial Bank Co, Ltd."
+  },
+  "TCZBIQBAXXX": {
+   "address": "FINANSKENT MAHALLESI, FINANS CADDESI 44/A",
+   "city": "ISTANBUL",
+   "country": "TR",
+   "lei": "213800K5KTZFSUS8MR51",
+   "name": "TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"
+  },
+  "TRIQIQBAXXX": {
+   "address": "Al-Rasheed street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "549300VKTRXFIL5RTO92",
+   "name": "المصرف العراقي للتجارة"
+  },
+  "UBSIIQBAXXX": {
+   "address": "Arasat Al-Hindiyah Street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "2549003H02H8348EAT59",
+   "name": "Bank Al Etihad"
+  }
+ },
+ "country": "IQ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

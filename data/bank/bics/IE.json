@@ -1,0 +1,2912 @@
+{
+ "bics": {
+  "AARBIE21XXX": {
+   "address": "Paulinenstraße 15",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "lei": "EZKODONU5TYHW4PP1R34",
+   "name": "Aareal Bank AG"
+  },
+  "ABAPIE21XXX": {
+   "address": "8 SAINT STEPHEN'S GREEN",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300EZRLEE2ODR0629",
+   "name": "ABBEY CAPITAL LIMITED"
+  },
+  "ABRNIE21XXX": {
+   "address": "James Fintan Lalor Avenue, Portlaoise, Co Laois",
+   "city": "Portlaoise",
+   "country": "IE",
+   "lei": "635400NEZTIT83WHGM88",
+   "name": "People First Credit Union Limited"
+  },
+  "ABRUIE21XXX": {
+   "address": "Bridge Street",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "63540047ZYGODPFBLY43",
+   "name": "Abbeyfeale Credit Union Limited"
+  },
+  "ACIDIE21XXX": {
+   "address": "70 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300BN2OQA45ZT7Y20",
+   "name": "ALPHABET CAPITAL INTERNATIONAL DESIGNATED ACTIVITY COMPANY"
+  },
+  "ACRUIE21XXX": {
+   "address": "8/9 Mainguard Street",
+   "city": "Galway",
+   "country": "IE",
+   "lei": "635400OOSCBJ1YFAHJ12",
+   "name": "Claddagh Credit Union Limited"
+  },
+  "ADCUIE21XXX": {
+   "address": "Colbert Street",
+   "city": "Athea Co Limerick",
+   "country": "IE",
+   "lei": "894500MLQPH8XPUW0D39",
+   "name": "Athea & District Credit Union"
+  },
+  "ADDUIE21XXX": {
+   "address": "Floor 7",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400CI6PTHSYKCZG34",
+   "name": "W&W INVESTMENT MANAGERS LIMITED"
+  },
+  "AFEEIE2DXXX": {
+   "address": "THIRD FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "254900PMVMUC5G2DRM93",
+   "name": "ASSOCIATED FOREIGN EXCHANGE IRELAND LIMITED"
+  },
+  "AGCUIE21XXX": {
+   "address": "24 St Agnes Road, Crumlin",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400Y5TRYHVELUWZ86",
+   "name": "St. Agnes Credit Union Limited"
+  },
+  "AIBKIE2DXXX": {
+   "address": "10 Molesworth Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "3U8WV1YX2VMUHH7Z1Q21",
+   "name": "ALLIED IRISH BANKS PUBLIC LIMITED COMPANY"
+  },
+  "AIBKIE2EXXX": {
+   "address": "76 SIR JOHN ROGERSONS QUAY",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400HAZINIQWXBII49",
+   "name": "IQ EQ FUND MANAGEMENT (IRELAND) LIMITED"
+  },
+  "AICUIE21XXX": {
+   "address": "High Street",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400CU89FPCEPOC853",
+   "name": "St. Ailbes Credit Union Limited"
+  },
+  "AIMBIE21XXX": {
+   "address": "10 Molesworth Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300CGO72ED3XVUZ04",
+   "name": "AIB MORTGAGE BANK UNLIMITED COMPANY"
+  },
+  "ALHSIE2DXXX": {
+   "address": "1ST FLOOR, BLOCK 3",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500E9BA5549D6JF51",
+   "name": "ALCHELYST LIMITED"
+  },
+  "AMOAIE2CXXX": {
+   "address": "11 ANGLESEA STREET",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "9845005994DAD656CA92",
+   "name": "AMARENCO SOLAR LIMITED"
+  },
+  "AMUEIE22XXX": {
+   "address": "WOLFE TONE HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300LU752YUUU1GW07",
+   "name": "ARCHITAS MULTI - MANAGER EUROPE LIMITED"
+  },
+  "ANUNIE21XXX": {
+   "address": "18 Drumcondra Road Upper",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400FDFUNLA8OXJK44",
+   "name": "A.N.S.A.C. Credit Union Limited"
+  },
+  "APXGIE2DXXX": {
+   "address": "2Nd Floor Block 5",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "254900P712DX6L6ALR57",
+   "name": "APEX GROUP TREASURY LIMITED"
+  },
+  "ARCUIE21XXX": {
+   "address": "Market Street",
+   "city": "Ardee",
+   "country": "IE",
+   "lei": "635400JLFWHDCRUVXG24",
+   "name": "Ardee Credit Union Limited"
+  },
+  "ARGIIE22XXX": {
+   "address": "UNIT 6D1, ARAN CENTRE",
+   "city": "WICKLOW",
+   "country": "IE",
+   "lei": "984500A0991EB50AC763",
+   "name": "AVENIR REGISTRARS (IE) LIMITED"
+  },
+  "ARIDIE22XXX": {
+   "address": "2ND FLOOR BLOCK 3 THE OVAL",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "6354005DZDWWWYUJYC44",
+   "name": "ARCH INSURANCE (EU) DESIGNATED ACTIVITY COMPANY"
+  },
+  "ARRIIE21XXX": {
+   "address": "Kilronan",
+   "city": "Galway",
+   "country": "IE",
+   "lei": "635400NTOIANCQXSKU76",
+   "name": "Arainn Credit Union Limited"
+  },
+  "ARRPIE21XXX": {
+   "address": "2nd Floor Block 3 The Oval",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400VVIBTGW39XQ438",
+   "name": "Arch Reinsurance Europe Underwriting Designated Activity Company"
+  },
+  "ARRUIE21XXX": {
+   "address": "Castlepark",
+   "city": "Arklow",
+   "country": "IE",
+   "lei": "635400VUQVH3KFHTIA37",
+   "name": "Arklow Credit Union Limited"
+  },
+  "ASPDIE21XXX": {
+   "address": "44 - 44A Manor Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400HPDCEVUD6ZMI71",
+   "name": "Aughrim Street Credit Union Limited"
+  },
+  "ASRNIE21XXX": {
+   "address": "Wellington House, 25 Wellington Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZQ6IYF2LFZOY37",
+   "name": "Education Credit Union Limited"
+  },
+  "ASTGIE21XXX": {
+   "address": "IFSC HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800OXC6NYYB9FWS28",
+   "name": "IIU ASSET STRATEGIES LIMITED"
+  },
+  "ATCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Meath",
+   "country": "IE",
+   "lei": "635400GXMEEHFKNCGW64",
+   "name": "Le Chéile Credit Union Limited"
+  },
+  "ATROIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Athlone",
+   "country": "IE",
+   "lei": "635400RPS2DGYDVFIH52",
+   "name": "Athlone and Castlerea Credit Union Limited"
+  },
+  "ATRUIE21XXX": {
+   "address": "Old Church Street",
+   "city": "Athenry",
+   "country": "IE",
+   "lei": "635400DCPWYGNLK3JV64",
+   "name": "Athenry Credit Union Limited"
+  },
+  "AVACIE21XXX": {
+   "address": "Ava Trade",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400B4JMEKVIH72416",
+   "name": "AVA Trade EU Limited"
+  },
+  "AYCUIE21XXX": {
+   "address": "Blunden Drive",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354002ZS8JUNGLQ6X06",
+   "name": "AYRFIELD CREDIT UNION LIMITED"
+  },
+  "AZIVIE2DXXX": {
+   "address": "1ST FLOOR BLOCK C, ONE PARK PLACE, HATCH STREET UPPER",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300V6APY5SBWY9L62",
+   "name": "AZIMUT INVESTMENTS LIMITED"
+  },
+  "AZLDIE22XXX": {
+   "address": "1st Floor Block C",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400CDH4BEZWGN6W58",
+   "name": "Azimut Life Designated Activity Company"
+  },
+  "BARCIE2DXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2G5BKIC2CB69PRJH1W31",
+   "name": "BARCLAYS EUROPE SE"
+  },
+  "BAWAIE22XXX": {
+   "address": "7/8 MOUNT STREET UPPER",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "894500IEPB03IMPCP705",
+   "name": "BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft"
+  },
+  "BBHFIE21XXX": {
+   "address": "30 HERBERT STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500BFECDD69691464",
+   "name": "BROWN BROTHERS HARRIMAN FUND ADMINISTRATION SERVICES (IRELAND) LIMITED"
+  },
+  "BBHTIE21XXX": {
+   "address": "30 herbert street",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500FC40B906157691",
+   "name": "BROWN BROTHERS HARRIMAN TRUSTEE SERVICES (IRELAND) LIMITED"
+  },
+  "BCDUIE21XXX": {
+   "address": "Lower Friars Walk",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354009SUAHNWTVXBR95",
+   "name": "First South Credit Union Limited"
+  },
+  "BCRUIE21XXX": {
+   "address": "Thornhill House",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400NYPJO59OBC7K29",
+   "name": "Ballinlough Credit Union Limited"
+  },
+  "BCUOIE21XXX": {
+   "address": "Main Street, Ballinasloe",
+   "city": "Co Galway",
+   "country": "IE",
+   "lei": "635400CVME1O4432GV36",
+   "name": "Gateway Credit Union Limited"
+  },
+  "BDCLIE21XXX": {
+   "address": "The Rock, Ballymote",
+   "city": "Sligo",
+   "country": "IE",
+   "lei": "635400BRRL3HHUAJVA93",
+   "name": "Ballymote & District Credit Union Ltd"
+  },
+  "BDCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "6354004FVVFFSRBUUW50",
+   "name": "Ballaghaderreen & District Credit Union"
+  },
+  "BDMSIE21XXX": {
+   "address": "78 SIR JOHN ROGERSONS QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "54930066MUEDFDDB3X51",
+   "name": "BLACKSTONE DIVERSIFIED MULTI-STRATEGY FUND"
+  },
+  "BDRIIE21XXX": {
+   "address": "Credit Union House, Blessington, Wicklow",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400LECFQOFWLODP55",
+   "name": "Blessington & District Credit Union Ltd"
+  },
+  "BDRNIE21XXX": {
+   "address": "9 Blanchardstown Business Centre, Clonsilla Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400KQGPB2OWR2YQ51",
+   "name": "Blanchardstown and District Credit Union Limited"
+  },
+  "BGECIE21XXX": {
+   "address": "Foley Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400RBHKSLAKXWCG46",
+   "name": "Ervia Employees' Credit Union Limited"
+  },
+  "BHCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400VFFGFWNTNFO205",
+   "name": "B.H.K. Credit Union Limited"
+  },
+  "BIPEIE21XXX": {
+   "address": "ALEXANDRA HOUSE",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400LFDWJ58VFTGB88",
+   "name": "Brandes Investment Partners (Europe) Limited"
+  },
+  "BIRIIE21XXX": {
+   "address": "Curraheen Road, Bishopstown",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400I3HXFDZVEKYO61",
+   "name": "Bishopstown Credit Union Limited"
+  },
+  "BIRNIE21XXX": {
+   "address": "O' Connell Street, Birr, Co Offaly",
+   "city": "N/A",
+   "country": "IE",
+   "lei": "635400JJZDUA8I1DLJ46",
+   "name": "Birr Credit Union Limited"
+  },
+  "BIRUIE21XXX": {
+   "address": "Main Street",
+   "city": "Cavan",
+   "country": "IE",
+   "lei": "635400AVSQPQ83KA1N36",
+   "name": "Link Credit Union Limited"
+  },
+  "BKBKIE2DXXX": {
+   "address": "Dublin Road",
+   "city": "Carrick-On-Shannon",
+   "country": "IE",
+   "lei": "635400IEGARQNS9GIQ92",
+   "name": "BANKINTER SOCIEDAD ANONIMA (Irish Branch)"
+  },
+  "BKCHIE3DXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BLCIIE21XXX": {
+   "address": "O'Rahilly Street",
+   "city": "Mayo",
+   "country": "IE",
+   "lei": "635400OHJASECLBARU85",
+   "name": "Ballina Credit Union Limited"
+  },
+  "BLCUIE21XXX": {
+   "address": "Harper House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400HFAXNO6IBLKM87",
+   "name": "Progressive Credit Union Limited"
+  },
+  "BLDIIE21XXX": {
+   "address": "Elmwood Terrace",
+   "city": "Donegal",
+   "country": "IE",
+   "lei": "6354006HHFTKVILXEV31",
+   "name": "Ballyshannon & Killybegs Credit Union Limited"
+  },
+  "BLENIE21XXX": {
+   "address": "Credit Union House, Main Street, Ballybay, Co. Monaghan",
+   "city": "Ballybay",
+   "country": "IE",
+   "lei": "635400V2FERV2ICEJM38",
+   "name": "BALLYBAY CREDIT UNION LTD"
+  },
+  "BLFLIE2DXXX": {
+   "address": "THIRD FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300RE2CX3V6XBFC68",
+   "name": "LGT BANK AG, DUBLIN BRANCH"
+  },
+  "BLIEIE21XXX": {
+   "address": "City Quarter",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354001MYZVWVMJDUV63",
+   "name": "BlackBee Investments Limited"
+  },
+  "BLIIIE21XXX": {
+   "address": "Saint Anne's Road",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400LVMDVFOXAQL493",
+   "name": "Blarney Credit Union Limited"
+  },
+  "BLIOIE21XXX": {
+   "address": "53-59 Dublin Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "89450007DYP2ODDAWK49",
+   "name": "Blackpool Credit Union Limited"
+  },
+  "BLIUIE21XXX": {
+   "address": "1 Carysfort Avenue",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400W3NWVL6NO2TX29",
+   "name": "Blackrock Credit Union Limited"
+  },
+  "BLRNIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400HMV7WVBEIZLS44",
+   "name": "Ballincollig Credit Union Limited"
+  },
+  "BLTNIE21XXX": {
+   "address": "Glasanaon Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354004DSP1ZL6TWKJ10",
+   "name": "Ballygall Credit Union Limited"
+  },
+  "BLTOIE21XXX": {
+   "address": "Ballyconnell",
+   "city": "Cavan",
+   "country": "IE",
+   "lei": "635400OYXBRZULQROU92",
+   "name": "Ballyconnell Credit Union Limited"
+  },
+  "BMFEIE21XXX": {
+   "address": "THE SHIPPING OFFICE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800BMCUOQSBVQ3P52",
+   "name": "BNY MELLON FUND SERVICES (IRELAND) DESIGNATED ACTIVITY COMPANY"
+  },
+  "BNPAIE2DXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNPBIE2DXXX": {
+   "address": "Charlotte House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300KUN9K9K32C6D97",
+   "name": "BNP Paribas Prime Brokerage International, Limited"
+  },
+  "BNRUIE21XXX": {
+   "address": "Wolfe Tone Square",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400OQCKNEH1Z2IK79",
+   "name": "Bantry Credit Union Limited"
+  },
+  "BNYMIE2DXXX": {
+   "address": "THE SHIPPING OFFICE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2138005U6PFAG1EGQ670",
+   "name": "THE BANK OF NEW YORK MELLON SA/NV - DUBLIN BRANCH"
+  },
+  "BOFIIE2DXXX": {
+   "address": "2 College Green",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "Q2GQA2KF6XJ24W42G291",
+   "name": "The Governor and Company of the Bank of Ireland"
+  },
+  "BOFMIE2DXXX": {
+   "address": "2 HARBOURMASTER PLACE, 6TH FLOOR, IFSC",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493000YPN33HF74SN02",
+   "name": "BANK OF MONTREAL EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "BORNIE21XXX": {
+   "address": "Green Street",
+   "city": "Boyle",
+   "country": "IE",
+   "lei": "635400YBGSGSIUPUU905",
+   "name": "Boyle Credit Union Limited"
+  },
+  "BPFEIE21XXX": {
+   "address": "11 Herbert Place",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300Z6PZBY8JQXYI54",
+   "name": "Tonga Legacy Resolution DESIGNATED ACTIVITY COMPANY"
+  },
+  "BREIIE21XXX": {
+   "address": "Church Street",
+   "city": "Clara",
+   "country": "IE",
+   "lei": "635400ALLFOLGDGO7A50",
+   "name": "St. Brigid's Credit Union Ltd"
+  },
+  "BREOIE21XXX": {
+   "address": "County Hall",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354003NTDEHN3AHFX03",
+   "name": "Black Raven Credit Union Limited"
+  },
+  "BRROIE21XXX": {
+   "address": "Credit Union House, Main Street, Bruff",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400EFXYYJHJSL6F63",
+   "name": "Bruff Credit Union Limited"
+  },
+  "BRRUIE21XXX": {
+   "address": "Credit Union House, Main Street, Bray",
+   "city": "Bray",
+   "country": "IE",
+   "lei": "635400YO7OST368OF238",
+   "name": "East Coast Credit Union Limited"
+  },
+  "BUNQIE22XXX": {
+   "address": "BLOCK A, THE CRESCENT BUILDING",
+   "city": "SANTRY",
+   "country": "IE",
+   "lei": "984500C4FCB54WC47F53",
+   "name": "BUNQ B.V."
+  },
+  "BURUIE21XXX": {
+   "address": "Cockhill Road",
+   "city": "Buncrana",
+   "country": "IE",
+   "lei": "635400OXF9OKA1LAQ438",
+   "name": "Inishowen Credit Union Limited"
+  },
+  "BWSEIE22XXX": {
+   "address": "151-156 Thomas Street",
+   "city": "Dublin 8",
+   "country": "IE",
+   "lei": "391200JKX9532JY1W022",
+   "name": "Big Wave Developments LIMITED"
+  },
+  "CAHMIE21XXX": {
+   "address": "CALLE PINTOR SOROLLA 2 - 4",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "7CUNS533WID6K7DGFI87",
+   "name": "CAIXABANK SA"
+  },
+  "CAMRIE21XXX": {
+   "address": "8 Cope Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400IFVLXJVEEY4397",
+   "name": "Campbell O'Connor & Company Unlimited Company"
+  },
+  "CAZAIE21XXX": {
+   "address": "Cantor Fitzgerald House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400N5XVNTLTWTUK34",
+   "name": "Cantor Fitzgerald Ireland Limited"
+  },
+  "CBIBIE21XXX": {
+   "address": "10 CROWN PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "LC2LS8O497851NSB4L61",
+   "name": "CLOSE BROTHERS LIMITED"
+  },
+  "CBRNIE21XXX": {
+   "address": "93 Annamoe Terrace",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400HAQGWKKUUQMQ08",
+   "name": "Cabra Credit Union Limited"
+  },
+  "CBRUIE21XXX": {
+   "address": "Waterfront Apartments, Harbour Row, Cobh",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400NSXMZBBZMLCA62",
+   "name": "Cobh Credit Union Limited"
+  },
+  "CCGDIE21XXX": {
+   "address": "Na Doiri Beaga, Leitirceanainn",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400OVO5JWIPZBCD12",
+   "name": "Comhar Creidmheasa Ghaoth Dobhair Teoranta"
+  },
+  "CCHCIE21XXX": {
+   "address": "An Cnoc, Indreabhan",
+   "city": "Galway",
+   "country": "IE",
+   "lei": "635400GVIH9SGLHBGF92",
+   "name": "Comhar Creidmheasa Cholm Cille Teoranta"
+  },
+  "CCHDIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400C7A4RL2QU79I71",
+   "name": "Comhar Chreidmheasa Chorca Dhuibhne Teoranta"
+  },
+  "CCRNIE21XXX": {
+   "address": "The Square",
+   "city": "Mayo",
+   "country": "IE",
+   "lei": "635400P9LAFWKF6DFH81",
+   "name": "St. Colman's (Claremorris) Credit Union Limited"
+  },
+  "CDCEIE21XXX": {
+   "address": "Barrack Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "6354007TYS9EBSQTOO16",
+   "name": "Castlerea and District Credit Union Limited"
+  },
+  "CDDCIE21XXX": {
+   "address": "O'Connell Square",
+   "city": "Offaly",
+   "country": "IE",
+   "lei": "6354005MK36KEPSLYC40",
+   "name": "Croí Laighean Credit Union Limited"
+  },
+  "CDEIIE21XXX": {
+   "address": "Credit Union House, Redgate",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "63540069ILR6MYG9XA11",
+   "name": "Limerick & District Credit Union Limited"
+  },
+  "CDEUIE21XXX": {
+   "address": "Credit Union House, Askea",
+   "city": "Carlow",
+   "country": "IE",
+   "lei": "635400UQUKU8YPEPO680",
+   "name": "Carlow District Credit Union Limited"
+  },
+  "CDRNIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400VK7YHOMGMTTJ40",
+   "name": "Celbridge District Credit Union Limited"
+  },
+  "CFSHIE2DXXX": {
+   "address": "Custom House Plaza",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400PJVWAILALN1E67",
+   "name": "Citco Fund Services (Ireland) Limited"
+  },
+  "CHCUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Cahir",
+   "country": "IE",
+   "lei": "635400AUAC2PGRYJWG43",
+   "name": "Cahir Credit Union Limited"
+  },
+  "CIENIE21XXX": {
+   "address": "15-17 O'Neill Street",
+   "city": "Carrickmacross",
+   "country": "IE",
+   "lei": "635400JXANNPXCZMXK72",
+   "name": "Carrickmacross Credit Union Limited"
+  },
+  "CIEOIE21XXX": {
+   "address": "Greystone Street, Carrick-on-Suir, Co.",
+   "city": "Tipperary",
+   "country": "IE",
+   "lei": "635400XTIHLWJUE4IA05",
+   "name": "Carrick on Suir Credit Union Ltd"
+  },
+  "CITCIE2DXXX": {
+   "address": "LA GUARDIAWEG 58",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300SGF4BS54YG8M65",
+   "name": "CITCO BANK NEDERLAND N.V."
+  },
+  "CITIIE2XXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CKCNIE21XXX": {
+   "address": "78 High Street",
+   "city": "Kilkenny",
+   "country": "IE",
+   "lei": "635400CMG1PROFX9EY63",
+   "name": "St. Canice's Kilkenny Credit Union Limited"
+  },
+  "CKCUIE21XXX": {
+   "address": "Headfort Place",
+   "city": "Kells",
+   "country": "IE",
+   "lei": "635400OULIUAN5CKNK52",
+   "name": "St. Colmcille's (Kells) Credit Union Limited"
+  },
+  "CLCUIE21XXX": {
+   "address": "Ralphtown",
+   "city": "Bridgetown",
+   "country": "IE",
+   "lei": "635400X5CJY2E8PQSS63",
+   "name": "Cleariestown Credit Union Limited"
+  },
+  "CLDIIE21XXX": {
+   "address": "Artane Roundabout",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZKWXOJYYIVM751",
+   "name": "Member First Credit Union Limited"
+  },
+  "CLDNIE21XXX": {
+   "address": "2/3 Churchgate Avenue",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354005WCSORLVMZ4K59",
+   "name": "Clontarf Credit Union Limited"
+  },
+  "CLEUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Clonmel",
+   "country": "IE",
+   "lei": "635400XTNZLWNIHITY79",
+   "name": "Clonmel Credit Union Limited"
+  },
+  "CLFRIE2DXXX": {
+   "address": "1 PASSERELLE DES REFLETS",
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "lei": "F4G136OIPBYND1F41110",
+   "name": "DEXIA"
+  },
+  "CLIOIE21XXX": {
+   "address": "Lacca",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400QM3B3Y6LTIDE60",
+   "name": "Clanmaurice Credit Union Ltd."
+  },
+  "CLIRIE21XXX": {
+   "address": "33 Parnell Square",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400OEZSUYJPNWD722",
+   "name": "Comhar Linn INTO Credit Union Limited"
+  },
+  "CLRIIE21XXX": {
+   "address": "22 Main Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400GTTBKEZSC1SQ38",
+   "name": "Tower Credit Union Limited"
+  },
+  "CLRNIE21XXX": {
+   "address": "Monksland",
+   "city": "Carlingford",
+   "country": "IE",
+   "lei": "635400W8SDZXWH4ZVW97",
+   "name": "Cooley Credit Union Limited"
+  },
+  "CLROIE21XXX": {
+   "address": "The Diamond, Clones, Monaghan",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400CCQR9W3RQFRA10",
+   "name": "Clones Credit Union Ltd"
+  },
+  "CNAIIE21XXX": {
+   "address": "2ND FLOOR, EUROPA HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493001BRUIZD6EI9J23",
+   "name": "CORONATION CAPITAL LIMITED"
+  },
+  "CNORIE22XXX": {
+   "address": "50 S La Salle St",
+   "city": "Chicago",
+   "country": "US",
+   "lei": "6PTKHDJ8HDUF78PFWH30",
+   "name": "The Northern Trust Company"
+  },
+  "CNORIE2DXXX": {
+   "address": "GEORGES COURT",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "BSQNZQQA7EN1FNKZHR16",
+   "name": "NORTHERN TRUST FIDUCIARY SERVICES (IRELAND) LIMITED"
+  },
+  "CNRNIE21XXX": {
+   "address": "Cana House, 85/93 Lower Mount Street, Dublin 2",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354004TT6OZBPPLBO93",
+   "name": "Cana Credit Union"
+  },
+  "CPIRIE21XXX": {
+   "address": "2ND FLOOR BLOCK 5",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300F147U1CX3CEK69",
+   "name": "APEX IFS LIMITED"
+  },
+  "CPVEIE22XXX": {
+   "address": "AVIATION HOUSE",
+   "city": "SHANNON",
+   "country": "IE",
+   "lei": "BM17OAZYCGELSC5QPE03",
+   "name": "CELESTIAL AVIATION SERVICES LIMITED"
+  },
+  "CRHPIE2DXXX": {
+   "address": "42 FITZWILLIAM SQUARE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493002TWXND8B613M77",
+   "name": "CRH GROUP SERVICES LIMITED"
+  },
+  "CRUNIE21XXX": {
+   "address": "Main Street",
+   "city": "Donegal",
+   "country": "IE",
+   "lei": "635400TFG2CHXYC2IC30",
+   "name": "B & S Credit Union Limited"
+  },
+  "CSCIIE21XXX": {
+   "address": "Church Street",
+   "city": "Askeaton",
+   "country": "IE",
+   "lei": "635400NCZM7LS2KVDJ14",
+   "name": "COIS SIONNA DESMOND CREDIT UNION LIMITED"
+  },
+  "CSDNIE21XXX": {
+   "address": "Point Road",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354002IGSDFAEOEHI67",
+   "name": "Crosshaven-Carrigaline Credit Union Limited"
+  },
+  "CSDOIE21XXX": {
+   "address": "Floor 1",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400OO8JGPGTDFZJ81",
+   "name": "Public Service Credit Union Limited"
+  },
+  "CSDUIE21XXX": {
+   "address": "Seaview, Clifden, Connemara, Co Galway",
+   "city": "Galway",
+   "country": "IE",
+   "lei": "635400KRLYJKHFUZBG86",
+   "name": "Connemara Credit Union Ltd"
+  },
+  "CSENIE21XXX": {
+   "address": "86 Kilkenny Street",
+   "city": "Castlecomer",
+   "country": "IE",
+   "lei": "635400JDB6Q1FZESBT78",
+   "name": "Castlecomer Credit Union Ltimited"
+  },
+  "CSGIIE21XXX": {
+   "address": "ONE GRAND CANAL SQUARE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300J11TNGTWCC3R56",
+   "name": "CITADEL SECURITIES GCS (IRELAND) LIMITED"
+  },
+  "CSNEIE21XXX": {
+   "address": "6th Floor",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400IFPTXRPJVEVJ24",
+   "name": "Comgest Asset Management International Limited"
+  },
+  "CSRIIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Castleblayney",
+   "country": "IE",
+   "lei": "635400UC2FUA5IBHKO69",
+   "name": "Castleblayney Credit Union Limited"
+  },
+  "CSRNIE21XXX": {
+   "address": "Market Square",
+   "city": "Castlebar",
+   "country": "IE",
+   "lei": "635400M7OWD3YT3T9P27",
+   "name": "FIRST CHOICE CREDIT UNION LIMITED"
+  },
+  "CSRUIE21XXX": {
+   "address": "Main Street",
+   "city": "Cashel",
+   "country": "IE",
+   "lei": "635400C19MYRVGJEME96",
+   "name": "Affinity Credit Union Limited"
+  },
+  "CTCCIE2DXXX": {
+   "address": "Nci Business Centre, Mayor Street, Ifsc",
+   "city": "MAYOR STREET",
+   "country": "IE",
+   "lei": "894500PH7XO5QV5TAJ14",
+   "name": "CIRCIT LIMITED"
+  },
+  "CTCIIE21XXX": {
+   "address": "44/46 Shandon Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354004OXCZ4ZL22HF45",
+   "name": "Cathedral and Farranree Credit Union Limited"
+  },
+  "CTCNIE21XXX": {
+   "address": "22/24 Market Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400IH2HVHKAAHOY15",
+   "name": "Cootehill Credit Union Ltd"
+  },
+  "CURYIE21XXX": {
+   "address": "WEWORK, ONE, CENTRAL PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "6354005QTKFQZOTBFJ44",
+   "name": "CURRENCYFAIR LIMITED"
+  },
+  "CVCUIE21XXX": {
+   "address": "83 Main Street, Cavan",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "6354002U21KKWRPZMN55",
+   "name": "Cavan Credit Union Ltd"
+  },
+  "DABAIE2DXXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "MAES062Z21O4RZ2U7M96",
+   "name": "DANSKE BANK A/S"
+  },
+  "DACNIE21XXX": {
+   "address": "KILLEGLAND",
+   "city": "ASHBOURNE",
+   "country": "IE",
+   "lei": "635400OH6FJJKKN4CE94",
+   "name": "St. Declans Ashbourne Credit Union"
+  },
+  "DAVYIE22XXX": {
+   "address": "Davy House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "63540061DPCBNMCGRY22",
+   "name": "J&E Davy Unlimited Company"
+  },
+  "DBILIE2DXXX": {
+   "address": "INNOVATION HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "9P9HXM53DT5S724JQ665",
+   "name": "DELL BANK INTERNATIONAL DESIGNATED ACTIVITY COMPANY"
+  },
+  "DCRUIE21XXX": {
+   "address": "Douglas West",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400EDTERPZFLHQG46",
+   "name": "Elevate Credit Union Limited"
+  },
+  "DDCIIE21XXX": {
+   "address": "6 Main Street",
+   "city": "Dunboyne",
+   "country": "IE",
+   "lei": "6354003JYANWUQ7L1B15",
+   "name": "Dunboyne & District Credit Union Limited"
+  },
+  "DDCNIE21XXX": {
+   "address": "18 Upper Drumcondra Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400GCCT9JTSJZFW18",
+   "name": "Drumcondra & District Credit Union Limited"
+  },
+  "DEEUIE21XXX": {
+   "address": "Market Square",
+   "city": "Clare",
+   "country": "IE",
+   "lei": "635400HRFJTBXAJIVF37",
+   "name": "Derg Credit Union Limited"
+  },
+  "DERNIE21XXX": {
+   "address": "North Quay",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400MESBD5DVZSZV76",
+   "name": "Desmond Credit Union Ltd"
+  },
+  "DEUTIE21XXX": {
+   "address": "2nd Floor, 2 Grand Canal Square Grand Canal Harbour",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "529900A766VIVHCZI298",
+   "name": "DEUTSCHE INTERNATIONAL CORPORATE SERVICES (IRELAND) LIMITED"
+  },
+  "DOROIE21XXX": {
+   "address": "Summerhill",
+   "city": "Waterford",
+   "country": "IE",
+   "lei": "635400ZZ2UZDSHVRAU02",
+   "name": "St. Dominic Credit Union Limited"
+  },
+  "DORUIE21XXX": {
+   "address": "22 Rutledge Terrace",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400I6AHCZFGJT8Z16",
+   "name": "DONORE CREDIT UNION LIMITED"
+  },
+  "DPRUIE21XXX": {
+   "address": "Ardee Road",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400AXVQO6QM8HAF95",
+   "name": "Dunleer Parish Credit Union Ltd."
+  },
+  "DRCIIE21XXX": {
+   "address": "The Square",
+   "city": "Drumshanbo",
+   "country": "IE",
+   "lei": "98450085E74DCE9UDD56",
+   "name": "Drumshanbo Credit Union Limited"
+  },
+  "DRCUIE21XXX": {
+   "address": "Clarke House, Laurence Street",
+   "city": "Drogheda",
+   "country": "IE",
+   "lei": "635400LFEEDI34QCR658",
+   "name": "Drogheda Credit Union Limited"
+  },
+  "DTCUIE21XXX": {
+   "address": "Millers Hill, Donegal Town",
+   "city": "Co Donegal",
+   "country": "IE",
+   "lei": "635400GSYWZHY8M4Z981",
+   "name": "Donegal Town Credit Union Limited"
+  },
+  "DTTAIE22XXX": {
+   "address": "6TH FLOOR, 2 GRAND CANAL SQUARE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "894500HGTBONBLM25X69",
+   "name": "DECTA LIMITED"
+  },
+  "DUCIIE21XXX": {
+   "address": "Market Street",
+   "city": "Dundalk",
+   "country": "IE",
+   "lei": "635400GHJF71GVNTFH50",
+   "name": "Dundalk Credit Union Limited"
+  },
+  "DUCUIE21XXX": {
+   "address": "Little Green Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354006M55WJJNW55183",
+   "name": "Dubco Credit Union Limited"
+  },
+  "DURNIE21XXX": {
+   "address": "3-6 Parnell Street",
+   "city": "Waterford",
+   "country": "IE",
+   "lei": "635400KRJDUIVM7B1Y58",
+   "name": "Cairde Credit Union Limited"
+  },
+  "DURUIE21XXX": {
+   "address": "Pembroke Lodge, Main Street, Dundrum",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400O7K35EWHJCRY04",
+   "name": "Capital Credit Union Limited"
+  },
+  "EBPBIE22XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EBSIIE2DXXX": {
+   "address": "10 Molesworth Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300QS0R6M20VUB380",
+   "name": "EBS DESIGNATED ACTIVITY COMPANY"
+  },
+  "ECCUIE21XXX": {
+   "address": "55 Dawson Street, Dublin 2",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354002KVASF2IIRFJ36",
+   "name": "First Tech Credit Union Limited"
+  },
+  "EDCIIE21XXX": {
+   "address": "Main Street",
+   "city": "Monaghan",
+   "country": "IE",
+   "lei": "6354002DOOBPDMM2K338",
+   "name": "Emyvale District Credit Union Limited"
+  },
+  "EDCNIE21XXX": {
+   "address": "44 Main Street",
+   "city": "Kildare",
+   "country": "IE",
+   "lei": "635400JW2KG3ELU7OG45",
+   "name": "Leixlip and District Credit Union Limited"
+  },
+  "EDRUIE21XXX": {
+   "address": "Credit Union HouseChurch StreetEnnistymonCo Clare",
+   "city": "Ennistymon",
+   "country": "IE",
+   "lei": "635400A6LAZ57BIHJ652",
+   "name": "Ennistymon and District Credit Union Limited"
+  },
+  "EMCNIE21XXX": {
+   "address": "12-14 The Anchorage",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400WVHNXCLHQIBS71",
+   "name": "An Post Employees' Credit Union Limited"
+  },
+  "EMRTIE2DXXX": {
+   "address": "RIVERSIDE ONE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300Q36F6N7JFTYF87",
+   "name": "EMERSUB TREASURY IRELAND UNLIMITED COMPANY"
+  },
+  "ENCNIE21XXX": {
+   "address": "Abbey Square",
+   "city": "Wexford",
+   "country": "IE",
+   "lei": "635400LGFTISIKNOZK81",
+   "name": "Enniscorthy Credit Union Limited"
+  },
+  "ENCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Meath",
+   "country": "IE",
+   "lei": "635400TCZZL37BMASL83",
+   "name": "Enfield Credit Union Limited"
+  },
+  "EPAYIE2KXXX": {
+   "address": "IDA Business & Technology Park",
+   "city": "Kilkenny",
+   "country": "IE",
+   "lei": "635400WJQWHRUTXOXL76",
+   "name": "Interpay Limited"
+  },
+  "EPFDIE21XXX": {
+   "address": "11 HERBERT PLACE",
+   "city": "DUBLIN 2",
+   "country": "IE",
+   "lei": "549300O5K6L7F2Q6PN22",
+   "name": "Vanuatu Legacy Resolution DESIGNATED ACTIVITY COMPANY"
+  },
+  "ERCUIE21XXX": {
+   "address": "Upper Barrack Street Belmullet Co Mayo",
+   "city": "Mayo",
+   "country": "IE",
+   "lei": "635400PC7SEKOOGFDD19",
+   "name": "Erris Credit Union Limited"
+  },
+  "EWCUIE21XXX": {
+   "address": "Blythe Avenue",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400TPIDKWYVZIAP29",
+   "name": "East Wall Credit Union Limited"
+  },
+  "FANDIE21XXX": {
+   "address": "6TH FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "635400OVUMFYZGQ43469",
+   "name": "FINECO ASSET MANAGEMENT DESIGNATED ACTIVITY COMPANY"
+  },
+  "FARIIE21XXX": {
+   "address": "36 - 38 Fairview Strand",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "98450006B1DCE79C9430",
+   "name": "Fairview Credit Union Limited"
+  },
+  "FCEFIE21XXX": {
+   "address": "Arterial Road",
+   "city": "Basildon",
+   "country": "GB",
+   "lei": "TU5V87TL5Q0UV1EW4H93",
+   "name": "FCE BANK PLC"
+  },
+  "FCIRIE21XXX": {
+   "address": "CORSO ORBASSANO 367",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "549300V1VN70Q7PQ7234",
+   "name": "CA AUTO BANK S.P.A."
+  },
+  "FECNIE21XXX": {
+   "address": "27/29 Patrick Street, Fermoy",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354006MEE3AOHXAJR10",
+   "name": "Synergy Credit Union Ltd"
+  },
+  "FECPIE21XXX": {
+   "address": "Fexco Centre",
+   "city": "Kerry",
+   "country": "IE",
+   "lei": "635400DOFXF5EO8FZM19",
+   "name": "Fexco Corporate Payments Limited"
+  },
+  "FEXCIE2DXXX": {
+   "address": "Fexco Centre",
+   "city": "Kerry",
+   "country": "IE",
+   "lei": "635400CS5QZEHZCF4X84",
+   "name": "Fexco Limited"
+  },
+  "FEXMIE2DXXX": {
+   "address": "Fexco Centre",
+   "city": "Killorglin",
+   "country": "IE",
+   "lei": "635400HVLNUVYLIFFE69",
+   "name": "Fexco Merchant Services Limited"
+  },
+  "FIRUIE21XXX": {
+   "address": "Seamus Ennis Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400MNU8KC9OESWQ54",
+   "name": "Finglas Credit Union Limited"
+  },
+  "FITUIE21XXX": {
+   "address": "BALLYCULLEN AVENUE, FIRHOUSE",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354009HA9QI4XKYWN88",
+   "name": "Firhouse Credit Union Limited"
+  },
+  "FMFXIE22XXX": {
+   "address": "THE BLACK CHURCH",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500B89A5B591BDF59",
+   "name": "FREEMARKETFX IRELAND LIMITED"
+  },
+  "FOCNIE21XXX": {
+   "address": "Foyle Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400BAQIPLDOGIOK36",
+   "name": "Foyle Credit Union Ltd"
+  },
+  "FRCUIE21XXX": {
+   "address": "Friars Walk",
+   "city": "Ennis",
+   "country": "IE",
+   "lei": "635400XMOV4PZNTHJW84",
+   "name": "St. Francis' Credit Union Limited"
+  },
+  "FTIFIE2DXXX": {
+   "address": "International House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354005F3OZLCZV3TY39",
+   "name": "FTI Finance Limited"
+  },
+  "FWSMIE21XXX": {
+   "address": "Freisinger Str. 11",
+   "city": "Unterschleißheim",
+   "country": "DE",
+   "lei": "529900ZBA9VS4WZIF175",
+   "name": "FMS Wertmanagement Service GmbH"
+  },
+  "GDBSIE21XXX": {
+   "address": "9-12 Dawson Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400IL71G3SXS7OE16",
+   "name": "Goodbody Stockbrokers Unlimited Company"
+  },
+  "GDCIIE21XXX": {
+   "address": "Credit Union House, Church Road, Greystones",
+   "city": "Greystones",
+   "country": "IE",
+   "lei": "635400DOTOKCYX7MYW23",
+   "name": "Greystones and District Credit Union Limited"
+  },
+  "GDCNIE21XXX": {
+   "address": "Crestfield Centre",
+   "city": "Glanmire",
+   "country": "IE",
+   "lei": "635400WYRIPOIT4BC373",
+   "name": "Glanmire & District Credit Union Limited"
+  },
+  "GDCUIE21XXX": {
+   "address": "Saint Peter's Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400HDM4QHBCYBHW56",
+   "name": "Greenhills and District Credit Union Limited"
+  },
+  "GDEHIE2DXXX": {
+   "address": "AIRPORT ROAD",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800SY54I4NMEEN166",
+   "name": "GLEN DIMPLEX EUROPE HOLDINGS LIMITED"
+  },
+  "GEPNIE21XXX": {
+   "address": "Navan Business Park",
+   "city": "Navan",
+   "country": "IE",
+   "lei": "549300KWXY72RJWYSG13",
+   "name": "Utmost Paneurope Designated Activity Company"
+  },
+  "GLABIE21XXX": {
+   "address": "Leggetsrath Business Park",
+   "city": "Kilkenny",
+   "country": "IE",
+   "lei": "635400SRMCBHVMSKJS84",
+   "name": "Glanbia plc"
+  },
+  "GOCIIE21XXX": {
+   "address": "McDermott Street",
+   "city": "Wexford",
+   "country": "IE",
+   "lei": "635400SZBXBO1H9WC735",
+   "name": "Altura Credit Union Limited"
+  },
+  "GOCNIE21XXX": {
+   "address": "High Street",
+   "city": "Kilkenny",
+   "country": "IE",
+   "lei": "635400TRVZ6SNGKH7T82",
+   "name": "Goresbridge Credit Union Limited"
+  },
+  "GOIVIE21XXX": {
+   "address": "CHARLEMONT PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493006HIEIRW50OYQ24",
+   "name": "GOSMORE INVESTMENTS"
+  },
+  "GOLDIE2AXXX": {
+   "address": "Marienturm, Taunusanlage 9 -10",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "8IBZUGJ7JPLH368JE346",
+   "name": "Goldman Sachs Bank Europe SE"
+  },
+  "GOOGIE21XXX": {
+   "address": "70 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "1FN51LDHILXJ06W1QN20",
+   "name": "GOOGLE IRELAND HOLDINGS UNLIMITED COMPANY"
+  },
+  "GOOGIE31XXX": {
+   "address": "GORDON HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "YYPPRNO5HB304LHFVG31",
+   "name": "GOOGLE IRELAND LIMITED"
+  },
+  "GORUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Galway",
+   "country": "IE",
+   "lei": "635400IVTJQIPGHRED03",
+   "name": "Gort Credit Union Limited"
+  },
+  "GRFTIE2DXXX": {
+   "address": "The Hive",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400BE9SBAG61DJ963",
+   "name": "GRAFTON GROUP PUBLIC LIMITED COMPANY"
+  },
+  "GRRUIE21XXX": {
+   "address": "Barrack st",
+   "city": "Longford",
+   "country": "IE",
+   "lei": "635400YZLBPZJP3BSF98",
+   "name": "Granard Credit Union Ltd"
+  },
+  "GUCUIE21XXX": {
+   "address": "Bakers Road, Gurranabraher, Cork",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400VGTDR4UUAZR709",
+   "name": "Gurranabraher Credit Union Ltd"
+  },
+  "HBUKIE2AXXX": {
+   "address": "1 CENTENARY SQUARE",
+   "city": "BIRMINGHAM",
+   "country": "GB",
+   "lei": "21380081EP12LC86CB82",
+   "name": "HSBC UK BANK PLC"
+  },
+  "HCFIIE22XXX": {
+   "address": "8th Floor, Block E",
+   "city": "Dublin 2",
+   "country": "IE",
+   "lei": "254900SI7RXXNROGYI22",
+   "name": "Hammersmith Camden Financial (Ireland) Public Limited Company"
+  },
+  "HEINIE21XXX": {
+   "address": "Building 1, Kildare Innovation Campus",
+   "city": "Kildare",
+   "country": "IE",
+   "lei": "6RW0L752VAVTPZF36F02",
+   "name": "HEWLETT-PACKARD INTERNATIONAL BANK DESIGNATED ACTIVITY COMPANY"
+  },
+  "HELAIE21XXX": {
+   "address": "1ST FLOOR ALEXANDRA HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "78ANVQ3N9CROCVUUSO55",
+   "name": "HELABA ASSET SERVICES UNLIMITED COMPANY"
+  },
+  "HRTUIE21XXX": {
+   "address": "76 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "21380043Y95S8KQ3PA19",
+   "name": "HRTEU LIMITED"
+  },
+  "HSBCIE2DXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "HSCNIE21XXX": {
+   "address": "145 Capel Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354002R7UZEHLHXWR61",
+   "name": "Halston Street Credit Union Ltd"
+  },
+  "HSSDIE21XXX": {
+   "address": "1 GRAND CANAL SQUARE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800HVF4H4GD6WSK83",
+   "name": "HSBC SECURITIES SERVICES (IRELAND) DESIGNATED ACTIVITY COMPANY"
+  },
+  "HSSRIE21XXX": {
+   "address": "5 High Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZGMATWUBSG9E16",
+   "name": "Health Services Staffs Credit Union Limited"
+  },
+  "IBIDIE21XXX": {
+   "address": "40 Mespil Road",
+   "city": "Dublin 4",
+   "country": "IE",
+   "lei": "635400IV8KDZUPLGWM18",
+   "name": "The Investment Bank of Ireland Limited"
+  },
+  "IBKRIE2DXXX": {
+   "address": "North Dock One, 91/92 North Wall Quay",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493001B9LDFCQUY9273",
+   "name": "INTERACTIVE BROKERS IRELAND LIMITED"
+  },
+  "ICSBIE21XXX": {
+   "address": "2 College Green",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400LWGWFFKITHYD44",
+   "name": "Bank of Ireland Mortgage Bank Unlimited Company"
+  },
+  "IFMIIE21XXX": {
+   "address": "GEORGE'S COURT",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300EOCJQ4ER0W4035",
+   "name": "NORTHERN TRUST INTERNATIONAL FUND ADMINISTRATION SERVICES (IRELAND) LIMITED"
+  },
+  "IIFIIE2DXXX": {
+   "address": "3RD FLOOR OFFICES",
+   "city": "BLACKROCK",
+   "country": "IE",
+   "lei": "549300SQBCX6FPXQNO95",
+   "name": "INGKA INVESTMENTS FINANCIAL ASSETS IRELAND LIMITED"
+  },
+  "INGBIE2DXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INGBIE3DXXX": {
+   "address": "6th Floor Intact house Sandyford Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400XDZOK6UE23TT63",
+   "name": "ING EUROPEAN FINANCIAL SERVICES PUBLIC LIMITED COMPANY"
+  },
+  "IOLIIE21XXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300PJ4L47VP3EUL80",
+   "name": "INORA LIFE DESIGNATED ACTIVITY COMPANY"
+  },
+  "IPBSIE2DXXX": {
+   "address": "56-59 St Stephen's Green",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300WL1M55G8FIDZ68",
+   "name": "Permanent TSB Public Limited Company"
+  },
+  "IRCEIE2DXXX": {
+   "address": "New Wapping Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400OAUSKT6BT5UZ19",
+   "name": "Central Bank of Ireland"
+  },
+  "IRLIIE2DXXX": {
+   "address": "Irish Life Centre",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "TWBHJZDB2TYBXZPLM625",
+   "name": "KEYRIDGE ASSET MANAGEMENT LIMITED"
+  },
+  "ISAEIE2DXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "IVESIE2DXXX": {
+   "address": "The Harcourt Building",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400LI4QMLUFFT9Y68",
+   "name": "INVESTEC BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "IVINIE22XXX": {
+   "address": "39/40 Merrion Square East",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "254900C5PHDO1BO3U181",
+   "name": "Investlinx Investment Management Limited"
+  },
+  "JACIIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Co Galway",
+   "country": "IE",
+   "lei": "6354001FBQ72VQFURM36",
+   "name": "West Midlands Credit Union Limited"
+  },
+  "JACNIE21XXX": {
+   "address": "Cloghran House, Corballis Way",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400GTQNBXIALUUZ36",
+   "name": "Aviate Credit Union Limited"
+  },
+  "JPLIIE21XXX": {
+   "address": "Fleming Court",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZM7HW3CXPHA583",
+   "name": "St. James's Place International Public Limited Company"
+  },
+  "JPMBIE2DXXX": {
+   "address": "200 CAPITAL DOCK",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300Q5VVMOFZGJNF15",
+   "name": "J.P. MORGAN DUBLIN PUBLIC LIMITED COMPANY"
+  },
+  "KAMUIE21XXX": {
+   "address": "4th Floor, 35 Shelbourne Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400JG8GZZSHCDLD80",
+   "name": "Tycho Arete Macro Fund"
+  },
+  "KBCAIE31XXX": {
+   "address": "6/7 Burgh Quay",
+   "city": "Dublin 2",
+   "country": "IE",
+   "lei": "967600223O3I54O3X437",
+   "name": "KBC Fund Management Ltd."
+  },
+  "KBDUIE2DXXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KCRUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354002EIG9CH4GSEQ16",
+   "name": "Kanturk Credit Union Limited"
+  },
+  "KDCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Mayo",
+   "country": "IE",
+   "lei": "635400SR7XRQGZQKHH71",
+   "name": "Kiltimagh District Credit Union Limited"
+  },
+  "KGSEIE22XXX": {
+   "address": "PRINCE'S STREET",
+   "city": "TRALEE",
+   "country": "IE",
+   "lei": "635400WVL2ISLNNA3J71",
+   "name": "KERRY GROUP SERVICES LIMITED"
+  },
+  "KICIIE21XXX": {
+   "address": "Treepark Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354007MAQH8BXN9LK23",
+   "name": "Kilnamanagh Credit Union Limited"
+  },
+  "KICNIE21XXX": {
+   "address": "Main Street",
+   "city": "Dundalk",
+   "country": "IE",
+   "lei": "635400VNWPJJBTDMUK86",
+   "name": "Connect Credit Union Limited"
+  },
+  "KIENIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Clare",
+   "country": "IE",
+   "lei": "635400JATNLMLYYONG67",
+   "name": "Kilrush Credit Union Limited"
+  },
+  "KIEUIE21XXX": {
+   "address": "Lord Edward Street",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400DXPUJZATROKD56",
+   "name": "Kilmallock Credit Union Limited"
+  },
+  "KIRIIE21XXX": {
+   "address": "Rea House, Bride Street,",
+   "city": "Kildare",
+   "country": "IE",
+   "lei": "6354003N1GI38U6TUM72",
+   "name": "Kildare Credit Union Limited"
+  },
+  "KIROIE21XXX": {
+   "address": "Beech Road",
+   "city": "Killarney",
+   "country": "IE",
+   "lei": "635400T6YLECKJFCKS26",
+   "name": "Killarney Credit Union Limited"
+  },
+  "KIRUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400VPUI9VZYXXW432",
+   "name": "Kilcormac Credit Union Limited"
+  },
+  "KLRNIE22XXX": {
+   "address": "Wework",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6367008EC22X99P7M934",
+   "name": "Klarna Bank AB, Irish Branch"
+  },
+  "KPDCIE21XXX": {
+   "address": "The Square, Kilcock",
+   "city": "Kildare",
+   "country": "IE",
+   "lei": "635400QGFU4C7PLXEK08",
+   "name": "Kilcock-Kilcloon and District Credit Union Limited"
+  },
+  "KPFDIE21XXX": {
+   "address": "11 Herbert Place",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300ZEZN48NMTQ0U03",
+   "name": "Fiji Legacy Resolution DESIGNATED ACTIVITY COMPANY"
+  },
+  "KSTDIE2DXXX": {
+   "address": "WHELAN HOUSE, SOUTH COUNTY BUSINESS PARK",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "894500315SS3QVV9U490",
+   "name": "KEYWORDS STUDIOS UNLIMITED COMPANY"
+  },
+  "LADCIE21XXX": {
+   "address": "The Sidings, 4th Floor",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493008MM9RAX3RXS616",
+   "name": "LIFFEY ACQUISITIONS DESIGNATED ACTIVITY COMPANY"
+  },
+  "LAIRIE21XXX": {
+   "address": "Beaux Lane House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400XMIMUCWVKSX570",
+   "name": "BBPM Life DESIGNATED ACTIVITY COMPANY"
+  },
+  "LBCUIE21XXX": {
+   "address": "Ballyleague",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "6354003LNVCBITITXF67",
+   "name": "Lanesboro' Ballyleague Credit Union"
+  },
+  "LCCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400WLOJBRM4BEWO02",
+   "name": "Lismore and Cappoquin Credit Union Limited"
+  },
+  "LDCIIE21XXX": {
+   "address": "3 The Mall",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400R3UFDCCELUUB56",
+   "name": "Lucan District Credit Union Limited"
+  },
+  "LDCOIE21XXX": {
+   "address": "Church Road",
+   "city": "Waterford",
+   "country": "IE",
+   "lei": "635400QVECIE7CDU3U93",
+   "name": "Lisduggan District Credit Union Limited"
+  },
+  "LDCUIE21XXX": {
+   "address": "234 Swords Road, Whitehall, Dublin 9",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400VAUDTBIYZRDT13",
+   "name": "Larkhill & District Credit Union Limited"
+  },
+  "LECIIE21XXX": {
+   "address": "Main Street",
+   "city": "Leighlinbridge",
+   "country": "IE",
+   "lei": "6354002VIZGW25YTUB93",
+   "name": "Leighlin Credit Union Limited"
+  },
+  "LECOIE21XXX": {
+   "address": "High Road, Letterkenny, Co Donegal",
+   "city": "Letterkenny",
+   "country": "IE",
+   "lei": "63540012A8DVPUL6GI96",
+   "name": "Letterkenny Credit Union Ltd"
+  },
+  "LEEOIE2DXXX": {
+   "address": "WEST PIER BUSINESS CAMPUS",
+   "city": "DUN LAOGHAIRE",
+   "country": "IE",
+   "lei": "549300N0G7P1N08DKZ05",
+   "name": "LEE OVERLAY PARTNERS LIMITED"
+  },
+  "LICIIE21XXX": {
+   "address": "Church Street",
+   "city": "Kerry",
+   "country": "IE",
+   "lei": "635400KH2616LTAWP147",
+   "name": "Listowel Credit Union Limited"
+  },
+  "LICUIE21XXX": {
+   "address": "Bridge Street",
+   "city": "Lifford",
+   "country": "IE",
+   "lei": "635400T42EDIMUFQ2V55",
+   "name": "Lifford Credit Union Limited"
+  },
+  "LIRGIE2DXXX": {
+   "address": "SUITE 149, THE CAPEL BUILDING",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "6354003IA1MEC62FLR78",
+   "name": "MUFG CORPORATE MARKETS (IRELAND) LIMITED"
+  },
+  "LOCIIE21XXX": {
+   "address": "100 - 103 Bandon Road, Cork",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400QWZKKFIRUJ1H84",
+   "name": "The Lough Credit Union Ltd"
+  },
+  "LUMOIE22XXX": {
+   "address": "2 DUBLIN LANDINGS, NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800H8OMS6CJVYPW59",
+   "name": "LUMON FX EUROPE LIMITED"
+  },
+  "MACQIE2DXXX": {
+   "address": "FIRST FLOOR, 35 SHELBOURNE ROAD",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300E5ENQVY2IBLF67",
+   "name": "MACQUARIE BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "MADNIE21XXX": {
+   "address": "1d Griffith Avenue",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400H1XBIBGBSIFL64",
+   "name": "Marino Credit Union Limited"
+  },
+  "MADOIE21XXX": {
+   "address": "Railway View",
+   "city": "Macroom",
+   "country": "IE",
+   "lei": "635400K21ESWLVJPN328",
+   "name": "Macroom Credit Union Limited"
+  },
+  "MATNIE21XXX": {
+   "address": "135 Bank Place",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400WGZWJDYTZPYC32",
+   "name": "Mallow Credit Union Limited"
+  },
+  "MATUIE21XXX": {
+   "address": "WHITAKER COURT , WHITAKER SQUARE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300RFD07WYQ63UJ33",
+   "name": "VIRTU FINANCIAL EUROPE, LIMITED"
+  },
+  "MBDAIE2DXXX": {
+   "address": "6TH FLOOR, SOUTH BANK HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2138003Z5T9GUQ2WTQ68",
+   "name": "MBDA TREASURY COMPANY LIMITED"
+  },
+  "MCCRIE21XXX": {
+   "address": "Credit Union Centre",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400V762A6XTFQPB27",
+   "name": "Clonakilty & Dunmanway Credit Union Limited"
+  },
+  "MDACIE22XXX": {
+   "address": "UNIT 1 - FLOOR 4, ONE CENTRAL PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800528LR7XS7E1Z88",
+   "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "MDCIIE21XXX": {
+   "address": "4 Main Street, Malahide",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400URTRGYKGDLVG98",
+   "name": "Malahide and District Credit Union Limited"
+  },
+  "MDCNIE21XXX": {
+   "address": "2 Glenview Villas",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400ZE5LLZYGDUHJ28",
+   "name": "Mayorstone District Credit Union Ltd"
+  },
+  "MDCOIE21XXX": {
+   "address": "Main Street",
+   "city": "Manorhamilton",
+   "country": "IE",
+   "lei": "635400ATHM2VDOAREC21",
+   "name": "Manorhamilton and District Credit Union Limited"
+  },
+  "MEATIE21XXX": {
+   "address": "No. 3 Dublin Landings",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400QXP44PVCL1QZ57",
+   "name": "Mediolanum International Funds Limited"
+  },
+  "MEGFIE21XXX": {
+   "address": "20-26 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800EUPFNTFZLZAF40",
+   "name": "BNY MELLON GLOBAL FUNDS, PUBLIC LIMITED COMPANY"
+  },
+  "MESBIE21XXX": {
+   "address": "75 Saint Stephen's Green",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400MAMSZNLASIXI36",
+   "name": "Merrion Stockbrokers Limited"
+  },
+  "MICIIE21XXX": {
+   "address": "Skehard Road",
+   "city": "Blackrock",
+   "country": "IE",
+   "lei": "635400LNIRFZBI6EKB11",
+   "name": "St. Michael's Credit Union Limited"
+  },
+  "MIEUIE21XXX": {
+   "address": "Credit Union House, 36-38 Lower Cork Street",
+   "city": "Mitchelstown",
+   "country": "IE",
+   "lei": "635400ITDXTWDU5SYQ05",
+   "name": "Mitchelstown Credit Union Limited"
+  },
+  "MIRNIE21XXX": {
+   "address": "23/24 Main Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "6354007E5CCOVXQDU589",
+   "name": "Midleton Credit Union Limited"
+  },
+  "MLMBIE2XXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "MNCUIE21XXX": {
+   "address": "Credit Union Building",
+   "city": "Navan",
+   "country": "IE",
+   "lei": "6354001G77R9OFGYST89",
+   "name": "Credit Union Plus Limited"
+  },
+  "MNIRIE21XXX": {
+   "address": "KPMG, 1 STOKES PLACE",
+   "city": "DUBLIN 2",
+   "country": "IE",
+   "lei": "6K7JD115YPWDUBM4QK96",
+   "name": "GOLDMAN SACHS MANAGEMENT (IRELAND) LIMITED"
+  },
+  "MODIIE21XXX": {
+   "address": "Castle Meadow Court",
+   "city": "Tirkeenan",
+   "country": "IE",
+   "lei": "635400SAHDSQUVTCFU95",
+   "name": "Monaghan Credit Union Ltd."
+  },
+  "MOEIIE21XXX": {
+   "address": "Whelan Street",
+   "city": "Monasterevan",
+   "country": "IE",
+   "lei": "635400ERNQGAC6OPCR34",
+   "name": "Monasterevan Credit Union Limited"
+  },
+  "MOEOIE21XXX": {
+   "address": "Sarsfield Street",
+   "city": "Mountmellick",
+   "country": "IE",
+   "lei": "894500PP7NPJ6RTOQB86",
+   "name": "Mountmellick Credit Union Limited"
+  },
+  "MOEUIE21XXX": {
+   "address": "Convent Lane",
+   "city": "Mohill",
+   "country": "IE",
+   "lei": "635400D7BIUZZGZ2P741",
+   "name": "Mohill Credit Union Limited"
+  },
+  "MONZIE22IBP": {
+   "address": "UNIT 1 - FLOOR 4, ONE CENTRAL PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800528LR7XS7E1Z88",
+   "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "MONZIE22XXX": {
+   "address": "UNIT 1 - FLOOR 4, ONE CENTRAL PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800528LR7XS7E1Z88",
+   "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "MORNIE21XXX": {
+   "address": "Monasterboice",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400PPC9MZAXVN4L20",
+   "name": "Monasterboice Credit Union Limited"
+  },
+  "MOTNIE2DXXX": {
+   "address": "24 WINDSOR PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800XO3BY3E1SLA392",
+   "name": "MONEYCORP TECHNOLOGIES LIMITED"
+  },
+  "MPCIIE21XXX": {
+   "address": "Mungret Village",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400HJINQYXKDTZX81",
+   "name": "M.P.C.C. Credit Union Limited"
+  },
+  "MPCUIE21XXX": {
+   "address": "47 Athlunkard Street",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400WBIYW3BEGUEI86",
+   "name": "Unity Credit Union Limited"
+  },
+  "MSAMIE2AXXX": {
+   "address": "24-26 CITY QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300QDS5K6OGU25W78",
+   "name": "MSIM FUND MANAGEMENT (IRELAND) LIMITED"
+  },
+  "MSCNIE21XXX": {
+   "address": "13 Main Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400FCFKAH6DULNS15",
+   "name": "Access Credit Union Limited"
+  },
+  "MSSOIE21XXX": {
+   "address": "FIRIST FLOOR CONNAUGHT HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300FK7BVSNHWYZV56",
+   "name": "MACQUARIE STRUCTURED SECURITIES (EUROPE) PUBLIC LIMITED COMPANY"
+  },
+  "MURNIE21XXX": {
+   "address": "Cork Road",
+   "city": "Tipperary",
+   "country": "IE",
+   "lei": "635400VXFTRHO7HFNB39",
+   "name": "Mulcair Credit Union Limited"
+  },
+  "MURUIE21XXX": {
+   "address": "Saint Colman's House",
+   "city": "Mullingar",
+   "country": "IE",
+   "lei": "635400QGF8OPQYTFHQ65",
+   "name": "North Midlands Credit Union Limited"
+  },
+  "NACUIE21XXX": {
+   "address": "20 North Main Street",
+   "city": "Naas",
+   "country": "IE",
+   "lei": "635400UA3SKRYX7TQG97",
+   "name": "Life Credit Union Limited"
+  },
+  "NBCGIE2DXXX": {
+   "address": "5th Floor, Block 2, Fibonacci Place, Merrion Road, DUBLIN 4",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300KWU8YQOYSK5Y64",
+   "name": "NBC GLOBAL FINANCE LIMITED"
+  },
+  "NBCUIE21XXX": {
+   "address": "Credit Union Building",
+   "city": "Co. Galway",
+   "country": "IE",
+   "lei": "635400ZM3UKJSIE8LG86",
+   "name": "Naomh Breandain Credit Union Limited"
+  },
+  "NEEUIE21XXX": {
+   "address": "Church Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400YJUKQYKQK54B50",
+   "name": "Newmarket Credit Union Limited"
+  },
+  "NERIIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Tipperary",
+   "country": "IE",
+   "lei": "635400IHRQRV4FJKIH56",
+   "name": "Nenagh Credit Union Ltd"
+  },
+  "NESMIE22XXX": {
+   "address": "The Oval-Block 3",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400G6ZY3QOYEH7O65",
+   "name": "New England Asset Management Limited"
+  },
+  "NFXNIE22XXX": {
+   "address": "8 HARCOURT STREET",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400JLPGXLBL3ZOQ96",
+   "name": "NOFRIXION LIMITED"
+  },
+  "NIMAIE2DXXX": {
+   "address": "BLOCK C",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800ZD1FHMZ9TPYA58",
+   "name": "NOVA INVESTMENT MANAGEMENT LIMITED"
+  },
+  "NLACIE21XXX": {
+   "address": "Main Street",
+   "city": "Cavan",
+   "country": "IE",
+   "lei": "635400GBIVP4TSY6S943",
+   "name": "North Longford and Arva Credit Union Limited"
+  },
+  "NOSCIE2XXXX": {
+   "address": "THREE PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "747DLM6L5TO7LXZY5T60",
+   "name": "SCOTIABANK (IRELAND) DESIGNATED ACTIVITY COMPANY"
+  },
+  "NPEUIE22XXX": {
+   "address": "BLOCK A, GEORGE'S QUAY PLAZA, GEORGE'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500F4X4MF39CE4626",
+   "name": "NAVRO PAYMENTS EUROPE LIMITED"
+  },
+  "NRCUIE21XXX": {
+   "address": "26 South Street",
+   "city": "Wexford",
+   "country": "IE",
+   "lei": "635400JZ2XYLRLMXHJ78",
+   "name": "New Ross Credit Union Limited"
+  },
+  "NTMAIE2DXXX": {
+   "address": "TREASURY DOCK",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300KXBEJAOJ9OVF93",
+   "name": "NATIONAL TREASURY MANAGEMENT AGENCY"
+  },
+  "OFPIIE22XXX": {
+   "address": "FITZWILLIAM COURT 2 LEESON CLOSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500C1CBBC88BECF45",
+   "name": "OFX PAYMENTS IRELAND LIMITED"
+  },
+  "OLCCIE21XXX": {
+   "address": "11c Silversprings RoadMayfieldCork",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400X94UTPIPOBSD36",
+   "name": "Our Lady Crowned Credit Union Limited"
+  },
+  "ORIXIE2DXXX": {
+   "address": "THE OVAL BLOCK 1",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300C5E54H4H0UF379",
+   "name": "ORIX AVIATION SYSTEMS LIMITED"
+  },
+  "PAEDIE22XXX": {
+   "address": "6Th Floor, South Bank House, Barrow Street,",
+   "city": "Dublin 4",
+   "country": "IE",
+   "lei": "8945000T3J4BOQWA5X05",
+   "name": "PAYSEND EU DESIGNATED ACTIVITY COMPANY"
+  },
+  "PAEUIE21XXX": {
+   "address": "48 Manor Road, Palmerstown",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400KUZUGKEXDQX765",
+   "name": "Palmerstown Credit Union"
+  },
+  "PAOMIE23XXX": {
+   "address": "The Digital Hub, 10-13 Thomas Street, A2.9",
+   "city": "DUBLIN 8",
+   "country": "IE",
+   "lei": "549300TFA54CU0ECDO13",
+   "name": "PAYOMA IRELAND LIMITED"
+  },
+  "PAYNIE22XXX": {
+   "address": "6TH FLOOR 2 GRAND CANAL SQUARE",
+   "city": "DUBLIN 2",
+   "country": "IE",
+   "lei": "549300Y20X0QOZ0SEA86",
+   "name": "PAYONEER EUROPE LIMITED"
+  },
+  "PCCUIE21XXX": {
+   "address": "Lower Glanmire Road",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400OUXAEZKN3TXL77",
+   "name": "St. Patrick's (Cork) Credit Union Limited"
+  },
+  "PCUEIE21XXX": {
+   "address": "56 Sir John Rogerson's Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400LC3OXA26SPOM33",
+   "name": "Savvi Credit Union Limited"
+  },
+  "PDCUIE21XXX": {
+   "address": "390-392 North Circular Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZGKF7PMGQXUK54",
+   "name": "Phibsboro and District Credit Union Ltd"
+  },
+  "PENPIE2DXXX": {
+   "address": "10 EARLSFORT TERRACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300M9SNZ6EZKB4Z25",
+   "name": "PENINSULA PETROLEUM LIMITED"
+  },
+  "PERLIE2DXXX": {
+   "address": "THE SHIPPING OFFICE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300PPJGN9E26TI110",
+   "name": "PERSHING SECURITIES INTERNATIONAL LIMITED"
+  },
+  "PFIEIE21XXX": {
+   "address": "THE WATERMARQUE BUILDING",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "54930024JFREW5MY7917",
+   "name": "PFIZER INTERNATIONAL BUSINESS EUROPE UNLIMITED COMPANY"
+  },
+  "PFIZIE2DXXX": {
+   "address": "THE WATERMARQUE BUILDING",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300CU3OGJ7EMS2U55",
+   "name": "PFIZER SERVICE COMPANY IRELAND UNLIMITED COMPANY"
+  },
+  "PGCUIE21XXX": {
+   "address": "Floraville, Boreenmanna Road",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400EH3DZNJ6JAXP04",
+   "name": "St. Paul's Garda Credit Union Limited"
+  },
+  "PICUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400V2CSU8KRT6ME43",
+   "name": "Piltown Credit Union Limited"
+  },
+  "PIOEIE21XXX": {
+   "address": "1 GEORGE'S QUAY PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800G9XQZIV76VNB36",
+   "name": "AMUNDI IRELAND LIMITED"
+  },
+  "PNBPIE2DXXX": {
+   "address": "2 Harbourmaster Place",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "SX0CI4F7GVW5530ZMN03",
+   "name": "WELLS FARGO BANK INTERNATIONAL UNLIMITED COMPANY"
+  },
+  "POCUIE21XXX": {
+   "address": "Upper Main Street",
+   "city": "Portarlington",
+   "country": "IE",
+   "lei": "6354005EHJWAEXPDFT12",
+   "name": "Portarlington Credit Union Limited"
+  },
+  "POEQIE21XXX": {
+   "address": "1ST FLOOR, BLOCK 2",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2138007232T7JB81CP53",
+   "name": "POSITIVE EQUITY LIMITED"
+  },
+  "PPSEIE22XXX": {
+   "address": "Paysafe, 15 George's Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "529900OZQ1TVCW9OFX05",
+   "name": "PAYSAFE PREPAID SERVICES LIMITED"
+  },
+  "PRCUIE21XXX": {
+   "address": "Villa Park Gardens",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400SPRSJ5LC5H3Q54",
+   "name": "Phoenix Credit Union Limited"
+  },
+  "PRWSIE2DXXX": {
+   "address": "One Spencer Dock, North Wall Quay,",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400KO4E6T891V3D37",
+   "name": "PRICEWATERHOUSECOOPERS SERVICES UNLIMITED COMPANY"
+  },
+  "PSCUIE21XXX": {
+   "address": "397e North Circular Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400UJSBGYZKC2AK86",
+   "name": "Prison Service Credit Union Limited"
+  },
+  "PSTSIE21XXX": {
+   "address": "General Post Office",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400RCYB4RANPXG230",
+   "name": "AN POST OR, IN THE ENGLISH LANGUAGE, THE POST OFFICE"
+  },
+  "PVAIIE22XXX": {
+   "address": "Fourth Floor",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400NEDOJDEJEQZQ77",
+   "name": "PUSH VIRTUAL ASSETS IRELAND LIMITED"
+  },
+  "QUCEIE22XXX": {
+   "address": "HAMBLEDEN HOUSE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800VLRZE4K61IEG21",
+   "name": "QUILTER CHEVIOT EUROPE LIMITED"
+  },
+  "RDCIIE21XXX": {
+   "address": "5/6 The Triangle",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "63540062ZUGJAIEEIE93",
+   "name": "Ranelagh & District Credit Union Limited"
+  },
+  "RDCLIE21XXX": {
+   "address": "Main Street",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400TBWEMSO5VXCS43",
+   "name": "Rathkeale & District Credit Union"
+  },
+  "RDCUIE21XXX": {
+   "address": "Main Street, Rathfarnham",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400SCKGXY6HLJJA02",
+   "name": "Heritage Credit Union Limited"
+  },
+  "RDRNIE21XXX": {
+   "address": "Donal Casey Place, Rathmore",
+   "city": "Kerry",
+   "country": "IE",
+   "lei": "635400QTEROA54FXAI95",
+   "name": "Rathmore and District Credit Union Limited"
+  },
+  "RDRUIE21XXX": {
+   "address": "New Street",
+   "city": "Rathangan",
+   "country": "IE",
+   "lei": "635400SEUMOXX34IAM20",
+   "name": "Rathangan & District Credit Union Ltd"
+  },
+  "RESOIE21XXX": {
+   "address": "6 Mount Street Upper",
+   "city": "Dublin 2",
+   "country": "IE",
+   "lei": "875500CZDH21NXNTNL71",
+   "name": "Reitigh Software Limited"
+  },
+  "REVOIE23XXX": {
+   "address": "2 Dublin Landings, North Dock",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "485100V5KSYTH7BXDW35",
+   "name": "REVOLUT BANK UAB, external company"
+  },
+  "ROCIIE21XXX": {
+   "address": "Collinstown Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ZRZLPOZNB1XB17",
+   "name": "Rowlagh Credit Union"
+  },
+  "ROCUIE21XXX": {
+   "address": "27 Main Street",
+   "city": "Dungloe, Co Donegal",
+   "country": "IE",
+   "lei": "635400XGWYNNZBOEUA21",
+   "name": "The Rosses Credit Union Limited"
+  },
+  "RORNIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400CVQVWBGFPCLP51",
+   "name": "ROSCREA CREDIT UNION LTD"
+  },
+  "RORUIE21XXX": {
+   "address": "Abbey Street",
+   "city": "Roscommon",
+   "country": "IE",
+   "lei": "6354005CUR1HZNSYJD70",
+   "name": "Roscommon Credit Union Ltd"
+  },
+  "RPFDIE21XXX": {
+   "address": "The Sidings, 4Th Floor, Grand Canal Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300K5CRYK9CDF8616",
+   "name": "RIVERGLYDE PROPERTY FINANCE DESIGNATED ACTIVITY COMPANY"
+  },
+  "RTCUIE21XXX": {
+   "address": "Donnybrook",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400BVDTBFTBZFBE54",
+   "name": "RTE Credit Union Limited"
+  },
+  "SADNIE21XXX": {
+   "address": "Glentworth Street, Limerick",
+   "city": "Limerick",
+   "country": "IE",
+   "lei": "635400QVRIZMOSW4ZB83",
+   "name": "Sarsfield Credit Union Limited"
+  },
+  "SBDCIE21XXX": {
+   "address": "Clara House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400TBJ4KMTHOOKD55",
+   "name": "Core Credit Union Limited"
+  },
+  "SBOSIE2DXXX": {
+   "address": "78 Sir John Rogerson's Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "549300KJO7OEHERLYI94",
+   "name": "State Street Fund Services (Ireland) Limited"
+  },
+  "SDCUIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "63540084MSORAFQ34C44",
+   "name": "Swinford and District Credit Union Limited"
+  },
+  "SFSNIE22XXX": {
+   "address": "33 SIR JOHN ROGERSON'S QUAY",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "98450067B6F9715A1B86",
+   "name": "SOLDO FINANCIAL SERVICES IRELAND DESIGNATED ACTIVITY COMPANY"
+  },
+  "SHCUIE21XXX": {
+   "address": "Carrigart",
+   "city": "Co Donegal",
+   "country": "IE",
+   "lei": "6354008IVHXRZ71KTO30",
+   "name": "Sheephaven Credit Union Limited"
+  },
+  "SHIDIE2DXXX": {
+   "address": "4th Floor",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400TJZ4L1CJ7HWB49",
+   "name": "SODEXO FINANCE DESIGNATED ACTIVITY COMPANY"
+  },
+  "SHRIIE21XXX": {
+   "address": "Main Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400ABCAC8L5SRJB67",
+   "name": "Shercock Credit Union limited"
+  },
+  "SHRNIE21XXX": {
+   "address": "Shannon Town Centre",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400IOI5DMZIY9IS92",
+   "name": "Shannon Credit Union Limited"
+  },
+  "SIFTIE2DXXX": {
+   "address": "BLOCK 2, MIESIAN PLAZA",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300PHEUKQ7DF1QM86",
+   "name": "SHIRE IRELAND FINANCE TRADING LIMITED"
+  },
+  "SISSIE21XXX": {
+   "address": "International Centre",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400IAV22ZOU1NFS89",
+   "name": "Susquehanna International Securities Limited"
+  },
+  "SLCNIE21XXX": {
+   "address": "Main Street",
+   "city": "Slane",
+   "country": "IE",
+   "lei": "635400ISXWTNBSPNGQ21",
+   "name": "Slane Credit Union Limited"
+  },
+  "SLRUIE21XXX": {
+   "address": "Wine Street, Sligo. Co Sligo",
+   "city": "Sligo",
+   "country": "IE",
+   "lei": "6354002LCR6Q1C3BKP03",
+   "name": "North West Credit Union"
+  },
+  "SLTDIE2MXXX": {
+   "address": "229 Block B, Maynooth Business Campus",
+   "city": "Maynooth, Kildare",
+   "country": "IE",
+   "lei": "9845007E557E0150C967",
+   "name": "SENTENIAL LIMITED"
+  },
+  "SMIWIE2DXXX": {
+   "address": "24 SAINT STEPHEN'S GREEN",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "213800NJ87B1XDBIUQ55",
+   "name": "EVELYN PARTNERS INVESTMENT MANAGEMENT (EUROPE) LIMITED"
+  },
+  "SMKTIE22XXX": {
+   "address": "C/O Smurfit Kappa Group",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400B3DOXSWFOWJT40",
+   "name": "Smurfit Kappa Treasury Unlimited Company"
+  },
+  "SNDIIE22XXX": {
+   "address": "3RD FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "98450043FB90T6REA408",
+   "name": "STONEX DIGITAL INTERNATIONAL LIMITED"
+  },
+  "SQFSIE21XXX": {
+   "address": "16/17 College Green",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400GNRY1S6JXJSV51",
+   "name": "Squared Financial Services Limited"
+  },
+  "SQILIE22XXX": {
+   "address": "70 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300S1PT3M9JIUWL37",
+   "name": "SQUAREUP INTERNATIONAL LIMITED"
+  },
+  "SRGCIE21XXX": {
+   "address": "Saint Raphael's House",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "6354003POY3XG2ZAQX03",
+   "name": "Saint Raphael's Garda Credit Union Limited"
+  },
+  "SSGAIE21XXX": {
+   "address": "78 SIR JOHN ROGERSONS QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "07F5H7W3ET8ZLWNMFP29",
+   "name": "STATE STREET GLOBAL ADVISORS EUROPE LIMITED"
+  },
+  "STEIIE21XXX": {
+   "address": "63-65 Lower Kilmacud Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400LMPOKSGOMJTD08",
+   "name": "South Dublin Credit Union Limited"
+  },
+  "STLDIE2DXXX": {
+   "address": "3 Harbourmaster Place",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400BJYMDVAXBPJ960",
+   "name": "Securitas Treasury Ireland Designated Activity Company"
+  },
+  "STPUIE21XXX": {
+   "address": "ONE WILTON PARK",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300DSKP4KJP52XY61",
+   "name": "STRIPE PAYMENTS EUROPE, LIMITED"
+  },
+  "STTOIE22XXX": {
+   "address": "ONE WILTON PARK",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300T7WU87LQYO0K16",
+   "name": "STRIPE TECHNOLOGY EUROPE, LIMITED"
+  },
+  "SUCUIE21XXX": {
+   "address": "116 Sundrive Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400RPDMTRVACZ4P03",
+   "name": "Sundrive Credit Union Ltd."
+  },
+  "SUIGIE21XXX": {
+   "address": "INTERNATIONAL CENTRE, MEMORIAL ROAD, IFSC",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300UV4DM2KIBBQ741",
+   "name": "SUSQUEHANNA INTERNATIONAL GROUP LIMITED"
+  },
+  "SUMUIE22XXX": {
+   "address": "Block 8",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400JUXY4CDECWNR76",
+   "name": "SumUp Limited"
+  },
+  "SUSQIE21XXX": {
+   "address": "INTERNATIONAL CENTRE, MEMORIAL ROAD, IFSC",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "JE75XDS7HR68LR10V064",
+   "name": "SUSQUEHANNA IRELAND LIMITED"
+  },
+  "SWCUIE21XXX": {
+   "address": "Bridgetown",
+   "city": "Letterkenny",
+   "country": "IE",
+   "lei": "635400TBDX7LGCAHV277",
+   "name": "Swilly Mulroy Credit Union Limited"
+  },
+  "TDCIIE21XXX": {
+   "address": "Kilmessan",
+   "city": "Dunsany",
+   "country": "IE",
+   "lei": "635400UKETBFEDTH6Y93",
+   "name": "Tara and District Credit Union Limited"
+  },
+  "TDCOIE21XXX": {
+   "address": "Credit Union House, Main Street, Tallaght,",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400ASGCSIRNOLND33",
+   "name": "Tallaght and District Credit Union Limited"
+  },
+  "TDOMIE2DXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "FI6C7E5PBUB3F9K43B44",
+   "name": "TD GLOBAL FINANCE UNLIMITED COMPANY"
+  },
+  "TECOIE21XXX": {
+   "address": "Big Street",
+   "city": "Not Applicable",
+   "country": "IE",
+   "lei": "635400IC96YWR8FJ7A34",
+   "name": "Termonfeckin Credit Union Limited"
+  },
+  "TERIIE21XXX": {
+   "address": "Main Street, Templemore",
+   "city": "Templemore",
+   "country": "IE",
+   "lei": "635400CGQQOPPOC1LM31",
+   "name": "Templemore Credit Union Limited"
+  },
+  "THCNIE21XXX": {
+   "address": "Market Street",
+   "city": "Thomastown",
+   "country": "IE",
+   "lei": "635400H54FDIWXQ1DX93",
+   "name": "Thomastown Credit Union Limited"
+  },
+  "THCUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Thurles",
+   "country": "IE",
+   "lei": "635400BLP2E2CMKVVH36",
+   "name": "Premier Credit Union Limited"
+  },
+  "TIAAIE21XXX": {
+   "address": "First Floor, Building 1",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400MN8YOCG5NK6F72",
+   "name": "Brewin Dolphin Wealth Management Limited"
+  },
+  "TICUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Tipperary Town",
+   "country": "IE",
+   "lei": "635400Q71W5EHB2CGL58",
+   "name": "Tipperary Credit Union Limited"
+  },
+  "TIIDIE21XXX": {
+   "address": "70 SIR JOHN ROGERSON'S QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300D2T7NRDJTQL306",
+   "name": "TRIUMPH III INVESTMENTS (IRELAND) DESIGNATED ACTIVITY COMPANY"
+  },
+  "TIRLIE22XXX": {
+   "address": "26/27 Pembroke Street Upper Dublin 2",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "984500A9C74C79EBFB59",
+   "name": "TITANBAY IRELAND LIMITED"
+  },
+  "TRRIIE21XXX": {
+   "address": "45-47 Ashe Steet",
+   "city": "Tralee",
+   "country": "IE",
+   "lei": "635400ZCIV91Y4IYC144",
+   "name": "Cara Credit Union Limited"
+  },
+  "TRRNIE21XXX": {
+   "address": "Summerhill",
+   "city": "Co Waterford",
+   "country": "IE",
+   "lei": "635400XE9USVPDTCZO84",
+   "name": "Tramore Credit Union Limited"
+  },
+  "TRRUIE21XXX": {
+   "address": "Newbrook Road",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400OGOAPLLMZW4708",
+   "name": "Trinity Credit Union Limited"
+  },
+  "TRVRIE21XXX": {
+   "address": "70 sir john rogerson's quay",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "SCXU27XKBAEK2N4T4H42",
+   "name": "TRIUMPH II INVESTMENTS (IRELAND) DESIGNATED ACTIVITY COMPANY"
+  },
+  "TRYEIE22XXX": {
+   "address": "2 Grand Canal Square",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "8945004TO4J8AM6VZN18",
+   "name": "TRUELAYER (IRELAND) LIMITED"
+  },
+  "TUCNIE21XXX": {
+   "address": "Bridge Street",
+   "city": "Tullow",
+   "country": "IE",
+   "lei": "635400KJQLJZEBCVFY68",
+   "name": "Tullow Credit Union Limited"
+  },
+  "TUIRIE21XXX": {
+   "address": "8 The Exchange",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400QJJRJWUHGRIV75",
+   "name": "Teachers' Union of Ireland Credit Union Limited"
+  },
+  "TURUIE21XXX": {
+   "address": "Credit Union House",
+   "city": "Tullamore",
+   "country": "IE",
+   "lei": "635400WBGEC251N5RI42",
+   "name": "Tullamore Credit Union Limited"
+  },
+  "TWCUIE21XXX": {
+   "address": "Fortunestown Shopping Centre",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400GUDAWJRSJFLI51",
+   "name": "Kilnamanagh & Tallaght West Credit Union Limited"
+  },
+  "UBSWIE2DXXX": {
+   "address": "15 George's Quay",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "984500G3C1AF4847D181",
+   "name": "MUFG ALTERNATIVE FUND SERVICES (IRELAND) LIMITED"
+  },
+  "USBKIE2DXXX": {
+   "address": "BLOCK F1",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493008GNQHVI377MY19",
+   "name": "U.S. BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "VICNIE21XXX": {
+   "address": "Cavan Road",
+   "city": "Virginia",
+   "country": "IE",
+   "lei": "635400BJJ3YZ5ZWLRY04",
+   "name": "Virginia Credit Union Limited"
+  },
+  "VIFIIE21XXX": {
+   "address": "NORTH DOCK ONE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "549300XG5LFGN1IGYC71",
+   "name": "VIRTU FINANCIAL IRELAND LIMITED"
+  },
+  "VOWAIE21XXX": {
+   "address": "Gifhorner Straße 57",
+   "city": "Braunschweig",
+   "country": "DE",
+   "lei": "529900GJD3OQLRZCKW37",
+   "name": "Volkswagen Bank Gesellschaft mit beschränkter Haftung"
+  },
+  "VPAYIE22XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WACIIE21XXX": {
+   "address": "1 Parnell Street",
+   "city": "Waterford",
+   "country": "IE",
+   "lei": "635400MHAYBU7VBM7J98",
+   "name": "Journi Credit Union Limited"
+  },
+  "WDCUIE21XXX": {
+   "address": "3 Main Street",
+   "city": "Wicklow",
+   "country": "IE",
+   "lei": "635400AFOWJ6ZVJX8N07",
+   "name": "Wicklow and District Credit Union Limited"
+  },
+  "WECIIE21XXX": {
+   "address": "North Mall, Westport, Co.Mayo",
+   "city": "Westport",
+   "country": "IE",
+   "lei": "6354007RE1HFRNNCWO86",
+   "name": "Westport Credit Union Limited"
+  },
+  "WECUIE21XXX": {
+   "address": "Luke Wadding House, Anne Street",
+   "city": "Wexford",
+   "country": "IE",
+   "lei": "635400FWHZ6AHKZ4HB74",
+   "name": "Wexford Credit Union Limited"
+  },
+  "XDUBIE21XXX": {
+   "address": "28 Anglesea Street",
+   "city": "Dublin",
+   "country": "IE",
+   "lei": "635400DZBUIMTBCXGA12",
+   "name": "The Irish Stock Exchange Public Limited Company"
+  },
+  "YOCUIE21XXX": {
+   "address": "Grattan Street",
+   "city": "Cork",
+   "country": "IE",
+   "lei": "635400I8CA5WYNXGTC57",
+   "name": "Youghal Credit Union Limited"
+  }
+ },
+ "country": "IE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

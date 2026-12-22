@@ -1,0 +1,385 @@
+{
+ "bics": {
+  "ABNGNGLAXXX": {
+   "address": "14-15 PRINCE ALABA ONIRU STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200328C3N9YI2D660",
+   "name": "ACCESS BANK PLC"
+  },
+  "AEBYNGLLXXX": {
+   "address": "23 KARIMU KOTUN STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200458H6K8XI7G528",
+   "name": "ABBEY BANK PLC"
+  },
+  "AFFCNGLAXXX": {
+   "address": "3A OSBORNE ROAD",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "213800LXFHRRXIJRXW97",
+   "name": "AFRICA FINANCE CORPORATION"
+  },
+  "AMRGNGLAXXX": {
+   "address": "44 ADETOKUNBO ADEMOLA CRESCENT",
+   "city": "ABUJA",
+   "country": "NG",
+   "lei": "0292005972C1P8X9C221",
+   "name": "ALPHA MORGAN BANK LIMITED"
+  },
+  "ASNINGL2XXX": {
+   "address": "38a",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900H26OW5Y5MKNA22",
+   "name": "Absa Securities Nigeria Limited"
+  },
+  "CBNINGLAXXX": {
+   "address": "PLOT 33, ABUBAKAR TAFAWA BALEWA WAY",
+   "city": "ABUJA",
+   "country": "NG",
+   "lei": "549300G1JG004Y3K8S97",
+   "name": "CENTRAL BANK OF NIGERIA"
+  },
+  "CHASNGLAXXX": {
+   "address": "OYINKAN ABAYOMI DRIVE, ETI-OSA",
+   "city": "IKOYI",
+   "country": "NG",
+   "lei": "9845009D0E159E847620",
+   "name": "NORTHLINE GLOBAL SERVICES LIMITED"
+  },
+  "CITINGLATRD": {
+   "address": "27, KOFO ABAYOMI STREET",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "029200343C4N7D2E6H83",
+   "name": "CITIBANK NIGERIA LIMITED"
+  },
+  "CITINGLAXXX": {
+   "address": "27, KOFO ABAYOMI STREET",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "029200343C4N7D2E6H83",
+   "name": "CITIBANK NIGERIA LIMITED"
+  },
+  "CMBBNGLAXXX": {
+   "address": "10 AMODU OJIKUTU STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200272C8R6X82I858",
+   "name": "CORONATION MERCHANT BANK LIMITED"
+  },
+  "CSCYNGLAXXX": {
+   "address": "2/4 CUSTOMS STREET, STOCK EXCHANGE HOUSE",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200067A7K6CH0H586",
+   "name": "CENTRAL SECURITIES CLEARING SYSTEM PLC"
+  },
+  "CSSKNGL1XXX": {
+   "address": "FIRST CITY PLAZA",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292001167H3Q0GH7D41",
+   "name": "CSL STOCKBROKERS LIMITED"
+  },
+  "ECOCNGLAXXX": {
+   "address": "Ecobank Pan African Centre",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900GIRS0WUNS8DQ30",
+   "name": "Ecobank Nigeria Limited"
+  },
+  "EFHNNGL1XXX": {
+   "address": "24 KOFO ABAYOMI STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292003737D4P1AH3E44",
+   "name": "EFG HERMES NIGERIA LIMITED"
+  },
+  "FBNINGLAXXX": {
+   "address": "35 Marina",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900O2M53JMNF7U320",
+   "name": "First Bank of Nigeria Limited"
+  },
+  "FCMBNGLAXXX": {
+   "address": "Primrose Towers",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900KVOZA3L72NJT75",
+   "name": "First City Monument Bank Limited"
+  },
+  "FIDTNGLAXXX": {
+   "address": "2 KOFO ABAYOMI STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200298A5K5WI0F567",
+   "name": "FIDELITY BANK PLC"
+  },
+  "FIRNNGLAXXX": {
+   "address": "3RD FLOOR WINGS EAST TOWER",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "029200364B8N6X9F1I18",
+   "name": "RAND MERCHANT BANK NIGERIA LIMITED"
+  },
+  "FSDHNGLAXXX": {
+   "address": "1/5 ODUNLAMI STREET",
+   "city": "LAGOS ISLAND",
+   "country": "NG",
+   "lei": "0292002658J9P5CI9J88",
+   "name": "FSDH MERCHANT BANK LIMITED"
+  },
+  "GLOUNGLAXXX": {
+   "address": "Plot 722 Akinbo Savage",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900XJ9GIHBAHS8R78",
+   "name": "Globus Bank Limited"
+  },
+  "GMBLNGLAXXX": {
+   "address": "PLOT 1698A, OYIN JOLAYEMI STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292004258F9P7WI5J25",
+   "name": "GREENWICH MERCHANT BANK LIMITED"
+  },
+  "GTBINGLAXXX": {
+   "address": "PLOT 635 AKIN ADESOLA STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292001868F6N5VI5G15",
+   "name": "GUARANTY TRUST BANK PLC"
+  },
+  "IEFCNGL1XXX": {
+   "address": "INDORAMA PETROCHEMICALS COMPLEX",
+   "city": "PORT HARCOURT",
+   "country": "NG",
+   "lei": "0292003420A1T0UA0B05",
+   "name": "INDORAMA ELEME FERTILIZER & CHEMICALS LIMITED"
+  },
+  "INLHNGL1XXX": {
+   "address": "Indorama Petrochemicals Complex, 5151 P.M.B",
+   "city": "Port Harcourt",
+   "country": "NG",
+   "lei": "894500YZT6FD4GD85R04",
+   "name": "Indorama Eleme Petrochemicals Limited"
+  },
+  "INTWNGL2XXX": {
+   "address": "PLOT 1648C OKO-AWO STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292004905B9O1DF1J36",
+   "name": "INTERSWITCH LIMITED"
+  },
+  "JAIZNGLAXXX": {
+   "address": "KANO HOUSE, PLOT 73, RALPH SHODEINDE STREET",
+   "city": "ABUJA",
+   "country": "NG",
+   "lei": "0292004535H2Q4BF7C84",
+   "name": "JAIZ BANK PLC"
+  },
+  "KDHLNGLAXXX": {
+   "address": "NO. 10, KEFFI STREET",
+   "city": "IKOYI",
+   "country": "NG",
+   "lei": "0292002717G4T0CH6E65",
+   "name": "QUEST MERCHANT BANK LIMITED"
+  },
+  "LOTUNGLAXXX": {
+   "address": "2 BOURDILLON ROAD",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200421B2S3W5N1C65",
+   "name": "LOTUS BANK LIMITED"
+  },
+  "NAMENGLAXXX": {
+   "address": "STERLING TOWERS",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200807D9MH3J67D65",
+   "name": "STERLING BANK PLC"
+  },
+  "NIDBNGL1XXX": {
+   "address": "23 MARINA ROAD LAGOS",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "5493006N5JD4B34R6G14",
+   "name": "BANK OF INDUSTRY LIMITED"
+  },
+  "NIGINGL1XXX": {
+   "address": "4 Adeyemi Lawson Road",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "5299001W9PYB6TA79Z28",
+   "name": "Deutsche Bank Representative Office Nigeria Limited"
+  },
+  "NNPCNGLAXXX": {
+   "address": "NNPC TOWERS CENTRAL BUSINESS DISTRICT",
+   "city": "ABUJA",
+   "country": "NG",
+   "lei": "9845007375EBB04C6F49",
+   "name": "NIGERIAN NATIONAL PETROLEUM COMPANY LIMITED"
+  },
+  "NVMBNGLAXXX": {
+   "address": "23 KOFO ABAYOMI STREET LAGOS",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292003898E7N8V6I421",
+   "name": "NOVA COMMERCIAL BANK LIMITED"
+  },
+  "OPTSNGLAXXX": {
+   "address": "55 BISHOP OLUWOLE STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "9845004EC995867D6781",
+   "name": "OPTIMUS BANK LIMITED"
+  },
+  "PARANGLAXXX": {
+   "address": "PLOT 1261, ADEOLA HOPEWELL STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "254900B956J8VAGNOK50",
+   "name": "PARALLEX BANK LIMITED"
+  },
+  "PASSNGLAXXX": {
+   "address": "72B EL-MAAHAD EL-ESHTERAKY STREET",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "21380068LJCDYA42GJ76",
+   "name": "AFRICAN EXPORT - IMPORT BANK"
+  },
+  "PLNINGLAXXX": {
+   "address": "1, KEYSTONE BANK LIMITED",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "8755000WYEKQWGHN7S02",
+   "name": "KEYSTONE BANK LIMITED"
+  },
+  "PRDTNGLAXXX": {
+   "address": "3, AKIN ADESOLA STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "254900R0K7SB80W50B48",
+   "name": "POLARIS BANK LIMITED"
+  },
+  "PTRUNGLAXXX": {
+   "address": "Plot 1612",
+   "city": "Lagos",
+   "country": "NG",
+   "lei": "254900R1A0Y3VPHYXW38",
+   "name": "Premium Trust Bank Limited"
+  },
+  "SBICNGLXXXX": {
+   "address": "IBTC PLACE",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "549300NIVXF92ZIOVW61",
+   "name": "STANBIC IBTC BANK LTD"
+  },
+  "SCBLNGLAXXX": {
+   "address": "142, AHMADU BELLO WAY",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "549300P08UORMR8IFS20",
+   "name": "STANDARD CHARTERED BANK NIGERIA LIMITED"
+  },
+  "SMTINGLAXXX": {
+   "address": "No. 5 Amal Pepple Street",
+   "city": "Abuja",
+   "country": "NG",
+   "lei": "254900ASM327XS5ZTX14",
+   "name": "Summit Bank Limited"
+  },
+  "SNIGNGLAXXX": {
+   "address": "31B, Gana Street",
+   "city": "Maitama",
+   "country": "NG",
+   "lei": "25490052476CTL1BFT60",
+   "name": "Signature Bank Limited"
+  },
+  "STIKNGL2XXX": {
+   "address": "IBTC PLACE, WALTER CARRINGTON CRESCENT",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292001381F1R1IB5B85",
+   "name": "STANBIC IBTC STOCKBROKERS LIMITED"
+  },
+  "SUTGNGLAXXX": {
+   "address": "1 OLADELE OLASHORE STREET",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "0292002317A4R1YH0E14",
+   "name": "SUNTRUST BANK NIGERIA LIMITED"
+  },
+  "TAJJNGLAXXX": {
+   "address": "Plot 72 Ahmadu Bello Way",
+   "city": "Abuja",
+   "country": "NG",
+   "lei": "984500AS0C8E503BZB37",
+   "name": "TAJ BANK LTD"
+  },
+  "TTRUNGLAXXX": {
+   "address": "PLOT 1680,",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "029200378B3O1B9I1D22",
+   "name": "TITAN TRUST BANK LIMITED"
+  },
+  "TTUMNGLAXXX": {
+   "address": "Plot 1088 Cadastral Zone A01",
+   "city": "Abuja",
+   "country": "NG",
+   "lei": "254900RM0AU6VTK76212",
+   "name": "TATUM BANK LIMITED"
+  },
+  "UBNINGLAXXX": {
+   "address": "STALLION PLAZA, 36 MARINA, LAGOS",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200261G6Q56G8FG36",
+   "name": "UNION BANK OF NIGERIA PLC"
+  },
+  "UMPLNGLAXXX": {
+   "address": "PLOT 724 ADETOKUNBO ADEMOLA STREET VICTORIA ISLAND, LAGOS",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292004918J0S8WI9A13",
+   "name": "PROVIDUSUNITY BANK PLC"
+  },
+  "UNAFNGLAXXX": {
+   "address": "UBA HOUSE",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "0292002067E3RH4D8768",
+   "name": "UNITED BANK FOR AFRICA PLC"
+  },
+  "WEMANGLAXXX": {
+   "address": "54 MARINA",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200494H3E7D4H3E24",
+   "name": "WEMA BANK PLC"
+  },
+  "YORMNGL1XXX": {
+   "address": "NO6,BROADSTREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "549300GHOPVI63L3CV78",
+   "name": "YORAM LIMITED"
+  },
+  "ZEIBNGLAXXX": {
+   "address": "PLOT 87 AJOSE ADEOGUN STREET",
+   "city": "LAGOS",
+   "country": "NG",
+   "lei": "029200268F8M5YI5I629",
+   "name": "ZENITH BANK PLC"
+  }
+ },
+ "country": "NG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

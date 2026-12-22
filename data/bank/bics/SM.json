@@ -1,0 +1,63 @@
+{
+ "bics": {
+  "BASMSMSMXXX": {
+   "address": "Via III Settembre 316",
+   "city": "San Marino",
+   "country": "SM",
+   "lei": "254900ZU77XNXAT12S09",
+   "name": "BANCA AGRICOLA COMMERCIALE ISTITUTO BANCARIO SAMMARINESE"
+  },
+  "BSDISMSDXXX": {
+   "address": "Via Monaldo da Falciano n. 3",
+   "city": "Falciano",
+   "country": "SM",
+   "lei": "529900QLHNFRBM9B2459",
+   "name": "Banca Sammarinese di Investimento S.p.A."
+  },
+  "CSSMSMSMXXX": {
+   "address": "Piazzetta del Titano 2",
+   "city": "San Marino",
+   "country": "SM",
+   "lei": "5299009NOHU1EVW5OD60",
+   "name": "CASSA DI RISPARMIO DELLA REPUBBLICA DI SAN MARINO S.P.A."
+  },
+  "ICSMSMSMXXX": {
+   "address": "Via del Voltone, 120",
+   "city": "San Marino",
+   "country": "SM",
+   "lei": "529900TJJFT2ZC40AO35",
+   "name": "Banca Centrale della Repubblica di San Marino"
+  },
+  "INHRSMS1XXX": {
+   "address": "VIA TRE SETTEMBRE 99",
+   "city": "DOGANA",
+   "country": "SM",
+   "lei": "213800WURONFETWFUL26",
+   "name": "21 INVESTIMENTI HOLDING S.R.L."
+  },
+  "MAOISMSMXXX": {
+   "address": "Strada della Croce, 0039",
+   "city": "Faetano",
+   "country": "SM",
+   "lei": "529900DBUH148TPRBH08",
+   "name": "S.P.A. BANCA DI SAN MARINO"
+  },
+  "RMOESMS2XXX": {
+   "address": "via Monaldo da Falciano, 6",
+   "city": "Serravalle",
+   "country": "SM",
+   "lei": "89450052RD92VZLKLN84",
+   "name": "The 3Rooks Money S.p.A."
+  },
+  "SAFHSMS2XXX": {
+   "address": "Via Consiglio Dei Sessanta, 99",
+   "city": "Dogana",
+   "country": "SM",
+   "lei": "9845005F9656AMC60D53",
+   "name": "SALVE FINANCIAL HUB S.P.A."
+  }
+ },
+ "country": "SM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BANOGLG2XXX": {
+   "address": "Oknarvegur 5, Postrúm 3048",
+   "city": "Tórshavn",
+   "country": "FO",
+   "lei": "5299005W3ZSR35ZYJH59",
+   "name": "P/F Føroya Banki"
+  },
+  "GRENGLGXXXX": {
+   "address": "POSTBOKS 1033",
+   "city": "NUUK",
+   "country": "GL",
+   "lei": "549300EQF6IH6OIAYL40",
+   "name": "GRØNLANDSBANKEN, AKTIESELSKAB"
+  }
+ },
+ "country": "GL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

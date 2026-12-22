@@ -1,0 +1,105 @@
+{
+ "bics": {
+  "AGMOMNUBXXX": {
+   "address": "Khan Bank Tower",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900MHP3OONDWV9H02",
+   "name": "ХААН Банк"
+  },
+  "BOGDMNUBXXX": {
+   "address": "BODI TOWER",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "213800D7B1LHZ9IZVW13",
+   "name": "БОГД БАНК ХХК"
+  },
+  "BOMUMNUBXXX": {
+   "address": "Bank of Mongolia Building",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900PW61ADCBDCLP71",
+   "name": "The Bank of Mongolia"
+  },
+  "CAXBMNUBXXX": {
+   "address": "XacBank HQ",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "2549004C59GTS57KNX52",
+   "name": "ХасБанк ХХК"
+  },
+  "CHKHMNUBXXX": {
+   "address": "CHINGGIS AVENUE 15, NEW CENTURY PLAZA",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "213800AE4AHNE9BJS682",
+   "name": "CHINGGIS KHAAN BANK LLC"
+  },
+  "CPITMNUBXXX": {
+   "address": "Capitron Bank HQ",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900MM4EC5WSHZAQ35",
+   "name": "Capitronbank JSC"
+  },
+  "DBOMMNUBXXX": {
+   "address": "Peace Avenue, 19",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900HRWK3OKXS9UW60",
+   "name": "Монгол Улсын Хөгжлийн банк ХХК"
+  },
+  "GLMTMNUBXXX": {
+   "address": "Head Office Of Golomt Bank",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "549300QLH7BRA4EIZO16",
+   "name": "GOLOMT BANK JSC"
+  },
+  "MBKNMNUBXXX": {
+   "address": "15th floor, Central Tower",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900PXGFS3ZX1I0W49",
+   "name": "M Bank Joint Stock Company"
+  },
+  "MNJSMNU2XXX": {
+   "address": "Central Postal Office - 15160 Peace avenue",
+   "city": "Ulaanbaatar",
+   "country": "MN",
+   "lei": "254900RRV53VGBC3T769",
+   "name": "Mongol Post JSC"
+  },
+  "NAIMMNUBXXX": {
+   "address": "USNY STREET 1, KHOROO 3",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "213800J4UQDTR4WJPP25",
+   "name": "ҮНДЭСНИЙ ХӨРӨНГӨ ОРУУЛАЛТЫН БАНК"
+  },
+  "STBMMNUBXXX": {
+   "address": "BAGA TOIRUU 7/1",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "213800523555X8AGR173",
+   "name": "\"STATE BANK\" JSC"
+  },
+  "TBOMMNUBXXX": {
+   "address": "SHANGRI-LA CENTRE 15TH FLOOR",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "549300YUNM20D1LAQX96",
+   "name": "TRANSPORT AND DEVELOPMENT BANK"
+  },
+  "TDBMMNUBXXX": {
+   "address": "PEACE AVENUE 19",
+   "city": "ULAANBAATAR",
+   "country": "MN",
+   "lei": "549300O080RZNQXWR806",
+   "name": "TRADE & DEVELOPMENT BANK, JSC"
+  }
+ },
+ "country": "MN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "APDEVAVAXXX": {
+   "address": "PALAZZO APOSTOLICO VATICANO",
+   "city": "VATICAN CITY",
+   "country": "VA",
+   "lei": "549300D8KGTG7ETFC021",
+   "name": "A.P.S.A. - AMMINISTRAZIONE DEL PATRIMONIO DELLA SEDE APOSTOLICA"
+  },
+  "IOPRVAVXXXX": {
+   "address": "Cortile Sisto V",
+   "city": "Vatican City",
+   "country": "VA",
+   "lei": "254900E7HZKVQQ4I7325",
+   "name": "Istituto Per Le Opere Di Religione"
+  }
+ },
+ "country": "VA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

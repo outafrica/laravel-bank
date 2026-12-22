@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "BCADNCNNXXX": {
+   "address": "54 AVENUE DE LA VICTOIRE-HENRI LAFLEUR",
+   "city": "NOUMEA",
+   "country": "NC",
+   "lei": "549300IHXQVKBQBET197",
+   "name": "BANQUE CALEDONIENNE D'INVESTISSEMENT"
+  },
+  "BNPANCNXXXX": {
+   "address": "37 Avenue Henri Lafleur",
+   "city": "Noumea",
+   "country": "NC",
+   "lei": "969500S8PCX9IDOPNZ79",
+   "name": "BNP PARIBAS NOUVELLE CALEDONIE"
+  },
+  "CCAENCN1XXX": {
+   "address": "1, rue de la Somme, Immeuble Le Jules Ferry",
+   "city": "NOUMEA",
+   "country": "NC",
+   "lei": "5299008N1OCKDUBD3R75",
+   "name": "CAISSE DE CREDIT AGRICOLE MUTUEL DE NOUVELLE-CALEDONIE"
+  },
+  "CDCGNCNNXXX": {
+   "address": "56 RUE DE LILLE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500Q2PFTTP0Y5QL44",
+   "name": "CAISSE DES DEPOTS ET CONSIGNATIONS"
+  },
+  "CEPANCNMXXX": {
+   "address": "10 AVENUE DU MARECHAL FOCH",
+   "city": "NOUMEA",
+   "country": "NC",
+   "lei": "5493009NSQXK6RTBOL82",
+   "name": "BANQUE DE NOUVELLE-CALEDONIE"
+  },
+  "FPSSNCN1XXX": {
+   "address": "44 RUE DE L'ALMA",
+   "city": "NOUMÉA",
+   "country": "NC",
+   "lei": "549300YCN2HLIW35TL08",
+   "name": "SOCALFI"
+  },
+  "INDDNCN1XXX": {
+   "address": "164 RUE DE RIVOLI",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500SFMNPPQ97EO325",
+   "name": "INSTITUT D'EMISSION D'OUTRE-MER"
+  },
+  "NOUCNCN1XXX": {
+   "address": "218 RUE A. OHLEN - PORTES DE FER",
+   "city": "NOUMÉA",
+   "country": "NC",
+   "lei": "529900PR7QZDZI5EHY27",
+   "name": "NOUMEA CREDIT"
+  },
+  "SOGENCNNXXX": {
+   "address": "44 RUE DE L'ALMA",
+   "city": "NOUMEA",
+   "country": "NC",
+   "lei": "549300HZS7YBIRN5GG10",
+   "name": "SOCIETE GENERALE CALEDONIENNE DE BANQUE"
+  }
+ },
+ "country": "NC",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

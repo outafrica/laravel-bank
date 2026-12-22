@@ -1,0 +1,2527 @@
+{
+ "bics": {
+  "AAMALULLXXX": {
+   "address": "4, Rue Jean Monnet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300RWQNBMB9BHL579",
+   "name": "Andbank Asset Management Luxembourg"
+  },
+  "AASGLUL2XXX": {
+   "address": "Heienhaff 1B",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "5299007I0KN0PEZUQZ46",
+   "name": "Assenagon Asset Management S.A."
+  },
+  "AAVULUL1XXX": {
+   "address": "1, PLACE DE L'ETOILE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221007TDHL8NJ2B3448",
+   "name": "AXA ASSURANCES VIE LUXEMBOURG"
+  },
+  "ABOCLULLXXX": {
+   "address": "65, Boulevard Grande-Duchesse Charlotte",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493000Z65DBUM625D68",
+   "name": "Agricultural Bank of China (Luxembourg) S.A."
+  },
+  "ACNMLULLXXX": {
+   "address": "22-24, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493009FW3T8XKHOE516",
+   "name": "ALMA CAPITAL INVESTMENT MANAGEMENT"
+  },
+  "ADAELUL2XXX": {
+   "address": "rue Gabriel Lippmann 6A",
+   "city": "Munsbach",
+   "country": "LU",
+   "lei": "5493002QZOE70NQEGM68",
+   "name": "ADEPA Asset Management S.A."
+  },
+  "ADPTLULLXXX": {
+   "address": "15, Boulevard F.W. Raiffeisen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100CMW7G5RA8SY196",
+   "name": "Alter Domus Participations S.à r.l."
+  },
+  "ADVZLULLXXX": {
+   "address": "Rue Gabriel Lippmann 14",
+   "city": "Munsbach",
+   "country": "LU",
+   "lei": "529900OKPZTTS50FXP26",
+   "name": "Advanzia Bank S.A."
+  },
+  "AFIELULLXXX": {
+   "address": "4, RUE DU FORT WALLIS",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100YT3TT9HR81IS56",
+   "name": "AFI.ESCA LUXEMBOURG S.A."
+  },
+  "AGRHLUL1XXX": {
+   "address": "9 Allée Scheffer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100RHVHGHNBQ4VV91",
+   "name": "CALI Europe"
+  },
+  "AGRILULAXXX": {
+   "address": "39, Allée Scheffer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300UA2M7UCJX8SE64",
+   "name": "CA INDOSUEZ WEALTH (EUROPE)"
+  },
+  "AHLULUL2XXX": {
+   "address": "26A, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221000MD2YP7WLTNC52",
+   "name": "ESSENDI S.A."
+  },
+  "AILULUL1XXX": {
+   "address": "21, Rue Aldringen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300VDFSH9FM8SIK15",
+   "name": "ALPHA INVESTOR SERVICES MANAGEMENT"
+  },
+  "ALLFLULLXXX": {
+   "address": "boulevard Royal 30",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "959800WVZYMP366PZF91",
+   "name": "ALLFUNDS BANK S.A.U., LUXEMBOURG BRANCH"
+  },
+  "ALLOLUL1XXX": {
+   "address": "Boulevard F.W. Raiffeisen 17",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900VZL2BK8JRVX573",
+   "name": "Ocorian Fund Management S.à r.l."
+  },
+  "ALOVLUL1XXX": {
+   "address": "6, RUE LOU HEMMER",
+   "city": "SENNINGERBERG",
+   "country": "LU",
+   "lei": "MICYFSA6QEQ67047FP57",
+   "name": "ALPHAONE SICAV-FIS"
+  },
+  "AMFELULLXXX": {
+   "address": "25A, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221005LDBVCZF49ZX04",
+   "name": "AMFIE - ASSOCIATION COOPÉRATIVE FINANCIÈRE DES FONCTIONNAIRES INTERNATIONAUX"
+  },
+  "APAMLULLXXX": {
+   "address": "24-26, Boulevard d'Avranches",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493003BU7PAH5RRM092",
+   "name": "APERAM Treasury S.C.A."
+  },
+  "APFSLU22XXX": {
+   "address": "Rue Gabriel Lippmann, 3",
+   "city": "Schuttrange",
+   "country": "LU",
+   "lei": "5299005BM75JZ6WY2617",
+   "name": "Apex Fund Services S.A."
+  },
+  "ARUTLULLXXX": {
+   "address": "37, Boulevard Joseph II",
+   "city": "Luxemburg",
+   "country": "LU",
+   "lei": "529900H4DWG3KWMBMQ39",
+   "name": "Aroundtown SA"
+  },
+  "ATLELUL1XXX": {
+   "address": "33 rue de Gasperich",
+   "city": "Hesperange",
+   "country": "LU",
+   "lei": "549300N477OUMMDGVR39",
+   "name": "FWU Life Insurance Lux S.A."
+  },
+  "ATRXLULLXXX": {
+   "address": "3, Heienhaff",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900UZS8C7UX3B9767",
+   "name": "Attrax Financial Services S.A."
+  },
+  "AUFILUL1XXX": {
+   "address": "Rue Basse 50",
+   "city": "Steinsel",
+   "country": "LU",
+   "lei": "529900GSZI5ZCKL7JL51",
+   "name": "AUREA FINANCE SOPARFI"
+  },
+  "AULXLUL1XXX": {
+   "address": "Route d'Arlon 19-21",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "529900U0GE0WLFI8Q718",
+   "name": "Audi Luxemburg S.A."
+  },
+  "AXXNLULLXXX": {
+   "address": "17, rue de Flaxweiler",
+   "city": "Grevenmacher",
+   "country": "LU",
+   "lei": "5299006RG4JU0QA2OP76",
+   "name": "Navaxx S.A."
+  },
+  "AZEULULLXXX": {
+   "address": "2A, Rue Albert Borschette",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100R80LJ0KDQ8EC35",
+   "name": "AZ Euro Investments S.A."
+  },
+  "AZFMLULLXXX": {
+   "address": "2a, rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "9IJ8IHZ6JWJ492COB778",
+   "name": "Azimut Investments S.A."
+  },
+  "BACALULLXXX": {
+   "address": "4, Rue Jean Monnet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493006HBFVH9VZS2619",
+   "name": "Andbank Luxembourg"
+  },
+  "BAERLULUXXX": {
+   "address": "Rue Edward Steichen 14",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "QS3ZEAHRBZY9228Z0111",
+   "name": "Bank Julius Baer Europe S.A."
+  },
+  "BARCLULLXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2G5BKIC2CB69PRJH1W31",
+   "name": "BARCLAYS EUROPE SE"
+  },
+  "BAVOLULLXXX": {
+   "address": "AV DAS NACOES UNIDAS 14171",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "X2EUTZGMHS8RBQFIUS93",
+   "name": "BANCO VOTORANTIM S.A."
+  },
+  "BBDELULLXXX": {
+   "address": "15, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493002K643MZPQEK497",
+   "name": "BANCO BRADESCO EUROPA S.A."
+  },
+  "BBHCLULLXXX": {
+   "address": "80, ROUTE D'ESCH",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100V03Y766EM5TZ83",
+   "name": "BROWN BROTHERS HARRIMAN (LUXEMBOURG) S.C.A."
+  },
+  "BBPPLULLXXX": {
+   "address": "30, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300Z6OB1D4ZUBD145",
+   "name": "Creand Wealth & Securities S.A."
+  },
+  "BCEELULLXXX": {
+   "address": "1 place de Metz",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "R7CQUF1DQM73HUTV1078",
+   "name": "Banque et Caisse d'Epargne de l'Etat, Luxembourg"
+  },
+  "BCIRLULLXXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "BCLXLULLXXX": {
+   "address": "2, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100OWMIOR5WN9MF69",
+   "name": "BANQUE CENTRALE DU LUXEMBOURG"
+  },
+  "BEILLULLXXX": {
+   "address": "98-100, boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493006YXS1U5GIHE750",
+   "name": "European Investment Bank"
+  },
+  "BEMOLULLXXX": {
+   "address": "26, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300SI0RO37NRYM538",
+   "name": "BEMO EUROPE BANQUE PRIVEE"
+  },
+  "BESCLULLXXX": {
+   "address": "Campus Do Novobanco",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "5493009W2E2YDCXY6S81",
+   "name": "NOVO BANCO, S.A."
+  },
+  "BGCNLUL2XXX": {
+   "address": "80, Route d'Esch",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900C1S0RI22GIWS59",
+   "name": "Barings Global Credit Fund (LUX) SCSp, SICAV-SIF"
+  },
+  "BGLLLULLXXX": {
+   "address": "60, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "UAIAINAJ28P30E5GWE37",
+   "name": "BGL BNP Paribas"
+  },
+  "BHWLLUL2XXX": {
+   "address": "16, Rue Erasme",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "894500VZ9CB42KQBV116",
+   "name": "BHW BAUSPARKASSE, Aktiengesellschaft"
+  },
+  "BIFLLUL2XXX": {
+   "address": "80, Route d'Esch",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2549003P7NIDT7ESSF47",
+   "name": "Barings Investment Fund (LUX) SCSp, SICAV-RAIF"
+  },
+  "BILLLULLXXX": {
+   "address": "69, Route d'Esch",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "9CZ7TVMR36CYD5TZBS50",
+   "name": "Banque Internationale à Luxembourg"
+  },
+  "BKBKLULLXXX": {
+   "address": "37, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300FCO24OZMMRHE09",
+   "name": "Bankinter Luxembourg S.A."
+  },
+  "BKCHLULAXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BKCHLULLXXX": {
+   "address": "55, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900JQUPIQW0D5RA73",
+   "name": "Succursale(s) luxembourgeoise(s) de Bank of China Limited"
+  },
+  "BLICLULXXXX": {
+   "address": "18, BOULEVARD DE KOCKELSCHEUER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800CD235ST4TMNL94",
+   "name": "HSBC PRIVATE BANK (LUXEMBOURG) S.A."
+  },
+  "BLILLULLXXX": {
+   "address": "16, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221001T21S5REVBLB93",
+   "name": "BLI - BANQUE DE LUXEMBOURG INVESTMENTS"
+  },
+  "BLMFLU22XXX": {
+   "address": "2, rue d'Alsace",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300DNKCTAG8S2NI74",
+   "name": "BlueOrchard Microfinance Fund"
+  },
+  "BLUXLULLXXX": {
+   "address": "14, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "PSZXLEV07O5MHRRFCW56",
+   "name": "BANQUE DE LUXEMBOURG"
+  },
+  "BMARLU2MXXX": {
+   "address": "AVDA ALEJANDRO ROSSELLÓ 8",
+   "city": "PALMA",
+   "country": "ES",
+   "lei": "959800LQ598A5RQASA61",
+   "name": "BANCA MARCH SA"
+  },
+  "BMECLULLXXX": {
+   "address": "5, rue des Merovingiens, Op Bourmicht",
+   "city": "Bertrange",
+   "country": "LU",
+   "lei": "549300X8LQKEYXI85460",
+   "name": "BANQUE POPULAIRE ALSACE LORRAINE CHAMPAGNE"
+  },
+  "BMPPLUL2XXX": {
+   "address": "28, Boulevard F.W. Raiffeisen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300VME2Y2WNMF1H07",
+   "name": "BME SCSp"
+  },
+  "BNPALULSXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFALULLXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "BPCPLULLXXX": {
+   "address": "140, BOULEVARD DE LA PÉTRUSSE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100LLF0VJZ82DX827",
+   "name": "BANQUE DE COMMERCE ET DE PLACEMENTS S.A."
+  },
+  "BPMOLULSXXX": {
+   "address": "30 Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300FOF121DSRG5867",
+   "name": "BPER Bank Luxembourg SA"
+  },
+  "BSAFLULLXXX": {
+   "address": "19, boulevard Joseph II",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "VVTM7QTMTM782I8PXM66",
+   "name": "Banque J. Safra Sarasin (Luxembourg) SA"
+  },
+  "BSCHLULLXXX": {
+   "address": "AV PRES JUSCELINO KUBITSCHEK, NO, 2041",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "549300D1H731B30TSI43",
+   "name": "BANCO SANTANDER (BRASIL) S.A."
+  },
+  "BSUILULLXXX": {
+   "address": "89 RUE GABRIEL PERI",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "96950023SCR9X9F3L662",
+   "name": "CACEIS BANK"
+  },
+  "BTGSLUL1XXX": {
+   "address": "PR BOTAFOGO",
+   "city": "RIO DE JANEIRO",
+   "country": "BR",
+   "lei": "ZXLTQRYIK6IJH3R0IK66",
+   "name": "BANCO BTG PACTUAL S.A."
+  },
+  "BUFULUL2XXX": {
+   "address": "1, Rue Isaac Newton",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300T53RGZI53X8F47",
+   "name": "Barings Umbrella Fund (Lux) SCSp SICAV - RAIF"
+  },
+  "BUNTLULLXXX": {
+   "address": "2, Avenue Marie-Thérèse",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900T7FB72G4NBT475",
+   "name": "ESCORIAL DEVELOPMENT"
+  },
+  "CAIXLULLXXX": {
+   "address": "46B, AVENUE JOHN F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221007YM6XY7PI28I04",
+   "name": "CAIXABANK WEALTH MANAGEMENT LUXEMBOURG S.A."
+  },
+  "CBPXLULLXXX": {
+   "address": "28 BOULEVARD DE KOCKELSCHEUER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300OZSHE4H5BFQA66",
+   "name": "Intesa Sanpaolo Wealth Management"
+  },
+  "CCPLLULLXXX": {
+   "address": "38, PLACE DE LA GARE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100LLN7HBO5YEC577",
+   "name": "POST LUXEMBOURG"
+  },
+  "CCRALULLXXX": {
+   "address": "4, Rue Léon Laval",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "549300F7FBD744MEP844",
+   "name": "BANQUE RAIFFEISEN"
+  },
+  "CEDELULLXXX": {
+   "address": "42, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300OL514RA0SXJJ44",
+   "name": "CLEARSTREAM BANKING S.A."
+  },
+  "CELLLULLXXX": {
+   "address": "26, place de la Gare",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300BT51N3KAXDPP56",
+   "name": "ING Luxembourg"
+  },
+  "CETLLULMXXX": {
+   "address": "33, rue du Puits Romain",
+   "city": "Bertrange",
+   "country": "LU",
+   "lei": "222100247FRDWTAL8F68",
+   "name": "Worldline Financial Services (Europe) S.A."
+  },
+  "CFLELUL1XXX": {
+   "address": "44, Rue de la Vallée",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300BS5B11WHP76U70",
+   "name": "Casa4Funds SA"
+  },
+  "CGATLU2LXXX": {
+   "address": "70, Rue de Luxembourg",
+   "city": "Sandweiler",
+   "country": "LU",
+   "lei": "5493002ZQSNP2O3MG667",
+   "name": "Cargolux Airlines International S.A."
+  },
+  "CGMXLUL1XXX": {
+   "address": "31, Z.A. Bourmicht",
+   "city": "Bertrange",
+   "country": "LU",
+   "lei": "B54J6IEFOSR38YA4GB52",
+   "name": "Citigroup Global Markets Luxembourg S.à r.l. ,"
+  },
+  "CHDBLU22XXX": {
+   "address": "Ballindamm 27",
+   "city": "Hamburg",
+   "country": "DE",
+   "lei": "23ZYQ4KSBEDVYML8NC86",
+   "name": "Donner & Reuschel Aktiengesellschaft"
+  },
+  "CIGALUL1XXX": {
+   "address": "18, boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300W7R46DCHJ8TN50",
+   "name": "CIGOGNE Management S.A."
+  },
+  "CITCLULLXXX": {
+   "address": "LA GUARDIAWEG 58",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300SGF4BS54YG8M65",
+   "name": "CITCO BANK NEDERLAND N.V."
+  },
+  "CITILULXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CIWMLULLXXX": {
+   "address": "2C, rue Albert Borschette",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493004H6N0F0BB9H184",
+   "name": "CIBC Capital Markets (Europe) S.A."
+  },
+  "CKLULULLXXX": {
+   "address": "Rue des Trois Cantons 4-6",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900JEV2P006I2MW80",
+   "name": "Circle K Luxembourg"
+  },
+  "CLAOLU2LXXX": {
+   "address": "Level 6, Citypoint, 1 Ropemaker Street,",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "894500EE472N5MWWAE18",
+   "name": "CALASTONE LIMITED"
+  },
+  "CMBCLULLXXX": {
+   "address": "20, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300L51ZEIQOS58R74",
+   "name": "China Merchants Bank Co., Ltd., Luxembourg Branch"
+  },
+  "CMBCLULUXXX": {
+   "address": "20, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300ZBZQ6M21ZGGY79",
+   "name": "China Merchants Bank (Europe) S.A."
+  },
+  "CMCILUL1XXX": {
+   "address": "7, Boulevard Joseph II",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300N5WDXOIOYBFN31",
+   "name": "Banque Transatlantique Luxembourg"
+  },
+  "CNEALULLXXX": {
+   "address": "42, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100I12S92YQIZQD75",
+   "name": "CLEARSTREAM INTERNATIONAL"
+  },
+  "CNHELUL1XXX": {
+   "address": "291, Route d'Arlon",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493007GVB1I2FDSS786",
+   "name": "CNH INDUSTRIAL FINANCE EUROPE S.A."
+  },
+  "CNORLULXXXX": {
+   "address": "10 rue du Château d'Eau",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "HWIPDOTRM1EKRPKYKH81",
+   "name": "Northern Trust Global Services SE"
+  },
+  "CNVELUL2XXX": {
+   "address": "OBH Building",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900FO0UIWYHIY9Y15",
+   "name": "Convera Europe S.A."
+  },
+  "COMMLULLXXX": {
+   "address": "7, Rue de la Chapelle",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900NJ5WS5MV6QWA29",
+   "name": "Bank of Communications (Luxembourg) S.A."
+  },
+  "COMMLULXXXX": {
+   "address": "7, Rue De La Chapelle",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2549001VXPHNWP53OG72",
+   "name": "Bank Of Communications Co. Ltd., Luxembourg Branch"
+  },
+  "CPGALUW1XXX": {
+   "address": "18, DUARREFSTROOSS",
+   "city": "BEILER",
+   "country": "LU",
+   "lei": "222100V6LEUZGUR8Q752",
+   "name": "CREUTZ & PARTNERS THE ART OF ASSET MANAGEMENT S.A."
+  },
+  "CPPULULLXXX": {
+   "address": "40, RUE DE LA VALLÉE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100CO2ZOTEPGJO223",
+   "name": "CPI PROPERTY GROUP"
+  },
+  "CPTMLUL2XXX": {
+   "address": "17, Boulevard de Kockelscheuer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2221001MNY7XQ9N6GH73",
+   "name": "Credicorp Capital Asset Management Fund"
+  },
+  "CPYXLULLXXX": {
+   "address": "THIRD FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "254900PMVMUC5G2DRM93",
+   "name": "ASSOCIATED FOREIGN EXCHANGE IRELAND LIMITED"
+  },
+  "CRBALULLXXX": {
+   "address": "24, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221008TDJMT8TFLCV69",
+   "name": "ALPHA BANK S.A. - LUXEMBOURG BRANCH"
+  },
+  "CRIXLUL2XXX": {
+   "address": "8, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800PGUKWJ6VON6251",
+   "name": "STONEWEG INVESTMENT LUXEMBOURG S.A R.L."
+  },
+  "CSAMLULLXXX": {
+   "address": "33A, avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299008MZLBCWRVBC261",
+   "name": "UBS Fund Administration Services Luxembourg S.A."
+  },
+  "CZRFLULLXXX": {
+   "address": "Rue Albert Borschette 8",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FAXUZRLWRIFD51",
+   "name": "Commerz Real Fund Management S.à r.l."
+  },
+  "DBFCLULLXXX": {
+   "address": "42, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100QBJIL53AS12W25",
+   "name": "CLEARSTREAM FUND CENTRE S.A."
+  },
+  "DBSALULLXXX": {
+   "address": "8, Rue Henri M. Schnadt",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493003RJ3TPV33W0108",
+   "name": "Union Bancaire Privée (Europe) S.A."
+  },
+  "DELELULLXXX": {
+   "address": "287, Route d'Arlon",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900KX5X9VXOSTUU71",
+   "name": "Delen Private Bank Luxembourg S.A."
+  },
+  "DENYLUL2XXX": {
+   "address": "Rue des Bruyères 55",
+   "city": "Hesperange",
+   "country": "LU",
+   "lei": "5299008LIFZVXZ634Y07",
+   "name": "Dennemeyer"
+  },
+  "DEUTLU2DXXX": {
+   "address": "2 Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300L70BS183Y6ML67",
+   "name": "DWS Investment S.A."
+  },
+  "DEUTLU2HXXX": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900G4O4VLOG0B5168",
+   "name": "Deutsche Holdings (Luxembourg) S.à r.l."
+  },
+  "DEUTLULBXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DEUTLULLCSD": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLCTA": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLDRE": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLDWS": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLGES": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLPRI": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLTG2": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLVIT": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULLXXX": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DEUTLULXXXX": {
+   "address": "2, Boulevard Konrad Adenauer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900FIAMEJDQ8C9097",
+   "name": "DEUTSCHE BANK LUXEMBOURG S.A."
+  },
+  "DFHLLULLXXX": {
+   "address": "36, AVENUE DE LA LIBERTÉ",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100CPLL7Z7YSSBK34",
+   "name": "D.F. HOLDING S.A."
+  },
+  "DGZFLULIXXX": {
+   "address": "6, rue Lou Hemmer",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900NDNEIKJXEP9917",
+   "name": "DekaBank Deutsche Girozentrale Succursale de Luxembourg"
+  },
+  "DNAELUL1XXX": {
+   "address": "Route d'Esch 13",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900D8CPEE0VLAMW38",
+   "name": "DYNASTY AM S.A."
+  },
+  "DPASLULLXXX": {
+   "address": "12, Rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493001FE4TMI55TM266",
+   "name": "CA INDOSUEZ FUND SOLUTIONS S.A."
+  },
+  "DUIULU21XXX": {
+   "address": "2, Boulevard de la Foire",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100WEINWYKXJXWW56",
+   "name": "MEDIOBANCA MANAGEMENT COMPANY S.A."
+  },
+  "DWILLUL1XXX": {
+   "address": "126, ROUTE D'ARLON",
+   "city": "CAPELLEN",
+   "country": "LU",
+   "lei": "222100H3J2JDK6NCYY27",
+   "name": "OREA CAPITAL"
+  },
+  "DXAMLULLXXX": {
+   "address": "Route d'Arlon 19-21",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "549300XGY5ASDHYKF231",
+   "name": "Candriam"
+  },
+  "DXLPLULLXXX": {
+   "address": "12, Rue Léon Laval",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "529900DRTSUMACSSIX70",
+   "name": "WEALINS"
+  },
+  "EBPBLUL2XXX": {
+   "address": "53, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "8945009LO02S6HC3G544",
+   "name": "EBURY PARTNERS BELGIUM - SUCCURSALE LUXEMBOUGEOISE/NIEDERLASSUNG LUXEMBURG"
+  },
+  "ECGELULLXXX": {
+   "address": "4A, rue Henri Schnadt",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300KX53HCGKOLNC71",
+   "name": "ECOGREEN SA"
+  },
+  "EEPKLULLXXX": {
+   "address": "5 Rue Jean Monnet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "9KBIXMK6BHK6T4OV3F48",
+   "name": "Commerzbank Finance & Covered Bond S.A."
+  },
+  "EFALLULLXXX": {
+   "address": "2, RUE D'ALSACE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100NH1J9IYK61PH71",
+   "name": "UI EFA S.A."
+  },
+  "EFGBLULXXXX": {
+   "address": "56, Grand-Rue",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900U5XAEYOT68AC40",
+   "name": "EFG Bank (Luxembourg) S.A."
+  },
+  "EFSFLULLXXX": {
+   "address": "6A, CIRCUIT DE LA FOIRE INTERNATIONALE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100OW6UHQXNHKN143",
+   "name": "EUROPEAN FINANCIAL STABILITY FACILITY"
+  },
+  "EFSLLU21XXX": {
+   "address": "9, Rue De Bitbourg",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "SOONBKS278KNT41MRI67",
+   "name": "MS Equity Financing Services (Luxembourg) S.à r.l."
+  },
+  "EIFLLULLXXX": {
+   "address": "37B, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100M2PU043YB7YQ06",
+   "name": "EUROPEAN INVESTMENT FUND"
+  },
+  "ELVNLUL1XXX": {
+   "address": "2, Rue Henri M. Schnadt",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300LETZT83D62QF65",
+   "name": "ELQ Investors X S.à r.l."
+  },
+  "EMEULULLXXX": {
+   "address": "Louizalaan 231",
+   "city": "Elsene",
+   "country": "BE",
+   "lei": "875500929ML5DLN6AG72",
+   "name": "Equals Money Europe"
+  },
+  "ERBKLULLXXX": {
+   "address": "Rue de Neudorf 534",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900HB1NOUF0UAGK18",
+   "name": "EUROBANK PRIVATE BANK LUXEMBOURG S.A."
+  },
+  "EREGLULLXXX": {
+   "address": "9 RUE SAINTE ZITHE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221008462KYO6NPKI38",
+   "name": "EURASIAN RESOURCES GROUP"
+  },
+  "ESCILULLXXX": {
+   "address": "Val Fleuri 23",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299009A5CKIP729IE50",
+   "name": "Eurofins Finance Luxembourg S.à r.l."
+  },
+  "ESMELULLXXX": {
+   "address": "6A, CIRCUIT DE LA FOIRE INTERNATIONALE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100W4EEAQ77386N50",
+   "name": "EUROPEAN STABILITY MECHANISM"
+  },
+  "ESNTLUL1XXX": {
+   "address": "13 Route d'Esch",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "984500GE1A2C37EHQB81",
+   "name": "EastNets Europe S.A."
+  },
+  "ESSELULLXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "EUCOLULLXXX": {
+   "address": "Rue Montoyer 15",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "529900FZRK8FGMPEOM08",
+   "name": "European Union"
+  },
+  "EUTALULLXXX": {
+   "address": "2A, RUE EUGENE RUPPERT",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "254900QDUGAF3C8DYZ05",
+   "name": "Eurocor Treasuryco S.à r.l."
+  },
+  "EVERLULLXXX": {
+   "address": "西城区太平桥大街25号、甲25号中国光大中心",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "549300U6PKQ4H1P34E17",
+   "name": "中国光大银行股份有限公司"
+  },
+  "EVERLULXXXX": {
+   "address": "10, AVENUE EMILE REUTER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "22210018MLEVW7CTGU78",
+   "name": "CHINA EVERBRIGHT BANK (EUROPE) S.A."
+  },
+  "FAMLLULLXXX": {
+   "address": "12, Rue Léon Laval",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "549300G1S24HHV2HX706",
+   "name": "CapitalatWork Foyer Group S.A."
+  },
+  "FAVALULLXXX": {
+   "address": "Place de la Gare 28",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299002O8QCTT297UM41",
+   "name": "FAREVA"
+  },
+  "FCFELUL1XXX": {
+   "address": "412F, route d'Esch",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300WNB3BQ4638PG80",
+   "name": "FIAT CHRYSLER FINANCE EUROPE"
+  },
+  "FCHALULLXXX": {
+   "address": "39, ALLÉE SCHEFFER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930078WOWBGVZWSD78",
+   "name": "FUND CHANNEL"
+  },
+  "FERELUL1XXX": {
+   "address": "16, Route de Trèves",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900JNLDVBPRG4LV81",
+   "name": "FERRERO TRADING LUX S.A."
+  },
+  "FISPLU22XXX": {
+   "address": "29, avenue de la Porte-Neuve",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299003Q12XE3DN7X166",
+   "name": "BTG Pactual Europe S.A."
+  },
+  "FIXELULLXXX": {
+   "address": "Boulevard Royal 25A",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900YYRNHHIGKX0C10",
+   "name": "FINEXIS S.A."
+  },
+  "FLIELUL1XXX": {
+   "address": "32, Avenue Monterey",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900T6I1VDNL4KRT32",
+   "name": "Fleur International S.A."
+  },
+  "FNLGLU22XXX": {
+   "address": "7, Rue Jean Fischbach",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "98450000742AC53AA633",
+   "name": "Finologee S.A."
+  },
+  "FNMLLUL1XXX": {
+   "address": "Skypark Business Center",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "54930020FVXYT8E0QU87",
+   "name": "FIL INVESTMENT MANAGEMENT (LUXEMBOURG) S.à r.l."
+  },
+  "FRIMLULLXXX": {
+   "address": "8A, Rue Albert Borschette",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300PVL6CYCWSH9C53",
+   "name": "Franklin Templeton International Services S.à r.l."
+  },
+  "FRRRLULFXXX": {
+   "address": "Route de Trèves 16",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900BGTKMS0M5TCA40",
+   "name": "FERRERO INTERNATIONAL S.A."
+  },
+  "FTSILULLXXX": {
+   "address": "23-25, Avenue de la Porte Neuve",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300P7G2LJKXQ8BY52",
+   "name": "CARDIF LIFE"
+  },
+  "FUACLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300UVU2ZEG8T8ZH17",
+   "name": "ABSOLUTE RETURN FIXED INCOME"
+  },
+  "FUAELUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300MD1R2NMU6B8J09",
+   "name": "NUTRITION"
+  },
+  "FUAGLUL1XXX": {
+   "address": "15, AVENUE J-F KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493007UB044QPPM8G80",
+   "name": "DISTRESSED"
+  },
+  "FUAHLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300JIHPG76IIVMR92",
+   "name": "GLOBAL"
+  },
+  "FUAJLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300XBOZD5TYQ28P20",
+   "name": "PLEIAD"
+  },
+  "FUALLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493005Y8OIVTW5VIP56",
+   "name": "ASIAN EQUITIES EX JAPAN"
+  },
+  "FUAMLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300SEMGDTJL1IDN77",
+   "name": "ASIAN LOCAL CURRENCY DEBT"
+  },
+  "FUANLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300HEJK1QY30BWK41",
+   "name": "BIOTECH"
+  },
+  "FUAPLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930064ORZPBDXPBN65",
+   "name": "CHF BONDS"
+  },
+  "FUAQLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300ZGUWOCUTU7BJ86",
+   "name": "CHINA INDEX"
+  },
+  "FUARLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300RO1K3C2PFOGH13",
+   "name": "CLEAN ENERGY TRANSITION"
+  },
+  "FUATLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493000BO6Q6PX1XRQ35",
+   "name": "EUR BONDS"
+  },
+  "FUAULUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300B37OSRF8QQ7T62",
+   "name": "GLOBAL SUSTAINABLE CREDIT"
+  },
+  "FUAVLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300BPK7857G4FHG58",
+   "name": "EUR CORPORATE BONDS"
+  },
+  "FUAWLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300TLNORQ6AN98V91",
+   "name": "EUR GOVERNMENT BONDS"
+  },
+  "FUAXLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493005T9AMH353RYU59",
+   "name": "EUR HIGH YIELD"
+  },
+  "FUAZLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300UGPVQ46RRRGK26",
+   "name": "EUR INCOME OPPORTUNITIES"
+  },
+  "FUBALUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930064KZHCJX80KV24",
+   "name": "EUR SHORT TERM CORPORATE BONDS"
+  },
+  "FUBCLUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300PSOFCH1JWD1W14",
+   "name": "PICTET - EMERGING EUROPE"
+  },
+  "FUBDLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930035H97P8GP46R57",
+   "name": "EMERGING CORPORATE BONDS"
+  },
+  "FUBELUL1XXX": {
+   "address": "15, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300YGHOSBCB47SV89",
+   "name": "EMERGING LOCAL CURRENCY DEBT"
+  },
+  "FUBFLUL1XXX": {
+   "address": "15, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300AIDBFR45UK7K91",
+   "name": "EMERGING MARKETS"
+  },
+  "FUBGLUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493001NRJY38HCUNL94",
+   "name": "PICTET - EMERGING MARKETS HIGH DIVIDEND"
+  },
+  "FUBHLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493002JL5AUNOXAKW15",
+   "name": "EMERGING MARKETS INDEX"
+  },
+  "FUBJLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300NZP1SIONC13983",
+   "name": "GLOBAL ENVIRONMENTAL OPPORTUNITIES"
+  },
+  "FUBMLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300NPMY49SMN5GK24",
+   "name": "QUEST EUROPE SUSTAINABLE EQUITIES"
+  },
+  "FUBNLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300PIUSJV81WDAH03",
+   "name": "LONGEVITY"
+  },
+  "FUBPLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300IYLFG4F0FOOG36",
+   "name": "SHORT-TERM EMERGING LOCAL CURRENCY DEBT"
+  },
+  "FUBQLUL1XXX": {
+   "address": "15, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300A8YN6U8D2CFX77",
+   "name": "GLOBAL EMERGING DEBT"
+  },
+  "FUBRLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300HMJRYVBYQOZ025",
+   "name": "GLOBAL MEGATREND SELECTION"
+  },
+  "FUBTLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300H4DRA43I4QJI74",
+   "name": "SMARTCITY"
+  },
+  "FUBULUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300D27A50QQD2OQ33",
+   "name": "PICTET - INDIA INDEX"
+  },
+  "FUBVLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300T7ZLIM2AE45156",
+   "name": "INDIAN EQUITIES"
+  },
+  "FUBWLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493000SPBWTT7RSHH29",
+   "name": "JAPAN INDEX"
+  },
+  "FUBXLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300P01KPUTAFHD235",
+   "name": "JAPANESE EQUITY OPPORTUNITIES"
+  },
+  "FUBYLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300B03JBSN81XF771",
+   "name": "JAPANESE EQUITY SELECTION"
+  },
+  "FUCBLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300Y6STSCWOUIIU46",
+   "name": "MULTI ASSET GLOBAL OPPORTUNITIES"
+  },
+  "FUCHLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300MILIXP5DAXXK61",
+   "name": "RUSSIAN EQUITIES"
+  },
+  "FUCILUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300V8FZYMGQ1ITR48",
+   "name": "SECURITY"
+  },
+  "FUCLLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300M1TOB2573YHT17",
+   "name": "FAMILY"
+  },
+  "FUCMLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300VAPISFDQ8EQ771",
+   "name": "SOVEREIGN SHORT-TERM MONEY MARKET EUR"
+  },
+  "FUCNLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493007Y7JCK1EBOLJ63",
+   "name": "TIMBER"
+  },
+  "FUCTLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300SQCEGXVG3EIP06",
+   "name": "GLOBAL HIGH YIELD"
+  },
+  "FUCULUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300UZ8HIIMJXKCU27",
+   "name": "USA INDEX"
+  },
+  "FUCVLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300GCBXLLWN6OCX13",
+   "name": "USD GOVERNMENT BONDS"
+  },
+  "FUCWLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300X18HRZWYSVCX65",
+   "name": "USD SHORT MID-TERM BONDS"
+  },
+  "FUCXLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930075OVPZP6MC4674",
+   "name": "WATER"
+  },
+  "FUCYLUL1XXX": {
+   "address": "15, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493009TDSBRGGNYLX39",
+   "name": "GLOBAL BONDS"
+  },
+  "FUDALU31XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100MW9J21UAWET888",
+   "name": "PICTET SICAV II"
+  },
+  "FUDALU41XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100Q4X4N9DZ4QT620",
+   "name": "PICTET TR"
+  },
+  "FUDALU61XXX": {
+   "address": "AVENUE J.F. KENNEDY 15",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800BQBKPGJWNF7T67",
+   "name": "MONTE ROSA OPPORTUNITIES, SICAV-SIF"
+  },
+  "FUDALU71XXX": {
+   "address": "15, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2221002ZFFMAB61TQQ16",
+   "name": "PICTET ALTERNATIVE FUNDS"
+  },
+  "FUDALUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493008ZE4ZJ188JC312",
+   "name": "Mosaic"
+  },
+  "FUDCLUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300KWMEQCS3XR4H73",
+   "name": "PICTET ALTERNATIVE FUNDS - MOSAIC EURO"
+  },
+  "FUDDLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300JWHWRPWRFUMF97",
+   "name": "DIGITAL"
+  },
+  "FUDELUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "5493001BLDF0NBC83W95",
+   "name": "EUR SHORT TERM HIGH YIELD"
+  },
+  "FUDFLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300XEJLXD21GCVI14",
+   "name": "EUROLAND INDEX"
+  },
+  "FUDHLUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300A0DQ1VNT16YA86",
+   "name": "PACIFIC EX JAPAN INDEX"
+  },
+  "FUDILUL1XXX": {
+   "address": "15 AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930083TCJNE9IFFU75",
+   "name": "PREMIUM BRANDS"
+  },
+  "FUDLLUL1XXX": {
+   "address": "15, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300FL8OQJK97VFD57",
+   "name": "CORTO EUROPE"
+  },
+  "FULILU22XXX": {
+   "address": "5, Heienhaff",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "549300SFZJMMBDUEUE73",
+   "name": "FundRock LIS S.A."
+  },
+  "FUNDLU2LXXX": {
+   "address": "11-13, rue Jean Fischbach",
+   "city": "Leudelange",
+   "country": "LU",
+   "lei": "636700P49XC3J16QRZ14",
+   "name": "IRACE Digital Bank (Europe) S.A."
+  },
+  "FXBBLUL2XXX": {
+   "address": "Avenue Louise 489",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "549300CGF6CED54T4Y96",
+   "name": "IBANFIRST"
+  },
+  "GALULUL1XXX": {
+   "address": "4, Rue de l'Eau",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100OPQ55337JBLX08",
+   "name": "GADD & Cie S.A."
+  },
+  "GAZPLULLXXX": {
+   "address": "31, Avenue Monterey",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900VVDOKMRRAHZ894",
+   "name": "Bank GPB International S.A."
+  },
+  "GENOLUA1XXX": {
+   "address": "2, Rue Jean Monnet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900T8IKDN4RDCEY98",
+   "name": "Flossbach von Storch Invest S.A."
+  },
+  "GLIOLUL2XXX": {
+   "address": "Avenue J.F. Kennedy 15",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "22210018GZLMLY54IS74",
+   "name": "GLOBAL INCOME"
+  },
+  "GLOPLUL1XXX": {
+   "address": "2, RUE JEAN MONNET",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100T37JIWHYSRRR28",
+   "name": "SS&C (LUXEMBOURG)"
+  },
+  "GOLDLULLXXX": {
+   "address": "Marienturm, Taunusanlage 9 -10",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "8IBZUGJ7JPLH368JE346",
+   "name": "Goldman Sachs Bank Europe SE"
+  },
+  "HANDLULBXXX": {
+   "address": "15 Rue Bender",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493008YEVSPYHIB0B20",
+   "name": "Luxembourg branch(es) of SVENSKA HANDELSBANKEN AB (publ)"
+  },
+  "HAVLLULLXXX": {
+   "address": "35a Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300NB00IGN8R8UG27",
+   "name": "Rangecourt S.A."
+  },
+  "HELRLUL2XXX": {
+   "address": "2, Rue Albert Borschette",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900WIH3Q1F3E8S974",
+   "name": "HS Financial Technologies (Luxembourg) S.à r.l."
+  },
+  "HOTTLUL1XXX": {
+   "address": "11, rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2221003IE1TFIZPP7732",
+   "name": "Engelwood Asset Management"
+  },
+  "HQXXLULLXXX": {
+   "address": "9 rue du Laboratoire",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "894500W9EVCSDOYBGS51",
+   "name": "HQLAx S.à r.l."
+  },
+  "HSBCLULLXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "HSHNLULBXXX": {
+   "address": "Gerhart-Hauptmann-Platz 50",
+   "city": "Hamburg",
+   "country": "DE",
+   "lei": "TUKDD90GPC79G1KOE162",
+   "name": "Hamburg Commercial Bank AG"
+  },
+  "HSHNLULLXXX": {
+   "address": "7, rue Lou Hemmer",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900CW8Y4GIOWXMC58",
+   "name": "HCOB Securities S.A."
+  },
+  "IBNXLULMXXX": {
+   "address": "1, rue de l'Innovation",
+   "city": "Kockelscheuer",
+   "country": "LU",
+   "lei": "9845009D05DEBNF7A636",
+   "name": "COMO DL S.A."
+  },
+  "ICBKLULLXXX": {
+   "address": "32, Royal Boulevard",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900JM5WFTZZ11Z903",
+   "name": "Industrial and Commercial Bank of China Ltd., Luxembourg Branch"
+  },
+  "ICBKLULUXXX": {
+   "address": "32, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900Q5Z3L25N2MD382",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (EUROPE) S.A."
+  },
+  "IFDELUL1XXX": {
+   "address": "49, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493008FVMXP7JI2CT87",
+   "name": "SS&C Administration Services Luxembourg S.A."
+  },
+  "IFSALULLXXX": {
+   "address": "25 Rue Edmond Reuter",
+   "city": "Contern",
+   "country": "LU",
+   "lei": "529900INZZETDGTM0O58",
+   "name": "International Fund Services & Asset Management"
+  },
+  "IKBDLUL1XXX": {
+   "address": "Wilhelm-Bötzkes-Straße 1",
+   "city": "Düsseldorf",
+   "country": "DE",
+   "lei": "PWEFG14QWWESISQ84C69",
+   "name": "IKB Deutsche Industriebank Aktiengesellschaft"
+  },
+  "INGRLULLXXX": {
+   "address": "22, Boulevard des Scillas",
+   "city": "Howald",
+   "country": "LU",
+   "lei": "549300VEEEI856RLOV83",
+   "name": "Ingram Micro Luxembourg"
+  },
+  "INVLLULLXXX": {
+   "address": "AVENUE JOHN F.KENNEDY 35A",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "959800ELNWQDZ1M50C82",
+   "name": "BANCO INVERSIS S.A., LUXEMBOURG BRANCH"
+  },
+  "IRVTLULXXXX": {
+   "address": "BOULEVARD ANSPACH 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "MMYX0N4ZEZ13Z4XCG897",
+   "name": "THE BANK OF NEW YORK MELLON"
+  },
+  "ISTLLULLXXX": {
+   "address": "2, Rue Jean Bertholet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "213800CR4PTIQPMO5B17",
+   "name": "Interogo Liquidity SICAF-RAIF"
+  },
+  "ITFMLUL2XXX": {
+   "address": "2, Rue Jean Bertholet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300YS869GO8JNRX85",
+   "name": "INTEROGO FUND MANAGEMENT S.A."
+  },
+  "IVZLLULLXXX": {
+   "address": "37A, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300VDSJEXPNC5A615",
+   "name": "INVESCO Management S.A."
+  },
+  "JODELUL1XXX": {
+   "address": "6A, Route de Trèves",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "RUOKPID0PZ0UWJYU9J61",
+   "name": "JOHN DEERE BANK S.A."
+  },
+  "JOEULUL2XXX": {
+   "address": "21, RUE GLESENER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100ASRGLGU95SM714",
+   "name": "VIVID MONEY S.A."
+  },
+  "KBCILULLXXX": {
+   "address": "4, RUE DU FORT WALLIS",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800PN8BSF31FXFM06",
+   "name": "KBC IFIMA S.A."
+  },
+  "KBLXLULLXXX": {
+   "address": "43 Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "KHCL65TP05J1HUW2D560",
+   "name": "QUINTET PRIVATE BANK (EUROPE) S.A."
+  },
+  "KREDLUL2XXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "6B2PBRV1FCJDMR45RZ53",
+   "name": "KBC BANK"
+  },
+  "KRETLUL1XXX": {
+   "address": "88, GRAND-RUE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100SROVDPQTLZKT42",
+   "name": "Quintet Asset Management S.A."
+  },
+  "LAMOLULLXXX": {
+   "address": "31-33, AVENUE PASTEUR",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "54930065BEX6GPLUPP32",
+   "name": "LA MANCHA HOLDING S.À R.L."
+  },
+  "LBBALUL1XXX": {
+   "address": "12, RUE ERASME",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2221001DEH26JK948860",
+   "name": "ASSOCIATION DES BANQUES ET BANQUIERS, LUXEMBOURG"
+  },
+  "LETSLUL1XXX": {
+   "address": "161, Rue du Kiem",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300RP5QCNRPILXB63",
+   "name": "Letterone Treasury Services S.A."
+  },
+  "LIALLULLXXX": {
+   "address": "4, RUE LOU HEMMER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300TG736IJQBL4N81",
+   "name": "UTMOST LUXEMBOURG S.A."
+  },
+  "LIPTLUS1XXX": {
+   "address": "10A Boulevard Joseph II",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100BG2FQQTASJ7290",
+   "name": "Nomura Investment Management Europe S.A"
+  },
+  "LLCMLULLXXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LMEPLULLXXX": {
+   "address": "23, Z.A. Bourmicht",
+   "city": "Bertrange",
+   "country": "LU",
+   "lei": "5493006JYRVV78QV6K46",
+   "name": "La Mondiale Europartner S.A."
+  },
+  "LOCYLULLXXX": {
+   "address": "291, Route d'Arlon",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300ZOE0EU2VKF6M35",
+   "name": "Lombard Odier (Europe) S.A."
+  },
+  "LSHLLULLXXX": {
+   "address": "10, RUE EDWARD STEICHEN",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800PMOOCUZYCAIA03",
+   "name": "BNP PARIBAS LEASING SOLUTIONS"
+  },
+  "LTHULULLXXX": {
+   "address": "Rue de la Chapelle 7",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900H946OA5DX46I20",
+   "name": "Lapithus Management S.à r.l."
+  },
+  "LUCHLUL2XXX": {
+   "address": "96 Avenue Gaston Diderich",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "894500NUK1GNIYFSZU66",
+   "name": "LuxChan S.A R.L.-S"
+  },
+  "LULBLUL1XXX": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "lei": "529900JNLCQE7UURS374",
+   "name": "R + V Lebensversicherung a.G."
+  },
+  "LUXCLULLXXX": {
+   "address": "42, AVENUE J.F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100T6ICDIY8V4VX70",
+   "name": "LUXCSD S.A."
+  },
+  "LUXULUL1XXX": {
+   "address": "60, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299006739Q11DK81J47",
+   "name": "PORTFOLIO MANAGEMENT SOLUTIONS (PMS)"
+  },
+  "MAGYLUL1XXX": {
+   "address": "2, AVENUE AMÉLIE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100BHJ657QD6M2U49",
+   "name": "MANGOPAY S.A."
+  },
+  "MEOILUL1XXX": {
+   "address": "4, Boulevard Joseph II",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300DV870NBWY5W279",
+   "name": "MEDIOBANCA INTERNATIONAL (LUXEMBOURG) S.A."
+  },
+  "MGLHLULLXXX": {
+   "address": "40, Avenue Monterey",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300JXMTTP8GKYIX14",
+   "name": "Medtronic Global Holdings S.C.A."
+  },
+  "MGRLLULLXXX": {
+   "address": "18, Boulevard de Kockelscheuer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900M90DFPXG97IJ03",
+   "name": "Majorel Group Luxembourg S.A."
+  },
+  "MIRALULLXXX": {
+   "address": "6B, Rue du Fort Niedergrünewald",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300D7SF4JSQDV7040",
+   "name": "Mirabaud & Cie (Europe) S.A."
+  },
+  "MOGFLU22XXX": {
+   "address": "18-20, rue Gabriel Lippman",
+   "city": "Munsbach",
+   "country": "LU",
+   "lei": "52990004O1NVK0OR2B02",
+   "name": "MorgenFund GmbH, Zweigniederlassung Luxemburg"
+  },
+  "MOLULU22XXX": {
+   "address": "25C, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "25490083JSZ2Q13I1S34",
+   "name": "3S Money (Luxembourg) S.A."
+  },
+  "MOVELULLXXX": {
+   "address": "6, RUE EUGÈNE RUPPERT",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100VH0RCN1835XT39",
+   "name": "MOVENTUM S.C.A."
+  },
+  "MUGCLULXXXX": {
+   "address": "287-289, Route d'Arlon",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2138002PVBMEHILJ1340",
+   "name": "Mitsubishi UFJ Investor Services & Banking (Luxembourg) S.A."
+  },
+  "NAAULUL1XXX": {
+   "address": "562, rue de Neudorf",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493000D3MVRK2FD5I25",
+   "name": "NORDEA ASSET ALLOCATION FUND"
+  },
+  "NATXLULLXXX": {
+   "address": "51, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "AELIZRVUG3YVEFFUVL97",
+   "name": "Natixis Corporate and Investment Banking Luxembourg"
+  },
+  "NAUILUL1XXX": {
+   "address": "51, Avenue John F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300YZ10WOWPBPDW20",
+   "name": "Natixis Structured Issuance SA"
+  },
+  "NBLXLULLXXX": {
+   "address": "33, Rue de Gasperich",
+   "city": "Hesperange",
+   "country": "LU",
+   "lei": "6Y69KXPE1SI1ZTYB3823",
+   "name": "NOMURA BANK (LUXEMBOURG) S.A."
+  },
+  "NDEALUL2XXX": {
+   "address": "562, Rue de Neudorf",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300LCQUXMRSWPKT48",
+   "name": "NORDEA INVESTMENT FUNDS S.A."
+  },
+  "NIKOLULLXXX": {
+   "address": "2, Rue Hildegard von Bingen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "NENLL5EWGF6RJIPK9Q81",
+   "name": "SMBC Nikko Bank (Luxembourg) S.A."
+  },
+  "NLIFLUL2XXX": {
+   "address": "51, AVENUE J.F. KENNEDY",
+   "city": "LËTZEBUERG",
+   "country": "LU",
+   "lei": "213800ZIGVOZ992FNQ85",
+   "name": "BPCE LIFE"
+  },
+  "NOIDLUL1XXX": {
+   "address": "562, rue de Neudorf",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493000D2ZYVI4JNGK61",
+   "name": "Nordea International Fund"
+  },
+  "NOLALULLXXX": {
+   "address": "7, Rue Lou Hemmer",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "CAF7KSNT1N0CTA93RI98",
+   "name": "NORD/LB Luxembourg S.A. Covered Bond Bank"
+  },
+  "NOTULUL1XXX": {
+   "address": "Boulevard de la Foire 11",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900WU7EJQ5EEU6Y53",
+   "name": "NS Partners Europe S.A."
+  },
+  "NOVRLULLXXX": {
+   "address": "22, Boulevard des Scillas",
+   "city": "Howald",
+   "country": "LU",
+   "lei": "549300F05GC5GGHTPC72",
+   "name": "Novartis Investments S.à r.l."
+  },
+  "NPAKLULLXXX": {
+   "address": "Heienhaff 1A",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "213800HNMHLXGF7HLQ53",
+   "name": "Logoplaste Group S.à r.l."
+  },
+  "OAKILULWXXX": {
+   "address": "Haaptstrooss 1",
+   "city": "Wecker",
+   "country": "LU",
+   "lei": "529900VGIFBFOL9WVG88",
+   "name": "Oaklet S.A."
+  },
+  "OLKILUL1XXX": {
+   "address": "1 OP DE LEEMEN",
+   "city": "FENTANGE",
+   "country": "LU",
+   "lei": "222100Z89ONSWILASB33",
+   "name": "OLKY PAYMENT SERVICE PROVIDER S.A."
+  },
+  "ONCYLU22XXX": {
+   "address": "38, PARC D'ACTIVITÉS DE CAPELLEN",
+   "city": "CAPELLEN",
+   "country": "LU",
+   "lei": "213800S5I8AHISIGZE12",
+   "name": "THE ONELIFE COMPANY S.A."
+  },
+  "OPAALUL1XXX": {
+   "address": "4, Rue du Fort Wallis",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "254900L9CO9VZ32Z8274",
+   "name": "Orbit Private Asset Management S.A."
+  },
+  "OPLULUL1XXX": {
+   "address": "28, BOULEVARD GRANDE-DUCHESSE CHARLOTTE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100QXK1KP5WAJCQ47",
+   "name": "OPPORTUNITÉ LUXEMBOURG S.A."
+  },
+  "ORFLLULLXXX": {
+   "address": "24, avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300R51E6Q60VCGI32",
+   "name": "ORIFLAME COSMETICS GLOBAL S.A."
+  },
+  "PANXLUL2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PCBCLULLXXX": {
+   "address": "16, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493007QRSX9DS2CM858",
+   "name": "China Construction Bank (Europe) S.A."
+  },
+  "PCBCLULXXXX": {
+   "address": "1, BOULEVARD ROYAL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300MPA2Q2UR7L0F82",
+   "name": "LUXEMBOURG BRANCH(ES) OF CHINA CONSTRUCTION BANK CORPORATION"
+  },
+  "PGEHLULLXXX": {
+   "address": "Boulevard Royal 53",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5299003WQSOEXBJMHJ51",
+   "name": "PRA Group Europe Holding III S.à r.l."
+  },
+  "PGPGLULLXXX": {
+   "address": "9 Rue du Laboratoire",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "8945002KDPSV23IO3834",
+   "name": "PingPong Europe S.A."
+  },
+  "PIANLUL1XXX": {
+   "address": "5, ALLÉE SCHEFFER",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800VZW861M5FHMD50",
+   "name": "AMUNDI LUXEMBOURG S.A."
+  },
+  "PICTLULXXXX": {
+   "address": "NEUE MAINZER STRAßE 2-4",
+   "city": "FRANKFURT AM MAIN",
+   "country": "DE",
+   "lei": "549300GSSPQ1QSKI1376",
+   "name": "BANK PICTET & CIE (EUROPE) AG"
+  },
+  "PINFLUL1XXX": {
+   "address": "2, rue Jean Monnet",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300C9DDHIN3N5ZQ33",
+   "name": "PFA Investment Fund"
+  },
+  "PPLXLULLXXX": {
+   "address": "22-24, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300ZV1RSA9F0LU821",
+   "name": "PayPal (Europe) S.à r.l. et Cie, S.C.A."
+  },
+  "PPPVLUL2XXX": {
+   "address": "48 rue de Bragance",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "9845009E0OE750F7D694",
+   "name": "PPRO Payment Services S.A."
+  },
+  "PRIBLULLXXX": {
+   "address": "4, Rue Robert Stumper",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493009T9IBHZZKFR082",
+   "name": "EDMOND DE ROTHSCHILD (EUROPE)"
+  },
+  "QVSTLULLXXX": {
+   "address": "22, RUE DES BRUYERES",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100Y14NR5T2IND786",
+   "name": "GEN II LUXEMBOURG SERVICES S.À R.L."
+  },
+  "RAPSLUL1XXX": {
+   "address": "2, RUE DU FOSSÉ",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100F32NUKGGEIT751",
+   "name": "RAKUTEN EUROPE BANK S.A."
+  },
+  "RAVALULLXXX": {
+   "address": "76-78, RUE DE MERL",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300QSUNKAEBMYIR16",
+   "name": "RAVAGO S.A."
+  },
+  "RBOSLULLXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RFLCLULXXXX": {
+   "address": "6, Route de Trèves",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "549300XWGTGPPNVKZY94",
+   "name": "JPMorgan Asset Management (Europe) S.à r.l."
+  },
+  "RIDSLUL2XXX": {
+   "address": "40, AVENUE JOHN F. KENNEDY",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "2138006FNR865VUT1Q20",
+   "name": "RBS INTERNATIONAL DEPOSITARY SERVICES S.A."
+  },
+  "RINMLULLXXX": {
+   "address": "21, rue d'Epernay",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300LQIZZDDHTTK166",
+   "name": "Rothschild & Co Investment Managers"
+  },
+  "RRBALULLXXX": {
+   "address": "5 boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100TOUO3GLDBU6H74",
+   "name": "RiverBank S.A."
+  },
+  "RTLGLULLXXX": {
+   "address": "43, Boulevard Pierre Frieden",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493000C8J3C3SZYS040",
+   "name": "RTL Group S.A."
+  },
+  "RWMELUL2XXX": {
+   "address": "avenue de la Liberté 41",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100A22FCFNL8GXZ61",
+   "name": "Rothschild & Co Wealth Management (Europe) S.A."
+  },
+  "SAFRLULLCCY": {
+   "address": "AV PAULISTA 2100",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "OWKQKLHXA6FSY7WZIY02",
+   "name": "BANCO SAFRA S A"
+  },
+  "SBOSLULXXXX": {
+   "address": "49, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300NTJWXBTICDZY51",
+   "name": "State Street Bank International GmbH (Luxembourg Branch)"
+  },
+  "SCIMLULLXXX": {
+   "address": "5, Heienhaff",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "8AFAYMK90I2QVGLMLS34",
+   "name": "SCHRODER INVESTMENT MANAGEMENT (EUROPE) S.A."
+  },
+  "SEBKLULLXXX": {
+   "address": "28, Boulevard de Kockelscheuer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300H62SNDRT0PS319",
+   "name": "INTESA SANPAOLO BANK LUXEMBOURG S.A."
+  },
+  "SEPHLULLXXX": {
+   "address": "8, rue Beaumont",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300XJLZPD8CX9DI94",
+   "name": "Stark International Lux"
+  },
+  "SEVALUL1XXX": {
+   "address": "2, RUE D'ALSACE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300F0L1DYDR0X8608",
+   "name": "SELECTRA INVESTMENTS SICAV"
+  },
+  "SGABLULLXXX": {
+   "address": "11, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "TPS0Q8GFSZF45ZZFL873",
+   "name": "Société Générale Luxembourg"
+  },
+  "SGCRLULLXXX": {
+   "address": "15, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300RQ3KP83QPVQY51",
+   "name": "SGBTCI"
+  },
+  "SGDILULLXXX": {
+   "address": "10, Porte de France",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493007Q432SOF1RTC02",
+   "name": "Société Générale Financing and Distribution, en abrégé « SGFD »"
+  },
+  "SGHQLULLXXX": {
+   "address": "Op der Kopp 9",
+   "city": "Remich",
+   "country": "LU",
+   "lei": "529900AXMSSMT70ASG39",
+   "name": "CQLT SaarGummi Technologies S.à r.l."
+  },
+  "SGMFLULLXXX": {
+   "address": "15, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300BI9FMGBXN2I036",
+   "name": "SOCIETE GENERALE CAPITAL MARKET FINANCE, En Abrégé SGCMF"
+  },
+  "SGWLLULXXXX": {
+   "address": "2-4, RUE EUGÈNE RUPPERT",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800FBLSRUE4GWHZ29",
+   "name": "THE BANK OF NEW YORK MELLON SA/NV, LUXEMBOURG BRANCH"
+  },
+  "SINVLULLXXX": {
+   "address": "28, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300S1TTZLHSPL3J21",
+   "name": "SPARINVEST S.A."
+  },
+  "SKIELUL1XXX": {
+   "address": "18-20, RUE EDWARD STEICHEN",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100XCBWVDY8NQ7W70",
+   "name": "APICIL INVEST S.A."
+  },
+  "SLLULULLXXX": {
+   "address": "2-6, rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300KSAOIBSRXY2E64",
+   "name": "SWISS LIFE (LUXEMBOURG)"
+  },
+  "SNCILUL1XXX": {
+   "address": "2, Boulevard Emmanuel Servais",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300OULZAEQLPNTL63",
+   "name": "SOCIETE NATIONALE DE CREDIT ET D'INVESTISSEMENT"
+  },
+  "SOEILULLXXX": {
+   "address": "11, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300G1P6577D6TH121",
+   "name": "SOGELIFE S.A."
+  },
+  "SOXALULLXXX": {
+   "address": "55, Avenue de la Gare",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "894500GAXMBTONUW6R51",
+   "name": "SOGEXIA S.A."
+  },
+  "SSBFLULLXXX": {
+   "address": "15, Avenue Emile Reuter",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300V04X8BDXJR8E96",
+   "name": "SGBT Asset Based Funding S.A."
+  },
+  "STBCLULLXXX": {
+   "address": "2, rue Peternelchen",
+   "city": "Howald",
+   "country": "LU",
+   "lei": "549300SJDJCST6RZEI60",
+   "name": "SUMITOMO MITSUI TRUST BANK (LUXEMBOURG) S.A."
+  },
+  "SWILLULLXXX": {
+   "address": "7 PLACE VENDOME",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500K0T571BB4UAF05",
+   "name": "SWISSLIFE BANQUE PRIVEE"
+  },
+  "SWLPLULLXXX": {
+   "address": "6, Rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "54930048FDANNGN4UV52",
+   "name": "Swiss Life Products (Luxembourg) S.A."
+  },
+  "SWQBLULLXXX": {
+   "address": "2, RUE EDWARD STEICHEN",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "549300M2IHOB9P5WE714",
+   "name": "SWISSQUOTE BANK EUROPE SA"
+  },
+  "SWRILULLXXX": {
+   "address": "2, rue Edward Steichen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "222100BV3WGRWD8XI851",
+   "name": "Swiss Re International SE"
+  },
+  "SXFELULLXXX": {
+   "address": "5, rue des Primeurs",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "5493009FOGEUTR4HFR55",
+   "name": "StoneX Financial Europe S.A."
+  },
+  "TDLSLUL1XXX": {
+   "address": "46A, Avenue J.F. Kennedy",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300KAGSU38TD02M71",
+   "name": "TECH DATA LUXEMBOURG S.à.r.l."
+  },
+  "TEIHLULLXXX": {
+   "address": "61, AVENUE DE LA GARE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800O2JB9EIR724H22",
+   "name": "TERMINAL INVESTMENT LIMITED HOLDING"
+  },
+  "TIFLLULLXXX": {
+   "address": "12, Rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300O482B6CBF38D50",
+   "name": "Telecom Italia Finance"
+  },
+  "TLICLULLXXX": {
+   "address": "12, Rue Eugène Ruppert",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300777DJZOR5C4L39",
+   "name": "TELECOM ITALIA CAPITAL"
+  },
+  "TRYRLU22XXX": {
+   "address": "23-25, RUE DE L'ALZETTE",
+   "city": "ESCH-SUR-ALZETTE",
+   "country": "LU",
+   "lei": "21380074NBOIVN65R818",
+   "name": "C&A TREASURY S.A."
+  },
+  "TSARLULLXXX": {
+   "address": "Route d'Arlon 19-21",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "529900BSBZ853DKUP675",
+   "name": "TRAXYS EUROPE S.A."
+  },
+  "UBNLLULLXXX": {
+   "address": "13, Rue Goethe",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "213800JQ3ZED2VM5WX46",
+   "name": "DNB Luxembourg S.A."
+  },
+  "UBSWLULLXXX": {
+   "address": "OpernTurm",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "5299007QVIQ7IO64NX37",
+   "name": "UBS Europe SE"
+  },
+  "UNCRLULLXXX": {
+   "address": "1, Avenue de l'Aéroport",
+   "city": "Senningerberg",
+   "country": "LU",
+   "lei": "529900I5EWMMMCSTS175",
+   "name": "UniCredit International Bank (Luxembourg) S.A."
+  },
+  "USBKLU2LXXX": {
+   "address": "BLOCK F1",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "5493008GNQHVI377MY19",
+   "name": "U.S. BANK EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "USINLUL1XXX": {
+   "address": "Boulevard d'Avranches 24-26",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "2EULGUTUI56JI9SAL165",
+   "name": "ArcelorMittal"
+  },
+  "USINLUL3XXX": {
+   "address": "24, Boulevard d'Avranches",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300OKBU4JKF4TWP75",
+   "name": "AMNS Luxembourg Holding S.A."
+  },
+  "VITILULLXXX": {
+   "address": "52, Boulevard Marcel Cahen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493006C4TIBBW408972",
+   "name": "VITIS LIFE S.A."
+  },
+  "VNMLLUL1XXX": {
+   "address": "Route d'Arlon 19-21",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "5299009O4GBMVM75ZL83",
+   "name": "MOIA Luxemburg S.A."
+  },
+  "VOFLLUL1XXX": {
+   "address": "19-21, Route d'Arlon",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "5299008XZEFQ6KAZF246",
+   "name": "VOLKSWAGEN FINANCE LUXEMBURG S.A."
+  },
+  "VOILLUL1XXX": {
+   "address": "Route d'Arlon 19-21",
+   "city": "Strassen",
+   "country": "LU",
+   "lei": "529900VGR1E6NB60I735",
+   "name": "VOLKSWAGEN INTERNATIONAL LUXEMBURG S.A."
+  },
+  "VPAYLUL2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VPBVLULLXXX": {
+   "address": "2, rue Edward Steichen",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300FKMQ4CQTPLCI28",
+   "name": "VP Bank (Luxembourg) SA"
+  },
+  "WBWCLULLXXX": {
+   "address": "9A, Rue Gabriel Lippmann",
+   "city": "Munsbach",
+   "country": "LU",
+   "lei": "5299000YBKNGBUB4VF56",
+   "name": "European Depositary Bank SA"
+  },
+  "XGDELUL2XXX": {
+   "address": "8 rue Heinrich Heine",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "8945000WMPJZJNXGMS54",
+   "name": "XGD EUROPE S.A"
+  },
+  "ZAGLLUL1XXX": {
+   "address": "70C, ROUTE D'ARLON",
+   "city": "STRASSEN",
+   "country": "LU",
+   "lei": "2138008L5TTIZ79N5B27",
+   "name": "ZADIG ASSET MANAGEMENT S.A."
+  }
+ },
+ "country": "LU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

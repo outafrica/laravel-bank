@@ -1,0 +1,308 @@
+{
+ "bics": {
+  "BARCIMD10D2": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10D3": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10D4": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10D5": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10D6": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10D7": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD10WI": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCIMD1XXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BFIMIMD1XXX": {
+   "address": "PO BOX 9",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "549300SC000TFX78OJ56",
+   "name": "BARCLAYS PRIVATE CLIENTS INTERNATIONAL LIMITED"
+  },
+  "CDAXIMD2XXX": {
+   "address": "27 HOPE STREET",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "9845001B0F74E809F808",
+   "name": "CDAX LIMITED"
+  },
+  "CIBQIMDDXXX": {
+   "address": "CAPITAL HOUSE",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800PD7T6E6VXOJZ89",
+   "name": "CAPITAL INTERNATIONAL BANK LIMITED"
+  },
+  "CIGLIMD2XXX": {
+   "address": "1 Paddington Square",
+   "city": "London",
+   "country": "GB",
+   "lei": "549300935FF26B770L41",
+   "name": "CAPITAL INTERNATIONAL LIMITED"
+  },
+  "CNBTIMDDXXX": {
+   "address": "CAYMAN NATIONAL HOUSE",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800B2Z5KT33SW4D67",
+   "name": "CAYMAN NATIONAL BANK (ISLE OF MAN) LIMITED"
+  },
+  "GOAEIMD1XXX": {
+   "address": "FIRST FLOOR, JUBILEE BUILDINGS",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "5493001DFUDV778ZAQ48",
+   "name": "GOLDMAN SACHS EUROPE LIMITED"
+  },
+  "IRIOIMD1XXX": {
+   "address": "ST GEORGE'S TOWER, HOPE STREET",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800A8YYXFAW3J4E54",
+   "name": "Resilience Asset Management (IOM) Ltd"
+  },
+  "LAXEIMD1XXX": {
+   "address": "4TH FLOOR, HILLARY HOUSE, PROSPECT HILL",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "5493009JSB0PVNZVYJ25",
+   "name": "URSUS PARTNERS LIMITED"
+  },
+  "LOYDIMD1001": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1002": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1003": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1004": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1005": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1006": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1007": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD1XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDIMD2XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "MIDLIM21XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIMIIMD1XXX": {
+   "address": "LEVEL 2",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "254900T3YHEK0DN1F830",
+   "name": "THOMAS MILLER INVESTMENT (ISLE OF MAN) LIMITED"
+  },
+  "PLAYIMDDXXX": {
+   "address": "Sovereign House",
+   "city": "Douglas",
+   "country": "IM",
+   "lei": "21380068TTB6Z9ZEU548",
+   "name": "PLAYTECH PLC"
+  },
+  "RAYCIMD1XXX": {
+   "address": "38/42 ATHOL STREET",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "21380043Z5PYHMM98708",
+   "name": "RAMSEY CROOKALL & CO. LIMITED"
+  },
+  "RBOSIMD2XXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSIMDDXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSIMDXXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RFLCIMDXXXX": {
+   "address": "ST MARY'S COURT",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800YEKLOP9E1LRX08",
+   "name": "NEDBANK PRIVATE WEALTH LIMITED"
+  },
+  "ROKLIMDI1UW": {
+   "address": "KING EDWARD BAY HOUSE",
+   "city": "ONCHAN",
+   "country": "IM",
+   "lei": "213800S4DUJWMDMVYE58",
+   "name": "UTMOST INTERNATIONAL ISLE OF MAN LIMITED"
+  },
+  "ROKLIMDIOCB": {
+   "address": "KING EDWARD BAY HOUSE",
+   "city": "ONCHAN",
+   "country": "IM",
+   "lei": "213800S4DUJWMDMVYE58",
+   "name": "UTMOST INTERNATIONAL ISLE OF MAN LIMITED"
+  },
+  "ROKLIMDIOPH": {
+   "address": "KING EDWARD BAY HOUSE",
+   "city": "ONCHAN",
+   "country": "IM",
+   "lei": "213800S4DUJWMDMVYE58",
+   "name": "UTMOST INTERNATIONAL ISLE OF MAN LIMITED"
+  },
+  "ROKLIMDIOPS": {
+   "address": "KING EDWARD BAY HOUSE",
+   "city": "ONCHAN",
+   "country": "IM",
+   "lei": "213800S4DUJWMDMVYE58",
+   "name": "UTMOST INTERNATIONAL ISLE OF MAN LIMITED"
+  },
+  "ROKLIMDIXXX": {
+   "address": "KING EDWARD BAY HOUSE",
+   "city": "ONCHAN",
+   "country": "IM",
+   "lei": "213800S4DUJWMDMVYE58",
+   "name": "UTMOST INTERNATIONAL ISLE OF MAN LIMITED"
+  },
+  "ROYCIMD1XXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "SAYRIMDDXXX": {
+   "address": "2ND FLOOR",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800A1UXCRXZBMS586",
+   "name": "SAHARA ENERGY RESOURCE LIMITED"
+  },
+  "SBICIMDXXXX": {
+   "address": "STANDARD BANK HOUSE",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "213800Y2OJ5121KMJ968",
+   "name": "STANDARD BANK ISLE OF MAN LIMITED"
+  },
+  "SBZAIMDDXXX": {
+   "address": "9TH FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "QFC8ZCW3Q5PRXU1XTM60",
+   "name": "THE STANDARD BANK OF SOUTH AFRICA LTD"
+  },
+  "TMIMIMDXXXX": {
+   "address": "LEVEL 2",
+   "city": "DOUGLAS",
+   "country": "IM",
+   "lei": "254900T3YHEK0DN1F830",
+   "name": "THOMAS MILLER INVESTMENT (ISLE OF MAN) LIMITED"
+  }
+ },
+ "country": "IM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

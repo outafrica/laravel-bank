@@ -1,0 +1,231 @@
+{
+ "bics": {
+  "AGBOHR21XXX": {
+   "address": "Ulica grada Vukovara 74",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900T91VSVHHZD7N54",
+   "name": "AGRAM Brokeri dioničko društvo za poslovanje vrijednosnim papirima"
+  },
+  "BFKKHR22XXX": {
+   "address": "St. Veiter Ring 43",
+   "city": "Klagenfurt",
+   "country": "AT",
+   "lei": "529900B9P29R8W03IX88",
+   "name": "BKS Bank AG"
+  },
+  "CDDOHR21XXX": {
+   "address": "Jurišićeva ulica 21",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "747800T0X8ZIAATZDH42",
+   "name": "CREDOS d.o.o., investicijsko društvo"
+  },
+  "COYDHR22XXX": {
+   "address": "Horvatova ulica 82",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "984500BE715V79F76C18",
+   "name": "CORVUS PAY društvo s ograničenom odgovornošću za usluge"
+  },
+  "CROAHR2XXXX": {
+   "address": "Roberta Frangeša Mihanovića 9",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900086UL2LKA05756",
+   "name": "CROATIA BANKA d.d."
+  },
+  "ESBCHR22XXX": {
+   "address": "Jadranski trg 3 a",
+   "city": "Rijeka",
+   "country": "HR",
+   "lei": "549300A2F46GR0UOM390",
+   "name": "ERSTE&STEIERMÄRKISCHE BANKA dioničko društvo"
+  },
+  "FMVZHR21XXX": {
+   "address": "Ulica Stanka Vraza 25",
+   "city": "Varaždin",
+   "country": "HR",
+   "lei": "74780000I0HH0UQH5U64",
+   "name": "FIMA-VRIJEDNOSNICE društvo s ograničenom odgovornošću za pružanje investicijskih usluga i obavljanje investicijskih aktivnosti"
+  },
+  "FNAGHR22XXX": {
+   "address": "Ulica grada Vukovara 70",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "747800R0J5YBJED3N877",
+   "name": "Financijska agencija"
+  },
+  "HAABHR22CUS": {
+   "address": "Ulica Milana Rešetara 1 B",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "RG3IZJKPYQ4H6IQPIC08",
+   "name": "Addiko Bank dioničko društvo"
+  },
+  "HAABHR22XXX": {
+   "address": "Ulica Milana Rešetara 1 B",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "RG3IZJKPYQ4H6IQPIC08",
+   "name": "Addiko Bank dioničko društvo"
+  },
+  "HKBOHR2XXXX": {
+   "address": "Strossmayerov trg 9",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "74780000P03H5A4HDW27",
+   "name": "HRVATSKA BANKA ZA OBNOVU I RAZVITAK"
+  },
+  "HPBZHR2XXXX": {
+   "address": "Jurišićeva ulica 4",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900D5G4V6THXC5P79",
+   "name": "HRVATSKA POŠTANSKA BANKA, dioničko društvo"
+  },
+  "IMXXHR22XXX": {
+   "address": "Tolstojeva 6",
+   "city": "Split",
+   "country": "HR",
+   "lei": "549300MXKMPGM4KO7123",
+   "name": "IMEX BANKA dioničko društvo"
+  },
+  "INAHHR22XXX": {
+   "address": "AVENIJA V. HOLJEVCA 10",
+   "city": "ZAGREB",
+   "country": "HR",
+   "lei": "213800RUSOIJPJD19H13",
+   "name": "INA-INDUSTRIJA NAFTE, D.D."
+  },
+  "KALCHR2XXXX": {
+   "address": "Ivana Gorana Kovačića 1",
+   "city": "Karlovac",
+   "country": "HR",
+   "lei": "3157001H8N2Q741MIT70",
+   "name": "KARLOVAČKA BANKA d.d."
+  },
+  "KENBHR22XXX": {
+   "address": "Gundulićeva ulica 1",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "549300GO4DX1OE3MT584",
+   "name": "KentBank dioničko društvo"
+  },
+  "KREZHR2XXXX": {
+   "address": "Ulica grada Vukovara 74",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "549300XIM24KBQS8HU64",
+   "name": "AGRAM BANKA, dioničko društvo"
+  },
+  "NBHRHR2XXXX": {
+   "address": "Trg hrvatskih velikana 3",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "74780000X0J87XKFIL77",
+   "name": "Hrvatska narodna banka"
+  },
+  "OTPVHR2XXXX": {
+   "address": "Ulica Domovinskog rata 61",
+   "city": "Split",
+   "country": "HR",
+   "lei": "5299005UJX6K7BQKV086",
+   "name": "OTP banka dioničko društvo"
+  },
+  "PAZGHR2XXXX": {
+   "address": "VONCININA ULICA 2",
+   "city": "ZAGREB",
+   "country": "HR",
+   "lei": "549300XOV1SBR5LT5Q03",
+   "name": "PARTNER BANKA D.D. ZAGREB"
+  },
+  "PBZGHR2XXXX": {
+   "address": "RADNICKA CESTA 50",
+   "city": "ZAGREB",
+   "country": "HR",
+   "lei": "549300ZHFZ4CSK7VS460",
+   "name": "PRIVREDNA BANKA ZAGREB - DIONIČKO DRUŠTVO"
+  },
+  "PDKCHR2XXXX": {
+   "address": "Opatička ulica 3",
+   "city": "Koprivnica",
+   "country": "HR",
+   "lei": "529900LSO9YYPL05B152",
+   "name": "PODRAVSKA BANKA dioničko društvo"
+  },
+  "RZBHHR2XBRO": {
+   "address": "Magazinska cesta 69",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900I1UZV70CZRAU55",
+   "name": "Raiffeisenbank Austria d.d."
+  },
+  "RZBHHR2XCUS": {
+   "address": "Magazinska cesta 69",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900I1UZV70CZRAU55",
+   "name": "Raiffeisenbank Austria d.d."
+  },
+  "RZBHHR2XXXX": {
+   "address": "Magazinska cesta 69",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "529900I1UZV70CZRAU55",
+   "name": "Raiffeisenbank Austria d.d."
+  },
+  "SBSLHR2XXXX": {
+   "address": "Vladimira Nazora 2",
+   "city": "Slatina",
+   "country": "HR",
+   "lei": "54930031QFC4ME17BK12",
+   "name": "SLATINSKA BANKA d.d."
+  },
+  "SDAHHR22XXX": {
+   "address": "Ulica Vjekoslava Heinzela 62 A",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "747800V0CCQGC89GOW91",
+   "name": "SREDIŠNJE KLIRINŠKO DEPOZITARNO DRUŠTVO, dioničko društvo"
+  },
+  "SKOVHR22XXX": {
+   "address": "Petra Preradovica 29",
+   "city": "Varaždin",
+   "country": "HR",
+   "lei": "315700Q1DHHS9RDVHY29",
+   "name": "BANKA KOVANICA d.d."
+  },
+  "SMBRHR22XXX": {
+   "address": "Trg kralja Tomislava 8",
+   "city": "Samobor",
+   "country": "HR",
+   "lei": "097900BFBJ0000007250",
+   "name": "SAMOBORSKA BANKA dioničko društvo"
+  },
+  "VBVZHR22XXX": {
+   "address": "HALLEROVA ALEJA 6 E",
+   "city": "Varaždin",
+   "country": "HR",
+   "lei": "529900B24VS047JP5859",
+   "name": "J&T banka d.d."
+  },
+  "XZAGHR21XXX": {
+   "address": "Ulica Ivana Lučića 2 a/22",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "7478000050A040C0D041",
+   "name": "Zagrebačka burza d.d."
+  },
+  "ZABAHR2XXXX": {
+   "address": "Trg bana Josipa Jelačića 10",
+   "city": "Zagreb",
+   "country": "HR",
+   "lei": "PRNXTNXHBI0TSY1V8P17",
+   "name": "ZAGREBAČKA BANKA DIONIČKO DRUŠTVO"
+  }
+ },
+ "country": "HR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

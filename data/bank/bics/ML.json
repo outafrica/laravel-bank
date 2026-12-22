@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "AFGAMLBAXXX": {
+   "address": "QUARTIER DU FLEUVE",
+   "city": "BAMAKO",
+   "country": "ML",
+   "lei": "213800WCDKGGIDUWKE14",
+   "name": "BANQUE INTERNATIONALE POUR LE COMMERCE ET L'INDUSTRIE AU MALI"
+  },
+  "CORIMLBAXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  },
+  "ECOCMLBAXXX": {
+   "address": "Place De La Nation Quartier Du Fleuve",
+   "city": "Bamako",
+   "country": "ML",
+   "lei": "254900FNI5S9VGMEZB88",
+   "name": "ECOBANK MALI"
+  }
+ },
+ "country": "ML",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

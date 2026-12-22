@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "DTKEBIBIXXX": {
+   "address": "Chaussee Prince Louis Rwgasore",
+   "city": "Bujumbura",
+   "country": "BI",
+   "lei": "2549003V10SLVLYDH587",
+   "name": "Diamond Trust Bank Burundi"
+  },
+  "ECOCBIBIXXX": {
+   "address": "6, RUE DE LA SCIENCE",
+   "city": "BUJUMBURA",
+   "country": "BI",
+   "lei": "254900D9X7329TL2L994",
+   "name": "ECOBANK BURUNDI"
+  },
+  "FIKNBIBIXXX": {
+   "address": "4, BOULEVARD DE L’INDÉPENDANCE",
+   "city": "BUJUMBURA",
+   "country": "BI",
+   "lei": "2138005FD9MF6EWMPQ38",
+   "name": "FINBANK S.A"
+  }
+ },
+ "country": "BI",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "ANZBWSWWXXX": {
+   "address": "80 BEACH ROAD",
+   "city": "APIA",
+   "country": "WS",
+   "lei": "549300ZHPISVPN0QZ116",
+   "name": "ANZ BANK (SAMOA) LTD"
+  },
+  "CBSAWSWSXXX": {
+   "address": "Central Bank of Samoa Building",
+   "city": "Apia",
+   "country": "WS",
+   "lei": "984500DE6E7403810494",
+   "name": "Central Bank of Samoa"
+  },
+  "NBSLWSWSXXX": {
+   "address": "Nbs Head Quarters, Level 3, Accident Compensation Corporation Building",
+   "city": "Apia",
+   "country": "WS",
+   "lei": "254900SWTSOJ0Y1CY975",
+   "name": "THE NATIONAL BANK OF SAMOA LIMITED"
+  },
+  "SCOBWSWSXXX": {
+   "address": "TAUESE, VAIMAUGA SISIFO",
+   "city": "APIA",
+   "country": "WS",
+   "lei": "549300Y9ETUV0YBTCJ35",
+   "name": "SAMOA COMMERCIAL BANK LIMITED"
+  }
+ },
+ "country": "WS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

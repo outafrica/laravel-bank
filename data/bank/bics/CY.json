@@ -1,0 +1,770 @@
+{
+ "bics": {
+  "ABKLCY2NXXX": {
+   "address": "Corner of Chilonos & Gladstonos, Stylianou Lena Square",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "529900VS0F7BA91P4I60",
+   "name": "ALPHA BANK CYPRUS LTD"
+  },
+  "ACNSCY22XXX": {
+   "address": "Foti Pitta, 4",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "254900KH6PO0O17YI150",
+   "name": "ATHLOS CAPITAL INVESTMENT SERVICES LIMITED"
+  },
+  "AEPTCY22XXX": {
+   "address": "DRAMA, 2",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "21380027R6KMKXGKN581",
+   "name": "AEON PAYMENT TECHNOLOGIES LIMITED"
+  },
+  "AJIBCY2IXXX": {
+   "address": "Ολυμπίων, 23",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "98450044FFE9D1T49998",
+   "name": "ARAB JORDAN INVESTMENT BANK S.A."
+  },
+  "ALFACY2NXXX": {
+   "address": "2ND FLOOR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "549300XTCMOUXC51WZ58",
+   "name": "ALFA CAPITAL HOLDINGS (CYPRUS) LIMITED"
+  },
+  "ANCOCY2NXXX": {
+   "address": "DEMOSTHENES SEVERUS, 12",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800J6YAAN1NRSD427",
+   "name": "ANCORIA BANK LIMITED"
+  },
+  "APTDCY22XXX": {
+   "address": "Αρχιεπισκόπου Μακαρίου III, 82",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "9845005AYAEHC6M97507",
+   "name": "APPLA TRADING LTD"
+  },
+  "AREICY21XXX": {
+   "address": "HERODES ATTICUS 8A",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "5493007AFULRW1W1U467",
+   "name": "ARTCAP EASTERN INVESTMENTS LIMITED"
+  },
+  "ARSOCYN1XXX": {
+   "address": "25 DEMOSTHENIS SEVERIS AVE., METROPOLIS TOWERS, 1ST & 2ND FL.",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800WY7LMNUUCB3P93",
+   "name": "ARGUS STOCKBROKERS LIMITED"
+  },
+  "ATONCY2NXXX": {
+   "address": "METHONIS TOWER, 73 MAKARIOS AVENUE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800PZWYFKIOAGQY35",
+   "name": "OLIVE TREE CAPITAL MARKETS LIMITED"
+  },
+  "ATSICY21XXX": {
+   "address": "37 Prodromou Street",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "549300GFJVPO0TG07M38",
+   "name": "ATLANTIC SECURITIES LIMITED"
+  },
+  "AXVCCY21XXX": {
+   "address": "11 LIMASSOL AVENUE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800FXT8YDQ67AE287",
+   "name": "AXIA VENTURES GROUP LTD"
+  },
+  "BCYPCY2NXXX": {
+   "address": "STASINOU, 51",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "PQ0RAP85KK9Z75ONZW93",
+   "name": "BANK OF CYPRUS PUBLIC COMPANY LIMITED"
+  },
+  "BOFFCY21XXX": {
+   "address": "VASILEOS GEORGIOU A, 54 , GALATEX BEACH CENTER BLOCK E2, Flat/Office 46",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "2138002I8ITUA9OJ4Q72",
+   "name": "Boson Alfa Ltd"
+  },
+  "BRCRCY22XXX": {
+   "address": "Spyrou Kyprianou & 1 Octovriou, 1",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "5493008C22FNI0QEEF10",
+   "name": "The Ultima Investments Cyprus Limited"
+  },
+  "CAIYCY21XXX": {
+   "address": "GRIVA DIGENI, 115",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300RE88OJP9J24Z18",
+   "name": "CAPITAL INTELLIGENCE RATINGS LTD"
+  },
+  "CARDCY2LXXX": {
+   "address": "Γεωργίου Γρίβα Διγενή, 125",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "213800BBR4OZKCP8GC80",
+   "name": "UNLIMIT EU LTD"
+  },
+  "CBCYCY2NXXX": {
+   "address": "80 KENNEDY AVENUE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800OEIJJPAMOFV795",
+   "name": "CENTRAL BANK OF CYPRUS"
+  },
+  "CECBCY2NXXX": {
+   "address": "Tsarigradsko shose No 87",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "5299002142DS5ONT5540",
+   "name": "ЦЕНТРАЛНА КООПЕРАТИВНА БАНКА"
+  },
+  "CPLMCY22XXX": {
+   "address": "Βασιλείου Μακεδόνος, 8, KINNIS BUSINESS CENTER",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "9845005C48B6BFCA0063",
+   "name": "CAPITAL COM IP LTD"
+  },
+  "CSCCCYNLXXX": {
+   "address": "23 ZACHARIADES COURT",
+   "city": "LARNACA",
+   "country": "CY",
+   "lei": "21380047EAR1ENO9TJ03",
+   "name": "CSC EUROPE LIMITED"
+  },
+  "CVHOCY21XXX": {
+   "address": "Ioanni Stylianou, 6, Floor 2, Flat 202",
+   "city": "Nikosia",
+   "country": "CY",
+   "lei": "529900UX4WOGM54NAR92",
+   "name": "COVERDEAL HOLDINGS LIMITED"
+  },
+  "CYDBCY2NXXX": {
+   "address": "ALPHA HOUSE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "549300TTZTKBUFKWH890",
+   "name": "CYPRUS DEVELOPMENT BANK PUBLIC COMPANY LIMITED"
+  },
+  "DFCYCY21XXX": {
+   "address": "12 JOHN KENNEDY AVENUE, KENNEDY BUSINESS CENTER",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800X871ZXZBO6UC23",
+   "name": "DFG CAPITAL (CYPRUS) LIMITED"
+  },
+  "DRCCCY21XXX": {
+   "address": "Romanou, 9",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "213800A5US82UYY9H485",
+   "name": "Dragon Capital (Cyprus) Limited"
+  },
+  "ECBXCY2NXXX": {
+   "address": "Pindarou 27, ALPHA BUSINESS CENTER, BLOCK B, GROUND FLOOR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "529900AWH3J6H31CFI88",
+   "name": "ECOMMBX LIMITED"
+  },
+  "EGINCY21XXX": {
+   "address": "Klimentos, 38 Flat/Office 51",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700IBIOAUYN8NAB44",
+   "name": "Egnaro investments limited"
+  },
+  "ENEQCY21XXX": {
+   "address": "Klimentos, 41-43 KLIMENTOS TOWER, 2nd floor, Flat/Office 23",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700YA6TD5DUUV9J77",
+   "name": "ENTRIS EQUITY LIMITED"
+  },
+  "EPMACY22XXX": {
+   "address": "Modestou Panteli, 4",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "2549005YKO4EK97TJX21",
+   "name": "EPMAP LIMITED"
+  },
+  "ERBKCYF1XXX": {
+   "address": "41 ARCH. MAKARIOS III AVENUE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800CI6MQ4BYCHLL95",
+   "name": "ERB FUNDS VCIC PLC"
+  },
+  "ETHNCY2NXXX": {
+   "address": "15 ARCHBISHOP MAKARIOS AVENUE",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "5493008QZPPHVJ8Q4F45",
+   "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ (ΚΥΠΡΟΣ) ΛΙΜΙΤΕΔ"
+  },
+  "EUVXCY21XXX": {
+   "address": "AMALIAS, 4",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800D3UKCFEQXCQD09",
+   "name": "EURIVEX LTD"
+  },
+  "EXOVCY22XXX": {
+   "address": "KONSTANTINOU PAPARIGOPOULOU, 9",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "254900GBN6EFIVS1GF73",
+   "name": "EXOVO LTD"
+  },
+  "FATRCY21XXX": {
+   "address": "Larnakos, 60 Flat/Office 301, Aglantzia",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700IU7FPDWDVYKQ27",
+   "name": "FASCINATING TRADING LIMITED"
+  },
+  "FINTCY2LXXX": {
+   "address": "LOPHITIS BUSINESS CENTER",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "253400WVY97MTMFC0U22",
+   "name": "FINTAILOR INVESTMENTS LIMITED"
+  },
+  "FNISCY21XXX": {
+   "address": "MEGARON LAVINIA, 1ST FLOOR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800VOUIHME91H1J05",
+   "name": "WS FINANCIAL AND INVESTMENT SERVICES LIMITED"
+  },
+  "FRFECY2LXXX": {
+   "address": "CHRISTAKI KRANOU, 20",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "2138006Q4P69VVS8MZ72",
+   "name": "FREEDOM FINANCE EUROPE LTD"
+  },
+  "FXFSCY22XXX": {
+   "address": "KARYATIDON, 1",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "2138007D4SHGY1KX4T75",
+   "name": "FXPRO FINANCIAL SERVICES LTD"
+  },
+  "GCSFCY21XXX": {
+   "address": "50, Archiepiskopou Makariou III",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "213800SXNF1HRW6WZZ04",
+   "name": "Global Capital Securities and Financial Services Limited"
+  },
+  "GPBFCY2LXXX": {
+   "address": "SPYROU KYPRIANOU 65, CRYSTALSERVE BUSINESS CENTER, FLOOR 2",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800NW35DTWHTMX505",
+   "name": "GPB-FINANCIAL SERVICES LIMITED"
+  },
+  "HAPCCY22XXX": {
+   "address": "Καλλιόπης, 2",
+   "city": "Γερμασόγεια",
+   "country": "CY",
+   "lei": "98450044BOB0E645AD66",
+   "name": "HAPIC LTD"
+  },
+  "HEDOCY22XXX": {
+   "address": "Andrea Kariolou 38",
+   "city": "Agios Athanasios",
+   "country": "CY",
+   "lei": "5299007WAAJHEDAN4B36",
+   "name": "ALTERY EU LTD"
+  },
+  "HFICCY2NXXX": {
+   "address": "2 CORNER PRODROMOU",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800HYE2VYP5WKFI43",
+   "name": "HOUSING FINANCE CORPORATION"
+  },
+  "HRCPCY2NXXX": {
+   "address": "Prespas 2, 4th floor, flat 4, office 405, Agioi Omologites",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "529900IXC1MHBCGKD089",
+   "name": "HELLEN'S ROCK CAPITAL LTD"
+  },
+  "ICCYCY21XXX": {
+   "address": "ARCH. MAKARIOS III, 224,",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "253400HYQQDWMEBWCW75",
+   "name": "ICFI (CYPRUS) LIMITED"
+  },
+  "IFIYCYN1XXX": {
+   "address": "ST. GEORGE’S BUILDING, 12, AGION PANTON STREET",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800TX8ZB391LJX140",
+   "name": "IFC INVESTMENTS CYPRUS LTD"
+  },
+  "IPSLCY22XXX": {
+   "address": "Athalassas Ave 62",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "254900NS3R62OYIDKU37",
+   "name": "IPS SOLUTIONS LTD"
+  },
+  "ISEMCY22XXX": {
+   "address": "1 MAKRASYKAS",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800NGHVYL5PFZI692",
+   "name": "XRYMA PLC"
+  },
+  "ITRACY2LXXX": {
+   "address": "Αμαθούντος, 60",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "984500F776NEBD7D6538",
+   "name": "INTRACLEAR LIMITED"
+  },
+  "IVEMCY21XXX": {
+   "address": "9TH FLOOR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "F68F5WN6OGTEHIP5ZT82",
+   "name": "SIB (CYPRUS) LIMITED"
+  },
+  "JCCPCY2NXXX": {
+   "address": "Σταδίου, 1",
+   "city": "Νήσου",
+   "country": "CY",
+   "lei": "5493004UL7QITGOF5F14",
+   "name": "JCC PAYMENT SYSTEMS LIMITED"
+  },
+  "JKBACY2LXXX": {
+   "address": "319, 28th October Street",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "254900XKONY0DL2GRJ27",
+   "name": "JORDAN KUWAIT BANK PLC"
+  },
+  "JONBCY2IXXX": {
+   "address": "2ND FLOOR",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300TGUOUK4B24S925",
+   "name": "JORDAN AHLI BANK"
+  },
+  "JUSNCY21XXX": {
+   "address": "SPYROU KYPRIANOU, 78",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "52990029TKC9LBIJWM35",
+   "name": "J2T SERVICES LTD"
+  },
+  "KOERCY22XXX": {
+   "address": "28 Οκτωβρίου, 359",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "98450052JHC8DE54E576",
+   "name": "KORONAPAY EUROPE LIMITED"
+  },
+  "LCCOCY21XXX": {
+   "address": "Akropoleos 59-61, SAVVIDES CENTR",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700W5W1C3WEST2P50",
+   "name": "LCE COMPANY LIMITED"
+  },
+  "LEDTCY21XXX": {
+   "address": "VASILEOS KONSTANTINOU, 9",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "2138006BN642M7T45776",
+   "name": "LEDBETTER LIMITED"
+  },
+  "LWAMCY22XXX": {
+   "address": "Fotis Pitta, 4",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "2549007QIL2OWTYKJ816",
+   "name": "LUNA WEALTH ASSET MANAGEMENT LTD"
+  },
+  "MEDLCY21XXX": {
+   "address": "BANKMED CENTER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "21380033UO9CD6G1C848",
+   "name": "بنك البحر المتوسط ش.م.ل"
+  },
+  "MEIPCY22XXX": {
+   "address": "Arch. Makarios III, 256",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "21380073P7J4PAD91E29",
+   "name": "EMKAP Ltd"
+  },
+  "MESFCY21XXX": {
+   "address": "42-44 GRIVA DIGENI",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800Z38J623HQWC228",
+   "name": "MEGA EQUITY SECURITIES & FINANCIAL SERVICES PUBLIC LTD"
+  },
+  "MGFSCY21XXX": {
+   "address": "2ND FLOOR",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300UBFGH3FCI88T50",
+   "name": "M.G.T.M. FINANCIAL SERVICES LIMITED"
+  },
+  "MGLWCY22XXX": {
+   "address": "AGIA FYLAXEOS & ARCH. MAKARIOS III, 71",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800ZFZCDD5RS28U68",
+   "name": "GLAUR LTD"
+  },
+  "MNGTCY2NXXX": {
+   "address": "Καυκάσου, 9",
+   "city": "Αγλαντζιά",
+   "country": "CY",
+   "lei": "984500C98ZD3A9O6CE76",
+   "name": "MONEYGATE SOLUTIONS LIMITED"
+  },
+  "MOODCY21XXX": {
+   "address": "10TH FLOOR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "549300V4LCOYCMNUVR81",
+   "name": "MOODY'S INVESTORS SERVICE CYPRUS LIMITED"
+  },
+  "NEIECY21XXX": {
+   "address": "Klimentos, 41-43 KLIMENTOS TOWER, 2nd floor, Flat/Office 23",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700E9AW6PMN1UJ502",
+   "name": "NEEVAS INVESTMENT LIMITED"
+  },
+  "NICYCY21XXX": {
+   "address": "PROMACHON ELEFTHERIAS, 19",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800Z6ZVP4TNER8851",
+   "name": "RONIN EUROPE LIMITED"
+  },
+  "NIFHCY21XXX": {
+   "address": "Αρχ. Μακαρίου ΙΙΙ, 256",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "549300527NQQ1CU37T58",
+   "name": "NBI INVESTMENTS LIMITED"
+  },
+  "NUVECY22XXX": {
+   "address": "Καυκάσου, 9, TREPPIDES TOWER, Όροφος 3, Διαμ/Γραφείο 301",
+   "city": "Λευκωσία",
+   "country": "CY",
+   "lei": "98450092FC6781F74S30",
+   "name": "NUVEI LIMITED"
+  },
+  "OMFVCY2NXXX": {
+   "address": "2 TROODOUS STREET",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "5493008DFOLNJ0YC6U22",
+   "name": "OMEGA FUNDS INVESTMENT LIMITED"
+  },
+  "ONPCCY21XXX": {
+   "address": "PRODROMOU 75",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800GB4UKF8L5HSB60",
+   "name": "ONE PLUS CAPITAL LIMITED"
+  },
+  "ORNGCY22XXX": {
+   "address": "Gladstonos 116 M Kyprianou House 3 4th Floor",
+   "city": "Limmasol",
+   "country": "CY",
+   "lei": "894500BUC8M2V2OSQD19",
+   "name": "La Orange CY Limited"
+  },
+  "OROACY2LXXX": {
+   "address": "23 AGIAS PARASKEYIS STR",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "21380097NK4EDWWPMZ33",
+   "name": "ORO PAY LTD"
+  },
+  "OTBRCY21XXX": {
+   "address": "28TH OCTOBER STREET, 261",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800QR8JQHFI5BLV92",
+   "name": "OTKRITIE BROKER LTD"
+  },
+  "OTFCCY21XXX": {
+   "address": "MILLIOS BUILDING",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300186QXM3QH30R53",
+   "name": "OTKRITIE CAPITAL LIMITED"
+  },
+  "PBANCY2NXXX": {
+   "address": "вулиця Грушевського, будинок, 1д",
+   "city": "Київ",
+   "country": "UA",
+   "lei": "8945005WHA3OZKWIGJ69",
+   "name": "АКЦІОНЕРНЕ ТОВАРИСТВО КОМЕРЦІЙНИЙ БАНК \"ПРИВАТБАНК\""
+  },
+  "PRCKCY21XXX": {
+   "address": "57 SPYROU KYPRIANOU, OFFICE 102",
+   "city": "LARNACA",
+   "country": "CY",
+   "lei": "213800AXCQ9J9EVHNP33",
+   "name": "PROCHOICE CHRIMATISTIRIAKI LIMITED"
+  },
+  "PRFECY2NXXX": {
+   "address": "27 PINDAROU STREET",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800IFF5ECE7XKUG07",
+   "name": "SIBILLA SOLUTIONS LIMITED"
+  },
+  "RAMCCY21XXX": {
+   "address": "ANNIS KOMNINIS 29A",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "2138004UADE7XZYOY375",
+   "name": "REGENCY ASSET MANAGEMENT (CYPRUS) LIMITED"
+  },
+  "RCBLCY2IXXX": {
+   "address": "Amathountos 2",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "253400EBCBBVB9TUHN50",
+   "name": "FINSTELLA LTD"
+  },
+  "RCSOCY21XXX": {
+   "address": "AIOLOU & PANAGIOTI DIOMIDOU, 9, KATHOLIKI",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "2138009GKOGCFS4USD64",
+   "name": "EIGHTCAP EU LTD"
+  },
+  "RESPCY2NXXX": {
+   "address": "Αρχ. Μακαρίου ΙΙΙ, 2-4",
+   "city": "Λευκωσία",
+   "country": "CY",
+   "lei": "IK9CLH4U15AXJVV22968",
+   "name": "RENAISSANCE SECURITIES (CYPRUS) LIMITED"
+  },
+  "RINCCY21XXX": {
+   "address": "SPYROS KYPRIANOU, 65",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800IT3UAQF6QX5G11",
+   "name": "RESERVE INVEST (CYPRUS) LIMITED"
+  },
+  "RMHLCY21XXX": {
+   "address": "Arch. Makarios III, 2-4",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "213800O745YAU8XJDM35",
+   "name": "RMG HOLDING LIMITED"
+  },
+  "RNINCY2NXXX": {
+   "address": "PROMACHON ELEFTHERIAS, 19",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800Z6ZVP4TNER8851",
+   "name": "RONIN EUROPE LIMITED"
+  },
+  "SBAACY2IXXX": {
+   "address": "JOHN KENNEDY STREET",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "213800X5TSY4F7M3X732",
+   "name": "BANQUE SBA - CYPRUS BRANCH"
+  },
+  "SEPMCY2NXXX": {
+   "address": "29 STASIKRATOUS STREET",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800K38VRJZ5UZYP24",
+   "name": "SEPAGA E.M.I. LIMITED"
+  },
+  "SFCECY2LXXX": {
+   "address": "Georgiou Karaiskaki, 17",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "21380027LW8AF6I1WA03",
+   "name": "ROEMER CAPITAL (EUROPE) LIMITED"
+  },
+  "SKNNCYN2XXX": {
+   "address": "Arch. Makariou III, 226",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "529900N2EEOJ4L0LGK53",
+   "name": "SKANESTAS INVESTMENTS LIMITED"
+  },
+  "SOGECY2NXXX": {
+   "address": "DIGENI AKRITA 88 & KYPRANOROS 36",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800P1P13ABO5R9V78",
+   "name": "SOCIETE GENERALE BANK - CYPRUS LIMITED"
+  },
+  "SOLPCY22XXX": {
+   "address": "Φώτη Πίττα, 4",
+   "city": "Λευκωσία",
+   "country": "CY",
+   "lei": "984500BE1ACTF3C9E738",
+   "name": "SOLID PROCESSING LIMITED"
+  },
+  "SONSCY21XXX": {
+   "address": "ARCH. MAKARIOS III, 284,",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "529900EJSGRJX0XM9A06",
+   "name": "SOLID FINANCIAL SERVICES LIMITED"
+  },
+  "SSFVCY21XXX": {
+   "address": "6, Theotoki Street",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "2138006N88Y57SVJYT49",
+   "name": "SHARELINK SECURITIES AND FINANCIAL SERVICES LIMITED"
+  },
+  "STHDCY21XXX": {
+   "address": "41-43 Klimentos Street, KLIMENTOS TOWER, 2nd floor, Flat/Office 23",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700TVKOZ3F8IDU270",
+   "name": "STOMARLI HOLDINGS LIMITED"
+  },
+  "SUEICY2NXXX": {
+   "address": "Kyriakou Matsi, 18",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "2138007T3HU9R2V9SY68",
+   "name": "SURESWIPE E.M.I. PLC"
+  },
+  "SXFECY2NXXX": {
+   "address": "Χείλωνος, 2Α",
+   "city": "Λευκωσία",
+   "country": "CY",
+   "lei": "5493000TJZHQRMOTYW79",
+   "name": "STONEX EUROPE LTD"
+  },
+  "TEICCYN1XXX": {
+   "address": "HESPERIDON, 5",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "5493004XYMPINHKGCM47",
+   "name": "TOP MARKETS SOLUTIONS LTD"
+  },
+  "TFIMCY2NXXX": {
+   "address": "PINDAROU 27",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800QIJ8Y2MDAGUE12",
+   "name": "TFI ECOMMPAY LTD"
+  },
+  "TRRTCY21XXX": {
+   "address": "Ανδρέα Ζάππα, 1",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "549300LQBRSSUQ58GO21",
+   "name": "WISDOMPOINT CAPITAL LTD"
+  },
+  "UCAMCY21XXX": {
+   "address": "AFENTRIKAS, 3",
+   "city": "LARNACA",
+   "country": "CY",
+   "lei": "549300O0NX3OWMAZEH79",
+   "name": "AMADEUS ASSET MANAGEMENT LTD"
+  },
+  "UPINCY21XXX": {
+   "address": "Akropoleos 59-61, SAVVIDES CN102",
+   "city": "Nicosia",
+   "country": "CY",
+   "lei": "315700V18L1DVBIMSL83",
+   "name": "UPRECHT INVESTMENT LIMITED"
+  },
+  "VEITCY21XXX": {
+   "address": "KENNEDY, 23",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800HFBG8GID98ID84",
+   "name": "VELES INTERNATIONAL LIMITED"
+  },
+  "VPAYCY21XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WIBOCY21XXX": {
+   "address": "SPYROU KYPRIANOU, 53,",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300EHBLIJBZZ1VK55",
+   "name": "WB TRADE EU LTD"
+  },
+  "WWFICY2LXXX": {
+   "address": "Arch. Makarios III & Markos Drakos, 66-68",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "254900Y6DFIZ8ZX7WY93",
+   "name": "Wise Wolves Finance Ltd"
+  },
+  "WWPICY2LXXX": {
+   "address": "Archiepiskopou Makariou III, 66-68",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "254900C4R2PEYJ84S434",
+   "name": "WISE WOLVES PAYMENT INSTITUTION LIMITED"
+  },
+  "XCYSCY2NXXX": {
+   "address": "P.O.BOX 25427",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800U9YG19GFXT3S09",
+   "name": "CYPRUS STOCK EXCHANGE"
+  },
+  "ZESUCY21XXX": {
+   "address": "GRIGORI AFXENTIOU, 13-15",
+   "city": "LIMASSOL",
+   "country": "CY",
+   "lei": "549300OBDWYLEP2V5I94",
+   "name": "MIND MONEY LIMITED"
+  },
+  "ZOLTCY22XXX": {
+   "address": "Arch. Makariou III, 213B",
+   "city": "Limassol",
+   "country": "CY",
+   "lei": "254900HYMV53B4ZNF821",
+   "name": "ZOLVAT LTD"
+  }
+ },
+ "country": "CY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

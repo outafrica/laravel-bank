@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "AFRISNDAXXX": {
+   "address": "IMMEUBLE ELAN ROUTE DE NGOR ZONE 12",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "213800616HA2JM8RMK31",
+   "name": "BANK OF AFRICA SENEGAL"
+  },
+  "BCAOSNDAXXX": {
+   "address": "AVENUE ABDOULAYE FADIGA",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "549300JRFTHOLH9YTE16",
+   "name": "BANQUE CENTRALE DES ETATS DE L'AFRIQUE DE L'OUEST"
+  },
+  "BDKRSNDAXXX": {
+   "address": "7 AVENUE LEOPOLD SÉDAR SENGHOR",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "5493005TEEMDRLBB2B12",
+   "name": "AFRIKA BANQUE SENEGAL"
+  },
+  "CDCDSNDAXXX": {
+   "address": "56 RUE DE LILLE",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500Q2PFTTP0Y5QL44",
+   "name": "CAISSE DES DEPOTS ET CONSIGNATIONS"
+  },
+  "CITISNDAXXX": {
+   "address": "Immeuble Sdih, 2 Place De L'independance",
+   "city": "Dakar",
+   "country": "SN",
+   "lei": "5493004OQLIOSZL7YK83",
+   "name": "CITIBANK SENEGAL"
+  },
+  "CORISNDAXXX": {
+   "address": "26 JEAN JAURES X ANDRE PEYTAVIN BUILDING PROVIDENT INSURANCE",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "549300ZGI0C17QQCQ672",
+   "name": "CORIS BANK INTERNATIONAL SENEGAL SA"
+  },
+  "ECOCSNDAXXX": {
+   "address": "KM 5 Avenue, Cheikh Anta Diop",
+   "city": "Dakar",
+   "country": "SN",
+   "lei": "254900UWAQITJGEUP745",
+   "name": "ECOBANK SENEGAL"
+  },
+  "ISSNSNDAXXX": {
+   "address": "COMMUNE DE NGOR, ALMADIES ZONE 12",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "5493006SU0NXBW2FTR28",
+   "name": "BANQUE ISLAMIQUE DU SENEGAL"
+  },
+  "ORBKSNDAXXX": {
+   "address": "40 JEAN JAURES AVENUE",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "254900KIJVZ4U7DTDL80",
+   "name": "ORABANK COTE D'IVOIRE"
+  },
+  "SGSNSNDAXXX": {
+   "address": "19, AVENUE LÉOPOLD SÉDAR SENGHOR",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "549300E8WORQKLLYCM62",
+   "name": "SOCIETE GENERALE DE BANQUES AU SENEGAL (SGBS)"
+  },
+  "SUNUSNDXXXX": {
+   "address": "2, AVENUE DU PRÉSIDENT LÉOPOLD SÉDAR SENGHOR",
+   "city": "DAKAR",
+   "country": "SN",
+   "lei": "2138004GV27BUAY7O765",
+   "name": "SUNU BANK SÉNÉGAL"
+  }
+ },
+ "country": "SN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

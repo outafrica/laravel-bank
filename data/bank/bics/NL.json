@@ -1,0 +1,2576 @@
+{
+ "bics": {
+  "AAEMNL21XXX": {
+   "address": "Jachthavenweg 111",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500604XSTP9D0NU75",
+   "name": "Anthos Fund & Asset Management B.V."
+  },
+  "AALBNL22XXX": {
+   "address": "Stadsplateau 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "549300EMP9DT6Q35HZ31",
+   "name": "Aalberts N.V."
+  },
+  "ABNANL2AXXX": {
+   "address": "Gustav Mahlerlaan 10",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "BFXS5XCH7N0Y05NIXW11",
+   "name": "ABN AMRO Bank N.V."
+  },
+  "ABNCNL2AXXX": {
+   "address": "Gustav Mahlerlaan 10",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "G8ZTNESVNKW4NN761W05",
+   "name": "ABN AMRO Clearing Bank N.V."
+  },
+  "ABPTNL2HXXX": {
+   "address": "Basisweg 10 A",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300XWC21UGFTCR876",
+   "name": "APG Asset Management N.V."
+  },
+  "ACCINL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 4",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245007R5SG7NIQU4810",
+   "name": "Accent Aigu B.V."
+  },
+  "ACDINL22XXX": {
+   "address": "Parnassusweg 793",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245000UZH70GO047N03",
+   "name": "ARCADIS N.V."
+  },
+  "ACTGNL2AXXX": {
+   "address": "Strawinskylaan 3127",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500N11LY720059605",
+   "name": "ACT Commodities Group B.V."
+  },
+  "ACTONL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 4",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500H1P1HA8IIMXG57",
+   "name": "Accent Tonique B.V."
+  },
+  "ACTXNL22XXX": {
+   "address": "Perenmarkt 15",
+   "city": "Zwaagdijk-Oost",
+   "country": "NL",
+   "lei": "7245008UIDKQX76WIG94",
+   "name": "Action Holding B.V."
+  },
+  "ADBVNL2AXXX": {
+   "address": "MUIDERSTRAAT 5/F",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300T91OYP6I7P8G39",
+   "name": "ARCOS DORADOS B.V."
+  },
+  "ADRBNL21XXX": {
+   "address": "Handelsweg 59c",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500MYCVX2USUTT915",
+   "name": "Reyersen van Buuren Vastgoedbeleggingen B.V."
+  },
+  "ADYBNL2AXXX": {
+   "address": "Simon Carmiggeltstraat 6",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500973ODKK3IFQ447",
+   "name": "Adyen N.V."
+  },
+  "AEIMNL2GXXX": {
+   "address": "SCHIPHOL BOULEVARD 223",
+   "city": "SCHIPHOL",
+   "country": "NL",
+   "lei": "5493005S591LT1RDBJ14",
+   "name": "AEGON INVESTMENT MANAGEMENT B.V."
+  },
+  "AFMONL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245004T3GVMWC5LP916",
+   "name": "AFS Interest B.V."
+  },
+  "AGBSNL21XXX": {
+   "address": "Egmonderstraat 18",
+   "city": "Alkmaar",
+   "country": "NL",
+   "lei": "724500XHTFKRX9P8G332",
+   "name": "Agrigento Bassa B.V."
+  },
+  "AGIUNL22XXX": {
+   "address": "Landgoedlaan 20",
+   "city": "Apeldoorn",
+   "country": "NL",
+   "lei": "724500IGHWT151LMQ276",
+   "name": "Agrifirm Group B.V."
+  },
+  "AGRVNL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 4",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500VM8HP5Q7HXS489",
+   "name": "Accent Grave B.V."
+  },
+  "AHOLNL22XXX": {
+   "address": "Provincialeweg 11",
+   "city": "Zaandam",
+   "country": "NL",
+   "lei": "724500C9GNBV20UYRX36",
+   "name": "Koninklijke Ahold Delhaize N.V."
+  },
+  "AINHNL22XXX": {
+   "address": "Keizersgracht 127",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500FH0D6K3YH7TS78",
+   "name": "Airwallex (Netherlands) B.V."
+  },
+  "AINSNL22XXX": {
+   "address": "Keizersgracht 127",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500P58VMJCR42MH66",
+   "name": "Airwallex Netherlands Stichting"
+  },
+  "AIRBNL22XXX": {
+   "address": "MENDELWEG 30",
+   "city": "LEIDEN",
+   "country": "NL",
+   "lei": "MINO79WLOO247M1IL051",
+   "name": "AIRBUS SE"
+  },
+  "ALPPNL21XXX": {
+   "address": "Jachthavenweg 118",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500L6COLH8HRH0491",
+   "name": "AlpInvest Partners B.V."
+  },
+  "ANDLNL2AXXX": {
+   "address": "De Boelelaan 7",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500ZNT2I60RYZQI38",
+   "name": "Anadolubank Nederland N.V."
+  },
+  "ANHHNL21XXX": {
+   "address": "Jachthavenweg 111",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500Q1WOMQ3ZYWAC30",
+   "name": "Anthos Private Wealth Management B.V."
+  },
+  "AOINNL21XXX": {
+   "address": "Kloveniersburgwal 87",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500J8YXYEHP7PEQ12",
+   "name": "All Options International B.V."
+  },
+  "ARBNNL22XXX": {
+   "address": "Spoorlaan 298",
+   "city": "Tilburg",
+   "country": "NL",
+   "lei": "724500AH42V5X8BCPE49",
+   "name": "Achmea Bank N.V."
+  },
+  "ARSNNL21XXX": {
+   "address": "Stadionstraat 2",
+   "city": "Breda",
+   "country": "NL",
+   "lei": "7245008JIW5C41HOYW12",
+   "name": "Argenta Spaarbank NV"
+  },
+  "ASIXNL2AXXX": {
+   "address": "Taurusavenue 165",
+   "city": "Hoofddorp",
+   "country": "NL",
+   "lei": "724500COSXUVV1FY0670",
+   "name": "ASICS Europe B.V."
+  },
+  "ATTTNL22XXX": {
+   "address": "Strawinskylaan 1647 Tower Seven",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2549004Y7HQJ66YN4B74",
+   "name": "AFT EU B.V."
+  },
+  "BARCNL22XXX": {
+   "address": "GUSTAV MAHLERLAAN 36",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800WCTUNZAAFKOM93",
+   "name": "BARCLAYS BANK IRELAND PLC, NETHERLANDS BRANCH"
+  },
+  "BATSNL21XXX": {
+   "address": "HANDELSWEG 53 A",
+   "city": "AMSTELVEEN",
+   "country": "NL",
+   "lei": "213800RQ3U5WMXYDTO77",
+   "name": "ROTHMANS FAR EAST B.V."
+  },
+  "BCDMNL22XXX": {
+   "address": "De Clercqstraat 55",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500KFPR7RO7E5Q907",
+   "name": "Banque Chaabi du Maroc"
+  },
+  "BCITNL2AXXX": {
+   "address": "Strawinskylaan 1041, Tower C-10th floor",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500ZM62VN7JH6K383",
+   "name": "Intesa Sanpaolo S.p.A."
+  },
+  "BCMKNL22XXX": {
+   "address": "EDUARD VAN BEINUMSTRAAT 28",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493004S3EW5FKCKDU11",
+   "name": "BARAK CAPITAL MARKET MAKING B.V."
+  },
+  "BCMTNL21XXX": {
+   "address": "Archimedeslaan 10",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "724500BQCNIJ21TMGR57",
+   "name": "ASR Vermogensbeheer N.V."
+  },
+  "BDTGNL22XXX": {
+   "address": "Kanaal Zuid 106",
+   "city": "Apeldoorn",
+   "country": "NL",
+   "lei": "724500XFMNHF1GFPYJ05",
+   "name": "BDR Thermea Group B.V."
+  },
+  "BEFANL22XXX": {
+   "address": "Trambaan 1",
+   "city": "Warmenhuizen",
+   "country": "NL",
+   "lei": "724500FML1NNCXXOEC03",
+   "name": "Bejo Treasury B.V."
+  },
+  "BEFTNL21XXX": {
+   "address": "Willemstraat 8",
+   "city": "Breda",
+   "country": "NL",
+   "lei": "724500T1EJNA00VJUI72",
+   "name": "Bustelberg B.V."
+  },
+  "BFOFNL2RXXX": {
+   "address": "RODEZAND 90",
+   "city": "ROTTERDAM",
+   "country": "NL",
+   "lei": "549300LRI77T5F28OH18",
+   "name": "UNILEVER FINANCE INTERNATIONAL B.V."
+  },
+  "BGLANL2AXXX": {
+   "address": "BASISWEG 10",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800JTHPE2LUEMTP38",
+   "name": "BA GLASS B.V."
+  },
+  "BITSNL2AXXX": {
+   "address": "Danzigerkade 23 D",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "894500WVFMR0K7RALV33",
+   "name": "Yoursafe B.V."
+  },
+  "BKCHNL2RXXX": {
+   "address": "Coolsingel 63",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "7245004M6ES2WX8EMJ74",
+   "name": "Bank of China (Europe) S.A. Rotterdam Branch"
+  },
+  "BMEUNL21XXX": {
+   "address": "Johan Huizingalaan 183",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "254900G8EXJKO7K1LI15",
+   "name": "BMCE Euroservices SA - Nederland"
+  },
+  "BNAONL21XXX": {
+   "address": "C/O OBAM INVESTMENT MANAGEMENT B.V.",
+   "city": "SCHIPHOL",
+   "country": "NL",
+   "lei": "21380032DOSHV6AFSI63",
+   "name": "OBAM N.V."
+  },
+  "BNDANL2AXXX": {
+   "address": "Hoogoorddreef 15",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500M1ZIQZJC3F2D30",
+   "name": "Brand New Day Bank N.V."
+  },
+  "BNGHNL2GXXX": {
+   "address": "Bordewijklaan 18",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "529900GGYMNGRQTDOO93",
+   "name": "BNG Bank N.V."
+  },
+  "BNPANL2AXXX": {
+   "address": "Parnassusweg 789",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500FKD8I3413UNM96",
+   "name": "BNP PARIBAS S.A."
+  },
+  "BNYMNL22XXX": {
+   "address": "ATRIUM, 4TH FLOOR, SOUTH TOWER",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "2138001Y512RXGN3R994",
+   "name": "THE BANK OF NEW YORK MELLON SA/NV – AMSTERDAM BRANCH"
+  },
+  "BOFANLNXXXX": {
+   "address": "Amstelplein 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245006GASZ42HSMP458",
+   "name": "Bank of America Europe Designated Activity Company"
+  },
+  "BOFSNL2AXXX": {
+   "address": "KARL-LIEBKNECHT-STRAßE 5",
+   "city": "BERLIN",
+   "country": "DE",
+   "lei": "2138001WO21Z3B8Y8K20",
+   "name": "LLOYDS BANK GMBH"
+  },
+  "BOKANL22XXX": {
+   "address": "Rosmolenweg 20",
+   "city": "Papendrecht",
+   "country": "NL",
+   "lei": "724500W1FESNTNY5DL70",
+   "name": "Koninklijke Boskalis B.V."
+  },
+  "BOOKNL2AXXX": {
+   "address": "Oosterdokskade 163",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009ZP4X4SZC79G88",
+   "name": "Booking.com B.V."
+  },
+  "BORHNL21XXX": {
+   "address": "Herengracht 201",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500SEAWTN14VP1E43",
+   "name": "Paerel Investment B.V."
+  },
+  "BOTKNL2XXXX": {
+   "address": "Strawinskylaan 1887",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500Q03K04L0479N30",
+   "name": "MUFG Bank (Europe) N.V."
+  },
+  "BOVRNL22XXX": {
+   "address": "Dr. Nolenslaan 140",
+   "city": "Sittard",
+   "country": "NL",
+   "lei": "724500GF7R7HN4J1ZZ03",
+   "name": "Boels Verhuur B.V."
+  },
+  "BOWRNL21XXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "724500MQU74J6YMJI362",
+   "name": "Bouwfonds Investment Management B.V."
+  },
+  "BPAINL21XXX": {
+   "address": "Parnassusweg 789",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009UXRIGIRYOBR48",
+   "name": "BNP Paribas Issuance B.V."
+  },
+  "BPTNNL22XXX": {
+   "address": "Parnassusweg 789",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500GGG02XVB97E680",
+   "name": "BNP PARIBAS ASSET MANAGEMENT Europe SAS"
+  },
+  "BPUINL21XXX": {
+   "address": "PARNASSUSWEG 789",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800QR1BLUTLQGPF83",
+   "name": "BNP PARIBAS FUND III N.V."
+  },
+  "BPVLNL21XXX": {
+   "address": "Akerstraat 92",
+   "city": "Heerlen",
+   "country": "NL",
+   "lei": "ECUNPD9TC7ARPR4G0150",
+   "name": "Stichting Bedrijfstakpensioenfonds voor de Groothandel in Vlakglas, de Groothandel in Verf, het Glasbewerkings- en het Glazeniersbedrijf"
+  },
+  "BSCHNL2AXXX": {
+   "address": "Gustav Mahlerplein 25B",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245000NHIQTPK869X55",
+   "name": "Banco Santander S.A."
+  },
+  "BSINNL22XXX": {
+   "address": "Rondeboslaan 35",
+   "city": "Farmsum",
+   "country": "NL",
+   "lei": "724500OVRHQO9VY0AM28",
+   "name": "B & S International B.V."
+  },
+  "BUKKNL22XXX": {
+   "address": "Zonnebaan 9",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "7245008F10KM2UTPVD13",
+   "name": "Buckaroo B.V."
+  },
+  "BUNQNL2AXXX": {
+   "address": "Basisweg 32",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245002ZUXNOEJ0QPZ44",
+   "name": "bunq B.V."
+  },
+  "BUXBNL22XXX": {
+   "address": "Sarphatistraat 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500ULVPQTXLOC7031",
+   "name": "BUX B.V."
+  },
+  "CARDNL2AXXX": {
+   "address": "Γεωργίου Γρίβα Διγενή, 125",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "213800BBR4OZKCP8GC80",
+   "name": "UNLIMIT EU LTD"
+  },
+  "CBIDNL2RXXX": {
+   "address": "Willem Barentszstraat 11",
+   "city": "Rotterdam-Albrandswaard",
+   "country": "NL",
+   "lei": "724500II9NDS8SR6SU27",
+   "name": "Customs BidCo B.V."
+  },
+  "CBSXNL2AXXX": {
+   "address": "De entree 15",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500C2X9H7UPD8IK74",
+   "name": "Financial Transaction Services B.V."
+  },
+  "CCBVNL2AXXX": {
+   "address": "MR. TREUBLAAN 7",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "7245009VSZ0ZSVDGP754",
+   "name": "CURRENCYCLOUD B.V."
+  },
+  "CCHBNL2AXXX": {
+   "address": "Radarweg 60",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300BXVNOCYQ83FU09",
+   "name": "Coca-Cola HBC Finance B.V."
+  },
+  "CEERNL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 120",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500RXWPFZ7TDRJV80",
+   "name": "Caerus II B.V."
+  },
+  "CELNNL21XXX": {
+   "address": "Overschiestraat 63-4",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "254900G4OFBFI6OHZP87",
+   "name": "Cervus Capital Partners N.V."
+  },
+  "CENCNL21XXX": {
+   "address": "Herengracht 124 128",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245007XP5HEJP4VT767",
+   "name": "Centercross B.V."
+  },
+  "CEPANL2AXXX": {
+   "address": "612 RUE DE LA CHAUDE RIVIERE",
+   "city": "LILLE",
+   "country": "FR",
+   "lei": "969500GIUTUIEDJHFL17",
+   "name": "CAISSE D'EPARGNE ET DE PREVOYANCE HAUTS DE FRANCE"
+  },
+  "CEVONL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500MHZV32LZ42AS90",
+   "name": "Cebulon V.O.F."
+  },
+  "CGGVNL2AXXX": {
+   "address": "Zaag 2",
+   "city": "Krimpen aan de Lek",
+   "country": "NL",
+   "lei": "724500WSMFPCTJ489144",
+   "name": "CGG Holding B.V."
+  },
+  "CHASNL2XXXX": {
+   "address": "Strawinskylaan 857, WTC Tower Ten - Level 8",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "9845002D847IEA060A10",
+   "name": "J.P. Morgan SE Amsterdam Branch"
+  },
+  "CITCNL2AXXX": {
+   "address": "LA GUARDIAWEG 58",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300SGF4BS54YG8M65",
+   "name": "CITCO BANK NEDERLAND N.V."
+  },
+  "CITINL2XXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CLRBNL2AXXX": {
+   "address": "Stadhouderskade 85",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500EAW1MTCM9M1X68",
+   "name": "ClearBank Europe N.V."
+  },
+  "CLSANLB1XXX": {
+   "address": "STRAWINSKYLAAN 729",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800DPWK1AXSAJZM30",
+   "name": "CITIC SECURITIES EUROPE B.V."
+  },
+  "CLVHNL2AXXX": {
+   "address": "Eduard van Beinumstraat 28",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2549009K95DS91UMHT41",
+   "name": "M. Couto Alves Holding B.V."
+  },
+  "COBANL2XXXX": {
+   "address": "Claude Debussylaan 24",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "529900CGCQBN8APD0X29",
+   "name": "Commerzbank AG Benelux Branch"
+  },
+  "COVHNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "5493001Q2AMGCA7C4Y79",
+   "name": "CONVERSE NETHERLANDS B.V."
+  },
+  "COXHNL22XXX": {
+   "address": "Prof. W. H. Keesomlaan 5",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "894500XY85XHLVCTX352",
+   "name": "Corex Holding BV"
+  },
+  "CPAINL21XXX": {
+   "address": "Cornelis Krusemanstraat 50 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245005HQXFZ8AEMQ423",
+   "name": "RV Capital B.V."
+  },
+  "CPTNNL21XXX": {
+   "address": "Keizersgracht 534",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245003KABYX7ZTSTW42",
+   "name": "Captin B.V."
+  },
+  "CRBDNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500ZDWE2TGAUMQJ15",
+   "name": "Criterion Arbitrage and Trading B.V."
+  },
+  "CRGINL21XXX": {
+   "address": "KALF17",
+   "city": "ZAANSTAD",
+   "country": "NL",
+   "lei": "60JPPD3G1GUIPIJAI202",
+   "name": "CARGILL B.V."
+  },
+  "CRKRNL2RXXX": {
+   "address": "Weena 690",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500M76LX58E3PW491",
+   "name": "Cardano Risk Management B.V."
+  },
+  "CRNINL21XXX": {
+   "address": "Herengracht 124",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245006GIS8M96NOVI66",
+   "name": "Cross Options International XI B.V."
+  },
+  "CTBANL2AXXX": {
+   "address": "Gustav Mahlerlaan 352",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500AAT1DK36059L16",
+   "name": "Commonwealth Bank of Australia (Europe) N.V."
+  },
+  "CUPNNL22XXX": {
+   "address": "Obrechtstraat 43H",
+   "city": "Oss",
+   "country": "NL",
+   "lei": "724500MD983J6IL9AF50",
+   "name": "CURO Payments B.V."
+  },
+  "DAIXNL2XXXX": {
+   "address": "Ravenswade 4",
+   "city": "Nieuwegein",
+   "country": "NL",
+   "lei": "529900RUGCXMPEENHQ31",
+   "name": "Mercedes-Benz International Finance B.V."
+  },
+  "DALINL22XXX": {
+   "address": "N.C.B.-weg 10",
+   "city": "Best",
+   "country": "NL",
+   "lei": "724500L6H2FUV5RUF360",
+   "name": "Darling Ingredients International Holding B.V."
+  },
+  "DCOMNL21XXX": {
+   "address": "Herengracht 473",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500WUAUAM33EGHX20",
+   "name": "B.A. Van Doorn & Comp. B.V."
+  },
+  "DEBCNL21XXX": {
+   "address": "BEURSPLEIN 5 PO BOX 5",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300C4C5KUGLLS7L23",
+   "name": "DEEP BLUE CAPITAL B.V."
+  },
+  "DELENL22XXX": {
+   "address": "Gerrit van der Veenstraat 9",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500YSOB5DV93M6T52",
+   "name": "Delen Private Bank"
+  },
+  "DEUTNL2AXXX": {
+   "address": "De entree 195",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500G414AWQVQ8WV64",
+   "name": "Deutsche Bank AG, Amsterdam Branch"
+  },
+  "DEVRNL21XXX": {
+   "address": "H.J.E. Wenckebachweg 252",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500PIOVWPGRWCLC89",
+   "name": "Auréus Group B.V."
+  },
+  "DHBNNL2RXXX": {
+   "address": "Weena 780",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "549300MI5UQ6RJI14N25",
+   "name": "DHB Bank N.V."
+  },
+  "DIFMNL2AXXX": {
+   "address": "Schiphol Boulevard 269",
+   "city": "Schiphol",
+   "country": "NL",
+   "lei": "724500U5UC8JDZOJZS93",
+   "name": "DIF Management B.V."
+  },
+  "DLLINL2EXXX": {
+   "address": "Vestdijk 51",
+   "city": "Eindhoven",
+   "country": "NL",
+   "lei": "635400JLGKETPVVGPW53",
+   "name": "De Lage Landen International B.V."
+  },
+  "DNIBNL2GXXX": {
+   "address": "Carnegieplein 4",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "B64D6Y3LBJS4ANNPCU93",
+   "name": "NIBC Bank N.V."
+  },
+  "DREDNL21XXX": {
+   "address": "LOCATELLIKADE 1 FLOOR 7",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300YBTKT1BZDUG027",
+   "name": "DRW EUROPE DERIVATIVES B.V."
+  },
+  "DREUNL21XXX": {
+   "address": "LOCATELLIKADE 1",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493005Q760M4WJ8ZP07",
+   "name": "DRW EUROPE B.V."
+  },
+  "DVERNL21XXX": {
+   "address": "Nesland 1V",
+   "city": "Weesp",
+   "country": "NL",
+   "lei": "72450061PRWF1SP2Z104",
+   "name": "Stroeve & Lemberger Vermogensbeheer N.V."
+  },
+  "EBPBNL22XXX": {
+   "address": "Claude Debussylaan 26",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500VCZXI05DIMWT36",
+   "name": "Ebury Partners Belgium NV"
+  },
+  "EBURNL21XXX": {
+   "address": "THIRD FLOOR 80-100 VICTORIA STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800URRQ4HTSWKXZ41",
+   "name": "EBURY PARTNERS UK LIMITED"
+  },
+  "EEEDNL21XXX": {
+   "address": "HOOGOORDDREEF 5",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300CZW488L20NT866",
+   "name": "ICE ENDEX MARKETS B.V."
+  },
+  "EFGFNL2AXXX": {
+   "address": "Gustav Mahlerplein 66 A ITO Tower",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2549008UP5LW6G3XIW43",
+   "name": "Leonteq Securities AG (Amsterdam Branch)"
+  },
+  "EFNUNL21XXX": {
+   "address": "Houtweg 53",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500R90K2IZI5PKS82",
+   "name": "Effectenkantoor Nieuwe Uitleg B.V."
+  },
+  "EGFINL2RXXX": {
+   "address": "EDUARD VAN BEINUMSTRAAT 18",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300KWWHBDT5QFY692",
+   "name": "EKATERRA GROUP FINANCE B.V."
+  },
+  "EMCFNL2AXXX": {
+   "address": "Gustav Mahlerplein 77",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500937F740MHCX307",
+   "name": "Cboe Clear Europe N.V."
+  },
+  "ENELNL2AXXX": {
+   "address": "HERENGRACHT 471",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "0YQH6LCEF474UTUV4B96",
+   "name": "ENEL FINANCE INTERNATIONAL N.V."
+  },
+  "ENISNL2GXXX": {
+   "address": "Prinses Beatrixlaan 5",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "5493000R1UTEFGR3ML42",
+   "name": "Eni Energy Netherlands B.V."
+  },
+  "EPSENL2AXXX": {
+   "address": "Hoogoorddreef 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500TNHNOIK0H4K493",
+   "name": "Epson Europe B.V."
+  },
+  "ESESNL2AXXX": {
+   "address": "HERENGRACHT 469",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300ML2KAH0XQ8B089",
+   "name": "NEDERLANDS CENTRAAL INSTITUUT VOOR GIRAAL EFFECTENVERKEER B.V."
+  },
+  "ETPWNL22XXX": {
+   "address": "PLASTICSLAAN 1",
+   "city": "BERGEN OP ZOOM",
+   "country": "NL",
+   "lei": "213800F3UJ48R4NJ9W49",
+   "name": "NEXPOINT MATERIALS B.V."
+  },
+  "EUTINL21XXX": {
+   "address": "8E VERDIEPIN",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "JI7UF5B1HLMJCTRRDK59",
+   "name": "GS EUROPEAN STRATEGIC INVESTMENT GROUP B.V."
+  },
+  "EXHLNL21XXX": {
+   "address": "Hildegard von Bingenstraat 38",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5493002ENHZ6NYET7405",
+   "name": "EXOR N.V."
+  },
+  "FALCNL2AXXX": {
+   "address": "Amstelplein 2",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009TT8HD2ZOJGM95",
+   "name": "FALCORE B.V."
+  },
+  "FAXSNL21XXX": {
+   "address": "Strawinskylaan 361",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500FQ3KWYYJPQQ828",
+   "name": "IMC Asset Management B.V."
+  },
+  "FBHLNL2AXXX": {
+   "address": "KARSPELDREEF 6 A",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "P2HWO703XN8TPXCGU747",
+   "name": "NEXENT BANK N.V."
+  },
+  "FCCSNL2AXXX": {
+   "address": "Mauritskade 63",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500CPLDJNWB9HNF31",
+   "name": "FCC Securities B.V."
+  },
+  "FCEENL21XXX": {
+   "address": "Arterial Road",
+   "city": "Basildon",
+   "country": "GB",
+   "lei": "TU5V87TL5Q0UV1EW4H93",
+   "name": "FCE BANK PLC"
+  },
+  "FCLRNL2AXXX": {
+   "address": "Mauritskade 63",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500FX4Y0701D41157",
+   "name": "Frontier Clearing Corporation B.V."
+  },
+  "FENTNL21XXX": {
+   "address": "Jachthavenweg 109E",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2138001ENWGPLH6F4Y25",
+   "name": "Columbia Threadneedle Netherlands B.V."
+  },
+  "FLOINL21XXX": {
+   "address": "Industrieweg 13A",
+   "city": "Wormerveer",
+   "country": "NL",
+   "lei": "7245000Q4DDLWDSE0Q38",
+   "name": "Florint B.V."
+  },
+  "FLORNL2AXXX": {
+   "address": "Frederiksplein 61",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5493001O36CVKPVL2D48",
+   "name": "De Nederlandsche Bank N.V."
+  },
+  "FLTRNL21XXX": {
+   "address": "JACOB BONTIUSPLAATS 9",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300CLJI9XDH12XV51",
+   "name": "FLOW TRADERS B.V."
+  },
+  "FMMANL21XXX": {
+   "address": "Nieuwstraat 5",
+   "city": "Oostburg",
+   "country": "NL",
+   "lei": "724500OILL4YC0FBRI77",
+   "name": "Fimagro B.V."
+  },
+  "FNOMNL22XXX": {
+   "address": "Jachthavenweg 109H",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245008GWLPQCA1S1726",
+   "name": "FINOM Payments B.V."
+  },
+  "FORVNL21XXX": {
+   "address": "Amerikalaan 70",
+   "city": "Maastricht-Airport",
+   "country": "NL",
+   "lei": "724500OVAUPPJDTA1817",
+   "name": "Forza Vermogensbeheer B.V."
+  },
+  "FRGPNL2AXXX": {
+   "address": "De Lairessestraat 145 A",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300572MQBOKRISO68",
+   "name": "FR Group B.V."
+  },
+  "FRNXNL2AXXX": {
+   "address": "Hessenbergweg 73",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450020LBV5FJDMJM58",
+   "name": "Franx B.V."
+  },
+  "FTSINL2UXXX": {
+   "address": "Archimedeslaan 10",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "724500BQCNIJ21TMGR57",
+   "name": "ASR Vermogensbeheer N.V."
+  },
+  "FUGRNL22XXX": {
+   "address": "Prismastraat 3",
+   "city": "Nootdorp",
+   "country": "NL",
+   "lei": "724500DSIDGBUXJ78Z60",
+   "name": "Fugro Financial Resources B.V."
+  },
+  "FVLBNL22XXX": {
+   "address": "HOOGE STEENWEG 29",
+   "city": "'S-HERTOGENBOSCH",
+   "country": "NL",
+   "lei": "724500D8WOYCL1BUCB80",
+   "name": "VAN LANSCHOT KEMPEN N.V."
+  },
+  "FXBBNL22XXX": {
+   "address": "Avenue Louise 489",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "549300CGF6CED54T4Y96",
+   "name": "IBANFIRST"
+  },
+  "FXDGNL2AXXX": {
+   "address": "Omniturm,Große Gallusstraße 16-18",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "529900MKYC1FZ83V3121",
+   "name": "flatexDEGIRO Bank SE"
+  },
+  "GETSNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500BZJ5I7ABV10H62",
+   "name": "Global Exchange Trading Services (GETS) B.V."
+  },
+  "GILLNL2AXXX": {
+   "address": "Herengracht 537",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245007E60F99KF48695",
+   "name": "Quintet Private Bank (Europe) S.A."
+  },
+  "GLOONL2AXXX": {
+   "address": "Neptunusstraat 41",
+   "city": "Hoofddorp",
+   "country": "NL",
+   "lei": "724500YFWTL1XDX28839",
+   "name": "Global Collect Services B.V."
+  },
+  "GOLDNL2AXXX": {
+   "address": "Strawinskylaan 1677, Floor 22, Tower 10",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "984500C9CE772E6AAE74",
+   "name": "Goldman Sachs Bank Europe SE, Amsterdam Branch"
+  },
+  "GROENL21XXX": {
+   "address": "Herengracht 595",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500BPEU3T7K9SVR41",
+   "name": "GroeiVermogen N.V."
+  },
+  "GTSFNL22XXX": {
+   "address": "KLOOSTERSTRAAT 6",
+   "city": "OSS",
+   "country": "NL",
+   "lei": "549300HHFZ79VGRYE473",
+   "name": "GTS FI B.V."
+  },
+  "HANDNL2AXXX": {
+   "address": "Herikerbergweg 181",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "63670009EKAJCCDLVI81",
+   "name": "Svenska Handelsbanken AB (publ) Nederland"
+  },
+  "HCHANL2AXXX": {
+   "address": "HOOGOORDDREEF 5",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "7245003TLNC4R9XFDX32",
+   "name": "ICE CLEAR NETHERLANDS B.V."
+  },
+  "HDOHNL2RXXX": {
+   "address": "BLAAK 555",
+   "city": "ROTTERDAM",
+   "country": "NL",
+   "lei": "549300XOR2688C8LK689",
+   "name": "HUNTER DOUGLAS HOLDING B.V."
+  },
+  "HENLNL21XXX": {
+   "address": "Stroombaan 16",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "549300CBLFBFLXQI7H46",
+   "name": "Hewlett-Packard Nederland B.V."
+  },
+  "HETENL22XXX": {
+   "address": "STRAWINSKYLAAN 1847",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300QITVENB22PDI67",
+   "name": "HEADLANDS TECHNOLOGIES EUROPE B.V."
+  },
+  "HIFXNL2AXXX": {
+   "address": "Rozengracht 12 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "9845006CDDT0047F3E87",
+   "name": "XE Europe B.V."
+  },
+  "HIQANL21XXX": {
+   "address": "Amstelplein 1, 9e verdieping",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5299001M6691CFX25J30",
+   "name": "flatexDEGIRO Bank Dutch Branch"
+  },
+  "HLGTNL22XXX": {
+   "address": "Keizersgracht 391 A",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "98450007BXF8A6083F77",
+   "name": "Hillgate Finance B.V."
+  },
+  "HMCFNL2LXXX": {
+   "address": "VONDELLAAN 47",
+   "city": "LEIDEN",
+   "country": "NL",
+   "lei": "549300WNCFRSOUW5C557",
+   "name": "HEEREMA MARINE CONTRACTORS FINANCE B.V."
+  },
+  "HNKNNL2AXXX": {
+   "address": "Tweede Weteringplantsoen 21",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009IC6EL3JEKMA24",
+   "name": "Heineken International B.V."
+  },
+  "HOGRNL22XXX": {
+   "address": "Amsterdamseweg 60",
+   "city": "Arnhem",
+   "country": "NL",
+   "lei": "724500K685CXX9W64N40",
+   "name": "Hoogwegt Group B.V."
+  },
+  "HSBCNL2AXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "HYPENL22XXX": {
+   "address": "Ookmeerweg 19C",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500RQ1UO1X6FAQ936",
+   "name": "hyperworkx B.V."
+  },
+  "IBAANL21XXX": {
+   "address": "De Cuserstraat 87",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500GVTJJK4ZK9MF53",
+   "name": "IBS Asset Management B.V."
+  },
+  "IBAMNL21XXX": {
+   "address": "Herengracht 537",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450043S4QURVG1FJ81",
+   "name": "InsingerGilissen Asset Management N.V."
+  },
+  "ICBCNL2AXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKNL2AXXX": {
+   "address": "Johannes Vermeerstraat 7",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450010JCLKN75E3B83",
+   "name": "Industrial and Commercial Bank of China (Europe) S.A."
+  },
+  "ICFNNL2AXXX": {
+   "address": "Koningin Wilhelminaplein 30",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500CR19MQGFWFBZ64",
+   "name": "ICL Finance B.V."
+  },
+  "ICSVNL21XXX": {
+   "address": "Wisselwerking 58",
+   "city": "Diemen",
+   "country": "NL",
+   "lei": "724500GY4BYLAXLTAN38",
+   "name": "International Card Services B.V."
+  },
+  "IIKTNL22XXX": {
+   "address": "Olof Palmestraat 1",
+   "city": "Delft",
+   "country": "NL",
+   "lei": "724500GFKQL721A58K40",
+   "name": "Inter IKEA Treasury B.V."
+  },
+  "IMCBNL21XXX": {
+   "address": "Amstelveenseweg 500",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500LW8RN89XNAC840",
+   "name": "IMC B.V."
+  },
+  "IMOPNL21XXX": {
+   "address": "Amstelveenseweg 500",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "213800A1PNS41NG89H87",
+   "name": "IMC Trading B.V."
+  },
+  "INGBNL2AXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INGJNL21XXX": {
+   "address": "SCHENKKADE 65",
+   "city": "THE HAGUE",
+   "country": "NL",
+   "lei": "U18EU85S5BE6LJPFV937",
+   "name": "ING AM INTERFINANCE SERVICES B.V."
+  },
+  "INKBNL21XXX": {
+   "address": "Laarderhoogtweg 25",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500I3HDNTSN8KR126",
+   "name": "IB Krediet B.V."
+  },
+  "INNDNL2UXXX": {
+   "address": "Eendrachtlaan 315",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "549300RQGJNZKXD4R894",
+   "name": "equensWorldline SE"
+  },
+  "ISAENL2AXXX": {
+   "address": "De entree 500",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500WKT8KJQAQJ6883",
+   "name": "CACEIS Bank, Netherlands Branch"
+  },
+  "ISBKNL2AXXX": {
+   "address": "Strawinskylaan 841",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500DYWV7N564UKR54",
+   "name": "Isbank AG / Amsterdam Branch"
+  },
+  "ITFHNL2EXXX": {
+   "address": "Kennedyplein 224",
+   "city": "Eindhoven",
+   "country": "NL",
+   "lei": "7245002O69AI0J9FD936",
+   "name": "Interfood Global B.V."
+  },
+  "ITPANL22XXX": {
+   "address": "Fonteinkruid 4",
+   "city": "Woudenberg",
+   "country": "NL",
+   "lei": "724500LHRPMMT817SG55",
+   "name": "Intersolve Payments B.V."
+  },
+  "JASNNL21XXX": {
+   "address": "Strawinskylaan 1657",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300AE0DWETJDYFB29",
+   "name": "JANE STREET NETHERLANDS B.V."
+  },
+  "JBBRNL21XXX": {
+   "address": "112 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "9695005EOZG9X8IRJD84",
+   "name": "KEPLER CHEUVREUX"
+  },
+  "JITHNL2AXXX": {
+   "address": "BELLA DONNA 4",
+   "city": "AMSTELVEEN",
+   "country": "NL",
+   "lei": "549300O8SYC11K6GP975",
+   "name": "JT INTERNATIONAL HOLDING B.V."
+  },
+  "JUGUNL2RXXX": {
+   "address": "Beursplein, 37 p/a P.O. Box 30149",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "894500A52ML2JLUOWB36",
+   "name": "JUMBO GROUP B.V."
+  },
+  "JUTENL21XXX": {
+   "address": "Claude Debussylaan 2 A,",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300HFXRW8BZRK3J17",
+   "name": "JUMP TRADING EUROPE B.V."
+  },
+  "KABANL2AXXX": {
+   "address": "Amstelplein 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5493009SXBGGW7I37Y31",
+   "name": "Yapi Kredi Bank Nederland N.V."
+  },
+  "KADTNL21XXX": {
+   "address": "Parnashofweg 53",
+   "city": "Leidschendam",
+   "country": "NL",
+   "lei": "724500PO9025H5KJ5353",
+   "name": "Kaldenbach Derivatives Trading B.V."
+  },
+  "KECANL2AXXX": {
+   "address": "BEETHOVENSTRAAT 300",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "HHG9K35P002IYX1DLM46",
+   "name": "VAN LANSCHOT KEMPEN INVESTMENT MANAGEMENT N.V."
+  },
+  "KECLNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500RQE99P791ITJ49",
+   "name": "Keijser Capital N.V."
+  },
+  "KLPSNL21XXX": {
+   "address": "Prof. E.M. Meijerslaan 1",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "72450060655OYN8U8610",
+   "name": "Blue Sky Group B.V."
+  },
+  "KMIKNL22XXX": {
+   "address": "Velperweg 76",
+   "city": "Arnhem",
+   "country": "NL",
+   "lei": "25490020S7LRC26ODV45",
+   "name": "Nouryon Chemicals International B.V."
+  },
+  "KOEXNL2AXXX": {
+   "address": "Herikerbergweg 310",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245000P3761SP1BV538",
+   "name": "KEB Hana Bank"
+  },
+  "KOPLNL2EXXX": {
+   "address": "High Tech Campus 34",
+   "city": "Eindhoven",
+   "country": "NL",
+   "lei": "H1FJE8H61JGM1JSGM897",
+   "name": "Koninklijke Philips N.V."
+  },
+  "KREDNL2XXXX": {
+   "address": "Watermanweg 92",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500JED12U9D83AR79",
+   "name": "KBC Bank NV Nederland"
+  },
+  "LABCNL21XXX": {
+   "address": "Overschiestraat 65",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500A11NIP5HCVF984",
+   "name": "Dexia Nederland B.V."
+  },
+  "LASMNL21XXX": {
+   "address": "Herengracht 286",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245004NA3QB11PQWQ89",
+   "name": "Laaken Asset Management N.V."
+  },
+  "LBTYNL2AXXX": {
+   "address": "HILDEGARD VON BINGENSTRAAT 28",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800QDGFHUU6ZEGP21",
+   "name": "SUNRISE HOLDCO V B.V."
+  },
+  "LEOPNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450077K2IJS067MF63",
+   "name": "Leopark Options B.V."
+  },
+  "LINONL2DXXX": {
+   "address": "Keerweer 42",
+   "city": "Dordrecht",
+   "country": "NL",
+   "lei": "9845003F7IGA04F08C97",
+   "name": "LINET Group SE"
+  },
+  "LIPANL21XXX": {
+   "address": "Nijverheidslaan 4P",
+   "city": "Weesp",
+   "country": "NL",
+   "lei": "7245006ZUJ6RW45NB932",
+   "name": "Van Lieshout & Partners N.V."
+  },
+  "LPLNNL2FXXX": {
+   "address": "Joan Muyskenweg 30",
+   "city": "Amsterdam-Duivendrecht",
+   "country": "NL",
+   "lei": "724500C60L930FVHS484",
+   "name": "Ayvens Bank N.V."
+  },
+  "LSOLNL2EXXX": {
+   "address": "HIGH TECH CAMPUS 48",
+   "city": "EINDHOVEN",
+   "country": "NL",
+   "lei": "54930044IT4BOBPX8C69",
+   "name": "SIGNIFY HOLDING B.V."
+  },
+  "LULENL2EXXX": {
+   "address": "EVERT VAN DE BEEKSTRAAT 1 THE BASE",
+   "city": "HAARLEMMERMEER",
+   "country": "NL",
+   "lei": "549300U26M0CHK8MRU36",
+   "name": "LUMILEDS HOLDING B.V."
+  },
+  "LYNXNL21XXX": {
+   "address": "Herengracht 527",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "54930036OH3O1SG6JC95",
+   "name": "Lynx B.V."
+  },
+  "MAKXNL21XXX": {
+   "address": "Keizersgracht 264",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5299000UUYW66L5LT560",
+   "name": "MarketAxess NL B.V."
+  },
+  "MARWNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300HNOCFVJN7H7J64",
+   "name": "Market Wizards B.V."
+  },
+  "MAVDNL22XXX": {
+   "address": "CLAUDE DEBUSSYLAAN 7",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800LFPK48IEQQW552",
+   "name": "MAKO DERIVATIVES AMSTERDAM B.V."
+  },
+  "MAXENL21XXX": {
+   "address": "Lichtfabriekplein 1",
+   "city": "Haarlem",
+   "country": "NL",
+   "lei": "724500MO0A9O7XWZFW77",
+   "name": "Index People B.V."
+  },
+  "MEYNNL22XXX": {
+   "address": "AMSTELPLEIN 1",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300RQ1D1WIE085245",
+   "name": "MERRILL LYNCH B.V."
+  },
+  "MFILNL2AXXX": {
+   "address": "Strawinskylaan 1887",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "54930050SE0SM7CM2G07",
+   "name": "MUFG Securities (Europe) N.V."
+  },
+  "MHCBNL2AXXX": {
+   "address": "Strawinskylaan 3053",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500ZSA7ZOZHUXBS53",
+   "name": "Mizuho Bank Europe N.V."
+  },
+  "MIJENL21XXX": {
+   "address": "Oude Enghweg 2",
+   "city": "Hilversum",
+   "country": "NL",
+   "lei": "7245006UF5YIP0VDOR69",
+   "name": "DMA Europe B.V."
+  },
+  "MILYNL2AXXX": {
+   "address": "Parnassusweg 723",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500H2HPSXUAS7BH79",
+   "name": "Mileway B.V."
+  },
+  "MLLENL2AXXX": {
+   "address": "Keizersgracht 126",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "98450064AC9753611E09",
+   "name": "Mollie B.V."
+  },
+  "MLLHNL2AXXX": {
+   "address": "Keizersgracht 126",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "984500DCXD39S0EBB881",
+   "name": "Mollie Holding B.V."
+  },
+  "MMXTNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500X1AMCX5YU3KG19",
+   "name": "MMX Trading B.V."
+  },
+  "MODRNL22XXX": {
+   "address": "Strawinskylaan 4117",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2138009BPIB3N98CK876",
+   "name": "MODULR FINANCE B.V."
+  },
+  "MODRNLN2XXX": {
+   "address": "Strawinskylaan 4117",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "2138002V98D1E3TINN53",
+   "name": "Stichting Custodian Modulr Finance"
+  },
+  "MOLUNL22XXX": {
+   "address": "45 Folgate Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "254900MULHNQK5FZC217",
+   "name": "3S Money Club Limited"
+  },
+  "MOSDNL21XXX": {
+   "address": "Herikerbergweg 238",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "XZYUUT6IYN31D9K77X08",
+   "name": "J.P. Morgan Structured Products B.V."
+  },
+  "MOXRNL22XXX": {
+   "address": "Plaza Pablo Ruiz Picasso 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "254900YRMOP9CT1AV626",
+   "name": "MONEX EUROPA SL"
+  },
+  "MTCANL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500LGY9DFI3QOGR89",
+   "name": "Mint Tower Capital Management B.V."
+  },
+  "NEHENL22XXX": {
+   "address": "Schenkkade 65",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "54930050LBZUR4138I72",
+   "name": "NN Re (Netherlands) N.V."
+  },
+  "NFMONL2GXXX": {
+   "address": "ANNA VAN SAKSENLAAN 71",
+   "city": "THE HAGUE",
+   "country": "NL",
+   "lei": "XTC5E2QFTEF0435JWL77",
+   "name": "NEDERLANDSE FINANCIERINGS-MAATSCHAPPIJ VOOR ONTWIKKELINGSLANDEN N.V."
+  },
+  "NIEHNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "549300KF1ZL7PZ3FNF52",
+   "name": "NIKE EUROPE HOLDING B.V."
+  },
+  "NIELNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "54930024K9SI2CFUQ629",
+   "name": "NIKE ELEVATE C.V."
+  },
+  "NIFDNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "5493000891UKI9K8G791",
+   "name": "NIKE FUNDAMENTALS C.V."
+  },
+  "NIHANL2RXXX": {
+   "address": "WEENA 505",
+   "city": "ROTTERDAM",
+   "country": "NL",
+   "lei": "724500RKMOD48AIWKD94",
+   "name": "COFCO International Netherlands B.V."
+  },
+  "NIKENL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "LDG6RF24I6N1BRNH5Z95",
+   "name": "NIKE EUROPEAN OPERATIONS NETHERLANDS B.V."
+  },
+  "NIKENL22XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "549300RKJX7E09DR4R58",
+   "name": "NIKE RETAIL B.V."
+  },
+  "NIKENL31XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "549300J5WTRUG44NX905",
+   "name": "NIKE SWIFT B.V."
+  },
+  "NIKHNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "5493000SBCDZEMT2EA39",
+   "name": "NIKE 360 HOLDING BV"
+  },
+  "NIPPNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "549300T6P6ZV3UWLRJ89",
+   "name": "NIKE SPHERE C.V."
+  },
+  "NITCNL21XXX": {
+   "address": "COLOSSEUM 1",
+   "city": "HILVERSUM",
+   "country": "NL",
+   "lei": "549300327V0JEQ12IM52",
+   "name": "NIKE TRADING COMPANY B.V."
+  },
+  "NNBANL2GXXX": {
+   "address": "Schenkkade 65",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500BICUQ0LF1AH770",
+   "name": "Nationale-Nederlanden Bank N.V."
+  },
+  "NNGRNL2GXXX": {
+   "address": "Schenkkade 65",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500OHYNDT9OY6Q215",
+   "name": "NN Group N.V."
+  },
+  "NNLMNL2RXXX": {
+   "address": "Weena 505",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500L7T6JR7V9S1O28",
+   "name": "Nationale-Nederlanden Levensverzekering Maatschappij N.V."
+  },
+  "NOCUNL2AXXX": {
+   "address": "Gustav Mahlerlaan 1216",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245003N6YDAVXGJF191",
+   "name": "Norinchukin Bank Europe N.V."
+  },
+  "NOMNNL21XXX": {
+   "address": "Amstelplein 1 Rembr.tw 19e",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300PM6JVUOVCSP852",
+   "name": "Nomura Nederland N.V."
+  },
+  "NWABNL2GXXX": {
+   "address": "ROOSEVELTPLANTSOEN 3",
+   "city": "THE HAGUE",
+   "country": "NL",
+   "lei": "JLP5FSPH9WPSHY3NIM24",
+   "name": "NEDERLANDSE WATERSCHAPSBANK N.V."
+  },
+  "NXCHNL21XXX": {
+   "address": "Brouwersgracht 77",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009JFTXEFU5GUD82",
+   "name": "Nxchange B.V."
+  },
+  "ODEFNL2VXXX": {
+   "address": "COLUMBUSWEG 33",
+   "city": "VENLO",
+   "country": "NL",
+   "lei": "549300124072OOL0CC93",
+   "name": "OFFICE DEPOT FINANCE B.V."
+  },
+  "OEWBNL21XXX": {
+   "address": "Beursplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500QCPKRLL1ZM6Y16",
+   "name": "AFS Execution Services B.V."
+  },
+  "OLXGNL2AXXX": {
+   "address": "Gustav Mahlerplein 5",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245005WLU8LU5LUXF69",
+   "name": "OLX Global B.V."
+  },
+  "ONVGNL21XXX": {
+   "address": "Nieuwe Parklaan 17",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "72450036G2PK1CR7M516",
+   "name": "Onafhankelijk Vermogensbeheer 's-Gravenhage B.V."
+  },
+  "OOHVNL21XXX": {
+   "address": "Amstelplein 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245000R5QUIJPTI7118",
+   "name": "Oolders, Heijning & Voogelaar B.V."
+  },
+  "OORDNL2RXXX": {
+   "address": "Schaardijk 211",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "7245007GYFOINHEFR098",
+   "name": "Van Oord Finance B.V."
+  },
+  "OPTVNL21XXX": {
+   "address": "Strawinskylaan 3095",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245009KRYSAYB2QCC29",
+   "name": "Optiver V.O.F."
+  },
+  "OPVENL21XXX": {
+   "address": "Johannes Vermeerstraat 14",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500GYM7W0NYDLZX11",
+   "name": "Optimix Vermogensbeheer N.V."
+  },
+  "OSCHNL2AXXX": {
+   "address": "H.J.E. Wenckebachweg 123",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500PFMCMWDUKJKD35",
+   "name": "Orangina Schweppes Holding B.V."
+  },
+  "PANANL21XXX": {
+   "address": "BARBARA STROZZILAAN 374 A",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800M9V48985N1MS38",
+   "name": "PANASONIC GLOBAL TREASURY CENTER B.V."
+  },
+  "PANANLN2XXX": {
+   "address": "BARBARA STROZZILAAN 374A",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800A8XWE825ERQP88",
+   "name": "PANASONIC HOLDING (NETHERLANDS) B.V."
+  },
+  "PANXNL22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PCBCNL2AXXX": {
+   "address": "Claude Debussylaan 44",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500NQTMP0BY49LQ53",
+   "name": "China Construction Bank (Europe) S.A."
+  },
+  "PEAHNL22XXX": {
+   "address": "Laan van Malkenschoten 20",
+   "city": "Apeldoorn",
+   "country": "NL",
+   "lei": "724500GIF6VO6KN5Z257",
+   "name": "Stichting Pensioenfonds Achmea"
+  },
+  "PEDNNL21XXX": {
+   "address": "Poststraat 1",
+   "city": "Sittard",
+   "country": "NL",
+   "lei": "IW6U7MSNP42O5K5M6380",
+   "name": "Stichting Pensioenfonds PDN"
+  },
+  "PEMHNL22XXX": {
+   "address": "Zoete Inval 20",
+   "city": "Breda",
+   "country": "NL",
+   "lei": "724500ZKAF9S0XGM8K93",
+   "name": "Perfetti Van Melle Holding B.V."
+  },
+  "PGGMNL22XXX": {
+   "address": "NOORDWEG-NOORD 150",
+   "city": "ZEIST",
+   "country": "NL",
+   "lei": "Z7MH1W2L9XB781A36156",
+   "name": "PGGM VERMOGENSBEHEER B.V."
+  },
+  "PHIPNL21XXX": {
+   "address": "De Cuserstraat 87",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450029BZOWBEPZZW30",
+   "name": "Philipse & Co B.V."
+  },
+  "PIHONL2AXXX": {
+   "address": "BARBARA STROZZILAAN 201",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493000GKIHI513PHV41",
+   "name": "PAREXEL INTERNATIONAL HOLDING B.V."
+  },
+  "POFRNL2RXXX": {
+   "address": "Wilhelminakade 909",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500JSY5LM1CGP1114",
+   "name": "Havenbedrijf Rotterdam N.V."
+  },
+  "PONHNL22XXX": {
+   "address": "Stadionplein 28",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500Q28MA9H8CE6506",
+   "name": "Pon Holdings B.V."
+  },
+  "PPGINL22XXX": {
+   "address": "OCEANENWEG 2",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300ZFTE242TUMKM36",
+   "name": "PPG FINANCE B.V."
+  },
+  "PRTHNL21XXX": {
+   "address": "Herengracht 141",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5299004CUF5JZBZVJC58",
+   "name": "Principal Trading Netherlands B.V."
+  },
+  "PRVCNL21XXX": {
+   "address": "Meerweg 7",
+   "city": "Bussum",
+   "country": "NL",
+   "lei": "724500RZ0FIKHOW1I376",
+   "name": "Providence Capital N.V."
+  },
+  "PRVFNL21XXX": {
+   "address": "Middendreef 281",
+   "city": "Lelystad",
+   "country": "NL",
+   "lei": "724500NO3WYTI74Y7G12",
+   "name": "ADM Investor Services B.V."
+  },
+  "PVHENL2AXXX": {
+   "address": "Danzigerkade 165",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450086MO5T4EMZDH17",
+   "name": "PVH Europe B.V."
+  },
+  "QNTONL22XXX": {
+   "address": "VIA MERAVIGLI, 2",
+   "city": "MILANO",
+   "country": "IT",
+   "lei": "8156005D60C2B3BFDA51",
+   "name": "OLINDA SAS"
+  },
+  "QUPYNL22XXX": {
+   "address": "Europalaan 100",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "7245008P1HPUPVM7XL94",
+   "name": "Quantoz Payments B.V."
+  },
+  "QUVENL21XXX": {
+   "address": "Binnen Oranjestraat 13 H",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500H652ANC5GH7617",
+   "name": "Quantrust Vermogensbeheer B.V."
+  },
+  "RABONL2UXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RADTNL2DXXX": {
+   "address": "Diemermere 25",
+   "city": "Diemen",
+   "country": "NL",
+   "lei": "7245009EAAUUQJ0U4T57",
+   "name": "Randstad N.V."
+  },
+  "RASZNL21XXX": {
+   "address": "Gustav Mahlerplein 66A",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245006LMEO1Z6UNA903",
+   "name": "Raiffeisen Switzerland B.V."
+  },
+  "RATUNL21XXX": {
+   "address": "Strawinskylaan 1567",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500VH9JWY29MXNL28",
+   "name": "Radix Trading Europe B.V."
+  },
+  "RBOSNLNVXXX": {
+   "address": "CLAUDE DEBUSSYLAAN 94",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "X3CZP3CK64YBHON1LE12",
+   "name": "NATWEST MARKETS N.V."
+  },
+  "RCBVNL21XXX": {
+   "address": "Wilhelminapark 21",
+   "city": "Breda",
+   "country": "NL",
+   "lei": "7245000TUBHTVZZA7N47",
+   "name": "Rouws en Ceulen, Bureau voor Vermogensbeheer"
+  },
+  "RENNNL21XXX": {
+   "address": "Kaldenkerkerweg 2",
+   "city": "Venlo",
+   "country": "NL",
+   "lei": "5299003XLG8J4YTHLX44",
+   "name": "REWE International Finance B.V."
+  },
+  "REVONL22XXX": {
+   "address": "Barbara Strozzilaan 201",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "485100CNU7I70EAPX984",
+   "name": "Revolut Bank UAB (Netherlands branch)"
+  },
+  "RIWLNL2DXXX": {
+   "address": "Galvanistraat 35",
+   "city": "Dordrecht",
+   "country": "NL",
+   "lei": "7245003MA13WNO4FG217",
+   "name": "Riwal Finance B.V."
+  },
+  "ROCHNL22XXX": {
+   "address": "BENELUXLAAN 2A",
+   "city": "WOERDEN",
+   "country": "NL",
+   "lei": "5493008KNKX6VX5FBN15",
+   "name": "ROCHE PHARMHOLDING B.V."
+  },
+  "ROOTNL22XXX": {
+   "address": "Oosteinde 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500PDVE3Q0TG1DR82",
+   "name": "Rootline B.V."
+  },
+  "SAEKNL21XXX": {
+   "address": "Prof. E.M. Meijerslaan 1",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500EQTOU1N68JMZ57",
+   "name": "Stichting Algemeen Pensioenfonds KLM"
+  },
+  "SAHDNL2RXXX": {
+   "address": "Waalhaven O.z. 81",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500Q9U3RK6XHTKZ23",
+   "name": "Samskip Holding B.V."
+  },
+  "SBADNL21XXX": {
+   "address": "VERRIJN STUARTLAAN 1 E",
+   "city": "RIJSWIJK",
+   "country": "NL",
+   "lei": "F0NSGPZP6E9C38IHRE61",
+   "name": "STICHTING BEDRIJFSPENSIOENFONDS VOOR DE AGRARISCHE EN VOEDSELVOORZIENINGSHANDEL"
+  },
+  "SBBVNL2AXXX": {
+   "address": "STRAWINSKYLAAN 1475",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800LBMMAIG1FQP389",
+   "name": "SABIC CAPITAL I B.V."
+  },
+  "SBLDNL21XXX": {
+   "address": "Pompmolenlaan 10C",
+   "city": "Woerden",
+   "country": "NL",
+   "lei": "7245005ERMLWMQ47SH30",
+   "name": "Stichting BPL Pensioen"
+  },
+  "SBNLNL2AXXX": {
+   "address": "Frederiksplein 61",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500802IB1MHVBB564",
+   "name": "N.V. Settlement Bank of the Netherlands"
+  },
+  "SBOSNL2AXXX": {
+   "address": "De entree 201 B-Vital",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300KBD80FBR6EOW23",
+   "name": "State Street Bank International GmbH"
+  },
+  "SBPENL21XXX": {
+   "address": "Europaweg 27",
+   "city": "Groningen",
+   "country": "NL",
+   "lei": "549300DUQPVCDBMVGR28",
+   "name": "Stichting Bedrijfstakpensioenfonds voor de Particuliere Beveiliging"
+  },
+  "SCHINL2AXXX": {
+   "address": "Evert van de Beekstraat 202",
+   "city": "Schiphol",
+   "country": "NL",
+   "lei": "724500DX7Q1A19SPY530",
+   "name": "Schiphol Nederland B.V."
+  },
+  "SCOGNL21XXX": {
+   "address": "Naritaweg 127",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245007EFZS7O160R857",
+   "name": "ORA Traders B.V."
+  },
+  "SECTNL21XXX": {
+   "address": "EVERT VAN DE BEEKSTRAAT 310",
+   "city": "HAARLEMMERMEER",
+   "country": "NL",
+   "lei": "549300NURMJV1O5EQA54",
+   "name": "SAMSUNG ELECTRONICS BENELUX B.V."
+  },
+  "SECTNL31XXX": {
+   "address": "EVERT VAN DE BEEKSTRAAT 310",
+   "city": "HAARLEMMERMEER",
+   "country": "NL",
+   "lei": "5493002EN2QJKHL2X955",
+   "name": "SAMSUNG ELECTRONICS AIR CONDITIONER EUROPE B.V."
+  },
+  "SFBVNL2GXXX": {
+   "address": "Parkstraat 83",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "5299003L3TGTOIYBX911",
+   "name": "Schlumberger Finance B.V."
+  },
+  "SGATNL2AXXX": {
+   "address": "Beethovenstraat 551",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500JPBK9CIJ5R6M72",
+   "name": "Flora Food Treasury B.V."
+  },
+  "SGGANL2AXXX": {
+   "address": "Hoogoorddreef 15",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500V991UETYOBEM36",
+   "name": "IQ EQ Netherlands N.V."
+  },
+  "SHVUNL2UXXX": {
+   "address": "Rijnkade 1",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "7245009Q7DZLB3HX6E68",
+   "name": "SHV Holdings N.V."
+  },
+  "SNSBNL2AXXX": {
+   "address": "Croeselaan 1",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "724500A1FNICHSDF2I11",
+   "name": "ASN Bank N.V."
+  },
+  "SOGENL2AXXX": {
+   "address": "Amstelplein 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500QQED5OE8U5JH06",
+   "name": "Societe Generale Agence Amsterdam"
+  },
+  "SPFENL2UXXX": {
+   "address": "Arthur van Schendelstraat 850",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "RMIUOB4TUI6OFKZ3HL40",
+   "name": "Stichting Pensioenfonds Rail & Openbaar Vervoer"
+  },
+  "SPFTNL21XXX": {
+   "address": "Laan van Zuid Hoorn 165",
+   "city": "Rijswijk",
+   "country": "NL",
+   "lei": "549300DW4WNCHUI1OQ50",
+   "name": "Stichting Pensioenfonds TNO"
+  },
+  "SPHHNL21XXX": {
+   "address": "Prof. E.M. Meijerslaan 1",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500N6PJD0IYEMS804",
+   "name": "Stichting Pensioenfonds Vliegend Personeel KLM"
+  },
+  "SPMFNL2AXXX": {
+   "address": "STRAWINSKYLAAN 1359",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "724500V4QZAOY63SY989",
+   "name": "SAIPEM FINANCE INTERNATIONAL B.V."
+  },
+  "STBHNL21XXX": {
+   "address": "Varrolaan 124",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "549300OCYH0WALOPK216",
+   "name": "Stichting Bedrijfstakpensioenfonds voor de Detailhandel"
+  },
+  "STBNNL21XXX": {
+   "address": "Hoogoorddreef 15",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245000M6QKU477OAI59",
+   "name": "Stichting Beleggingsonderneming IQ EQ-Giro"
+  },
+  "STDANL21XXX": {
+   "address": "Stroombaan 14",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500ZKCJ34UP47MW77",
+   "name": "Stichting Pensioenfonds Alliance"
+  },
+  "STDGNL21XXX": {
+   "address": "Amstelplein 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500TNP3F2V8YEK997",
+   "name": "Stichting DeGiro"
+  },
+  "STEYNL22XXX": {
+   "address": "Spoorlaan 298",
+   "city": "Tilburg",
+   "country": "NL",
+   "lei": "724500JR49MH2HDNFS08",
+   "name": "Stichting Pensioenfonds voor Fysiotherapeuten"
+  },
+  "STNHNL21XXX": {
+   "address": "PROVINCIALEWEG 11",
+   "city": "Zaanstad",
+   "country": "NL",
+   "lei": "FJLMAU760Z63Y1BTJ736",
+   "name": "STICHTING AHOLD DELHAIZE PENSIOEN"
+  },
+  "STNWNL21XXX": {
+   "address": "Wassenaarseweg 220",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500XUO2SSV1GFV766",
+   "name": "Stichting Bewaar ANWB"
+  },
+  "STPHNL21XXX": {
+   "address": "Wenckebachstraat 1",
+   "city": "Velsen-Noord",
+   "country": "NL",
+   "lei": "680BQC8QTR6VFH4U8N23",
+   "name": "Stichting Pensioenfonds Hoogovens"
+  },
+  "STPKNL21XXX": {
+   "address": "Prof. E.M. Meijerslaan 1",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500G4BY32WOSPXL55",
+   "name": "Stichting Pensioenfonds KLM-Cabinepersoneel"
+  },
+  "STSHNL21XXX": {
+   "address": "Frederiksplein 61",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "54930003G0MYEW371H22",
+   "name": "Stichting Pensioenfonds van De Nederlandsche Bank N.V."
+  },
+  "STSVNL21XXX": {
+   "address": "Laan 1914 35",
+   "city": "Amersfoort",
+   "country": "NL",
+   "lei": "7245007AFNR4LGNO9Z88",
+   "name": "Stichting Pensioenfonds Haskoning Nederland"
+  },
+  "STXCNL2AXXX": {
+   "address": "Gelrestraat 30",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300DIQ1CI5NBF6741",
+   "name": "STX COMMODITIES B.V."
+  },
+  "STXINL21XXX": {
+   "address": "VIJZELSTRAAT 79 A",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300PO3ZPO1TWBWB20",
+   "name": "SFI MARKETS B.V."
+  },
+  "SVVVNL2AXXX": {
+   "address": "Sturegatan 4",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "6488F8W91TC710DQP387",
+   "name": "Steven AB"
+  },
+  "SWHQNLNLXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "SYAVNL22XXX": {
+   "address": "Handelsweg 2",
+   "city": "Zeist",
+   "country": "NL",
+   "lei": "724500ZL4PEM4Q5XCL78",
+   "name": "Achmea Investment Management B.V."
+  },
+  "TECTNL21XXX": {
+   "address": "Herengracht 130",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "72450097ZHDI6WRF4669",
+   "name": "Bank Ten Cate & Cie. N.V."
+  },
+  "TGRHNL2AXXX": {
+   "address": "AMSTELDIJK 166",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "2138001TG1S5MH96FF83",
+   "name": "TSH GROUP HOLDING B.V."
+  },
+  "THCMNL21XXX": {
+   "address": "Concertgebouwplein 19",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500YTX49R7U99S350",
+   "name": "Theta Capital Management B.V."
+  },
+  "TIPPNL2AXXX": {
+   "address": "De entree 33, Alpha Tower",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "984500C0E64FB0G36552",
+   "name": "TIP Trailer Services Management B.V."
+  },
+  "TKGRNL22XXX": {
+   "address": "Spinnerstraat 15",
+   "city": "Haaksbergen",
+   "country": "NL",
+   "lei": "7245008G22FOV7TYYJ34",
+   "name": "TKH Group N.V."
+  },
+  "TKWYNL2AXXX": {
+   "address": "Piet Heinkade 61",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500KRDP4T5G8W5641",
+   "name": "Takeaway.com Central Core B.V."
+  },
+  "TPVINL2EXXX": {
+   "address": "PRINS BERNHARDPLEIN 200",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300B3F9JGTD2KMF92",
+   "name": "TP VISION HOLDING B.V."
+  },
+  "TRBKNL2AXXX": {
+   "address": "Kraanspoor 50",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "3912005PB70V58AZJR57",
+   "name": "Trade Republic Bank GmbH, Branch Netherlands"
+  },
+  "TRDWNL21XXX": {
+   "address": "STRAWINSKYLAAN 257",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "724500D4BFEWKWVC1G62",
+   "name": "TRADEWEB EU B.V."
+  },
+  "TRGNNL21XXX": {
+   "address": "GUSTAV MAHLERPLEIN 2",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493005TPIWZDOY8IQ26",
+   "name": "XR Trading EU B.V."
+  },
+  "TRIONL22XXX": {
+   "address": "Hoofdstraat 10",
+   "city": "Driebergen-Rijsenburg",
+   "country": "NL",
+   "lei": "724500C17UZL2NC2DE67",
+   "name": "Triodos Investment Management B.V."
+  },
+  "TRIONL2UXXX": {
+   "address": "Hoofdstraat 10a",
+   "city": "Driebergen-Rijsenburg",
+   "country": "NL",
+   "lei": "724500PMK2A2M1SQQ228",
+   "name": "Triodos Bank N.V."
+  },
+  "TRLENL21XXX": {
+   "address": "WORLD TRADE CENTER TOWER TEN",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "2138008UL4MT8SNYKX10",
+   "name": "TOWER RESEARCH CAPITAL EUROPE B.V."
+  },
+  "TRNENL21XXX": {
+   "address": "Weena 723",
+   "city": "ROTTERDAM",
+   "country": "NL",
+   "lei": "549300QMRPHU0AS15A62",
+   "name": "Transtrend B.V."
+  },
+  "TRNGNL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 120",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "7245001XD1ERULCSCL12",
+   "name": "323 Trading B.V."
+  },
+  "TRPGNL21XXX": {
+   "address": "Sewei 2",
+   "city": "Joure",
+   "country": "NL",
+   "lei": "724500UQURR0AKDL6874",
+   "name": "TRUSTUS Capital Management B.V."
+  },
+  "TRWINL21XXX": {
+   "address": "1St Floor",
+   "city": "London",
+   "country": "GB",
+   "lei": "213800U4GNTXRFYZKG18",
+   "name": "WISE PAYMENTS LIMITED"
+  },
+  "TRXXNL21XXX": {
+   "address": "Keizersgracht 264",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "529900ATC8BZSUEI4F96",
+   "name": "MarketAxess Post-Trade B.V."
+  },
+  "TWIXNLNLXXX": {
+   "address": "TAYLORWEG 5",
+   "city": "VEGHEL",
+   "country": "NL",
+   "lei": "5493006145Y1NN43MS67",
+   "name": "MARS NEDERLAND B.V."
+  },
+  "UFJNNL21XXX": {
+   "address": "Strawinskylaan 1887",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500Q03K04L0479N30",
+   "name": "MUFG Bank (Europe) N.V."
+  },
+  "UGBINL2AXXX": {
+   "address": "KEIZERSGRACHT 569",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "L35YSDFOIH056VDJ2557",
+   "name": "GARANTIBANK INTERNATIONAL N.V."
+  },
+  "UGIHNL2GXXX": {
+   "address": "Mercuriusplein 1",
+   "city": "Hoofddorp",
+   "country": "NL",
+   "lei": "724500NVYAUGU2PZO463",
+   "name": "UGI International Holdings B.V."
+  },
+  "UNLLNL21XXX": {
+   "address": "WEENA 455",
+   "city": "ROTTERDAM",
+   "country": "NL",
+   "lei": "549300TK7G7NZTVM1Z30",
+   "name": "UNILEVER N.V."
+  },
+  "UNOONL21XXX": {
+   "address": "Rodezand 90",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500RICHZNOED3K275",
+   "name": "Univest Company B.V."
+  },
+  "UTRUNL21XXX": {
+   "address": "Groenmarktstraat 58",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "724500P0J5GAVK80H143",
+   "name": "Utr8 B.V."
+  },
+  "VANDNL2VXXX": {
+   "address": "Vanderlandelaan 2",
+   "city": "Veghel",
+   "country": "NL",
+   "lei": "724500TGV8BEK26SC648",
+   "name": "Vanderlande Industries B.V."
+  },
+  "VEDINL2UXXX": {
+   "address": "Utrechtseweg 4A",
+   "city": "Vleuten",
+   "country": "NL",
+   "lei": "724500EMOWX3Q40XRJ04",
+   "name": "Verder International B.V."
+  },
+  "VELHNL2AXXX": {
+   "address": "Prof. W.H. Keesomlaan 1",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500XSLWLXV7YQTM89",
+   "name": "Velcro Holdings B.V."
+  },
+  "VEMVNL21XXX": {
+   "address": "Dorpsstraat 34",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500150EYZNR0TNE93",
+   "name": "Velthuijse & Mulder Vermogensbeheer B.V."
+  },
+  "VETTNL21XXX": {
+   "address": "HOEKENRODE 8",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493006C7YKTAQMQMI15",
+   "name": "VATTENFALL ENERGY TRADING NETHERLANDS N.V."
+  },
+  "VGWGNL2EXXX": {
+   "address": "FLIGHT FORUM 240",
+   "city": "EINDHOVEN",
+   "country": "NL",
+   "lei": "549300C1NK9UMPNU0M16",
+   "name": "RENEWI SUPPORT B.V."
+  },
+  "VIDINL21XXX": {
+   "address": "Hildegard von Bingenstraat 12",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "549300ENMI0WDAYSIP11",
+   "name": "Da Vinci Derivatives B.V."
+  },
+  "VLARNL21XXX": {
+   "address": "Frankenstraat 26",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500JXAEKQO6C0S478",
+   "name": "Vladeracken B.V."
+  },
+  "VOIFNL21XXX": {
+   "address": "Paleisstraat 1",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "5299004PWNHKYTR23649",
+   "name": "Volkswagen International Finance N.V."
+  },
+  "VOWANL21XXX": {
+   "address": "Saturnus 1",
+   "city": "Amersfoort",
+   "country": "NL",
+   "lei": "529900OVY15R4L8ZJP94",
+   "name": "Volkswagen Bank GmbH Zweigniederlassung Niederlande"
+  },
+  "VPAYNL22XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VTCENL22XXX": {
+   "address": "BEURSPLEIN 5",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "5493000QPEW0QLXCP097",
+   "name": "VTC EUROPE B.V."
+  },
+  "VTPSNL2RXXX": {
+   "address": "Blaak 34",
+   "city": "Rotterdam",
+   "country": "NL",
+   "lei": "724500ITXOHVHR098233",
+   "name": "Vitesse PSP B.V."
+  },
+  "VVIDNL22XXX": {
+   "address": "Strawinskylaan 4117",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "984500FD54FFF8EM4A77",
+   "name": "Vivid Money S.A. Netherlands Branch"
+  },
+  "VWFSNL2RXXX": {
+   "address": "Reggesingel 10",
+   "city": "Rijssen",
+   "country": "NL",
+   "lei": "7245004LHSBFHEW9M345",
+   "name": "Volker Wessels Stevin Financial Services B.V."
+  },
+  "VYDINL22XXX": {
+   "address": "Einsteinlaan 20",
+   "city": "Rijswijk",
+   "country": "NL",
+   "lei": "724500ZV3SM1HG7NAJ06",
+   "name": "Van Ameyde International B.V."
+  },
+  "WETRNL21XXX": {
+   "address": "Nieuwezijds Voorburgwal 120",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500VR7OURFA1R7694",
+   "name": "WEBB Traders B.V."
+  },
+  "WIAENL21XXX": {
+   "address": "Zuidplein 204",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500USP9HS1X77OV03",
+   "name": "Wilshire Associates Europe B.V."
+  },
+  "WIJSNL21XXX": {
+   "address": "Stadsplein 90",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500TG7366QUILKU74",
+   "name": "Wijs & Van Oostveen B.V."
+  },
+  "WMPANL21XXX": {
+   "address": "Laan van Langerhuize 3G",
+   "city": "Amstelveen",
+   "country": "NL",
+   "lei": "724500X58KZ950KI4R83",
+   "name": "Wealth Management Partners N.V."
+  },
+  "WOFTNL22XXX": {
+   "address": "VIJZELSTRAAT 20",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "549300KOOW3B2WK0K818",
+   "name": "WORLD FIRST NETHERLANDS B.V."
+  },
+  "WOLLNLB1XXX": {
+   "address": "DE ENTREE 248",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "213800XNM41U23KMM860",
+   "name": "WORLDPAY B.V."
+  },
+  "WOWONL21XXX": {
+   "address": "Dr. Lelykade 10B",
+   "city": "'s-Gravenhage",
+   "country": "NL",
+   "lei": "724500NG2MXZWU3NUN36",
+   "name": "Wolkers & Co B.V."
+  },
+  "XTAFNL2AXXX": {
+   "address": "Claude Debussylaan 7",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lei": "724500N0A1UP8GZJ4R76",
+   "name": "XTransfer B.V."
+  },
+  "YABNNL22XXX": {
+   "address": "Laan van Vredenoord 33",
+   "city": "Rijswijk",
+   "country": "NL",
+   "lei": "724500IMTXI6W1CZMX93",
+   "name": "Yabandpay B.V."
+  }
+ },
+ "country": "NL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

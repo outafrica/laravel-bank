@@ -1,0 +1,84 @@
+{
+ "bics": {
+  "AFRICDKSXXX": {
+   "address": "22, AVENUE DES AVIATEURS, COMMUNE DE LA GOMBE",
+   "city": "KINSHASA",
+   "country": "CD",
+   "lei": "2138006N5LLOF59UG643",
+   "name": "BANK OF AFRICA RDC"
+  },
+  "BCDCCDKIXXX": {
+   "address": "4b, Avenue des Aviateurs",
+   "city": "Kinshasa/Gombe",
+   "country": "CD",
+   "lei": "529900KSH4COU8JGL738",
+   "name": "ProCredit Bank Congo S.A.R.L."
+  },
+  "BGFICDKIXXX": {
+   "address": "128, Blvd 30 Juin",
+   "city": "Kinshasa",
+   "country": "CD",
+   "lei": "2549003DQM32MSKUQD91",
+   "name": "BGFIBankRDC"
+  },
+  "BICDCDKIXXX": {
+   "address": "191, AVENUE DE L'EQUATEUR",
+   "city": "KINSHASA",
+   "country": "CD",
+   "lei": "254900WX8YA8YXZDZZ19",
+   "name": "FIRSTBANK DRC SA"
+  },
+  "CITICDKXXXX": {
+   "address": "Immeuble Citibank no. 657, Coin des Avenues Colonel",
+   "city": "Gombe",
+   "country": "CD",
+   "lei": "549300SFOI1RG2567H85",
+   "name": "CITIGROUP CONGO"
+  },
+  "CORUCD3LXXX": {
+   "address": "826 AVENUE MAMA YEMO",
+   "city": "LUBUMBASHI",
+   "country": "CD",
+   "lei": "2549007WW63A447PMP14",
+   "name": "CRDB BANK DR CONGO"
+  },
+  "ECOCCDKIXXX": {
+   "address": "2 Kasa Vubu Street",
+   "city": "Kinshasa",
+   "country": "CD",
+   "lei": "2549005B1QB9BHUPTU40",
+   "name": "ECOBANK REPUBLIQUE DEMOCRATIQUE DU CONGO"
+  },
+  "RAWBCDKIXXX": {
+   "address": "12/66 Av. KATANGA ET COLONEL LUKUSA",
+   "city": "KINSHASA",
+   "country": "CD",
+   "lei": "5493003BYR10D1O1KA62",
+   "name": "RAWBANK"
+  },
+  "SBICCDKXXXX": {
+   "address": "12, AVENUE DE LA MONGALA",
+   "city": "KINSHASA",
+   "country": "CD",
+   "lei": "549300FFD8J7ICD42N86",
+   "name": "STANDARD BANK RDC S.A"
+  },
+  "SFBXCDKIXXX": {
+   "address": "4258 Kabasele Avenue",
+   "city": "Kinshasa",
+   "country": "CD",
+   "lei": "254900QFQHP2H1A18H13",
+   "name": "SOFIBANQUE SA"
+  },
+  "TRMSCD3LXXX": {
+   "address": "1223 Avenue Lumumba",
+   "city": "Lubumbashi",
+   "country": "CD",
+   "lei": "5493000RGZ5OQRL3DA34",
+   "name": "TRUST MERCHANT BANK"
+  }
+ },
+ "country": "CD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

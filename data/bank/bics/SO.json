@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BMISSOSMXXX": {
+   "address": "151 Mohamed Farid st",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "549300ZW0H9ORV7CWL52",
+   "name": "بنك مصر ش.م.م."
+  },
+  "SSBMSOSMXXX": {
+   "address": "SALAAM TOWER, AFGOI ROAD WADAJIR KM5, MOGADISHU, SOMALIA",
+   "city": "MOGADISHU",
+   "country": "SO",
+   "lei": "549300SD749BZ9F3DJ64",
+   "name": "SALAAM SOMALI BANK"
+  }
+ },
+ "country": "SO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

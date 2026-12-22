@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "ANZBPGPXXXX": {
+   "address": "ALLOTMENT 10, SECTION 19, GRANVILLE, LEVEL 10",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300YUNEMKRCKKKW26",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP (PNG) LIMITED"
+  },
+  "BOSPPGPMXXX": {
+   "address": "SECTION 34, ALLOTMENTS 6 & 7, KLINKI STREET, WAIGANI DRIVE, HOHOLA, PORT MORESBY",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300000S0LQCY5B370",
+   "name": "BSP FINANCIAL GROUP LIMITED"
+  },
+  "BPNGPGPMXXX": {
+   "address": "TOROBERT HAUS",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300Z0YGZORVTS1V30",
+   "name": "BANK OF PAPUA NEW GUINEA"
+  }
+ },
+ "country": "PG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

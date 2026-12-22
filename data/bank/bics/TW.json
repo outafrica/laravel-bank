@@ -1,0 +1,896 @@
+{
+ "bics": {
+  "AGBTTWTPXXX": {
+   "address": "6th-11th Floor, No. 77",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "25490082929AT2L3F485",
+   "name": "全國農業金庫股份有限公司"
+  },
+  "AGIWTWT2XXX": {
+   "address": "7-9F No.42",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300OP8ESLON2JNP22",
+   "name": "Allianz Global Investors Taiwan Limited"
+  },
+  "ANZBTWTPXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "APBKTWTHXXX": {
+   "address": "1-2F., 6-20F.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MW7XR2UCU4EL28",
+   "name": "YUANTA COMMERCIAL BANK CO., LTD."
+  },
+  "BARCTWT2XXX": {
+   "address": "19F-1, NO. 7",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "213800KBF6VPPOPP1470",
+   "name": "台灣巴克萊證券股份有限公司"
+  },
+  "BBBKTWTPXXX": {
+   "address": "NO. 68 XIANMIN BOULEVARD",
+   "city": "NEW TAIPEI",
+   "country": "TW",
+   "lei": "549300HZKOE06M36JM93",
+   "name": "板信商業銀行股份有限公司"
+  },
+  "BBVATWTPXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BEASTWTPXXX": {
+   "address": "10 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "CO6GC26LCGGRTUESIP55",
+   "name": "THE BANK OF EAST ASIA, LIMITED"
+  },
+  "BKAOTWTKXXX": {
+   "address": "NO.168, BOAI 2ND ROAD",
+   "city": "KAOHSIUNG",
+   "country": "TW",
+   "lei": "549300DS5HSXU83N7Y88",
+   "name": "高雄銀行股份有限公司"
+  },
+  "BKCHTWTPXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKKBTWTPXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BKTWTWTPXXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BNPATWTPXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFATW2XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOTKTWTXXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BOTPTWTPXXX": {
+   "address": "NO 2 AND NO 133",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493009OUKD11DP33406",
+   "name": "TAIPEI STAR BANK LTD"
+  },
+  "BPSTTWT1XXX": {
+   "address": "72 F., NO. 7, SEC. 5",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "2138003E7UBOEXP61F19",
+   "name": "法銀巴黎證券股份有限公司"
+  },
+  "BRINTWTPXXX": {
+   "address": "JL, Jend Sudirman Kav 44-46",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900HB6S4B12GBNP64",
+   "name": "Bank Rakyat Indonesia (Persero) Tbk, PT"
+  },
+  "BSECTWT1XXX": {
+   "address": "LEVEL 22, ONE INTERNATIONAL FINANCE CENTRE",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300ADUET4CKK35E02",
+   "name": "MACQUARIE CAPITAL LIMITED"
+  },
+  "CBCTTWTPXXX": {
+   "address": "2, SEC. 1, ROOSEVELT RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "VJ7YGYZZGIKEBSVIZU31",
+   "name": "中華民國中央銀行"
+  },
+  "CBFCTWTPXXX": {
+   "address": "4F., No.99",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900P27RRO3L1J9C83",
+   "name": "中華票券金融股份有限公司"
+  },
+  "CCBCTWTPXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CDIBTWTPXXX": {
+   "address": "敦化北路135號9樓、10樓、11樓及18樓",
+   "city": "臺北市",
+   "country": "TW",
+   "lei": "5493004LOSHK43HOYT35",
+   "name": "凱基商業銀行股份有限公司"
+  },
+  "CHASTWTXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHICTWT1XXX": {
+   "address": "4 F., No. 176, Sec. 2, Minsheng E. Rd.,",
+   "city": "Zhongshan Dist.",
+   "country": "TW",
+   "lei": "87550060DLFWUXYYTM07",
+   "name": "大慶證券股份有限公司"
+  },
+  "CHIDTWT1XXX": {
+   "address": "NANJING EAST ROAD",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "54930078I0785ADTLB30",
+   "name": "CHINA DEVELOPMENT INDUSTRIAL BANK"
+  },
+  "CHPYTWTPXXX": {
+   "address": "NO. 55, SEC. 2, JINSHAN S. RD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300BD14PWV68T0T79",
+   "name": "中華郵政股份有限公司"
+  },
+  "CITITW2PXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITITWTXXXX": {
+   "address": "松智路1號12、13、14、15、16樓",
+   "city": "臺北市",
+   "country": "TW",
+   "lei": "FKT8632221BKH80JX336",
+   "name": "花旗(台灣)商業銀行股份有限公司"
+  },
+  "COBKTWTPXXX": {
+   "address": "NO. 32-1, PARK ROAD, LIUCHUANLI",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300SN1NAZW1D1MC09",
+   "name": "三信商業銀行股份有限公司"
+  },
+  "COMMTWTPXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "CRLYTWTPXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CSNUTWT1XXX": {
+   "address": "17th Floor",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "5493009O0G5TGPI5VZ81",
+   "name": "國泰證券投資信託股份有限公司"
+  },
+  "CTCBTWTPXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CTHYTWTPXXX": {
+   "address": "NO. 296, REN-AI ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300KFWCXTM1FCEI16",
+   "name": "CATHAY LIFE INSURANCE CO., LTD."
+  },
+  "CTSCTWT1XXX": {
+   "address": "3 F., No. 218",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "254900WGCM7TJ7U4J161",
+   "name": "國泰綜合證券股份有限公司"
+  },
+  "CTSUTWT2XXX": {
+   "address": "3rd Floor",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900H7TRSDHKL33U05",
+   "name": "中國信託綜合證券股份有限公司"
+  },
+  "DAWATWT1XXX": {
+   "address": "14F, 200 Keelung Road, Section 1, Hsin Yi District,",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "3538001CNGYJ763GI475",
+   "name": "Daiwa-Cathay Capital Markets Co., Ltd."
+  },
+  "DBSSTWTPXXX": {
+   "address": "15F AND 17F, NO. 32 AND 36",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493004105XIKMNI2D49",
+   "name": "星展(台灣)商業銀行股份有限公司"
+  },
+  "DBSSTWTXXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DEUTTWTPXXX": {
+   "address": "10 and 13 th Floor",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "25490016G0WR60ANOK04",
+   "name": "德商德意志銀行股份有限公司"
+  },
+  "DSALTWT1XXX": {
+   "address": "60F INTERNATIONAL COMMERCE CENTRE 1 AUSTIN ROAD WEST",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "529900D90NAWLSQNTI12",
+   "name": "DEUTSCHE SECURITIES ASIA LIMITED"
+  },
+  "ENTITWTPXXX": {
+   "address": "16TH FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300JK2NJEXZ7X6Z09",
+   "name": "安泰商業銀行股份有限公司"
+  },
+  "EROCTWTPXXX": {
+   "address": "8F, No.3",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900VA7PYG4MRCGH51",
+   "name": "中國輸出入銀行"
+  },
+  "ESSTTWT1XXX": {
+   "address": "4 F., No. 54, Sec. 4",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "254900NMNN3VDNB06W60",
+   "name": "華南永昌綜合證券股份有限公司"
+  },
+  "ESUNTWTPXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "ESVTTWTAXXX": {
+   "address": "4F., NO.1, SONGZHI ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "213800ANMAAZGPH2NN22",
+   "name": "瀚亞證券投資信託股份有限公司"
+  },
+  "FCBKTWTPXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FEICTWT1XXX": {
+   "address": "51 F., No. 7",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900RGBBZIYQFCJR41",
+   "name": "遠智證券股份有限公司"
+  },
+  "FEINTWTPXXX": {
+   "address": "1ST FLOOR, 205, 207, 209, SECTION 2, DUNHUA SOUTH ROAD, DAAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MGVLXK8G4X5Y29",
+   "name": "遠東國際商業銀行股份有限公司"
+  },
+  "FIUITWT1XXX": {
+   "address": "4 F., No. 22",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "2549002GKP15RU9AME82",
+   "name": "第一金證券股份有限公司"
+  },
+  "FRIPTWT1XXX": {
+   "address": "30 NORTH COLONNADE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "2138009F8YAHVC8W3Q52",
+   "name": "FITCH RATINGS LTD"
+  },
+  "FTSSTWT2XXX": {
+   "address": "10 F. -11, NO. 87, SEC. 4",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "5493005W6KWTJHMVQF37",
+   "name": "富蘭克林華美證券投資信託股份有限公司"
+  },
+  "FUSNTWT1XXX": {
+   "address": "8 F., No. 108, Sec. 1",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900NU7W9QV3UUXF76",
+   "name": "富邦證券投資信託股份有限公司"
+  },
+  "FUSRTW21XXX": {
+   "address": "3rd And 4th Floor, No. 169",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "549300EJ4LLD8X4NZA12",
+   "name": "富邦綜合證券股份有限公司"
+  },
+  "GSSLTWT1XXX": {
+   "address": "CORPORATION TRUST CENTER 1209 ORANGE ST",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "549300NIUPNUFRZ8LJ52",
+   "name": "GOLDMAN SACHS (ASIA) L.L.C."
+  },
+  "HNBKTWTP100": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HNBKTWTPXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HOSETWT1XXX": {
+   "address": "5 F., No. 236, Sec. 4",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "2549000UWAE4MLO6VE36",
+   "name": "宏遠證券股份有限公司"
+  },
+  "HSBCTW2PXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSBCTWTPXXX": {
+   "address": "54TH FLOOR, NO. 7, SECTION 5, XINYI ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300SG184IVNYDMN03",
+   "name": "滙豐(台灣)商業銀行"
+  },
+  "HSSCTWT1XXX": {
+   "address": "54TH FLOOR, NO. 7, SECTION 5",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "54930052CXDMNCCEM870",
+   "name": "香港上海滙豐證券股份有限公司"
+  },
+  "HTBKTWTPXXX": {
+   "address": "1ST, 2ND AND 6TH FLOORS, NO. 246, SECTION 2",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300O95PYSBUJZWY40",
+   "name": "華泰商業銀行股份有限公司"
+  },
+  "IBFOTWTPXXX": {
+   "address": "8-10F.",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900JW81FX4F1YO937",
+   "name": "國際票券金融股份有限公司"
+  },
+  "IBOTTWTPXXX": {
+   "address": "NO.99, SECTION 2, DIDING AVENUE",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "54930060IU46JWRHN675",
+   "name": "王道商業銀行股份有限公司"
+  },
+  "ICBCTWTPXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "INGBTWTPXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IRVTTWTXXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "JPMATWT1XXX": {
+   "address": "松智路1號20樓及21樓",
+   "city": "臺北市",
+   "country": "TW",
+   "lei": "5493007XKH607S1KJV92",
+   "name": "摩根證券投資信託股份有限公司"
+  },
+  "JPMSTWT1XXX": {
+   "address": "信義路五段106號3樓",
+   "city": "臺北市",
+   "country": "TW",
+   "lei": "549300411SG58OR0YJ50",
+   "name": "摩根大通證券股份有限公司"
+  },
+  "KGISTWTPXXX": {
+   "address": "3RD FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300WMLEZE5UTKVI49",
+   "name": "KGI SECURITIES CO. LTD."
+  },
+  "KOEXTWTPXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "LBOTTWTPXXX": {
+   "address": "No. 46",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300RSNEVPCE8HET83",
+   "name": "臺灣土地銀行股份有限公司"
+  },
+  "MAAWTWT1XXX": {
+   "address": "9TH FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300C8QPAXITCY2126",
+   "name": "MANULIFE INVESTMENT MANAGEMENT (TAIWAN) CO., LIMITED"
+  },
+  "MBBTTWTPXXX": {
+   "address": "No. 30, Tacheng Street",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900930YMK9AXL9O17",
+   "name": "臺灣中小企業銀行股份有限公司"
+  },
+  "MBFCTWTPXXX": {
+   "address": "1st Floor, 2nd to 5th Floor, 10th Floor",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "25490011XDT7X3A4RE81",
+   "name": "兆豐票券金融股份有限公司"
+  },
+  "MBTCTWTPXXX": {
+   "address": "GT TOWER INTERNATIONAL, 6813 AYALA AVE.",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "549300SQYI82RVWFN715",
+   "name": "METROPOLITAN BANK & TRUST COMPANY"
+  },
+  "MEFUTWT1XXX": {
+   "address": "13F, No. 171",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900MGZPWGJDGJRO25",
+   "name": "玉山人壽保險股份有限公司"
+  },
+  "MESDTWT1XXX": {
+   "address": "3F, NO 95, SEC 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "213800RYL659B8YFRF90",
+   "name": "兆豐證券股份有限公司"
+  },
+  "MHCBTWTPXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MKTBTWTPXXX": {
+   "address": "21 F., NO. 32, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006OZQQGARY37E62",
+   "name": "TAIWAN SHIN KONG COMMERCIAL BANK CO., LTD."
+  },
+  "MLTATWTXXXX": {
+   "address": "48 F., No. 7",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "549300MX7N43QBTYPZ34",
+   "name": "美林證券股份有限公司"
+  },
+  "MSILTWT1XXX": {
+   "address": "TAIPEI 101 BUILDING (TAIPEI 101),UNITS",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300UX7BN34UFIPA91",
+   "name": "MORGAN STANLEY TAIWAN LIMITED"
+  },
+  "NAMWTWT2XXX": {
+   "address": "30 F., No. 7, Sec. 5",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900F2UKE7DE0J0W79",
+   "name": "野村證券投資信託股份有限公司"
+  },
+  "NATXTWTPXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NEXCTWTPXXX": {
+   "address": "9F, No. 95",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "25490074J2C2B2SQ2609",
+   "name": "將來商業銀行股份有限公司"
+  },
+  "NMRSTWT1XXX": {
+   "address": "17th Floor",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900M2ST7TKOZANI91",
+   "name": "香港商野村國際證券有線公司台北分公司"
+  },
+  "OCBCTWTPXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "PBSITWT1XXX": {
+   "address": "C/O Margaret M. Foran",
+   "city": "Newark",
+   "country": "US",
+   "lei": "5PRBRS5FEH7NREC8OR45",
+   "name": "PRUDENTIAL FINANCIAL, INC."
+  },
+  "PCBCTWTPXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PFSNTWT1XXX": {
+   "address": "13F-14F, No. 333, Sec. 1",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "25490077CURC3ML3O056",
+   "name": "E. Sun Asset Management Co., Ltd."
+  },
+  "PREETWTPXXX": {
+   "address": "1st-7th floors, 11th floors",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "2549003O85RNZ1LL3Y88",
+   "name": "統一綜合證券股份有限公司"
+  },
+  "SBOSTWTPXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SBZATWT1XXX": {
+   "address": "9TH FLOOR",
+   "city": "JOHANNESBURG",
+   "country": "ZA",
+   "lei": "QFC8ZCW3Q5PRXU1XTM60",
+   "name": "THE STANDARD BANK OF SOUTH AFRICA LTD"
+  },
+  "SCBLTWTPXXX": {
+   "address": "1ST FLOOR, NO. 177, LIAONING STREET, ZHONGSHAN DISTRICT, TAIPEI CITY, 3RD FLOOR TO 6TH FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300QJEO1B92LSHZ06",
+   "name": "渣打國際商業銀行股份有限公司"
+  },
+  "SCBLTWTXXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCSBTWTPXXX": {
+   "address": "NO. 2, SEC. 1, MINQUAN E. ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300TLB5ALPCGBHN23",
+   "name": "SHANGHAI COMMERCIAL AND SAVINGS BANK CO., LTD"
+  },
+  "SECCTWT1XXX": {
+   "address": "11F., NO. 156, SEC. 3, MINSHENG E. RD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493004ZN3KE1X17MG42",
+   "name": "群益金鼎證券股份有限公司"
+  },
+  "SECTTWT1XXX": {
+   "address": "10 F.-1",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "2549000PB5BA9MOMBQ96",
+   "name": "台灣三星電子股份有限公司"
+  },
+  "SGSLTWT1XXX": {
+   "address": "LEVEL 38, THREE PACIFIC PLACE",
+   "city": "Wan Chai",
+   "country": "HK",
+   "lei": "549300X7ULDGXKFTX656",
+   "name": "SG SECURITIES (HK) LIMITED"
+  },
+  "SINOTWTPXXX": {
+   "address": "NO. 36, NANJING EAST ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MTLEDCCBA8DW32",
+   "name": "永豐商業銀行股份有限公司"
+  },
+  "SMBCTWTPXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SNPSTWTPXXX": {
+   "address": "7F., No.2, Sec. 1",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "2549005YJM8ENGWSJR83",
+   "name": "Sinopac Securities Corporation"
+  },
+  "SSMBTWT1XXX": {
+   "address": "松智路1號14樓、15樓及16樓",
+   "city": "臺北",
+   "country": "TW",
+   "lei": "549300WP9M0TJPGXGL30",
+   "name": "花旗環球證券股份有限公司"
+  },
+  "SUNYTWTPXXX": {
+   "address": "No. 156, Sec. 2",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300OU1LASVUU4F760",
+   "name": "陽信商業銀行股份有限公司"
+  },
+  "TACBTWTPXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TCBBTWTHXXX": {
+   "address": "NO.87 MIN-CHUAN ROAD",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300VNYOLU68FQNE06",
+   "name": "台中商業銀行股份有限公司"
+  },
+  "TCBFTWTPXXX": {
+   "address": "中山區南京東路2段85、87號14樓",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "984500558767C1X37811",
+   "name": "合作金庫票券金融股份有限公司"
+  },
+  "TDCCTWTPXXX": {
+   "address": "11 F., NO. 363, FUXING N. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493002M0I148C9XLF52",
+   "name": "臺灣集中保管結算所股份有限公司"
+  },
+  "TDOMTWT1XXX": {
+   "address": "15FLR-66 ST Wellington W",
+   "city": "Toronto",
+   "country": "CA",
+   "lei": "PT3QB789TSUIDF371261",
+   "name": "THE TORONTO-DOMINION BANK"
+  },
+  "TNBBTWTNXXX": {
+   "address": "SECTION 1",
+   "city": "TAINAN",
+   "country": "TW",
+   "lei": "549300WWWDUONZNJTT60",
+   "name": "KING'S TOWN BANK CO., LTD"
+  },
+  "TONSTWT1XXX": {
+   "address": "2 F., No. 44, Sec. 2",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "2549008AL2RBF4T9L642",
+   "name": "台新綜合證券股份有限公司"
+  },
+  "TPBKTWTPXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TSIBTWTPXXX": {
+   "address": "1ST FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300ZFPYDS135LU078",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "UBOTTWTPXXX": {
+   "address": "1ST AND 2ND FLOOR, NO. 109, SECTION 3",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300FQN4T2J7VDAD82",
+   "name": "聯邦商業銀行股份有限公司"
+  },
+  "UBSATWTPXXX": {
+   "address": "5 F., No. 7",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900E5YSZXCYLRA945",
+   "name": "瑞銀證券投資信託股份有限公司"
+  },
+  "UBSWTW21XXX": {
+   "address": "5F, No 7, Sung Jen Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300CIT01KY6L1HP53",
+   "name": "UBS SECURITIES PTE. LTD."
+  },
+  "UBSWTWTPXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UMTRTWTPXXX": {
+   "address": "2nd Floor, No. 207",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "2549003EO6WFLYLBWX33",
+   "name": "裕民航運股份有限公司"
+  },
+  "UOVBTWTPXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UWCBTWTPXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  },
+  "WSERTWT1XXX": {
+   "address": "Basement 3, No. 199",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "254900WBR5U6K5S0GL70",
+   "name": "國票綜合證券股份有限公司"
+  },
+  "XIMETWT1XXX": {
+   "address": "14TH FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300J778QS7XTS7440",
+   "name": "臺灣期貨交易所股份有限公司"
+  },
+  "XTAITWT1XXX": {
+   "address": "9TH FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300NH6S3EOUMY2162",
+   "name": "臺灣證券交易所股份有限公司"
+  },
+  "YKSTTWT1XXX": {
+   "address": "3 F., No. 99",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900LZMU3TED28X051",
+   "name": "犇亞證券股份有限公司"
+  },
+  "YSITTWT1XXX": {
+   "address": "4F, 5F, No.66 And 2F-1, No. 68",
+   "city": "Taipei City",
+   "country": "TW",
+   "lei": "254900I134OAHP6CA384",
+   "name": "元大證券投資信託股份有限公司"
+  },
+  "YUTATWTPXXX": {
+   "address": "11TH FLOOR, NO. 219, SECTION 3",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "213800DCGUIXGBT4KU10",
+   "name": "元大證券股份有限公司"
+  }
+ },
+ "country": "TW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,2947 @@
+{
+ "bics": {
+  "AABGES22XXX": {
+   "address": "CALLEJON DE ARENAS, 4 - LOC 6 Y 7",
+   "city": "GRANADA",
+   "country": "ES",
+   "lei": "8945009E4E65WE60DX04",
+   "name": "AIRE ANCIENT BATHS GROUP SOCIEDAD LIMITADA"
+  },
+  "AAMAESMMXXX": {
+   "address": "SERRANO 37",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005213927",
+   "name": "ANDBANK WEALTH MANAGEMENT, S.G.I.I.C., S.A."
+  },
+  "AARBESM1XXX": {
+   "address": "Paulinenstraße 15",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "lei": "EZKODONU5TYHW4PP1R34",
+   "name": "Aareal Bank AG"
+  },
+  "ABGOESSEXXX": {
+   "address": "Campus Palmas Altas, calle Energía Solar 1",
+   "city": "Sevilla",
+   "country": "ES",
+   "lei": "8ZQH7RR6DBQZIX8PEQ84",
+   "name": "ABENGOA, S.A."
+  },
+  "ABIRESBBXXX": {
+   "address": "PASEO DE LA CASTELLANA, 89",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300GKFVWI02JQ5332",
+   "name": "ABERTIS INFRAESTRUCTURAS SA"
+  },
+  "ABSVESSEXXX": {
+   "address": "C/ ALBERT EINSTEIN (EDIFICIO INSUR CARTUJA) S/N",
+   "city": "Sevilla",
+   "country": "ES",
+   "lei": "959800RTNMXKKKFHPR11",
+   "name": "ATLANTICA CORPORATE RESOURCES SOCIEDAD LIMITADA"
+  },
+  "ACAGESMMXXX": {
+   "address": "MÉNDEZ ÁLVARO 31",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598002U9BK2VP1RTG14",
+   "name": "ATRADIUS CREDITO Y CAUCION SA DE SEGUROS Y REASEGUROS"
+  },
+  "ACDAES21XXX": {
+   "address": "C/ GRAHAM BELL S/N EDIFICIO AXESOR 0",
+   "city": "Armilla",
+   "country": "ES",
+   "lei": "95980020140005976444",
+   "name": "AXESOR CONOCER PARA DECIDIR SA"
+  },
+  "ACOIESMMXXX": {
+   "address": "Avenida de la Gran Via de Hortaleza 3",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "54930002KP75TLLLNO21",
+   "name": "Acciona SA"
+  },
+  "ACORESMMXXX": {
+   "address": "Bahia de Pollensa 13",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140006012431",
+   "name": "ALDESA CONSTRUCCIONES, S.A."
+  },
+  "ACSVESB1XXX": {
+   "address": "3RD FLOOR",
+   "city": "BARCELONA",
+   "country": "ES",
+   "lei": "549300IB0Z8F74QQ6V24",
+   "name": "ACA SA SOCIEDAD DE VALORES"
+  },
+  "AFEEESMMXXX": {
+   "address": "THIRD FLOOR",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "254900PMVMUC5G2DRM93",
+   "name": "ASSOCIATED FOREIGN EXCHANGE IRELAND LIMITED"
+  },
+  "AFPTESBBXXX": {
+   "address": "PLAÇA EUROPA 54-56",
+   "city": "Hospitalet de Llobregat, L'",
+   "country": "ES",
+   "lei": "549300L9109V36J94123",
+   "name": "AFFINITY PETCARE S.A."
+  },
+  "AGBBESBBXXX": {
+   "address": "Santa Leonor 39",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "54930034GFXYC385W422",
+   "name": "SYNECTIC, TECNOLOGIAS DE LA INFORMACION S.A."
+  },
+  "AGRIESMMXXX": {
+   "address": "39, Allée Scheffer",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300UA2M7UCJX8SE64",
+   "name": "CA INDOSUEZ WEALTH (EUROPE)"
+  },
+  "AGSOESMMXXX": {
+   "address": "Salvador de Madariaga 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598004A3FTY3TEHHN09",
+   "name": "AMADEUS IT GROUP SOCIEDAD ANONIMA"
+  },
+  "AHPAES21XXX": {
+   "address": "Paseo del Club Deportivo 1 Edificio 13",
+   "city": "Pozuelo de Alarcón",
+   "country": "ES",
+   "lei": "9598005VGQZ540VDLW82",
+   "name": "ALHAMBRA PARTNERS SV SA"
+  },
+  "ALACESM1XXX": {
+   "address": "AVENIDA CANTABRIA S/N",
+   "city": "Boadilla del Monte",
+   "country": "ES",
+   "lei": "959800MZYB6CKWA9K382",
+   "name": "BANCO DE ALBACETE SA"
+  },
+  "ALCLESMMXXX": {
+   "address": "CALLE JOSE ORTEGA Y GASSET 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005317135",
+   "name": "BANCO ALCALA, S.A."
+  },
+  "ALLFESMMXXX": {
+   "address": "PADRES DOMINICOS 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005844330",
+   "name": "ALLFUNDS BANK, S.A."
+  },
+  "ALMTESM1XXX": {
+   "address": "VIA DE LOS POBLADOS, 3",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300KPP03BLDBGEJ74",
+   "name": "ALTURA MARKETS SOCIEDAD DE VALORES SA"
+  },
+  "ALVEES22XXX": {
+   "address": "CALLE BUENOS AIRES 12",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "549300IOW92TBZQIR750",
+   "name": "ALVEAN SUGAR SOCIEDAD LIMITADA"
+  },
+  "AMOIESMMXXX": {
+   "address": "Avenida de Bruselas 32",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "95980047KSRJ50N36P30",
+   "name": "ASTARA MOBILITY S.A."
+  },
+  "APPSESMMXXX": {
+   "address": "Campezo 1 PARQUE EMPRESARIAL LAS MERCEDES",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "213800M9XCA6NR98E873",
+   "name": "APPLUS SERVICES SA"
+  },
+  "APTRES22XXX": {
+   "address": "CTRA PALMA-VALLDEMOSSA Km 7,4",
+   "city": "PALMA",
+   "country": "ES",
+   "lei": "984500F97FRM9D92B150",
+   "name": "APERTURE TRAVEL SL"
+  },
+  "AREBESMMXXX": {
+   "address": "Paseo de la Castellana 257",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005658381",
+   "name": "ARESBANK SOCIEDAD ANONIMA"
+  },
+  "ARGCES21XXX": {
+   "address": "Pº Mª AGUSTÍN 36",
+   "city": "Zaragoza",
+   "country": "ES",
+   "lei": "959800GVBTF96PA8QX52",
+   "name": "DIPUTACION GENERAL DE ARAGON"
+  },
+  "ARLEES21XXX": {
+   "address": "Derio Bidea, 28 -Barrio Zabalondo-",
+   "city": "Mungia",
+   "country": "ES",
+   "lei": "95980020140005848695",
+   "name": "ARTECHE LANTEGI ELKARTEA SA"
+  },
+  "ASAUESMMXXX": {
+   "address": "Juan Ignacio Luca de Tena 12",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598000XV29EQE8XZE52",
+   "name": "ASISA ASISTENCIA SANITARIA INTERPROVINCIAL DE SEGUROS SOCIEDAD ANONIMA"
+  },
+  "ASGSESMMXXX": {
+   "address": "Plaza de la Independencia 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800W8AADP3Z0S0G31",
+   "name": "ABANTE ASESORES GESTION SGIIC SA"
+  },
+  "ASOCESM1XXX": {
+   "address": "CASTELLO 25 4º E",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598000FG12YY9NU5410",
+   "name": "JL CONTRERAS Y ASOCIADOS, S.A."
+  },
+  "ASSVESM1XXX": {
+   "address": "CUESTA DEL SAGRADO CORAZÓN 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "213800TFSEDK4Y98VZ05",
+   "name": "AURIGA GLOBAL INVESTORS SOCIEDAD DE VALORES SA"
+  },
+  "ATBEESM1XXX": {
+   "address": "Caleruega 102-104 7º Dcha.",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300UZRRVYI5I5P867",
+   "name": "ALL TRADING EUROPE ASSETS & MARKETS SOCIEDAD DE VALORES SA"
+  },
+  "ATCVESM1XXX": {
+   "address": "PLAZA DE LA INDEPENDENCIA 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598008EHBV6E9XVD747",
+   "name": "ATL 12 CAPITAL INVERSIONES AV SA"
+  },
+  "ATMPESMMXXX": {
+   "address": "Paseo de la Castellana 91 8º planta",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800TKS8CCELZLLH86",
+   "name": "ALTAMAR CAM PARTNERS S.L."
+  },
+  "AXAVES21XXX": {
+   "address": "ALAM DE URQUIJO 78 BAJA",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "213800FP9RNTV6Z4YX30",
+   "name": "AXA AURORA VIDA, SOCIEDAD ANONIMA DE SEGUROS Y REASEGUROS"
+  },
+  "AXIPESBBXXX": {
+   "address": "CALLE MONSENYOR PALMER, NO. 1",
+   "city": "PALMA DE MALLORCA",
+   "country": "ES",
+   "lei": "213800P7QU9BRRX4LI42",
+   "name": "AXA SEGUROS GENERALES SOCIEDAD ANONIMA DE SEGUROS Y REASEGUROS"
+  },
+  "AYGBESMMXXX": {
+   "address": "Paseo de la Castellana 92",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800QKRKCC19MR2G52",
+   "name": "A&G BANCO SA"
+  },
+  "BACAESMMXXX": {
+   "address": "C/ COLUMELA 8",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005310927",
+   "name": "MYINVESTOR BANCO, S.A."
+  },
+  "BAOFESM1XXX": {
+   "address": "ALMAGRO 8",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005879153",
+   "name": "BANCOFAR SA"
+  },
+  "BAPUES22XXX": {
+   "address": "VIRGEN DE GUADALUPE 2",
+   "city": "Villanueva de la Serena",
+   "country": "ES",
+   "lei": "95980020140005487855",
+   "name": "BANCA PUEYO S.A."
+  },
+  "BASKES2BXXX": {
+   "address": "Gran Vía, 30-32",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "549300U4LIZV0REEQQ46",
+   "name": "KUTXABANK SA"
+  },
+  "BBGEESM1XXX": {
+   "address": "AZUL 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005542272",
+   "name": "BBVA ASSET MANAGEMENT SA SGIIC"
+  },
+  "BBSGESM1XXX": {
+   "address": "GRAN VIA DIEGO LOPEZ DE HARO, 12-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "5493003B0IKU22G55E77",
+   "name": "BBVASEGUROS SOCIEDAD ANONIMA DE SEGUROS Y REASEGUROS"
+  },
+  "BBVAESMMXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCCAESMMXXX": {
+   "address": "“Parque Científico-Tecnológico de Almería (PITA)”, en Calle Ciudad Financiera 1",
+   "city": "Almería",
+   "country": "ES",
+   "lei": "95980020140005881190",
+   "name": "BANCO DE CREDITO SOCIAL COOPERATIVO SA"
+  },
+  "BCDMESMMXXX": {
+   "address": "49 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500LMCDZA0RTATI42",
+   "name": "BANQUE CHAABI DU MAROC"
+  },
+  "BCITESMMXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BCMAESMMXXX": {
+   "address": "C/ ESTACION 2 BJ",
+   "city": "Fuenlabrada",
+   "country": "ES",
+   "lei": "9598002BMCMBU7G30F66",
+   "name": "ATTIJARIWAFA BANK EUROPE SUCURSAL EN ESPAÑA"
+  },
+  "BCMSES2MXXX": {
+   "address": "Josep Rover Motta 27",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "959800J83DKNLV2C3R02",
+   "name": "BARCELO CORPORACION EMPRESARIAL SA"
+  },
+  "BCOEESMM005": {
+   "address": "Doctor José María Sarget 29",
+   "city": "Orihuela",
+   "country": "ES",
+   "lei": "95980020140005487079",
+   "name": "CAJA RURAL CENTRAL SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM007": {
+   "address": "Paseo de la Infancia 10 bajo",
+   "city": "Gijón",
+   "country": "ES",
+   "lei": "95980020140005480580",
+   "name": "CAJA RURAL DE GIJON SOCIEDAD COOPERATIVA ASTURIANA DE CREDITO"
+  },
+  "BCOEESMM008": {
+   "address": "Plaza de los Fueros 1",
+   "city": "Pamplona/Iruña",
+   "country": "ES",
+   "lei": "95980020140005439549",
+   "name": "CAJA RURAL DE NAVARRA S. COOP. DE CREDITO"
+  },
+  "BCOEESMM009": {
+   "address": "Avenida Santa Marina 15",
+   "city": "Badajoz",
+   "country": "ES",
+   "lei": "95980020140005212375",
+   "name": "CAJA RURAL DE EXTREMADURA, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM016": {
+   "address": "Puerta de Zamora 2",
+   "city": "Salamanca",
+   "country": "ES",
+   "lei": "95980020140005429655",
+   "name": "CAJA RURAL DE SALAMANCA SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM017": {
+   "address": "Diputación 1",
+   "city": "Soria",
+   "country": "ES",
+   "lei": "95980020140005396966",
+   "name": "CAJA RURAL DE SORIA SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM018": {
+   "address": "Gran Vía 1",
+   "city": "Fuente Álamo de Murcia",
+   "country": "ES",
+   "lei": "95980020140005220038",
+   "name": "CAJA RURAL REGIONAL SAN AGUSTIN FUENTE ALAMO MURCIA SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM020": {
+   "address": "PLAZA DEL ALTOZANO 22",
+   "city": "Utrera",
+   "country": "ES",
+   "lei": "95980020140005219941",
+   "name": "CAJA RURAL DE UTRERA SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "BCOEESMM023": {
+   "address": "avenida Don Bosco 2",
+   "city": "Granada",
+   "country": "ES",
+   "lei": "95980020140005220135",
+   "name": "CAJA RURAL DE GRANADA"
+  },
+  "BCOEESMM059": {
+   "address": "Melquiades Alvarez 7",
+   "city": "Oviedo",
+   "country": "ES",
+   "lei": "95980020140005219553",
+   "name": "CAJA RURAL DE ASTURIAS SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM060": {
+   "address": "Calle Los Coches 2 y 4",
+   "city": "Segovia",
+   "country": "ES",
+   "lei": "95980020140005485624",
+   "name": "CAJA RURAL DE BURGOS, FUENTEPELAYO, SEGOVIA Y CASTELLDANS, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM067": {
+   "address": "PARQUE CIENTIFICO TECNOLOGICO GEOLIT, C./ CONDADO 23",
+   "city": "Mengíbar",
+   "country": "ES",
+   "lei": "95980020140005418403",
+   "name": "CAJA RURAL DE JAÉN, BARCELONA Y MADRID, S.C.C."
+  },
+  "BCOEESMM070": {
+   "address": "Montero Ríos 24-26",
+   "city": "Lugo",
+   "country": "ES",
+   "lei": "95980020140005488437",
+   "name": "CAIXA RURAL GALEGA, S.C.C.L.G."
+  },
+  "BCOEESMM076": {
+   "address": "AVENIDA MANUEL HERMOSO ROJAS 8",
+   "city": "Santa Cruz de Tenerife",
+   "country": "ES",
+   "lei": "95980020140005485333",
+   "name": "CAJASIETE, CAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM080": {
+   "address": "Plaza Carlos Castel 14",
+   "city": "Teruel",
+   "country": "ES",
+   "lei": "95980020140005417336",
+   "name": "CAJA RURAL DE TERUEL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM085": {
+   "address": "AV ALFONSO IX 7",
+   "city": "Zamora",
+   "country": "ES",
+   "lei": "95980020140005219844",
+   "name": "CAJA RURAL DE ZAMORA COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM089": {
+   "address": "DUQUE DE RIVAS 3 BAJO",
+   "city": "Baena",
+   "country": "ES",
+   "lei": "95980020140005396869",
+   "name": "CAJA RURAL DE BAENA NTRA SRA DE GUADALUPE SOCIEDAD COOPERATIVA DE CREDITO ANDALUZA"
+  },
+  "BCOEESMM096": {
+   "address": "Avda. Verge de Oreto 2",
+   "city": "Alcúdia, l'",
+   "country": "ES",
+   "lei": "95980020140005551293",
+   "name": "CAIXA RURAL DE L ALCUDIA S COOP V DE CREDITO"
+  },
+  "BCOEESMM098": {
+   "address": "AVENIDA DE ANDALUCÍA 6",
+   "city": "Nueva Carteya",
+   "country": "ES",
+   "lei": "95980020140005992740",
+   "name": "CAJA RURAL DE NUEVA CARTEYA SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "BCOEESMM104": {
+   "address": "PLAZA DE ESPAÑA 5",
+   "city": "Cañete de las Torres",
+   "country": "ES",
+   "lei": "95980050FR4XC5F5QU23",
+   "name": "CAJA RURAL DE CAÑETE DE LAS TORRES NTRA SRA DEL CAMPO SOCIEDAD COOPERATIVA ANDALUZA DE CREDITO"
+  },
+  "BCOEESMM111": {
+   "address": "AVENIDA CORAZON DE JESUS 3",
+   "city": "Vall d'Uixó, la",
+   "country": "ES",
+   "lei": "95980020140005651785",
+   "name": "CAIXA RURAL LA VALL \"SAN ISIDRO\" SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "BCOEESMM113": {
+   "address": "CALLE SAN FRANCISCO 16",
+   "city": "Alcora, l'",
+   "country": "ES",
+   "lei": "95980020140005485430",
+   "name": "CAJA RURAL SAN JOSE DE ALCORA S. COOP DE CREDITO V"
+  },
+  "BCOEESMM115": {
+   "address": "ALTO GUADALQUIVIR 4",
+   "city": "Adamuz",
+   "country": "ES",
+   "lei": "959800STU2BCZ8XZG570",
+   "name": "CAJA RURAL NUESTRA MADRE DEL SOL S.C.A.C."
+  },
+  "BCOEESMM117": {
+   "address": "CL. SAN JOSE DE CALASANZ 6",
+   "city": "Algemesí",
+   "country": "ES",
+   "lei": "95980020140005620357",
+   "name": "CAIXA RURAL D ALGEMESI S COOP V DE CREDIT"
+  },
+  "BCOEESMM127": {
+   "address": "TERCIA 49",
+   "city": "Casas-Ibáñez",
+   "country": "ES",
+   "lei": "95980020140005993904",
+   "name": "CAJA RURAL DE CASAS IBANEZ SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM130": {
+   "address": "Calle Trinidad, 20",
+   "city": "Almazora/Almassora",
+   "country": "ES",
+   "lei": "95980020140005486594",
+   "name": "CAJA RURAL SAN JOSE DE ALMASSORA S. COOP. DE CREDITO V."
+  },
+  "BCOEESMM134": {
+   "address": "Plaza El Pla 19",
+   "city": "Onda",
+   "country": "ES",
+   "lei": "95980020140005523939",
+   "name": "CAJA RURAL NUESTRA SENORA DE LA ESPERANZA DE ONDA S. COOP. DE CREDITO V."
+  },
+  "BCOEESMM138": {
+   "address": "TALES 2",
+   "city": "Betxí",
+   "country": "ES",
+   "lei": "95980020140005310054",
+   "name": "RURALNOSTRA SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "BCOEESMM144": {
+   "address": "PZA. IGLESIA 9",
+   "city": "Villamalea",
+   "country": "ES",
+   "lei": "95980020140005977802",
+   "name": "CAJA RURAL DE VILLAMALEA SOCIEDAD COOPERATIVA DE CREDITO AGRARIO DE CASTILLA LA MANCHA"
+  },
+  "BCOEESMM150": {
+   "address": "PLAÇA DEL JARDÍ 24",
+   "city": "Albal",
+   "country": "ES",
+   "lei": "95980020140005350406",
+   "name": "CAJA RURAL DE ALBAL COOP DE CREDITO V"
+  },
+  "BCOEESMM159": {
+   "address": "Avd. Juan de la Cierva 9",
+   "city": "Paterna",
+   "country": "ES",
+   "lei": "95980020140005480677",
+   "name": "CAIXA POPULAR CAIXA RURAL COOP DE CREDITO V"
+  },
+  "BCOEESMM162": {
+   "address": "AVDA JOAN CARLES I 18",
+   "city": "Benicarló",
+   "country": "ES",
+   "lei": "95980020140005418791",
+   "name": "CAIXA RURAL BENICARLO, S. COOP. DE CREDIT V"
+  },
+  "BCOEESMM166": {
+   "address": "SANT ANTONI 27",
+   "city": "Coves de Vinromà, les",
+   "country": "ES",
+   "lei": "95980020140005621036",
+   "name": "CAIXA RURAL LES COVES DE VINROMA S. COOP DE CREDIT V"
+  },
+  "BCOEESMM174": {
+   "address": "SAN CRISTÓBAL 19",
+   "city": "Vinaròs",
+   "country": "ES",
+   "lei": "95980020140005382222",
+   "name": "CAIXA RURAL VINAROS, S. COOP DE CREDIT. V."
+  },
+  "BCOEESMM187": {
+   "address": "MURILLO 2",
+   "city": "Sevilla",
+   "country": "ES",
+   "lei": "95980020140005375335",
+   "name": "CAJA RURAL DEL SUR SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM190": {
+   "address": "Tesifonte Gallego 18",
+   "city": "Albacete",
+   "country": "ES",
+   "lei": "95980020140005484654",
+   "name": "CAJA RURAL DE ALBACETE, CIUDAD REAL Y CUENCA SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMM191": {
+   "address": "CALLE COSO, 29",
+   "city": "Zaragoza",
+   "country": "ES",
+   "lei": "95980020140005012943",
+   "name": "CAJA RURAL DE ARAGON SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "BCOEESMMXXX": {
+   "address": "Virgen de los Peligros 4-6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300LYFYVPUCG6SY25",
+   "name": "BANCO COOPERATIVO ESPAÑOL SA"
+  },
+  "BDEPESM1XXX": {
+   "address": "Paseo de la Castellana 120",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "5493007LK0D8SKLLH161",
+   "name": "BANCO DE DEPOSITOS SA"
+  },
+  "BECKESM1XXX": {
+   "address": "Paseo de la Castellana 91 10",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598002N44FY4MZFPQ62",
+   "name": "BCP SECURITIES SOCIEDAD DE VALORES SA"
+  },
+  "BEDFESM1XXX": {
+   "address": "Bolsa 4 1ª",
+   "city": "Málaga",
+   "country": "ES",
+   "lei": "549300CM3R8O9D5Q9M94",
+   "name": "MORABANC SA"
+  },
+  "BEERESM1XXX": {
+   "address": "AVDA DE LA GRAN VIA DE HORTALEZA 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140006002537",
+   "name": "BESTINVER SOCIEDAD DE VALORES SA"
+  },
+  "BEGCESMMXXX": {
+   "address": "San Vicente, 8 -Edificio Albia I-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "95980066N7HDRRNUT755",
+   "name": "BERGE Y COMPAÑIA SA"
+  },
+  "BFIVESBBXXX": {
+   "address": "C/ Barcas 10",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "2138001YBO7CJNQOEE37",
+   "name": "BANCO MEDIOLANUM SA"
+  },
+  "BGSAESMMXXX": {
+   "address": "AVDA DE BRUSELAS 12",
+   "city": "ALCOBENDAS",
+   "country": "ES",
+   "lei": "95980020140005950351",
+   "name": "BANKINTER GESTION DE ACTIVOS SA SOCIEDAD GESTORA DE INSTITUCIONES DE INVERSION COLECTIVA"
+  },
+  "BIYMESBBXXX": {
+   "address": "COSTA BRAVA 30",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005906313",
+   "name": "BIOSYSTEMS S.A."
+  },
+  "BKBKESMMXXX": {
+   "address": "PASEO DE LA CASTELLANA 29",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "VWMYAEQSTOPNV0SUGU82",
+   "name": "BANKINTER SOCIEDAD ANONIMA"
+  },
+  "BLSTES22XXX": {
+   "address": "AVENIDA DE MADRID 133",
+   "city": "Vigo",
+   "country": "ES",
+   "lei": "95980020140005954522",
+   "name": "BIMBA Y LOLA STUDIO, S.L."
+  },
+  "BMARES2MXXX": {
+   "address": "AVDA ALEJANDRO ROSSELLÓ 8",
+   "city": "PALMA",
+   "country": "ES",
+   "lei": "959800LQ598A5RQASA61",
+   "name": "BANCA MARCH SA"
+  },
+  "BMCEESMMXXX": {
+   "address": "Serrano 59",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800VHSP2QBPNRF210",
+   "name": "BANK OF AFRICA EUROPE SA"
+  },
+  "BMEUESM1XXX": {
+   "address": "6 RUE CAMBACERES",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "254900T2558OV1HOS111",
+   "name": "BMCE EUROSERVICES SA"
+  },
+  "BMPBESMMXXX": {
+   "address": "SQUARE VICTORIA RÉGINA 1",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "549300U1YXDFKMDU7D20",
+   "name": "UNICREDIT NV/SA"
+  },
+  "BMTEESMMXXX": {
+   "address": "PLAZA DE LA LEALTAD 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980018MKFF23QASL07",
+   "name": "BME POST TRADE SERVICES, S.A."
+  },
+  "BNGSES22XXX": {
+   "address": "C/ Flix 29",
+   "city": "Reus",
+   "country": "ES",
+   "lei": "9598009FQU4V02AEBN25",
+   "name": "BORGES INTERNATIONAL GROUP SL"
+  },
+  "BNLIESM1XXX": {
+   "address": "VIALE ALTIERO SPINELLI, 30",
+   "city": "ROMA",
+   "country": "IT",
+   "lei": "UI802FYJ52XDB7N4KN18",
+   "name": "BANCA NAZIONALE DEL LAVORO S.P.A. O IN FORMA CONTRATTA BNL S.P.A."
+  },
+  "BNPAESM2XXX": {
+   "address": "Paseo de los Melancólicos 14 A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005879929",
+   "name": "BANCO CETELEM, S.A."
+  },
+  "BNPAESMSXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNXTESM2XXX": {
+   "address": "LOPEZ DE HOYOS 135 1C",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598001D687E0EM25586",
+   "name": "BNEXT ELECTRONIC ISSUER E.D.E. SOCIEDAD LIMITADA"
+  },
+  "BOFAES2XXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "BPFDES21XXX": {
+   "address": "JOSE MARIA OLABARRI, 1 -EDIFICIO DE LA BOLSA-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "959800RK5SS4VMEV8Q95",
+   "name": "SOCIEDAD PROMOTORA BILBAO PLAZA FINANCIERA SA"
+  },
+  "BPLCESMMXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2G5BKIC2CB69PRJH1W31",
+   "name": "BARCLAYS EUROPE SE"
+  },
+  "BRASESB1XXX": {
+   "address": "Stallburggasse 4",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900WSSQ6JIRC66D02",
+   "name": "Banco do Brasil Aktiengesellschaft"
+  },
+  "BREYESM2XXX": {
+   "address": "C/ ARTURO SORIA - NUMERO 336, 7ª PLANTA",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800BD9GNSUT77K277",
+   "name": "BRUC ENERGY SL"
+  },
+  "BSABESBBXXX": {
+   "address": "Plaça de Sant Roc 20",
+   "city": "Sabadell",
+   "country": "ES",
+   "lei": "SI5RG2M0WQQLZCXKRM20",
+   "name": "BANCO DE SABADELL S.A."
+  },
+  "BSCHESMMXXX": {
+   "address": "PASEO DE PEREDA 9-12",
+   "city": "SANTANDER",
+   "country": "ES",
+   "lei": "5493006QMFDDMYWIAM13",
+   "name": "BANCO SANTANDER S.A."
+  },
+  "BSSSESM2XXX": {
+   "address": "PARQUE EMPRESARIAL LA FINCA-PASEO CLUB DEPORTIVO S/N EDIFICIO 4-PLANTA 2",
+   "city": "Pozuelo de Alarcón",
+   "country": "ES",
+   "lei": "95980020140005970915",
+   "name": "CACEIS BANK SPAIN S.A."
+  },
+  "BSUIESMMXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "BUNQESM2XXX": {
+   "address": "C/ JOSE ABASCAL 41",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "984500E00BEA36A5MF69",
+   "name": "BUNQ B.V. SUCURSAL EN ESPAÑA"
+  },
+  "CAGCES21XXX": {
+   "address": "Plaza del Obradoiro 3",
+   "city": "Santiago de Compostela",
+   "country": "ES",
+   "lei": "9598006NADCDHBCA0B85",
+   "name": "XUNTA DE GALICIA"
+  },
+  "CAGLESMMXXX": {
+   "address": "CALLE CANTON CLAUDINO PITA, 2",
+   "city": "A CORUNA",
+   "country": "ES",
+   "lei": "54930056IRBXK0Q1FP96",
+   "name": "ABANCA CORPORACION BANCARIA, S.A."
+  },
+  "CAIXESBBXXX": {
+   "address": "CALLE PINTOR SOROLLA 2 - 4",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "7CUNS533WID6K7DGFI87",
+   "name": "CAIXABANK SA"
+  },
+  "CAMUES21XXX": {
+   "address": "Avenida Teniente Flomesta, s/n",
+   "city": "Murcia",
+   "country": "ES",
+   "lei": "959800FCX0KY0H7CGQ84",
+   "name": "COMUNIDAD AUTONOMA DE LA REGION DE MURCIA"
+  },
+  "CANAES21XXX": {
+   "address": "Avenida San Ignacio 1",
+   "city": "Pamplona/Iruña",
+   "country": "ES",
+   "lei": "959800B2TGYXCZ15T872",
+   "name": "GOBIERNO DE NAVARRA"
+  },
+  "CAPIESMMXXX": {
+   "address": "CALLE OCHANDIANO 2",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "2138008O64PY6OS36I10",
+   "name": "CM CAPITAL MARKETS BOLSA, SOCIEDAD DE VALORES, S.A."
+  },
+  "CARDESMMXXX": {
+   "address": "Γεωργίου Γρίβα Διγενή, 125",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "213800BBR4OZKCP8GC80",
+   "name": "UNLIMIT EU LTD"
+  },
+  "CASDESBBXXX": {
+   "address": "TUTOR 16",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800AQXRU3780MW094",
+   "name": "ARQUIA BANK S.A."
+  },
+  "CAVAESV1XXX": {
+   "address": "CABALLEROS 2",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "959800JTH4A3B38MJ379",
+   "name": "GENERALITAT VALENCIANA"
+  },
+  "CAYCESM2XXX": {
+   "address": "AVENIDA MANOTERAS 20 EDIFICIO PARIS",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800VZJT69ALGPYF88",
+   "name": "CAIXABANK PAYMENTS & CONSUMER EFC EP SA"
+  },
+  "CAZRES2ZXXX": {
+   "address": "Plaza Basilio Paraiso 2",
+   "city": "Zaragoza",
+   "country": "ES",
+   "lei": "549300OLBL49CW8CT155",
+   "name": "IBERCAJA BANCO S.A."
+  },
+  "CBALES21XXX": {
+   "address": "PALAU REIAL 17",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "95980020140005559247",
+   "name": "COMUNITAT AUTONOMA DE LES ILLES BALEARS"
+  },
+  "CCOCESMMXXX": {
+   "address": "ALMAGRO 8",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005772841",
+   "name": "CBNK BANCO DE COLECTIVOS, S.A"
+  },
+  "CCRIES2A029": {
+   "address": "CL SAN BARTOLOMÉ 2",
+   "city": "Petrer",
+   "country": "ES",
+   "lei": "635400AOYRRGOJUGAX32",
+   "name": "CAJA DE CREDITO DE PETREL CAJA RURAL COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "CCRIES2A045": {
+   "address": "Placeta del Convent 2",
+   "city": "Altea",
+   "country": "ES",
+   "lei": "635400AAPLXTJGKCMB39",
+   "name": "CAIXA RURAL ALTEA COOPERATIVA DE CREDIT VALENCIANA"
+  },
+  "CCRIES2A095": {
+   "address": "DR. BERENGUER 4",
+   "city": "Almenara",
+   "country": "ES",
+   "lei": "635400LATQHBDJVK2O07",
+   "name": "CAJA RURAL SAN ROQUE DE ALMENARA, S.COOP. DE CREDITO V"
+  },
+  "CCRIES2A102": {
+   "address": "PLAZA DEL CENTRO 4",
+   "city": "Vall d'Uixó, la",
+   "country": "ES",
+   "lei": "635400NY7IQMBTTK4D30",
+   "name": "CAIXA RURAL SANT VICENT FERRER DE LA VALL D'UIXO, S. COOP. DE CREDIT V."
+  },
+  "CCRIES2A105": {
+   "address": "Avda. Jaume I 1",
+   "city": "Callosa d'en Sarrià",
+   "country": "ES",
+   "lei": "635400Q3SPCPIHXXGR35",
+   "name": "CAIXA RURAL DE CALLOSA D'EN SARRIA COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "CCRIES2A112": {
+   "address": "Plaza El Pla 1",
+   "city": "Borriana/Burriana",
+   "country": "ES",
+   "lei": "635400QRDROC5REDLP11",
+   "name": "CAJA RURAL SAN JOSE DE BURRIANA S.COOP. DE CREDITO V."
+  },
+  "CCRIES2A118": {
+   "address": "Avenida Al Vedat 3 Bajo",
+   "city": "Torrent",
+   "country": "ES",
+   "lei": "635400FTUWGNM6CHRI73",
+   "name": "CAIXA RURAL TORRENT COOPERATIVA DE CREDIT VALENCIANA"
+  },
+  "CCRIES2A119": {
+   "address": "C/ Jaime Chicharro 24",
+   "city": "Alqueries, les/Alquerías del Niño Perdido",
+   "country": "ES",
+   "lei": "635400PG53OKXYYLRB68",
+   "name": "CAJA RURAL SAN JAIME DE ALQUERIAS NIÑO PERDIDO, S. COOP. DE CRÉDITO V"
+  },
+  "CCRIES2A121": {
+   "address": "PLAZA DR. CAJAL 2",
+   "city": "Cheste",
+   "country": "ES",
+   "lei": "635400OVO6HWLUD2YY08",
+   "name": "CAJA RURAL DE CHESTE SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "CCRIES2A123": {
+   "address": "Pza. Constitución, 2",
+   "city": "Turís",
+   "country": "ES",
+   "lei": "6354007ZW5CLO6YHGK36",
+   "name": "CAIXA RURAL DE TURIS COOPERATIVA DE CREDITO VALENCIANA"
+  },
+  "CCRIES2A135": {
+   "address": "MAYOR 66",
+   "city": "Nules",
+   "country": "ES",
+   "lei": "635400T6AXCIH7EOTO46",
+   "name": "CAJA RURAL SAN JOSE DE NULES S COOP. DE CREDITO V."
+  },
+  "CCRIES2A152": {
+   "address": "LAS CRUCES 33",
+   "city": "Villar del Arzobispo",
+   "country": "ES",
+   "lei": "635400TVFCZ8KWG6YZ06",
+   "name": "CAJA RURAL DE VILLAR COOP DE CREDITO V"
+  },
+  "CCRIES2A157": {
+   "address": "PLAZA ESPAÑA 6",
+   "city": "Chilches/Xilxes",
+   "country": "ES",
+   "lei": "635400JGUDBXA9SJAT89",
+   "name": "CAJA RURAL LA JUNQUERA DE CHILCHES, S. COOP DE CREDITO V"
+  },
+  "CCRIES2A160": {
+   "address": "Cova Santa 11",
+   "city": "Vilavella, la",
+   "country": "ES",
+   "lei": "635400J15IRJJXMI6M28",
+   "name": "CAIXA RURAL SANT JOSEP DE VILAVELLA S COOP DE CREDIT V"
+  },
+  "CCRIES2A165": {
+   "address": "BARCELÓ 6 BAJO",
+   "city": "Vilafamés",
+   "country": "ES",
+   "lei": "635400GCLK5ZHSHH5B80",
+   "name": "CAJA RURAL SAN ISIDRO DE VILAFAMES S. COOP. DE CREDITO V"
+  },
+  "CCRIES2A179": {
+   "address": "Valencia 13",
+   "city": "Alginet",
+   "country": "ES",
+   "lei": "635400AQCMGMEAGQB886",
+   "name": "CAJA RURAL DE ALGINET S. COOP. CTO. V."
+  },
+  "CCRIES2AXXX": {
+   "address": "Plaza de Puerta Purchena 10",
+   "city": "Almería",
+   "country": "ES",
+   "lei": "635400CE9HHFB55PEY43",
+   "name": "CAJAMAR CAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "CDCSESM1XXX": {
+   "address": "PASEO DE LA CASTELLANA 32",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800WYSEXCVLSAWN29",
+   "name": "CONSORCIO DE COMPENSACION DE SEGUROS"
+  },
+  "CDENESBBXXX": {
+   "address": "Via Laietana 39",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "5493007RT80TMKY7TO30",
+   "name": "CAIXA DE CREDIT DELS ENGINYERS - CAJA DE CRÉDITO DE LOS INGENIEROS, S. COOP. DE CRÉDITO"
+  },
+  "CECAESMM045": {
+   "address": "Plaza Sant Domingo 24",
+   "city": "Ontinyent",
+   "country": "ES",
+   "lei": "95980020140005436542",
+   "name": "CAJA DE AHORROS Y MONTE DE PIEDAD DE ONTINYENT"
+  },
+  "CECAESMM056": {
+   "address": "PLAÇA MAJOR, 7 2º",
+   "city": "Pollença",
+   "country": "ES",
+   "lei": "95980020140006025332",
+   "name": "COLONYA CAIXA D'ESTALVIS DE POLLENÇA"
+  },
+  "CECAESMMXXX": {
+   "address": "Alcalá 27",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300CQ9NLEHMRCU505",
+   "name": "CECABANK SA"
+  },
+  "CEMOESBBXXX": {
+   "address": "Carretera N-340, km. 1.242 2 al 38",
+   "city": "Sant Vicenç dels Horts",
+   "country": "ES",
+   "lei": "959800JRJW1CZ63R8P20",
+   "name": "CEMENTOS MOLINS S.A."
+  },
+  "CFFIESB2XXX": {
+   "address": "Plaza de la Pau. Edif. WTC s/n AP 1",
+   "city": "Cornellà de Llobregat",
+   "country": "ES",
+   "lei": "959800N5JHERKXV3TU05",
+   "name": "COFIDIS S.A. SUCURSAL EN ESPAÑA"
+  },
+  "CGDIES21XXX": {
+   "address": "AVENIDA JOÃO XXI, Nº 63",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "TO822O0VT80V06K0FH57",
+   "name": "CAIXA GERAL DE DEPÓSITOS S.A."
+  },
+  "CGLBES22XXX": {
+   "address": "Avenida de Burgos 29",
+   "city": "Venta de Baños",
+   "country": "ES",
+   "lei": "9598004TKD4ANJUU0L89",
+   "name": "CEREALTO GLOBAL SL"
+  },
+  "CGPEESM2XXX": {
+   "address": "AVENIDA DE MANOTERAS 20, EDIFICIO PARIS",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800AXXRBEBSW7Z026",
+   "name": "COMERCIA GLOBAL PAYMENTS, ENTIDAD DE PAGO, SL"
+  },
+  "CGUIESBAXXX": {
+   "address": "Traspalau 8",
+   "city": "Guissona",
+   "country": "ES",
+   "lei": "95980020140005925519",
+   "name": "CAJA RURAL DE GUISSONA, S.C.C."
+  },
+  "CIDDESM1XXX": {
+   "address": "PRINCIPE DE VERGARA 131",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "529900MLKOEV3XDRCP63",
+   "name": "CORRETAJE E INFORMACION MONETARIA Y DE DIVISAS SOCIEDAD DE VALORES SOCIEDAD ANONIMA"
+  },
+  "CIMDESM1XXX": {
+   "address": "PRINCIPE DE VERGARA 131",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "529900H8DP9NY54QDN74",
+   "name": "CORRETAJE E INFORMACION MONETARIA Y DE DIVISAS SA"
+  },
+  "CITIESMXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CJALESSSXXX": {
+   "address": "Plaza San Antonio s/n",
+   "city": "Almendralejo",
+   "country": "ES",
+   "lei": "95980020140005937353",
+   "name": "CAJA RURAL DE ALMENDRALEJO SCC"
+  },
+  "CLHDESMMXXX": {
+   "address": "Titán 13",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980086UBDXQQ7RSF85",
+   "name": "EXOLUM CORPORATION SA"
+  },
+  "CLPEES2MXXX": {
+   "address": "JOSE MARÍA ARIZMENDIARRIETA S/N",
+   "city": "Arrasate/Mondragón",
+   "country": "ES",
+   "lei": "549300G3C8M0WXQCWH61",
+   "name": "CAJA LABORAL POPULAR COOP DE CREDITO"
+  },
+  "CMADESM1XXX": {
+   "address": "MANUEL CORTINA 2 6ª",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800KASH3LCM57Q344",
+   "name": "COMUNIDAD AUTONOMA DE MADRID"
+  },
+  "CMBOESMMXXX": {
+   "address": "Velázquez 94 2",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300LOLPFZ05R1BE51",
+   "name": "BEKA FINANCE SV SA"
+  },
+  "CMEMESBBXXX": {
+   "address": "Viriato 47",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005207428",
+   "name": "COMSA CORPORACION DE INFRAESTRUCTURAS S.L."
+  },
+  "CMPRES2MXXX": {
+   "address": "Calle Cuarte 91",
+   "city": "Cadrete",
+   "country": "ES",
+   "lei": "529900XE19YI0Q3KV807",
+   "name": "FINCAMPER SL"
+  },
+  "COBAESMXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "CODWESMMXXX": {
+   "address": "AVENIDA DE BRUSELAS 26",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "959800QWK3F7EUP6FB13",
+   "name": "CODERE NEWCO S.A."
+  },
+  "COXFES22XXX": {
+   "address": "José Miguel Iturrioz 26",
+   "city": "Beasain",
+   "country": "ES",
+   "lei": "95980020140005275134",
+   "name": "CONSTRUCCIONES Y AUXILIAR DE FERROCARRILES, S.A."
+  },
+  "COXNESMMXXX": {
+   "address": "C/ PEDRO DE VALDIVIA 34",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300VJFJB7H4TCOC17",
+   "name": "VELORA INVESTA SL"
+  },
+  "CPEPESMMXXX": {
+   "address": "PASEO DE LA CASTELLANA 259-A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300E1NH9FOTLIFI22",
+   "name": "MOEVE SA"
+  },
+  "CSGGESM1XXX": {
+   "address": "MARÍA DE MOLINA 6 2 D",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005776333",
+   "name": "UBS WEALTH MANAGEMENT, SGIIC, S.A"
+  },
+  "CSVVESM1XXX": {
+   "address": "PLAZA DE LA LEALTAD 4 4ª",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800KVHU10NW2KG248",
+   "name": "HELVETIA VALORES E INVERSIONES, A.V. SA."
+  },
+  "CTCAES21XXX": {
+   "address": "HERNÁN CORTÉS 9 6ª planta",
+   "city": "Santander",
+   "country": "ES",
+   "lei": "95980020140005760134",
+   "name": "GOBIERNO DE CANTABRIA"
+  },
+  "CTEOESMMXXX": {
+   "address": "CALLE JUAN ESPLANDIU 11-13",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "5493008T4YG3AQUI7P67",
+   "name": "CELLNEX TELECOM SA"
+  },
+  "CTFLESMMXXX": {
+   "address": "Avenida Llano Castellano 51",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005042819",
+   "name": "TENDAM RETAIL SA"
+  },
+  "CTIXESMMXXX": {
+   "address": "AVENIDA DE EUROPA 19",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "9598009S4B0T31TXXM98",
+   "name": "CTI TECNOLOGIA Y GESTION, S.A. S.M.E."
+  },
+  "CUDSES22XXX": {
+   "address": "AVDA DEL MEDITERRANEO, 341",
+   "city": "Mojácar",
+   "country": "ES",
+   "lei": "959800QLWRN53GRZD457",
+   "name": "CURRENCIES DIRECT SPAIN, E.D.E. SOCIEDAD LIMITADA"
+  },
+  "DBSCESMMXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DEGRESBBXXX": {
+   "address": "PASEO DE LA CASTELLANA 55",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005218292",
+   "name": "ANDBANK ESPAÑA BANCA PRIVADA, S.A."
+  },
+  "DEUTESBBXXX": {
+   "address": "PASEO DE LA CASTELLANA 18",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "529900SICIK5OVMVY186",
+   "name": "DEUTSCHE BANK SA ESPAÑOLA"
+  },
+  "DPBBESM1XXX": {
+   "address": "PARKRING 28",
+   "city": "GARCHING",
+   "country": "DE",
+   "lei": "DZZ47B9A52ZJ6LT6VV95",
+   "name": "DEUTSCHE PFANDBRIEFBANK AG"
+  },
+  "DSGLESBBXXX": {
+   "address": "Passeig Mare Nostrum 15",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005008772",
+   "name": "ABASIC S.A."
+  },
+  "DUFEES21XXX": {
+   "address": "PARQUE CIENTIFICO TECNOLOGICO DE GIJON,C/ADA BYRON 90",
+   "city": "Gijón",
+   "country": "ES",
+   "lei": "95980020140005772356",
+   "name": "DURO FELGUERA SA"
+  },
+  "DWISESM1XXX": {
+   "address": "Paseo de la Castellana 18 4 planta, Edificio Cúspide",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005777885",
+   "name": "DEUTSCHE WEALTH MANAGEMENT SGIIC, S.A."
+  },
+  "DYGIESMMXXX": {
+   "address": "CALLE TITÁN 15",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300R1J2KA31NC8483",
+   "name": "DYNASOL GESTION SL"
+  },
+  "EAPFESM2XXX": {
+   "address": "C/ LEGANITOS 47, PLANTA 9",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "959800T1K23GYSF5QD36",
+   "name": "PRISMA PAYMENTS EP SA"
+  },
+  "EBPBESM2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EBURESM1XXX": {
+   "address": "THIRD FLOOR 80-100 VICTORIA STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800URRQ4HTSWKXZ41",
+   "name": "EBURY PARTNERS UK LIMITED"
+  },
+  "ECAVES21XXX": {
+   "address": "C/ VELAZQUEZ 50 1º A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005934443",
+   "name": "ESFERA CAPITAL, AGENCIA DE VALORES, S.A."
+  },
+  "ECIVES21XXX": {
+   "address": "C/ Azalea 1 Miniparc I. Edificio A",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "959800U85XC75Y98E053",
+   "name": "EVER CAPITAL INVESTMENTS SOCIEDAD DE VALORES SA"
+  },
+  "ECNRES22XXX": {
+   "address": "SAN ANDRÉS 143 4",
+   "city": "Coruña, A",
+   "country": "ES",
+   "lei": "959800HBGZWHX69PE419",
+   "name": "ECOENER, S.A."
+  },
+  "EDSXESM2XXX": {
+   "address": "Jose Abascal 45 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800UP9ANDBHTKJ408",
+   "name": "EUROPEAN DIGITAL SECURITIES EXCHANGE S.V., S.A."
+  },
+  "EKUAES22XXX": {
+   "address": "CALLE LEÓN Y CASTILLO 419 2º/2",
+   "city": "LAS PALMAS DE GRAN CANARIA",
+   "country": "ES",
+   "lei": "959800T6ETE638V5TV33",
+   "name": "E.KUANTIA EDE SL"
+  },
+  "ELSTESM2XXX": {
+   "address": "Calle Ibiza 14 1CI",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800X39QVMMVHV3177",
+   "name": "ELSA CARE TECHNOLOGIES SL"
+  },
+  "ENAAESMMXXX": {
+   "address": "Paseo de los Olmos 19",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "213800OU3FQKGM4M2U23",
+   "name": "ENAGAS, S.A."
+  },
+  "ENDEESMMXXX": {
+   "address": "CALLE RIBERA DEL LOIRA, 60",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300R27FMOYJ7L0G26",
+   "name": "ENEL IBERIA SL"
+  },
+  "ERSVES22XXX": {
+   "address": "CALLE MÉJICO 2",
+   "city": "Toledo",
+   "country": "ES",
+   "lei": "95980020140005552166",
+   "name": "EUROCAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO"
+  },
+  "ESPBESMMXXX": {
+   "address": "C/ Alcalá 48",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140006022422",
+   "name": "BANCO DE ESPAÑA"
+  },
+  "ESSIESMMXXX": {
+   "address": "EDIFICIO QUARTZO",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "GDI8P8WHFH4PS5YTU851",
+   "name": "HAITONG BANK, S.A."
+  },
+  "ESTEESBBXXX": {
+   "address": "PASEO ZONA FRANCA 109 4 PLANTA",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005174448",
+   "name": "ESTEVE PHARMACEUTICALS S.A."
+  },
+  "ETICES21XXX": {
+   "address": "SIMON BOLIVAR, 8 B",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "95980020140005982749",
+   "name": "BANCA POPOLARE ETICA SOCIETA COOPERATIVA PER AZIONI SUCURSAL EN ESPAÑA"
+  },
+  "EUGFESBBXXX": {
+   "address": "PZ DE LA VERNEDA 3",
+   "city": "Rubí",
+   "country": "ES",
+   "lei": "95980020140005184245",
+   "name": "EUROFRAGANCE S.L. (SOCIEDAD UNIPERSONAL)"
+  },
+  "EUWTESBBXXX": {
+   "address": "calle cabeza mesada 5 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800G4QHU52BQKQE63",
+   "name": "EURONA WIRELESS TELECOM S.A."
+  },
+  "EXCHESMMXXX": {
+   "address": "ORENSE 6 8º B5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800VTF4MHTR6XFB72",
+   "name": "MACCORP EXACT CHANGE ENTIDAD DE PAGO S.A."
+  },
+  "EXMEESMMXXX": {
+   "address": "Paseo de La Castellana 60 3º",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "5299002K64V7E6KB5190",
+   "name": "Exus Management Renewables SL"
+  },
+  "EYEEESM2XXX": {
+   "address": "RAIMUNDO FERNANDEZ VILLAVERDE 65",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800EBASC7HZFL5051",
+   "name": "EYEE ESTUDIOS EMPRESARIALES AGRUPACION DE INTERES ECONOMICO"
+  },
+  "FASNESM1XXX": {
+   "address": "VIALE SCARAMPO LODOVICO, 15",
+   "city": "MILANO",
+   "country": "IT",
+   "lei": "815600522538355AE429",
+   "name": "BFF BANK S.P.A."
+  },
+  "FCEFESM1XXX": {
+   "address": "C/ CALÉNDULA 13",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "95980089WEV4R42T3W78",
+   "name": "FCE BANK PLC SUCURSAL EN ESPAÑA"
+  },
+  "FCOTESMMXXX": {
+   "address": "BALMES 36",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005178328",
+   "name": "FOMENTO DE CONSTRUCCIONES Y CONTRATAS S.A."
+  },
+  "FCSIESBBXXX": {
+   "address": "Gran Vía Carlos III 98 5",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005448764",
+   "name": "FICOSA INTERNATIONAL S.A."
+  },
+  "FDRAESBBXXX": {
+   "address": "Av. Alcalde Barnils 69",
+   "city": "Sant Cugat del Vallès",
+   "country": "ES",
+   "lei": "95980020140005026620",
+   "name": "FLUIDRA S.A."
+  },
+  "FGDEESM1XXX": {
+   "address": "C/ JOSÉ ORTEGA Y GASSET 22",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800M31RV2ATXQT751",
+   "name": "FONDO DE GARANTÍA DE DEPÓSITOS DE ENTIDADES DE CRÉDITO"
+  },
+  "FGIBESM1XXX": {
+   "address": "Calle Velázquez 157 5º A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800022CP5VD9S7E04",
+   "name": "BELEGAR INVERSIONES, S.L."
+  },
+  "FIOFESM1XXX": {
+   "address": "RUA GENERAL FIRMINO MIGUEL, Nº 5, 1º",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "2138003Z5ZVN16GFYV70",
+   "name": "BANCO FINANTIA S.A."
+  },
+  "FIOVES21XXX": {
+   "address": "Plaza Federico Moyua, 4- 2º",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "95980020140005230417",
+   "name": "FINECO SOCIEDAD DE VALORES SA"
+  },
+  "FNLAESMMXXX": {
+   "address": "PASEO CASTELLANA, 21 4º",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "894500LT40JG0U1DVY26",
+   "name": "FINALBION SL"
+  },
+  "FNOMESM2XXX": {
+   "address": "C/ SANTA ENGRACIA 23",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "391200D6T2RBIMERE740",
+   "name": "FINOM PAYMENTS SUCURSAL EN ESPAÑA"
+  },
+  "FOEGESM1XXX": {
+   "address": "Ronda de la comunicación s/n planta baja",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005264173",
+   "name": "FONDITEL PENSIONES, ENTIDAD GESTORA DE FONDOS DE PENSIONES SA"
+  },
+  "FPESESM2XXX": {
+   "address": "Paseo de los Melancólicos 14 A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800297HG5GAMCHX39",
+   "name": "FINANCIERE DES PAIEMENTS ELECTRONIQUES, SAS, SUCURSAL EN ESPAÑA"
+  },
+  "FRANESM1XXX": {
+   "address": "17 COURS VALMY",
+   "city": "PUTEAUX",
+   "country": "FR",
+   "lei": "969500FOY8TU4THH6S92",
+   "name": "FRANFINANCE"
+  },
+  "FXBBESM2XXX": {
+   "address": "Avenue Louise 489",
+   "city": "Brussels",
+   "country": "BE",
+   "lei": "549300CGF6CED54T4Y96",
+   "name": "IBANFIRST"
+  },
+  "GAESESM1XXX": {
+   "address": "Avenida Pau Casals 22 p.3",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "959800W2VTBFTXHX5M92",
+   "name": "DELFORCA 2008 S.A.(SOCIEDAD UNIPERSONAL)"
+  },
+  "GAMCES2AXXX": {
+   "address": "Parque Tecnológico de Bizkaia, Edificio 222",
+   "city": "Zamudio",
+   "country": "ES",
+   "lei": "9598004BR8D81D3M1D64",
+   "name": "OMTERRA SA"
+  },
+  "GANRESBBXXX": {
+   "address": "Avenida de América 38",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "TL2N6M87CW970S5SV098",
+   "name": "NATURGY ENERGY GROUP SA"
+  },
+  "GBFSESBBXXX": {
+   "address": "PLAZA EUROPA 42",
+   "city": "Hospitalet de Llobregat, L'",
+   "country": "ES",
+   "lei": "95980020140005009160",
+   "name": "THE GB FOODS S.A."
+  },
+  "GCANES21XXX": {
+   "address": "TOMÁS MILLER 38 4",
+   "city": "Palmas de Gran Canaria, Las",
+   "country": "ES",
+   "lei": "959800RQJLU7MG8QHW51",
+   "name": "COMUNIDAD AUTONOMA DE CANARIAS"
+  },
+  "GEECESB1XXX": {
+   "address": "LLULL, 95-97 4º",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005835794",
+   "name": "GENERAL ELECTRIC CAPITAL BANK, S.A."
+  },
+  "GEHEESMMXXX": {
+   "address": "PLAZA MANUEL GOMEZ MORENO 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800E7JJEKNDB5VN60",
+   "name": "GENERALI ESPAÑA HOLDING DE ENTIDADES DE SEGUROS S.A."
+  },
+  "GEPMESM1XXX": {
+   "address": "C/ MONTESA 38 BAJOS 6 Y 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005042140",
+   "name": "GESTION DE PATRIMONIOS MOBILIARIOS SOCIEDAD DE VALORES SA"
+  },
+  "GESGESM1XXX": {
+   "address": "Conde de Peñalver 47 Dcha.",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005375141",
+   "name": "AHORRO CORPORACION FINANCIERA SA"
+  },
+  "GGEAESM2XXX": {
+   "address": "PLAZA MANUEL GOMEZ MORENO 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800399TK91MHSHS86",
+   "name": "GRUPO GENERALI ESPAÑA AIE"
+  },
+  "GGSLESMMXXX": {
+   "address": "Avenida de la Transicion Española 32 Edificio A, planta 3",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "959800MCHE7FT91LLW84",
+   "name": "GRUPO GRANSOLAR, S.L."
+  },
+  "GIHSESB1XXX": {
+   "address": "AVDA. MARE DE DEU DE BELLVITGE 3",
+   "city": "Hospitalet de Llobregat, L'",
+   "country": "ES",
+   "lei": "959800XKJK9QVFRXQE16",
+   "name": "GRUPO INVERSOR HESPERIA S.A."
+  },
+  "GILUESMMXXX": {
+   "address": "ALBACETE 3 TORRE ILUNION",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "8945000SH1Q9B60PYP64",
+   "name": "GRUPO ILUNION, S.L."
+  },
+  "GLGSES2ZXXX": {
+   "address": "CALLE VIRGEN DEL BUEN ACUERDO 5, POLIGONO INDUSTRIAL COGULLADA",
+   "city": "Zaragoza",
+   "country": "ES",
+   "lei": "9598002P2NSC8T54P044",
+   "name": "GRUPO LOGISTICO SESE SOCIEDAD LIMITADA"
+  },
+  "GLPTES22XXX": {
+   "address": "C/ BAILEN, PARCELAS 72-73",
+   "city": "MARTOS",
+   "country": "ES",
+   "lei": "959800YP1HS9N0181884",
+   "name": "GLOBAL PAYMENT SYSTEMS SOCIEDAD LIMITADA"
+  },
+  "GONVESMMXXX": {
+   "address": "San Vicente, 8-Edificio Albia- 3º",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "95980020140005477573",
+   "name": "HOLDING GONVARRI SL"
+  },
+  "GREVESMMXXX": {
+   "address": "RAFAEL BOTI 26",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800M1FVPL5BMW3R13",
+   "name": "GRENERGY RENOVABLES SA"
+  },
+  "GROCESBBXXX": {
+   "address": "Avda. Diagonal 513",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005008578",
+   "name": "ROCA SANITARIO S.A."
+  },
+  "GRUIESMMXXX": {
+   "address": "CALLE VENUS 72 POL. IND. COLON II",
+   "city": "Terrassa",
+   "country": "ES",
+   "lei": "959800FK974ZJQCF6321",
+   "name": "GRUPO INDUKERN S.L."
+  },
+  "GSEHESMMXXX": {
+   "address": "CALLE HONDURAS 29",
+   "city": "Alcalá de Henares",
+   "country": "ES",
+   "lei": "95980020140005880608",
+   "name": "GRUPO TOMPLA ARTES GRAFICAS SL"
+  },
+  "GSGGESM1XXX": {
+   "address": "Marienturm, Taunusanlage 9 -10",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "8IBZUGJ7JPLH368JE346",
+   "name": "Goldman Sachs Bank Europe SE"
+  },
+  "GSIUESM1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "GURCESBBXXX": {
+   "address": "AV GENERALITAT 163-167 3ª planta",
+   "city": "Sant Cugat del Vallès",
+   "country": "ES",
+   "lei": "959800QYWYHLDG5AW106",
+   "name": "GRUPO J. URIACH S.L."
+  },
+  "GVCBESBBXXX": {
+   "address": "CL FERRAN 3-5 Piso 2º",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980094X7RTNJX78325",
+   "name": "FONDISA 3 S.A."
+  },
+  "HBEDES2MXXX": {
+   "address": "CAMÍ SON FANGOS (COMPLEJO MIRALL BALEAR) 100",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "213800JQ417QJPZNUL30",
+   "name": "HOTELBEDS SPAIN SL"
+  },
+  "HCFXESM2XXX": {
+   "address": "CALLE PRINCIPE DE VERGARA, 43",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "959800KDT5YHCYD7N805",
+   "name": "MAREX SIM SPA SUCURSAL EN ESPAÑA"
+  },
+  "HEESESM1XXX": {
+   "address": "C/O JOSE ECHEGARAY",
+   "city": "LAS ROZAS DE MADRID",
+   "country": "ES",
+   "lei": "549300FP8XBL5CZKDM81",
+   "name": "HP PRINTING AND COMPUTING SOLUTIONS SL"
+  },
+  "HIPNESBBXXX": {
+   "address": "2ND FLOOR (MODULE D)",
+   "city": "BARCELONA",
+   "country": "ES",
+   "lei": "2138001MRGNB2OZX6H38",
+   "name": "HOTEL INVESTMENT PARTNERS S.A."
+  },
+  "HIPRES22XXX": {
+   "address": "Avenidas de la Selva 135",
+   "city": "Amer",
+   "country": "ES",
+   "lei": "95980020140005552651",
+   "name": "LABORATORIOS HIPRA SA"
+  },
+  "HNOSES22XXX": {
+   "address": "AVENIDA DE GALICIA 44",
+   "city": "Oviedo",
+   "country": "ES",
+   "lei": "9598007R6T2T38SXU277",
+   "name": "HULLERAS DEL NORTE SA SME"
+  },
+  "HYVEESM1XXX": {
+   "address": "Arabellastr. 12",
+   "city": "München",
+   "country": "DE",
+   "lei": "2ZCNRR8UK83OBTEK2170",
+   "name": "UniCredit Bank GmbH"
+  },
+  "IAGLESMMXXX": {
+   "address": "El Caserío, Iberia Zona Industrial nº 2. Camino de la Muñoza s/n 0",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800TZHQRUSH1ESL13",
+   "name": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A."
+  },
+  "IBCEESMMXXX": {
+   "address": "Alcañiz 23 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800VZF9TPU31DYQ25",
+   "name": "COMPAÑIA OPERADORA DE CORTO Y MEDIO RADIO IBERIA EXPRESS SA"
+  },
+  "IBDLES2BXXX": {
+   "address": "PLAZA EUSKADI, 5- -Torre Iberdrola-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "5QK37QC7NWOJ8D7WVQ45",
+   "name": "IBERDROLA SA"
+  },
+  "IBGMESMMXXX": {
+   "address": "Calle Caleruega 102-104 Bj.A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300THIO0PS5WQH554",
+   "name": "IBROKER GLOBAL MARKETS S.V. SA"
+  },
+  "IBRCESMMXXX": {
+   "address": "PLAZA DE LA LEALTAD 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800DN0D5DXFUBNB37",
+   "name": "SOCIEDAD DE GESTIÓN DE LOS SISTEMAS DE REGISTRO COMPENSACIÓN Y LIQUIDACIÓN DE VALORES S.A.U."
+  },
+  "IBSVESB1XXX": {
+   "address": "CALLE CAPITÁN ARENAS 1",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005341967",
+   "name": "INBARSAVE, SICAV, S.A."
+  },
+  "ICBKESMMXXX": {
+   "address": "32, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900Q5Z3L25N2MD382",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (EUROPE) S.A."
+  },
+  "ICEEES22XXX": {
+   "address": "CARRETERA NAVALPINO KM 27,800",
+   "city": "Totanés",
+   "country": "ES",
+   "lei": "959800KBEVSTC8NYHU73",
+   "name": "INDUSTRIAS CARNICAS TELLO, S.A."
+  },
+  "ICROESMMXXX": {
+   "address": "PASEO DEL PRADO 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "PJQDPSI1D8J2Q1IM3G17",
+   "name": "INSTITUTO DE CREDITO OFICIAL, EPE"
+  },
+  "IEVAESB1XXX": {
+   "address": "ANGLÍ 58 2",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005013719",
+   "name": "INTERBROKERS PATRIMONIAL S.A."
+  },
+  "IGSEESMMXXX": {
+   "address": "DOMICILIO SOCIAL, CALLE SERRANO , 67 - PLT 4",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "213800L7WX45LP7FYJ46",
+   "name": "BANCO DE INVESTIMENTO GLOBAL SA SUCURSAL EN ESPAÑA"
+  },
+  "IMCAESMMXXX": {
+   "address": "SERRANO 45 3",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005329260",
+   "name": "ABANCA GESTION DE ACTIVOS, SGIIC, SA"
+  },
+  "IMCIESBBXXX": {
+   "address": "Paseo de la Castellana 52",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005007414",
+   "name": "COLONIAL SFL SOCIMI SA"
+  },
+  "INGDESMMXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INSGESM1XXX": {
+   "address": "Calle del Doctor Fleming 11",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300VFY0MCEZLV5Q49",
+   "name": "INVERSEGUROS SOCIEDAD DE VALORES SA"
+  },
+  "INTOESM1XXX": {
+   "address": "PLANTA 11",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300OKKPH77U3XPY61",
+   "name": "INTERDIN BOLSA SOCIEDAD DE VALORES Y BOLSA SA"
+  },
+  "INVLESMMXXX": {
+   "address": "Avda. de la Hispanidad 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005184148",
+   "name": "BANCO INVERSIS, S.A."
+  },
+  "IPAYESMMXXX": {
+   "address": "Marqués de Villamagna 6 3",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800H1RHMMQY9C0N54",
+   "name": "SOCIEDAD ESPAÑOLA DE SISTEMAS DE PAGO, S.A."
+  },
+  "ISDIESBBXXX": {
+   "address": "Provençals 33",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "959800ZEDBMQ7CET6F20",
+   "name": "ISDIN S.A."
+  },
+  "ISOLESVVXXX": {
+   "address": "Avda. de Francia 17",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "959800NSFWL2T7E40Y20",
+   "name": "ISSUER SOLUTIONS SOCIEDAD LIMITADA"
+  },
+  "ISSAESM1XXX": {
+   "address": "AVENIDA DE BRUSELAS 33 - 35",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "95980020140005308793",
+   "name": "INDRA SISTEMAS, S.A."
+  },
+  "IVALESMMXXX": {
+   "address": "PRINCIPE DE VERGARA 131",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "529900GS9BX04BZ5JP94",
+   "name": "INTERMONEY VALORES SOCIEDAD DE VALORES SA"
+  },
+  "JANDESS1XXX": {
+   "address": "AVENIDA DE ROMA (PALACIO DE SAN TELMO) S/N",
+   "city": "Sevilla",
+   "country": "ES",
+   "lei": "959800G42HFTN7MWAY79",
+   "name": "JUNTA DE ANDALUCIA"
+  },
+  "JBBRESM1XXX": {
+   "address": "112 AVENUE KLEBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "9695005EOZG9X8IRJD84",
+   "name": "KEPLER CHEUVREUX"
+  },
+  "JCMAES21XXX": {
+   "address": "PLAZA DEL CONDE 2",
+   "city": "Toledo",
+   "country": "ES",
+   "lei": "95980020140005754896",
+   "name": "JUNTA DE COMUNIDADES DE CASTILLA-LA MANCHA"
+  },
+  "JPMSESM1XXX": {
+   "address": "25 Bank Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "K6Q0W1PS1L1O4IQL9C32",
+   "name": "J.P. MORGAN SECURITIES PLC"
+  },
+  "KANTESBBXXX": {
+   "address": "Calle Marina 16 - 18, Pl.22",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "894500H5A40M74CYOE20",
+   "name": "KANTOX EUROPEAN UNION S.L."
+  },
+  "LEVTES2MXXX": {
+   "address": "PLAZA DEL MEDITERRANEO 5",
+   "city": "Palma",
+   "country": "ES",
+   "lei": "5299001UOFDHQ2G9BO40",
+   "name": "LEVANTUR SA"
+  },
+  "LISEESM1XXX": {
+   "address": "CALLE SERRANO 41 3",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "2138001KFZ6XIBP7AT59",
+   "name": "LINK SECURITIES SOCIEDAD DE VALORES, S.A."
+  },
+  "LLISESM1XXX": {
+   "address": "Vestdijk 51",
+   "city": "Eindhoven",
+   "country": "NL",
+   "lei": "635400JLGKETPVVGPW53",
+   "name": "De Lage Landen International B.V."
+  },
+  "LNFPESMMXXX": {
+   "address": "C/ TORRELAGUNA 60",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "9845008D86DB58UF4B20",
+   "name": "LALIGA GROUP INTERNATIONAL SL"
+  },
+  "LOCYESMMXXX": {
+   "address": "PASEO DE LA CASTELLANA 66 4A PL",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300S1DSYN5JO5ZM57",
+   "name": "LOMBARD ODIER (EUROPE) SA SUCURSAL EN ESPANA"
+  },
+  "LONTES22XXX": {
+   "address": "BIZKARGI, 6-POLIGONO INDUSTRIAL SARRIKOLA-",
+   "city": "Larrabetzu",
+   "country": "ES",
+   "lei": "95980020140006019415",
+   "name": "LONTANA SA"
+  },
+  "MAXHESMMXXX": {
+   "address": "AVENIDA DEL PARTENÓN 16 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005326156",
+   "name": "MAXAMCORP HOLDING SL"
+  },
+  "MBCMESM1XXX": {
+   "address": "CALLE SERRANO ANGUITA 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "5493008S1CW8VJ3GVF84",
+   "name": "JB CAPITAL MARKETS SOCIEDAD DE VALORES SA"
+  },
+  "MDIPES22XXX": {
+   "address": "Palestina 1 1ª planta, oficina E",
+   "city": "Málaga",
+   "country": "ES",
+   "lei": "95980008YL8WG2MZQQ40",
+   "name": "MONEI DIGITAL PAYMENTS SL"
+  },
+  "MEAUESB1XXX": {
+   "address": "AGUSTINA SARAGOSSA 3-5 LOCAL 2-4",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005342452",
+   "name": "MEDIOLANUM RENTA F.I."
+  },
+  "MEAXESBBXXX": {
+   "address": "Silici 1-5",
+   "city": "Cornellà de Llobregat",
+   "country": "ES",
+   "lei": "95980020140005337990",
+   "name": "MECALUX S.A."
+  },
+  "MEBUESM1XXX": {
+   "address": "PASEO EDUARDO DATO 23 1º",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800XVKM2DG4F88491",
+   "name": "MEDIACION BURSATIL SOCIEDAD DE VALORES SA"
+  },
+  "MEFFESBBXXX": {
+   "address": "PLAZA DE LA LEALTAD 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "5299009QA8BBE2OOB349",
+   "name": "BME CLEARING, S.A."
+  },
+  "MEODESVAXXX": {
+   "address": "Calle Alfonso Roig Alfonso S/n",
+   "city": "Albalat dels Sorells",
+   "country": "ES",
+   "lei": "959800G1STVUPYU6NU22",
+   "name": "MERCADONA SA"
+  },
+  "MEPOESMMXXX": {
+   "address": "Paseo de la Castellana 257 3ª planta",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800L8KD863DP30X04",
+   "name": "MERLIN PROPERTIES SOCIMI, S.A."
+  },
+  "MESVESB1XXX": {
+   "address": "PASEO BONANOVA 47",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005149810",
+   "name": "MEDIGESTION O2 SICAV S.A."
+  },
+  "MEUOESMMXXX": {
+   "address": "Plaza Pablo Ruiz Picasso 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "254900YRMOP9CT1AV626",
+   "name": "MONEX EUROPA SL"
+  },
+  "MGVAESM1XXX": {
+   "address": "C/ EZEQUIEL SOLANA 46",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300Z0FZEB0VOWGE42",
+   "name": "MERCADOS Y GESTION DE VALORES SA"
+  },
+  "MIDLESMMXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "MIKBESB1XXX": {
+   "address": "Aduana 18",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005635198",
+   "name": "NUEVO MICRO BANK S.A."
+  },
+  "MIRAESMMXXX": {
+   "address": "6B, Rue du Fort Niedergrünewald",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "549300D7SF4JSQDV7040",
+   "name": "Mirabaud & Cie (Europe) S.A."
+  },
+  "MISVESMMXXX": {
+   "address": "Carretera Pozuelo 50",
+   "city": "Majadahonda",
+   "country": "ES",
+   "lei": "95980020140005310733",
+   "name": "MAPFRE INVERSION SOCIEDAD DE VALORES SA"
+  },
+  "MNTYESMMXXX": {
+   "address": "CL MIGUEL ANGEL 21 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005918244",
+   "name": "MONTY GLOBAL PAYMENTS SA"
+  },
+  "MODRESB2XXX": {
+   "address": "C/ HERMOSILLA 48 - 1º DERECHA",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "959800DZC2UKMCTEN383",
+   "name": "MODULR FINANCE B.V. SUCURSAL EN ESPAÑA"
+  },
+  "MOEKESMMXXX": {
+   "address": "Plaza Pablo Ruiz Picasso",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "254900BE44AE0NHZOD76",
+   "name": "MONEX EUROPE MARKETS, S.V., S.A."
+  },
+  "MOGPES22XXX": {
+   "address": "C/ GRAN VIA ASIMA, 36 A",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "959800W1REPMWW96CJ06",
+   "name": "OK MOBILITY GROUP SA"
+  },
+  "MONZESM2XXX": {
+   "address": "CALLE OCÉANO ATLÁNTICO",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "2138002NQI82SYCKHS44",
+   "name": "MONZO BANK EUROPE DESIGNATED ACTIVITY COMPANY, SUCURSAL EN ESPAÑA"
+  },
+  "MOODESM1XXX": {
+   "address": "PRINCIPE DE VERGARA",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "5493005X59ILY4BGJK90",
+   "name": "MOODY'S INVESTORS SERVICE ESPANA SA"
+  },
+  "MPAYESM2XXX": {
+   "address": "2, AVENUE AMÉLIE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "222100BHJ657QD6M2U49",
+   "name": "MANGOPAY S.A."
+  },
+  "MPFEESMMXXX": {
+   "address": "CARRETERA DE POZUELO 52",
+   "city": "Majadahonda",
+   "country": "ES",
+   "lei": "95980020140005693107",
+   "name": "MAPFRE S.A."
+  },
+  "MRTFESM2XXX": {
+   "address": "PLAZA MANUEL GÓMEZ MORENO 2 PLANTA 17A",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005385035",
+   "name": "MIRALTA FINANCE BANK SA"
+  },
+  "MUSGESM1XXX": {
+   "address": "Paseo de la Castellana 33",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005325477",
+   "name": "MUTUACTIVOS SA SOCIEDAD GESTORA DE INSTITUCIONES DE INVERSION COLECTIVA"
+  },
+  "MYPDES2BXXX": {
+   "address": "AVENIDA ALGORTA, 16-",
+   "city": "Getxo",
+   "country": "ES",
+   "lei": "95980020140005436930",
+   "name": "MINERALES Y PRODUCTOS DERIVADOS SA"
+  },
+  "NACNESMMXXX": {
+   "address": "MITRE BARTOLOME 326",
+   "city": "BUENOS AIRES",
+   "country": "AR",
+   "lei": "549300CN35YG4W2KM746",
+   "name": "BANCO DE LA NACION ARGENTINA"
+  },
+  "NATXESMMXXX": {
+   "address": "7 PROMENADE GERMAINE SABLON",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "KX1WK48MPD4Y2NCUIZ63",
+   "name": "NATIXIS"
+  },
+  "NCASESBBXXX": {
+   "address": "CL TRAVESERA DE GRACIA, 18, P.3, PTA. 3 Y 4",
+   "city": "BARCELONA",
+   "country": "ES",
+   "lei": "213800V8S6SAU9X2LX23",
+   "name": "NEO CAPITAL MARKETS S.L."
+  },
+  "NDELESMMXXX": {
+   "address": "CAMINO FUENTE DE LA MORA 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800ZRWRKK6VSS8637",
+   "name": "NTT DATA EUROPE & LATAM SL"
+  },
+  "NENVES22XXX": {
+   "address": "AVENIDA PIO XII 44 Edificio oficinas 2ª PLANTA",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005943367",
+   "name": "NEINVER SA"
+  },
+  "NEOPESBBXXX": {
+   "address": "CL TRAVESERA DE GRACIA,NUM.18,P.3,PTA.3 Y 4",
+   "city": "BARCELONA",
+   "country": "ES",
+   "lei": "9845009A5A41A662B402",
+   "name": "NEO PAYMENT FACTORY S.L."
+  },
+  "NEXNESB1XXX": {
+   "address": "Avda. Diagonal, modulo II 575 planta 5",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "549300O2SZL3XF11I355",
+   "name": "NEXUS ENERGIA S.A."
+  },
+  "NHSAESMMXXX": {
+   "address": "SANTA ENGRACIA 120 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800LM1RW3PKJ4A296",
+   "name": "MINOR HOTELS EUROPE & AMERICAS SA"
+  },
+  "NMEQESM1XXX": {
+   "address": "JOSÉ ORTEGA Y GASSET 29",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800UE042T24AY7S51",
+   "name": "ALANTRA EQUITIES SOCIEDAD DE VALORES, SA"
+  },
+  "NNFMESM2XXX": {
+   "address": "Nuñez de Balboa 120 Oficina planta baja",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800S2QKQ1J0T50V80",
+   "name": "NINETY NINE FINANCIAL MARKETS S.V. SA"
+  },
+  "NOEYESM2XXX": {
+   "address": "C/ SERRANO 3 - 5º",
+   "city": "IZQUIERDA",
+   "country": "ES",
+   "lei": "984500007D5C6CC04690",
+   "name": "NOELSE PAY SA SUCURSAL EN ESPAÑA"
+  },
+  "NORLES2BXXX": {
+   "address": "Plaza de Euskadi, 5- 26º -Torre Iberdrola-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "549300O4R80KGT0Y1X66",
+   "name": "KUTXABANK INVESTMENT SOCIEDAD DE VALORES SA"
+  },
+  "NTSBESM1XXX": {
+   "address": "Voltairestraße 8",
+   "city": "Berlin",
+   "country": "DE",
+   "lei": "529900JB9XYZ8E87N345",
+   "name": "N26 Bank SE"
+  },
+  "OCBAESM1XXX": {
+   "address": "PASEO DE LA CASTELLANA 81",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005816006",
+   "name": "BANCO OCCIDENTAL, S.A."
+  },
+  "OHODESMMXXX": {
+   "address": "CALLE CARDENAL MARCELO SPINOLA 42 5º",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800KT1FVNZ7HC1R25",
+   "name": "OPDENERGY HOLDING SA"
+  },
+  "OPENESMMXXX": {
+   "address": "AVENIDA DE CANTABRIA S/N",
+   "city": "BOADILLA DEL MONTE",
+   "country": "ES",
+   "lei": "5493000LM0MZ4JPMGM90",
+   "name": "OPEN BANK SOCIEDAD ANONIMA"
+  },
+  "OUTPESM2XXX": {
+   "address": "Salvador de Madariaga 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598005RQYUKA5W3GH05",
+   "name": "OUTPAYCE, SA"
+  },
+  "PAGOES22XXX": {
+   "address": "Avenida De Cantabria S/N",
+   "city": "Boadilla del Monte",
+   "country": "ES",
+   "lei": "254900KRBS1LY7YOHY21",
+   "name": "GETNET EMONEY EDE SL"
+  },
+  "PANXESM2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PBAUESMMXXX": {
+   "address": "FEDERICO MOMPOU 5 PLANTA 3ª",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800TK7BDDNB10UP50",
+   "name": "PIOLIN BIDCO, S.A."
+  },
+  "PCBCESBBXXX": {
+   "address": "16, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493007QRSX9DS2CM858",
+   "name": "China Construction Bank (Europe) S.A."
+  },
+  "PFPFESBBXXX": {
+   "address": "Ronda General Mitre 151",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005007996",
+   "name": "ALMIRALL S.A."
+  },
+  "PHGPES22XXX": {
+   "address": "AVENIDA BARTOLOME DE ROSELLO 18",
+   "city": "Eivissa",
+   "country": "ES",
+   "lei": "95980020140005475245",
+   "name": "FIESTA HOTELS & RESORTS, S.L."
+  },
+  "PICHESMMXXX": {
+   "address": "Lagasca 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005952097",
+   "name": "BANCO PICHINCHA ESPAÑA, S.A"
+  },
+  "PICTESMMXXX": {
+   "address": "NEUE MAINZER STRAßE 2-4",
+   "city": "FRANKFURT AM MAIN",
+   "country": "DE",
+   "lei": "549300GSSPQ1QSKI1376",
+   "name": "BANK PICTET & CIE (EUROPE) AG"
+  },
+  "PKBSES21XXX": {
+   "address": "Via Serafino Balestra 1",
+   "city": "Lugano",
+   "country": "CH",
+   "lei": "549300ASUMKO167IRC55",
+   "name": "PKB PRIVATE BANK SA"
+  },
+  "PKFMESM2XXX": {
+   "address": "CL ORENSE 81 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800JWEHLALE4BRH36",
+   "name": "PKF ATTEST CAPITAL MARKETS SV, S.A"
+  },
+  "POGAES2CXXX": {
+   "address": "CANTON GRANDE 4",
+   "city": "Coruña, A",
+   "country": "ES",
+   "lei": "959800U254WM470TRW79",
+   "name": "PONTEGADEA INVERSIONES SL"
+  },
+  "POPBESM1XXX": {
+   "address": "GRAN VIA DE HORTALEZA 3",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598008JTB0XRPA09978",
+   "name": "POPULAR BOLSA SOCIEDAD DE VALORES, S.A."
+  },
+  "POPLESMMXXX": {
+   "address": "PASEO DE LAS DOCE ESTRELLAS 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "549300Q17EOFMB1AGS79",
+   "name": "WIZINK BANK SA"
+  },
+  "PPAIESMMXXX": {
+   "address": "Marqués de la Ensenada 14 Piso 1º puerta 10",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800HRCF66XSHN8R37",
+   "name": "PAYMATICO PAYMENT INSTITUTION S.L."
+  },
+  "PRBAESM1XXX": {
+   "address": "Guanahani 580",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100JDDBCKJJEJC067",
+   "name": "Banco De La Provincia De Buenos Aires"
+  },
+  "PRCLES22XXX": {
+   "address": "CTRA. NACIONAL 340 KM. 56,2",
+   "city": "Vila-real",
+   "country": "ES",
+   "lei": "959800HNER9KKQWS8453",
+   "name": "PORCELANOSA SA"
+  },
+  "PRDSES2MXXX": {
+   "address": "GREMI BOTERS 22",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "95980034S6RW0S65CZ90",
+   "name": "PRODIGIOS INTERACTIVOS SA"
+  },
+  "PRIBESMXXXX": {
+   "address": "4, Rue Robert Stumper",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "5493009T9IBHZZKFR082",
+   "name": "EDMOND DE ROTHSCHILD (EUROPE)"
+  },
+  "PROAESMMXXX": {
+   "address": "Paseo de Recoletos 29",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005388333",
+   "name": "EBN BANCO DE NEGOCIOS, S.A."
+  },
+  "PRRBESMMXXX": {
+   "address": "C/ DEDALO 2",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "52990043A5NROH063B25",
+   "name": "PREZERO IBERIA SL"
+  },
+  "PSABESM1XXX": {
+   "address": "43 RUE JEAN PIERRE TIMBAUD",
+   "city": "POISSY",
+   "country": "FR",
+   "lei": "9695004ON2K947Z21B87",
+   "name": "STELLANTIS FINANCIAL SERVICES EUROPE"
+  },
+  "PUNOESBBXXX": {
+   "address": "Vía Augusta 10 Pol. Ind. Riera de Caldes",
+   "city": "Palau-solità i Plegamans",
+   "country": "ES",
+   "lei": "95980020140005017502",
+   "name": "MANGO MNG S.A."
+  },
+  "QNTOESB2XXX": {
+   "address": "Pau Claris 79",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "9598009ABANQK0EKEG52",
+   "name": "QONTO S.A. SUCURSAL EN ESPAÑA"
+  },
+  "RCINESM1XXX": {
+   "address": "15 RUE D'UZES",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "96950001WI712W7PQG45",
+   "name": "RCI BANQUE"
+  },
+  "RCSIESB1XXX": {
+   "address": "Agustina Saragossa 3-5 Local 2-4",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "959800G1LCS4S3BD0M89",
+   "name": "COMPROMISO MEDIOLANUM F.I."
+  },
+  "REMNESMMXXX": {
+   "address": "Vía de Dublín 7 2",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800D4AL4FC9DS3G64",
+   "name": "RHEINMETALL EXPAL MUNITIONS, S.A."
+  },
+  "RENBESMMXXX": {
+   "address": "PASEO HABANA, 74",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "213800IMKAUV5KW28586",
+   "name": "RENTA 4 BANCO SA"
+  },
+  "REPYESMMXXX": {
+   "address": "calle Méndez Alvaro 44",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "BSYCX13Y0NOTV14V9N85",
+   "name": "REPSOL SA"
+  },
+  "REVOESM2XXX": {
+   "address": "Príncipe de Vergara 132, 4ª planta",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "485100WE0H08FAGHML19",
+   "name": "Revolut Bank UAB Sucursal En España"
+  },
+  "RIUHES2MXXX": {
+   "address": "LLAÜT S/N",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "959800S72XPFSYK41R50",
+   "name": "RIUSA II SA"
+  },
+  "ROVIESMMXXX": {
+   "address": "JULIAN CAMARILLO 35",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005936480",
+   "name": "LABORATORIOS FARMACEUTICOS ROVI SA"
+  },
+  "SABNESMMXXX": {
+   "address": "AVENIDA CANTABRIA S/N",
+   "city": "Boadilla del Monte",
+   "country": "ES",
+   "lei": "959800PF0SJV8TSAB140",
+   "name": "SANTANDER INVESTMENT S.A."
+  },
+  "SAICES2ZXXX": {
+   "address": "Avenida San Juan Peña 144",
+   "city": "Zaragoza",
+   "country": "ES",
+   "lei": "95980020140005441295",
+   "name": "SOCIEDAD ANONIMA INDUSTRIAS CELULOSA ARAGONESA"
+  },
+  "SAMXESMMXXX": {
+   "address": "PASEO DE LA CASTELLANA 24",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005148452",
+   "name": "SANTANDER ASSET MANAGEMENT, S.A., SGIIC"
+  },
+  "SAYYESMMXXX": {
+   "address": "CALLE CONDESA DE VENADITO 7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800XKAB9VNAVN9425",
+   "name": "SACYR SA"
+  },
+  "SCLGES22XXX": {
+   "address": "ALAMEDA URQUIJO, 13- 1º",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "959800NAFTNQ5VSH4K06",
+   "name": "ZELESTRA CORPORACION SA"
+  },
+  "SECTESM1XXX": {
+   "address": "PARQUE EMPRESARIAL OMEGA EDIFICIO C",
+   "city": "ALCOBENDAS",
+   "country": "ES",
+   "lei": "54930041T3OJSI2HXY84",
+   "name": "SAMSUNG ELECTRONICS IBERIA SA"
+  },
+  "SELFESMMXXX": {
+   "address": "Goya 11",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005419373",
+   "name": "SINGULAR BANK, S.A."
+  },
+  "SGIEES22XXX": {
+   "address": "CERVANTES, 8- -LAS ARENAS",
+   "city": "Getxo",
+   "country": "ES",
+   "lei": "9598000DG8LM14FCS116",
+   "name": "SENER GRUPO DE INGENIERIA SA"
+  },
+  "SHODESBBXXX": {
+   "address": "Sancho de Ávila, 66",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005167173",
+   "name": "SIMON HOLDING S.L."
+  },
+  "SIADESM1XXX": {
+   "address": "VELAZQUEZ 47 5º IZDA",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800SE0UMB653CSX80",
+   "name": "SINERGIA ADVISORS 2006 AGENCIA DE VALORES SA"
+  },
+  "SINFESBBXXX": {
+   "address": "AV PARC LOGISTIC 22-26",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "959800RM3KJJ3BVMYF24",
+   "name": "SABA INFRAESTRUCTURAS S.A."
+  },
+  "SOBKESM2XXX": {
+   "address": "Paseo Recoletos 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "529900CZTB6BW0KTXF98",
+   "name": "SOLARIS SE SUCURSAL EN ESPAÑA"
+  },
+  "SOELES21XXX": {
+   "address": "Calle Gremio Toneleros (Polígono Son Castelló) 24",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "959800JRKSZ6YZD4EL80",
+   "name": "MELIA HOTELS INTERNATIONAL SA"
+  },
+  "SONMESBBXXX": {
+   "address": "ROSELLON 515",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "95980020140005011585",
+   "name": "SOCIEDAD ANONIMA DAMM"
+  },
+  "SOVVESB1XXX": {
+   "address": "Paseo de la Castellana 60 4",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800J3RVTJAGV8HK03",
+   "name": "SOLVENTIS S.V., S.A."
+  },
+  "SPDGES22XXX": {
+   "address": "CALLE GABRIEL CAMPILLO, POLÍGONO INDUSTRIAL \"LA SERRETA\" S/N",
+   "city": "Molina de Segura",
+   "country": "ES",
+   "lei": "959800L6L2B2GGN73292",
+   "name": "SOLTEC POWER HOLDINGS SA"
+  },
+  "SSAEESB1XXX": {
+   "address": "PASEO DE LA CASTELLANA 259 C",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005025553",
+   "name": "SEGURCAIXA ADESLAS SA DE SEGUROS Y REASEGUROS"
+  },
+  "STARES2MXXX": {
+   "address": "Calle General Riera 154",
+   "city": "Palma de Mallorca",
+   "country": "ES",
+   "lei": "95980020140005480774",
+   "name": "IBEROSTAR HOTELES Y APARTAMENTOS SL"
+  },
+  "STUUES22XXX": {
+   "address": "CR DE VIC - EL GUIX 3",
+   "city": "Manresa",
+   "country": "ES",
+   "lei": "9598009VU37LTWN5QM32",
+   "name": "S. TOUS S.L."
+  },
+  "SUFMESMMXXX": {
+   "address": "C/ MARIA DE PORTUGAL 1-5 2",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005804657",
+   "name": "SUAN FARMA S.A."
+  },
+  "SVSRESM1XXX": {
+   "address": "MARIA DE MOLINA 39 7 DERECHA",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005248944",
+   "name": "MEDVIDA PARTNERS DE SEGUROS Y REASEGUROS, S.A."
+  },
+  "SWNBESB2XXX": {
+   "address": "PS DE GRACIA NUM.19",
+   "city": "BARCELONA",
+   "country": "ES",
+   "lei": "254900C3E65C6T1QH416",
+   "name": "SWAN IO SUCURSAL EN ESPAÑA"
+  },
+  "TBESESM1XXX": {
+   "address": "WARSZAWA PROSTA 67",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400AVUPSABLEXNT19",
+   "name": "XTB SPÓŁKA AKCYJNA"
+  },
+  "TCSAES22XXX": {
+   "address": "Plaza de los Ferroviarios Asturianos, n° 1",
+   "city": "Oviedo",
+   "country": "ES",
+   "lei": "529900NYVM6WC386W906",
+   "name": "TOTALENERGIES CLIENTES SOCIEDAD ANONIMA"
+  },
+  "TECRESMMXXX": {
+   "address": "AVDA BURGOS, NUM. 89",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "213800JEZBUPZKWJGF49",
+   "name": "TECNICAS REUNIDAS SA"
+  },
+  "TEESESM1XXX": {
+   "address": "CALLE JORGE MANRIQUE 12",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005553524",
+   "name": "TRESSIS SOCIEDAD DE VALORES SA"
+  },
+  "TEFEESMMXXX": {
+   "address": "GRAN VIA 28",
+   "city": "MADRID",
+   "country": "ES",
+   "lei": "549300EEJH4FEPDBBR25",
+   "name": "TELEFONICA SA"
+  },
+  "TESOESM1XXX": {
+   "address": "Paseo del Prado 6",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598007A56S18711AH60",
+   "name": "SECRETARÍA GENERAL DEL TESORO Y FINANCIACIÓN INTERNACIONAL"
+  },
+  "TESSESM1XXX": {
+   "address": "calle astros 5-7",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "959800N1RYK4AG2AH327",
+   "name": "TESORERÍA GENERAL DE LA SEGURIDAD SOCIAL"
+  },
+  "TPISESBBXXX": {
+   "address": "CALLE DE SANT MARTI 75 bloque d",
+   "city": "Martorelles",
+   "country": "ES",
+   "lei": "959800CV21V16FBH1P75",
+   "name": "TOWA PHARMA INTERNATIONAL HOLDINGS S.L. (SOCIEDAD UNIPERSONAL)"
+  },
+  "TRBKESM2XXX": {
+   "address": "Calle Velazquez 50 - Planta 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "391200SKJN1N1L6LKA40",
+   "name": "Trade Republic Bank GmbH, Sucursal en España"
+  },
+  "TRIOESMMXXX": {
+   "address": "JOSE ECHEGARAY 7",
+   "city": "Rozas de Madrid, Las",
+   "country": "ES",
+   "lei": "9598000C09S6JYPCD511",
+   "name": "TRIODOS BANK NV SUCURSAL EN ESPAÑA"
+  },
+  "TRWIESM2XXX": {
+   "address": "Pase de la Castellana 43",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598002PN4YNDS890V41",
+   "name": "WISE EUROPE SA SUCURSAL EN ESPAÑA"
+  },
+  "TRZOESM2XXX": {
+   "address": "C/ POETA JOAN MARAGALL 38 4º. EDIFICIO CUZCO II",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598003BYPZCBMEYQ040",
+   "name": "TREEZOR SAS, SUCURSAL EN ESPAÑA"
+  },
+  "TUHSES22XXX": {
+   "address": "EDIFICIO TUI, CALLE RITA LEVI, S/N, PARC BIT",
+   "city": "PALMA DE MALLORCA",
+   "country": "ES",
+   "lei": "213800ZIMERURQLR2F38",
+   "name": "TUI HOLDING SPAIN SL"
+  },
+  "UBSWESMMXXX": {
+   "address": "OpernTurm",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "5299007QVIQ7IO64NX37",
+   "name": "UBS Europe SE"
+  },
+  "UCINESMMXXX": {
+   "address": "AMALTEA 32 1",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005847337",
+   "name": "UCI, SA"
+  },
+  "UCJAES2MXXX": {
+   "address": "Avda. de Andalucia 10",
+   "city": "Málaga",
+   "country": "ES",
+   "lei": "5493007SJLLCTM6J6M37",
+   "name": "UNICAJA BANCO SA"
+  },
+  "UNAXES22XXX": {
+   "address": "Avenida Barcelona 5",
+   "city": "La Ginebrosa",
+   "country": "ES",
+   "lei": "959800NZ0JPD1HVKVW84",
+   "name": "UNNAX REGULATORY SERVICES, E.D.E. S.L."
+  },
+  "UPADESM2XXX": {
+   "address": "Avenida de Europa 16",
+   "city": "Alcobendas",
+   "country": "ES",
+   "lei": "959800HUFA92RBVJQJ56",
+   "name": "UP AGANEA E.D.E. S.A."
+  },
+  "URBSESMMXXX": {
+   "address": "Agustín de Foxá 4 Edificio Aqua",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005462150",
+   "name": "URBASER SOCIEDAD ANONIMA"
+  },
+  "URSUESM1XXX": {
+   "address": "PASEO DEL CLUB DEPORTIVO 1 - PARQUE EMPRESARIAL LA FINCA, EDIFICIO 13, PLANTA BAJA, LOCAL DERECHA, 3",
+   "city": "Pozuelo de Alarcón",
+   "country": "ES",
+   "lei": "959800Z86M26260RYB16",
+   "name": "URSUS- 3 CAPITAL AV SA"
+  },
+  "VASIESMMXXX": {
+   "address": "CONDESA DE VENADITO 5",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "9598005R0TUCNTAC6564",
+   "name": "VALORIZA SERVICIOS MEDIOAMBIENTALES, S.A."
+  },
+  "VDCAESB1XXX": {
+   "address": "PASEO DE LA CASTELLANA 189",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "95980020140005337796",
+   "name": "VIDA-CAIXA SA DE SEGUROS Y REASEGUROS"
+  },
+  "VISFES22XXX": {
+   "address": "Berroa 15 4ª Planta",
+   "city": "Aranguren",
+   "country": "ES",
+   "lei": "95980020140005684765",
+   "name": "VISCOFAN SA"
+  },
+  "VMSEESB2XXX": {
+   "address": "RD SANT PERE NUM.52",
+   "city": "ENTRESUELO",
+   "country": "ES",
+   "lei": "984500C3B15FA6F85E24",
+   "name": "Vivid Money SA, Sucursal en España"
+  },
+  "VOWAES21XXX": {
+   "address": "Gifhorner Straße 57",
+   "city": "Braunschweig",
+   "country": "DE",
+   "lei": "529900GJD3OQLRZCKW37",
+   "name": "Volkswagen Bank Gesellschaft mit beschränkter Haftung"
+  },
+  "VPAYESM2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WABXESMMXXX": {
+   "address": "PASEO DE LA CASTELLANA 95 PLANTA 28",
+   "city": "Madrid",
+   "country": "ES",
+   "lei": "8945005D8ALAAQ1D3I06",
+   "name": "WALL BOX CHARGERS SL"
+  },
+  "WERFESBBXXX": {
+   "address": "PLAZA EUROPA 21-23",
+   "city": "Hospitalet de Llobregat, L'",
+   "country": "ES",
+   "lei": "9598003BHZ02SG7LKD16",
+   "name": "WERFEN S.A."
+  },
+  "WUIBESM2XXX": {
+   "address": "The Icon Vienna (Turm 24)",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "549300POR1VXCUOJ3V54",
+   "name": "WESTERN UNION INTERNATIONAL BANK GMBH"
+  },
+  "XBCNESBBXXX": {
+   "address": "PASEO DE GRACIA 19",
+   "city": "Barcelona",
+   "country": "ES",
+   "lei": "959800Z25H6MSXFBBG16",
+   "name": "SOCIEDAD RECTORA DE LA BOLSA DE VALORES DE BARCELONA S.A."
+  },
+  "XBILES21XXX": {
+   "address": "JOSE MARIA OLABARRI, 1-",
+   "city": "Bilbao",
+   "country": "ES",
+   "lei": "959800LHEKKMW5L1CL09",
+   "name": "SOCIEDAD RECTORA DE LA BOLSA DE VALORES DE BILBAO SA"
+  },
+  "XVALESV1XXX": {
+   "address": "Isabel la Católica 8",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "959800XVCVWWJQ9JFP52",
+   "name": "SOCIEDAD RECTORA DE LA BOLSA DE VALORES DE VALENCIA SOCIEDAD ANONIMA"
+  },
+  "YSEPESB2XXX": {
+   "address": "21 RUE DE CHATEAUDUN",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500MEAH4AK68JBY25",
+   "name": "YOUNITED"
+  },
+  "YTSLES22XXX": {
+   "address": "SOLLUBE, 22",
+   "city": "Getxo",
+   "country": "ES",
+   "lei": "959800KZRR6AAHB3XA44",
+   "name": "YOID TECH SL"
+  }
+ },
+ "country": "ES",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

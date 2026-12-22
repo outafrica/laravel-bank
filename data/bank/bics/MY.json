@@ -1,0 +1,1001 @@
+{
+ "bics": {
+  "ACDBMYK2XXX": {
+   "address": "LEVEL 12, UOA CORPORATE TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900SFL5NR0A75MV37",
+   "name": "Aeon Bank (M) Berhad"
+  },
+  "AFBQMYKLXXX": {
+   "address": "LEVEL 25, MENARA MBSB BANK, PJ SENTRAL, LOT 12",
+   "city": "PETALING JAYA",
+   "country": "MY",
+   "lei": "549300QOLX6CNNMH5E58",
+   "name": "MBSB Bank Berhad"
+  },
+  "AGOBMYKLXXX": {
+   "address": "LEBOH PASAR BESAR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900G2GJ5ALGGRNB04",
+   "name": "BANK PERTANIAN MALAYSIA BERHAD"
+  },
+  "AIACMYKLXXX": {
+   "address": "Level 29, Menara AIA",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300E6FQ4TLWHME718",
+   "name": "AIA BHD."
+  },
+  "AIBBMYKLXXX": {
+   "address": "Level 19",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900ZM7DDFFP0PED91",
+   "name": "AFFIN ISLAMIC BANK BERHAD"
+  },
+  "AIPMMYK1XXX": {
+   "address": "LEVEL 10 MENARA AIA",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900ZJAPW03APJLK09",
+   "name": "AIA PENSION AND ASSET MANAGEMENT SDN. BHD."
+  },
+  "AISLMYKLXXX": {
+   "address": "22ND FLOOR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300Z0P8NDN88T2269",
+   "name": "AMBANK ISLAMIC BERHAD"
+  },
+  "ALSRMYKLXXX": {
+   "address": "22ND FLOOR, MENARA MULTI-PURPOSE",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300SY2N2U69BNPB45",
+   "name": "ALLIANCE ISLAMIC BANK BERHAD"
+  },
+  "AMMBMYKLXXX": {
+   "address": "22ND FLOOR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493008IBLS64L71NM85",
+   "name": "AMINVESTMENT BANK BERHAD"
+  },
+  "AMMEMYK1XXX": {
+   "address": "9th Flr Banagunan AmBankGroup",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900JSUFCD8B7WAL43",
+   "name": "AmFunds Management Berhad"
+  },
+  "AMTBMYK1XXX": {
+   "address": "LEVEL 34, VISTA TOWER, THE INTERMARK 348, JALAN TUN RAZAK",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300564TSS3RHVWY28",
+   "name": "AMANAHRAYA TRUSTEES BERHAD"
+  },
+  "AQINMYK2XXX": {
+   "address": "Unit Level 11(A)",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "2549006WLARR9BW17H19",
+   "name": "Aqua Investment Bank Ltd."
+  },
+  "ARBKMYKLXXX": {
+   "address": "22ND FLOOR, BANGUNAN AMBANK GROUP",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300DAPZWBBF0Y6447",
+   "name": "AMBANK (M) BERHAD"
+  },
+  "ASMMMYK1XXX": {
+   "address": "2nd Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900IC4GE1JMYZAI17",
+   "name": "PMB Investment Berhad"
+  },
+  "ASNCMY2LXXX": {
+   "address": "Level 5(C)",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "25490014A6WZ13FN1F07",
+   "name": "Asia Investment Banking Corporation"
+  },
+  "AXGBMYKKXXX": {
+   "address": "Level 30, Axiata Tower",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900DM0V7OCPDUUC55",
+   "name": "Axiata Group Berhad"
+  },
+  "BAHLMY2AXXX": {
+   "address": "126-C OLD BAHAWALPUR ROAD",
+   "city": "MULTAN",
+   "country": "PK",
+   "lei": "213800OL96O67MO6RY80",
+   "name": "BANK AL HABIB LIMITED"
+  },
+  "BATSMYK1XXX": {
+   "address": "LEVEL 11, SUNWAY GEO TOWER",
+   "city": "SUBANG JAYA",
+   "country": "MY",
+   "lei": "213800OICE1SFTC9ZZ07",
+   "name": "ACCENTURE SERVICE HUB SDN. BHD."
+  },
+  "BIMBMYKLXXX": {
+   "address": "32nd Floor, Menara Bank Islam",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900C59ULCE3MXMT50",
+   "name": "Bank Islam Malaysia Berhad"
+  },
+  "BKCHMYKLXXX": {
+   "address": "Second Floor, Plaza OSK",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900TZBLP16TCAJC54",
+   "name": "BANK OF CHINA (MALAYSIA) BERHAD"
+  },
+  "BKRMMYKLXXX": {
+   "address": "Menara 1, Menara Kembar Bank Rakyat",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900O0YGO63L6P7K82",
+   "name": "Bank Kerjasama Rakyat Malaysia Berhad"
+  },
+  "BMBBMYK1XXX": {
+   "address": "LEVEL 19, MENARA MULTI-PURPOSE",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300C9OVJL55Q3T566",
+   "name": "ALLIANCE INVESTMENT BANK BERHAD"
+  },
+  "BMDRMYK1XXX": {
+   "address": "15TH FLOOR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300RY3Q0YLHMEXM25",
+   "name": "BURSA MALAYSIA DERIVATIVES CLEARING BERHAD"
+  },
+  "BMMBMYKLXXX": {
+   "address": "20th floor, Bank Muamalat Malaysia Berhad",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900PIFASJ03OESS22",
+   "name": "Bank Muamalat Malaysia Berhad"
+  },
+  "BMSCMYK1XXX": {
+   "address": "15th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "2549005VGBA580BGCO65",
+   "name": "BURSA MALAYSIA SECURITIES CLEARING SDN. BHD."
+  },
+  "BNMAMYKLXXX": {
+   "address": "Level 2A",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300NROGNBV2T1GS07",
+   "name": "Bank Negara Malaysia"
+  },
+  "BNPAMYKAXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNPAMYKLXXX": {
+   "address": "LEVEL 48A",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493003EF0J4NNIPQ907",
+   "name": "BNP PARIBAS MALAYSIA BERHAD"
+  },
+  "BOBEMYK2XXX": {
+   "address": "Level 26",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900T871PDMUK0XG59",
+   "name": "BOOST BANK BERHAD"
+  },
+  "BOFAMY2XXXX": {
+   "address": "18th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "DJYC2L0IWKO41Q0QJU67",
+   "name": "BANK OF AMERICA MALAYSIA BERHAD"
+  },
+  "BOTKMYKAXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BOTKMYKXXXX": {
+   "address": "Level 24, Menara 1",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900QGKJ9ZTUE95N04",
+   "name": "MUFG BANK (MALAYSIA) BERHAD"
+  },
+  "BUTMMYK1XXX": {
+   "address": "32ND FLOOR, MENARA BANK ISLAM",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900K6ZLGPB1M9Y595",
+   "name": "BIMB INVESTMENT MANAGEMENT BERHAD"
+  },
+  "CAGAMYKLXXX": {
+   "address": "Level 32",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900GPZCQFTMEPMH84",
+   "name": "CAGAMAS BERHAD"
+  },
+  "CANHMYKLXXX": {
+   "address": "Level 32",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900SMUDZOFO5EZD76",
+   "name": "Principal Asset Management Berhad"
+  },
+  "CCBCMY2LXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CHASMY21XXX": {
+   "address": "LEVEL 18 INTEGRA TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300LKHWFX99UJ3X15",
+   "name": "JPMORGAN SECURITIES (MALAYSIA) SDN. BHD."
+  },
+  "CHASMY2AXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHASMYKXXXX": {
+   "address": "LEVEL 18, INTEGRA TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300J3OSVP1WT8DW93",
+   "name": "J.P. MORGAN CHASE BANK BERHAD"
+  },
+  "CIBBMYKLXXX": {
+   "address": "LEVEL 13, MENARA CIMB",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "SR3J0ZUTXT7OTFT2VU03",
+   "name": "CIMB BANK BERHAD"
+  },
+  "CIMFMYK1XXX": {
+   "address": "Level 22",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900817MMI6HPG5411",
+   "name": "CGS INTERNATIONAL FUTURES MALAYSIA SDN. BHD."
+  },
+  "CITIMY21XXX": {
+   "address": "LEVEL 44 MENARA CITIBANK,165 JALAN AMPANG",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300TCFQH464NI3L16",
+   "name": "CITIGROUP GLOBAL MARKETS MALAYSIA SDN. BHD."
+  },
+  "CITIMYKLXXX": {
+   "address": "LEVEL 44 MENARA CITIBANK",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "QINWV8RCPXRMH5IWUL13",
+   "name": "CITIBANK BERHAD"
+  },
+  "COIMMYKLXXX": {
+   "address": "LEVEL 13, MENARA CIMB",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493007YQSE8IPIMF241",
+   "name": "CIMB INVESTMENT BANK BERHAD"
+  },
+  "CSFBMYK1XXX": {
+   "address": "LEVEL 7",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300T8W9349L4KCL74",
+   "name": "CREDIT SUISSE SECURITIES (MALAYSIA) SDN. BHD."
+  },
+  "CSMSMYK1XXX": {
+   "address": "SUITE 20-01, LEVEL 20",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "213800KVWISYQCOJ4Y07",
+   "name": "CITIC SECURITIES MALAYSIA SDN. BHD."
+  },
+  "CTBBMYKLXXX": {
+   "address": "LEVEL 13, MENARA CIMB",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300UBZBK422UWGA80",
+   "name": "CIMB ISLAMIC BANK BERHAD"
+  },
+  "DAICMYK1XXX": {
+   "address": "丸の内一丁目9番1号 グラントウキョウ ノースタワー",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "549300D405BPQ5DDVJ61",
+   "name": "大和証券株式会社"
+  },
+  "DBSSMY2AXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DEUTMYKLXXX": {
+   "address": "8 Jalan Sultan Ismail, Menara IMC Level 19",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "529900DLWFR8HK7DR278",
+   "name": "DEUTSCHE BANK (MALAYSIA) BERHAD"
+  },
+  "ECMLMYKLXXX": {
+   "address": "Level 17",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900IIYT9DIQAWQK96",
+   "name": "Kenanga Investment Bank Berhad"
+  },
+  "EUIEMY22XXX": {
+   "address": "默迪卡路纳闽金融园综合大楼11（A）",
+   "city": "纳闽岛",
+   "country": "MY",
+   "lei": "30030024N040EZ8BH717",
+   "name": "欧亚投资银行"
+  },
+  "EXMBMYKLXXX": {
+   "address": "LEVEL 16, EXIM BANK",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300TCFMWGLMH7ZC74",
+   "name": "EXPORT-IMPORT BANK OF MALAYSIA BERHAD"
+  },
+  "FABEMY22XXX": {
+   "address": "Unit Level 11(A)",
+   "city": "Victoria",
+   "country": "MY",
+   "lei": "254900N3ZH1PNIEMOS90",
+   "name": "FIDELITY ASIA BANK LTD."
+  },
+  "FGVCMYKLXXX": {
+   "address": "Level 20, Wisma FGV",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "2549003FUN0J81X78908",
+   "name": "FGV CAPITAL SDN. BHD."
+  },
+  "FTAGMY22XXX": {
+   "address": "C/O TRICOR TRUSTCO (LABUAN) LTD",
+   "city": "FEDERAL TERRITORY OF LABUAN",
+   "country": "MY",
+   "lei": "213800BSGA16NLD4U121",
+   "name": "FTAG INVESTMENT BANK LTD."
+  },
+  "GATIMY22XXX": {
+   "address": "Tiara Labuan, Jalan Tanjung Batu",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "984500669BPA7B5QCD47",
+   "name": "GAT Investment Bank Limited"
+  },
+  "GSLIMY21XXX": {
+   "address": "BRUMBY CENTRE",
+   "city": "VICTORIA",
+   "country": "MY",
+   "lei": "RYIQ38Y7N5HHLLFE7C98",
+   "name": "GOLDMAN SACHS (LABUAN) COMPANY LIMITED"
+  },
+  "GSMDMYK1XXX": {
+   "address": "LEVEL 13A-6, MENARA MILENIUM",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300JOREQVVS6OSN96",
+   "name": "GOLDMAN SACHS (MALAYSIA) SDN. BHD."
+  },
+  "GTINMY22XXX": {
+   "address": "Unit Level 9F(2), Main Office Tower, Financial Park Labuan, Jalan Merdeka",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "984500BRB00AX599D182",
+   "name": "Golden Touch Investment Bank Ltd"
+  },
+  "HBMBMYKLXXX": {
+   "address": "10TH FLOOR, NORTH TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "P3RPN9OJFCXUPJWB1Q09",
+   "name": "HSBC BANK MALAYSIA BERHAD"
+  },
+  "HDSBMY2PXXX": {
+   "address": "Level 19",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900XMHTWLP1F4HG93",
+   "name": "Affin Hwang Investment Bank Berhad"
+  },
+  "HIMRMYKLXXX": {
+   "address": "27th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300KWMDAFBV6VR711",
+   "name": "AHAM Asset Management Berhad"
+  },
+  "HLANMYK1XXX": {
+   "address": "Level 30, Menara Hong Leong",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900ST5C7S2KXWEJ12",
+   "name": "Hong Leong Asset Management Bhd."
+  },
+  "HLBBMYKLXXX": {
+   "address": "LEVEL 30, MENARA HONG LEONG",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300BUPYUQGB5BFX94",
+   "name": "HONG LEONG BANK BERHAD"
+  },
+  "HLIBMYKLXXX": {
+   "address": "LEVEL 23",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493009QM9VZS6YXIF76",
+   "name": "HONG LEONG ISLAMIC BANK BERHAD"
+  },
+  "HLIVMYKLXXX": {
+   "address": "LEVEL 30",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300OCLB7H5K2SVV15",
+   "name": "HONG LEONG INVESTMENT BANK BERHAD"
+  },
+  "HMABMYKLXXX": {
+   "address": "10TH FLOOR ,LEVEL 15 NORTH TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "213800WOH66GV9J6R212",
+   "name": "HSBC AMANAH MALAYSIA BERHAD"
+  },
+  "HSBCMYKAXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSTMMYKLXXX": {
+   "address": "13TH BANGUNAN HSBC, SOUTH TOWER",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "213800H51ZSFQ6RUS586",
+   "name": "HSBC (MALAYSIA) TRUSTEE BERHAD"
+  },
+  "ICBCMY2LXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "INGBMYK1XXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INNOMY41XXX": {
+   "address": "12TH FLOOR, MENARA SYMPHONY",
+   "city": "Petaling Jaya",
+   "country": "MY",
+   "lei": "5493005BUT2UM6VX7241",
+   "name": "UOB KAY HIAN (M) SDN. BHD."
+  },
+  "INSSMYK1XXX": {
+   "address": "Lot 13-01A",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900Q4QS0AXVPV1G74",
+   "name": "Inter-Pacific Securities Sdn Bhd"
+  },
+  "JUPSMYK1XXX": {
+   "address": "LEVEL 22",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900MXIHC40TT9X511",
+   "name": "CGS INTERNATIONAL SECURITIES MALAYSIA SDN. BHD."
+  },
+  "KAFBMYKLXXX": {
+   "address": "Level 13A",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900RE3TYIWVD4VK13",
+   "name": "KAF Investment Bank Berhad"
+  },
+  "KCPMMYK1XXX": {
+   "address": "Tingkat 6, Wisma JcbNext",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900FD4F0LAAP9OB87",
+   "name": "KOPERASI CO-OPBANK PERTAMA MALAYSIA BERHAD"
+  },
+  "KDMGMYK1XXX": {
+   "address": "LEVEL 17, KENANGA TOWER 237",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300P8TDQ7FBZIAB98",
+   "name": "KENANGA FUTURES SDN. BHD."
+  },
+  "KFHOMYKLXXX": {
+   "address": "Level 26",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900KXOK4M8ND3M032",
+   "name": "Kuwait Finance House (Malaysia) Berhad"
+  },
+  "KHAZMYKLXXX": {
+   "address": "LEVEL 22, MERCU UEM",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "2138005WBTDA5ZJY2U73",
+   "name": "KHAZANAH NASIONAL BERHAD"
+  },
+  "KLKBMY2IXXX": {
+   "address": "Level 9, No 28",
+   "city": "Ipoh",
+   "country": "MY",
+   "lei": "2549009JSTRFMR7A8D34",
+   "name": "Kuala Lumpur Kepong Berhad"
+  },
+  "KLMFMYK1XXX": {
+   "address": "8th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900YVN106YAO74204",
+   "name": "Public Mutual Berhad"
+  },
+  "KWAPMYK1XXX": {
+   "address": "LEVEL 36",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "PUEWZW8WWWYNMQLRNB74",
+   "name": "KUMPULAN WANG PERSARAAN (DIPERBADANKAN)"
+  },
+  "KWSPMYK1XXX": {
+   "address": "5TH FLOOR, MENARA KWSP, NO.1, PERSIARAN KWASA UTAMA",
+   "city": "SHAH ALAM",
+   "country": "MY",
+   "lei": "GP3V77BIVE9P1GT44767",
+   "name": "EMPLOYEES PROVIDENT FUND BOARD"
+  },
+  "MACQMYK1XXX": {
+   "address": "UNIT 30-01, LEVEL 30, TOWER A, VERTICAL BUSINESS SUITE, AVENUE 3",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300VRHLXZUZ4QVL12",
+   "name": "MACQUARIE CAPITAL SECURITIES (MALAYSIA) SDN. BHD."
+  },
+  "MAIDMYK1XXX": {
+   "address": "Level 21, Menara Midf",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900OGETQINN33XZ13",
+   "name": "MALAYSIAN INDUSTRIAL DEVELOPMENT FINANCE BHD"
+  },
+  "MAMDMYK1XXX": {
+   "address": "5TH FLOOR, TOWER A",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493008S4ZZ3JUH4OO20",
+   "name": "MAYBANK ASSET MANAGEMENT SDN. BHD."
+  },
+  "MBBEMYKLXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "MBEAMYKLXXX": {
+   "address": "Level 70",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900M5DG9AKERWWZ42",
+   "name": "Maybank Investment Bank Berhad"
+  },
+  "MBISMYKLXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINT MERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "54930053N8V2MCQYQR41",
+   "name": "MAYBANK ISLAMIC BERHAD"
+  },
+  "MCDSMYK1XXX": {
+   "address": "15th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900UDVVJ8TRS6T396",
+   "name": "Bursa Malaysia Depository Sdn. Bhd."
+  },
+  "MENPMY21XXX": {
+   "address": "BRUMBY CENTRE",
+   "city": "LABUAN F.T.",
+   "country": "MY",
+   "lei": "5493006VSQ6M1POEVA70",
+   "name": "MERCER INVESTMENTS V PRIVATE LTD."
+  },
+  "MFBBMYKLXXX": {
+   "address": "MENARA ALLIANCE BANK, 159 JALAN AMPANG",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "2JJF46RULNMN5RTBEC18",
+   "name": "ALLIANCE BANK MALAYSIA BERHAD"
+  },
+  "MHCBMY2LXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MIDFMYK1XXX": {
+   "address": "Level 25",
+   "city": "Petaling Jaya",
+   "country": "MY",
+   "lei": "254900NBU0P7ZVNZFK55",
+   "name": "MBSB INVESTMENT BANK BERHAD"
+  },
+  "MMSBMYK1XXX": {
+   "address": "22-2, Jalan 1/64",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900UD4649CLRIC641",
+   "name": "MAXMONEY SDN. BHD."
+  },
+  "MOFDMY2LXXX": {
+   "address": "No. 1-23A, First Floor, Paragon, Jalan Tun Mustapha,",
+   "city": "Federal Territory of Labuan",
+   "country": "MY",
+   "lei": "9845004F2F79I0B94D68",
+   "name": "Monfi Digital Bank Ltd."
+  },
+  "MPUTMYK1XXX": {
+   "address": "Level 13A",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900B2OAZMPZXIXQ22",
+   "name": "KAF INVESTMENT FUNDS BERHAD"
+  },
+  "MSSHMY21XXX": {
+   "address": "12th Floor",
+   "city": "Petaling Jaya",
+   "country": "MY",
+   "lei": "254900G1OVEC5707A473",
+   "name": "Merchantrade Asia Sdn. Bhd."
+  },
+  "MTBEMY21XXX": {
+   "address": "B-2-9 (2nd Floor)",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900E7PYTGXENFRB23",
+   "name": "MTRUSTEE BERHAD"
+  },
+  "NBADMYKLXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NMRSMYK1XXX": {
+   "address": "SUITE NO. 16.5, LEVEL 16 LETTER BOX NO. 47",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300KVPORT2SG1FP15",
+   "name": "NOMURA SECURITIES MALAYSIA SDN. BHD."
+  },
+  "NOCMMYKLXXX": {
+   "address": "Suite 12.2",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300OIOZ0ULY8HNW21",
+   "name": "Nomura Asset Management Malaysia Sdn. Bhd."
+  },
+  "OABBMYKLXXX": {
+   "address": "19TH FLOOR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300XIBSIRYZHZ6U80",
+   "name": "OCBC AL-AMIN BANK BERHAD"
+  },
+  "OCBCMYKAXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OCBCMYKLXXX": {
+   "address": "MENARA OCBC",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300BUY5TZ8OC68Y89",
+   "name": "OCBC Bank (Malaysia) Berhad"
+  },
+  "OSKIMYKLXXX": {
+   "address": "LEVEL 10, TOWER ONE",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300I888XKUQATBC68",
+   "name": "RHB INVESTMENT BANK BERHAD"
+  },
+  "PBBEMYKLXXX": {
+   "address": "27th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300L2RSQCVMOHGM20",
+   "name": "PUBLIC BANK BERHAD"
+  },
+  "PCBCMYKLXXX": {
+   "address": "LEVEL 20",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900GDDPZYW572YJ51",
+   "name": "CHINA CONSTRUCTION BANK (MALAYSIA) BERHAD"
+  },
+  "PCTRMYK2XXX": {
+   "address": "UNIT A-11-8, 11TH FLOOR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900J2TCEJ01ZQF376",
+   "name": "PACIFIC TRUSTEES BERHAD"
+  },
+  "PERMMYKBXXX": {
+   "address": "LEVEL 91, MENARA MERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493008DUJF1PH8ME788",
+   "name": "PERMODALAN NASIONAL BERHAD"
+  },
+  "PHBMMYKLXXX": {
+   "address": "LEVEL 19",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "2549002RX9QANY14OL51",
+   "name": "AFFIN BANK BERHAD"
+  },
+  "PHCHMY22XXX": {
+   "address": "3-1, Jalan Indrahana 2",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900UTT4H202T6N894",
+   "name": "PHILLIP CAPITAL SDN. BHD."
+  },
+  "PMFBMY21XXX": {
+   "address": "19th Floor, Menara OCBC",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900MIUP0FYBJ8KJ17",
+   "name": "BOS WEALTH MANAGEMENT MALAYSIA BERHAD"
+  },
+  "PTBBMYK1XXX": {
+   "address": "No. 47-5 The Boulevard, Mid Valley city",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "25490047O14E5QWWEY42",
+   "name": "M & A Securities Sdn. Bhd."
+  },
+  "PTROMYKLXXX": {
+   "address": "TOWER 1, PETRONAS TWIN TOWERS",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493003RZQYJM7QGNE15",
+   "name": "PETROLIAM NASIONAL BERHAD (PETRONAS)"
+  },
+  "RHBAMYKLXXX": {
+   "address": "LEVEL 10",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300SYH5K5QZPEO535",
+   "name": "RHB ISLAMIC BANK BERHAD"
+  },
+  "RHBBMYKLXXX": {
+   "address": "LEVEL 10",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300ZHRPSV7QIUJT80",
+   "name": "RHB BANK BERHAD"
+  },
+  "RHBTMYKLXXX": {
+   "address": "Level 10",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900PPJS441N45XS65",
+   "name": "RHB ASSET MANAGEMENT SDN. BHD."
+  },
+  "RJHIMYKLXXX": {
+   "address": "Level 8",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900XWRJPEJTT4B388",
+   "name": "AL RAJHI BANKING & INVESTMENT CORPORATION (MALAYSIA) BHD."
+  },
+  "SASBMY41XXX": {
+   "address": "SUITE 1-9-W2, W3 & W4",
+   "city": "KOTA KINABALU",
+   "country": "MY",
+   "lei": "254900F9AKARXUZGIG69",
+   "name": "SAHAM SABAH BERHAD"
+  },
+  "SCBLMYKXXXX": {
+   "address": "LEVEL 26",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300JTJBG2QBI8KD48",
+   "name": "STANDARD CHARTERED BANK MALAYSIA BERHAD"
+  },
+  "SCSRMYKKXXX": {
+   "address": "LEVEL 26",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300Q00QU7BNARF391",
+   "name": "STANDARD CHARTERED SAADIQ BERHAD"
+  },
+  "SMBBMYK1XXX": {
+   "address": "27th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900CUQFU6BOW4H323",
+   "name": "Public Investment Bank Berhad"
+  },
+  "SMBCMY22XXX": {
+   "address": "LEVEL 22",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300394G8QGTJCX884",
+   "name": "SUMITOMO MITSUI BANKING CORPORATION MALAYSIA BERHAD"
+  },
+  "SMBCMYKAXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMBCMYKLXXX": {
+   "address": "LEVEL 22",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300394G8QGTJCX884",
+   "name": "SUMITOMO MITSUI BANKING CORPORATION MALAYSIA BERHAD"
+  },
+  "SMMSMY22XXX": {
+   "address": "WEST WING 4TH LOT 5 JALAN KEMAJUAN",
+   "city": "BANGI",
+   "country": "MY",
+   "lei": "213800COBKLK44GUUE74",
+   "name": "SONY EMCS (MALAYSIA) SDN. BHD."
+  },
+  "SWCLMYKLXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "TAUTMYK1XXX": {
+   "address": "34th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300QMVUSCX2K3A596",
+   "name": "TA INVESTMENT MANAGEMENT BERHAD"
+  },
+  "TCBBMY22XXX": {
+   "address": "NO.87 MIN-CHUAN ROAD",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300VNYOLU68FQNE06",
+   "name": "台中商業銀行股份有限公司"
+  },
+  "TRLOMYKLXXX": {
+   "address": "UNIT 2005, 20TH FLOOR, TOWER 2",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "2549009PI4DYJ4YCTZ23",
+   "name": "TRANGLO SDN. BHD."
+  },
+  "TSIBMY22XXX": {
+   "address": "1ST FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300ZFPYDS135LU078",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "UNTHMYK1XXX": {
+   "address": "SUITE 12.02, LEVEL 12",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "254900T5AJFV1EOJZF68",
+   "name": "UNIVERSAL TRUSTEE (MALAYSIA) BERHAD"
+  },
+  "UOVBMY2LXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UOVBMYKLXXX": {
+   "address": "LEVEL 22, UOB PLAZA 1 KUALA LUMPUR",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "549300UELOOESZQLWV30",
+   "name": "UNITED OVERSEAS BANK (MALAYSIA) BHD."
+  },
+  "USMSMYK1XXX": {
+   "address": "10th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "5493001OBNSQX7L6WT42",
+   "name": "UBS Securities Malaysia SDN. BHD."
+  },
+  "VAMSMYK2XXX": {
+   "address": "Level 8, Block B",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900ESMG51K0Y7JB02",
+   "name": "VCAP ASSET MANAGERS SDN. BHD."
+  },
+  "VOGMMYK1XXX": {
+   "address": "Level 13A-6 Menara Milenium, Jalan Damanlela, Pusat Bandar Damansara",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "5299002T85GKKKKE8C08",
+   "name": "Volkswagen Group Malaysia Sdn. Bhd."
+  },
+  "WAAFMY2LXXX": {
+   "address": "Level 15(A1) Main Office Tower",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "2549007U113GWJD9EV46",
+   "name": "WAAFI BANK LTD."
+  },
+  "XKLSMYK1XXX": {
+   "address": "15th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "254900CXCSGW8M52ZU27",
+   "name": "BURSA MALAYSIA BERHAD"
+  },
+  "YEINMY22XXX": {
+   "address": "Unit Level 3(J)",
+   "city": "Labuan",
+   "country": "MY",
+   "lei": "254900HUTROIP2ZCJK30",
+   "name": "YES Investment Bank Ltd."
+  }
+ },
+ "country": "MY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

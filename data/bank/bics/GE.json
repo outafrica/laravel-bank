@@ -1,0 +1,140 @@
+{
+ "bics": {
+  "BAGAGE22XXX": {
+   "address": "29A GAGARINI STREET",
+   "city": "TBILISI",
+   "country": "GE",
+   "lei": "549300RPLD8RXL49Z691",
+   "name": "სს საქართველოს ბანკი"
+  },
+  "BNLNGE22XXX": {
+   "address": "სანაპიროს ქუჩა № 2",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900MHQHBC58M2GR84",
+   "name": "საქართველოს ეროვნული ბანკი"
+  },
+  "CBASGE22XXX": {
+   "address": "წმინდა ქეთევან დედოფლის გამზირი N1",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900KYQOTAY8H4C456",
+   "name": "სააქციო საზოგადოება ბაზის ბანკი"
+  },
+  "CRTUGE22XXX": {
+   "address": "ილია ჭავჭავაძის გამზირი N39ა",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "2549004OXVRVI1I3IS40",
+   "name": "სს ბანკი ქართუ"
+  },
+  "DISNGE22XXX": {
+   "address": "ჩუღურეთის რაიონი",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "8945007SUA14J4SOEJ66",
+   "name": "სს სილქ ბანკი"
+  },
+  "GTJSGE21XXX": {
+   "address": "PUSHKIN ST. 3",
+   "city": "TBILISI",
+   "country": "GE",
+   "lei": "549300E02HG6KQ2N5U96",
+   "name": "სს გალტ ენდ თაგარტი"
+  },
+  "HAJSGE22XXX": {
+   "address": "ოფისი N 21, სართული 4, I ბლოკი, ნიშნული 11,10",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900QIMN0EM2V6RU69",
+   "name": "სს ჰეშ ბანკი"
+  },
+  "ISBKGE22XXX": {
+   "address": "ვაკის რაიონი ილია ჭავჭავაძის გამზ. N 72ა",
+   "city": "თბილის",
+   "country": "GE",
+   "lei": "8945009713PUPLFIPH58",
+   "name": "\"ისბანკი\" საქართველო"
+  },
+  "ITFVGE21XXX": {
+   "address": "27b Adam Mitskevich Street",
+   "city": "Tbilisi",
+   "country": "GE",
+   "lei": "254900QQ4E2OPR07GL90",
+   "name": "International Financial Services LTD"
+  },
+  "JMOCGE22XXX": {
+   "address": "ნიცის ქუჩა N22",
+   "city": "ქუთაისი",
+   "country": "GE",
+   "lei": "254900GTL0I7FMHOJQ68",
+   "name": "სს მიკრობანკი კრისტალი"
+  },
+  "JSCRGE22XXX": {
+   "address": "რ.თაბუკაშვილის ქ. N27",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900E3Y3MFP4BPHA38",
+   "name": "სს კრედო ბანკი"
+  },
+  "MOMBGE22XXX": {
+   "address": "საოფისე ფართი N2",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900K8AIJ2S49N8633",
+   "name": "სს მიკრობანკი ემბისი"
+  },
+  "PAHAGE22XXX": {
+   "address": "N37M ილია ჭავჭავაძის გამზირი",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900FSWEZAD86R1W41",
+   "name": "სს პაშა ბანკი საქართველო"
+  },
+  "PAVEGE22XXX": {
+   "address": "კოსტავას ქ.N14",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "2549000VML9M911IZ912",
+   "name": "სს პავე ბანკი საქართველო"
+  },
+  "PSRAGE22XXX": {
+   "address": "აკაკი წერეთლის გამზირი",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900G7WZNIC2R3XW18",
+   "name": "სს პეისერა ბანკი საქართველო"
+  },
+  "RELPGE22XXX": {
+   "address": "ჭავჭავაძის გამზირი 68-70",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "549300XCX1UZOAV4CU77",
+   "name": "შპს მიკროსაფინანსო ორგანიზაცია რიკო ექსპრესი"
+  },
+  "TBCBGE22XXX": {
+   "address": "7, MARJANISHVILI STREET",
+   "city": "TBILISI",
+   "country": "GE",
+   "lei": "2138001MSA39Q44QTA18",
+   "name": "სს თიბისი ბანკი"
+  },
+  "TCZBGE22XXX": {
+   "address": "ზვიად გამსახურდიას სანაპირო N100",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "2549002N70AEM17DV123",
+   "name": "სს ზირაათ ბანკი საქართველო"
+  },
+  "TEBAGE22XXX": {
+   "address": "ქეთევან დედოფლის გამზირი",
+   "city": "თბილისი",
+   "country": "GE",
+   "lei": "254900MNOWGS322UN487",
+   "name": "ტერაბანკი"
+  }
+ },
+ "country": "GE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

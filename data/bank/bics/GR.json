@@ -1,0 +1,588 @@
+{
+ "bics": {
+  "ACHNGR22XXX": {
+   "address": "AMERIKIS 18",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800XRAZENM8HCYL92",
+   "name": "AMBROSIA CAPITAL HELLAS ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "ACLVGRA2XXX": {
+   "address": "NIKIS 37",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2549000JUR5RS6W85S40",
+   "name": "AlphaTerra Capital Μονοπρόσωπη Ανώνυμη Εταιρεία Διαχείρισης Οργανισμών Εναλλακτικών Επενδύσεων"
+  },
+  "AEBAGRAAXXX": {
+   "address": "91, M. ALEXANDROU AND 25TH MARTIOU STR.",
+   "city": "MAROUSI",
+   "country": "GR",
+   "lei": "213800TWSHPHH7ZH2P97",
+   "name": "AEGEAN BALTIC BANK Α.Τ.Ε."
+  },
+  "ALPRGRA1XXX": {
+   "address": "45, PANEPISTIMIOU STR.",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800REJK69YVJTMC76",
+   "name": "ΑΛΦΑ FINANCE ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "APISGRA1XXX": {
+   "address": "40 Stadiou Street, 7th floor",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800SHGGWDBFVRPS03",
+   "name": "ΑΛΦΑ ASSET MANAGEMENT ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΔΙΑΧΕΙΡΙΣΕΩΣ ΑΜΟΙΒΑΙΩΝ ΚΕΦΑΛΑΙΩΝ"
+  },
+  "ATHCGRABXXX": {
+   "address": "LEOFOROS ATHINON 110",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800IW53U9JMJ4QR40",
+   "name": "EURONEXT CLEARING ATHENS Α.Ε."
+  },
+  "ATIEGR21XXX": {
+   "address": "TATOIOU 21",
+   "city": "KIFISIA",
+   "country": "GR",
+   "lei": "213800HTQYANHHKR1W44",
+   "name": "ALPHA TRUST ΣΥΜΜΕΤΟΧΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "ATSRGRA1XXX": {
+   "address": "125 MICHALAKOPOULOU AVENUE AMPELOKIPOI",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138004TGT1KBQ71WI58",
+   "name": "ΑΤΛΑΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "ATTIGRAAXXX": {
+   "address": "LEOF. KIFISIAS 260-262",
+   "city": "CHALANDRI",
+   "country": "GR",
+   "lei": "213800FFWYE3BQ1CU978",
+   "name": "CREDIABANK ΑΝΏΝΥΜΗ ΤΡΑΠΕΖΙΚΉ ΕΤΑΙΡΕΊΑ"
+  },
+  "AXSEGRA1XXX": {
+   "address": "STADIOU 48",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800TB2E78VBL1WW50",
+   "name": "AXON ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΕΠΕΥ"
+  },
+  "BFGRGRA2XXX": {
+   "address": "VIALE SCARAMPO LODOVICO, 15",
+   "city": "MILANO",
+   "country": "IT",
+   "lei": "815600522538355AE429",
+   "name": "BFF BANK S.P.A."
+  },
+  "BKCHGRAAXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BMASGRA1XXX": {
+   "address": "Siegfried-Marcus-Str. 24",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900SHKXCII9J8CF28",
+   "name": "BMW Austria Bank GmbH"
+  },
+  "BNGRGRAAXXX": {
+   "address": "21, E. VENIZELOS AVENUE",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "529900SL3K21WAN6X611",
+   "name": "TRAPEZA TIS ELLADOS"
+  },
+  "BNPAGRA1XXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFAGR2XXXX": {
+   "address": "TWO PARK PLACE",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "EQYXK86SF381Q21S3020",
+   "name": "BANK OF AMERICA EUROPE DESIGNATED ACTIVITY COMPANY"
+  },
+  "BSTDGR2TXXX": {
+   "address": "26th Oktovriou & 1 Limnou Street",
+   "city": "Thessaloniki",
+   "country": "GR",
+   "lei": "529900J7FSFACAGZ5042",
+   "name": "ΤΡΑΠΕΖΑ ΕΜΠΟΡΙΟΥ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΕΥΞΕΙΝΟΥ ΠΟΝΤΟΥ"
+  },
+  "CHSKGRA1XXX": {
+   "address": "SOPHOKLEOUS 7-9",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "21380088AIDOVWME8H93",
+   "name": "Ν. ΧΡΥΣΟΧΟΪΔΗΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "CITIGRAAXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CPEMGRA2XXX": {
+   "address": "LEOFOROS KIFISIAS 99",
+   "city": "MAROUSI",
+   "country": "GR",
+   "lei": "213800U5S3O1D9S8SY78",
+   "name": "COSMOTE PAYMENTS - ΥΠΗΡΕΣΙΕΣ ΗΛΕΚΤΡΟΝΙΚΟΥ ΧΡΗΜΑΤΟΣ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ"
+  },
+  "CRBAGRAAXXX": {
+   "address": "40, STADIOU STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800DBQIB6VBNU5C64",
+   "name": "ΑΛΦΑ ΤΡΑΠΕΖΑ Α.Ε."
+  },
+  "CSEUGRA1XXX": {
+   "address": "MITROPOLEOS 58",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138007PG2OUTZ3VRC44",
+   "name": "CAPITAL ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "CYSEGRA1XXX": {
+   "address": "PANEPISTIMIOU 39",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138009KG1B7J1LZPU65",
+   "name": "ΚΥΚΛΟΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "DIASGRA1XXX": {
+   "address": "ΑΛΑΜΑΝΑΣ 2",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "984500C3901DEA58OD25",
+   "name": "ΔΙΑΤΡΑΠΕΖΙΚΑ ΣΥΣΤΗΜΑΤΑ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "DYCUGRA1XXX": {
+   "address": "LEOFOROS SYNGROU 223",
+   "city": "NEAS SMYRNIS",
+   "country": "GR",
+   "lei": "213800W8UXH47WWEY827",
+   "name": "ΔΥΝΑΜΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "EBPBGR22XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EBPTGR21XXX": {
+   "address": "THIRD FLOOR 80-100 VICTORIA STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800URRQ4HTSWKXZ41",
+   "name": "EBURY PARTNERS UK LIMITED"
+  },
+  "EEAMGRA1XXX": {
+   "address": "10 STADIOU STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800SMPWZVT6GGQZ69",
+   "name": "EUROBANK ASSET MANAGEMENT Α.Ε.Δ.Α.Κ."
+  },
+  "EFESGRA1XXX": {
+   "address": "FILELLINON 10 & XENOFONTOS 13",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800IYZNFUEIYMDE59",
+   "name": "EUROBANK EQUITIES ΜΟΝΟΠΡΌΣΩΠΗ ΑΝΏΝΥΜΗ ΕΤΑΙΡΕΊΑ ΠΑΡΟΧΉΣ ΕΠΕΝΔΥΤΙΚΏΝ ΥΠΗΡΕΣΙΏΝ"
+  },
+  "EISVGRA2XXX": {
+   "address": "113, SEVASTOUPOLEOS STR",
+   "city": "AMPELOKIPOI",
+   "country": "GR",
+   "lei": "213800Q7NKHLTVEORI36",
+   "name": "EUROTRUST ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΕΠΕΥ"
+  },
+  "EPSNGRA2XXX": {
+   "address": "34A Averof Street",
+   "city": "Nea Ionia",
+   "country": "GR",
+   "lei": "254900V97XWSIIN1PU06",
+   "name": "EVERYPAY ΥΠΗΡΕΣΙΕΣ ΠΛΗΡΩΜΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ"
+  },
+  "ERBKGRAAXXX": {
+   "address": "8 OTHONOS STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800KGF4EFNUQKAT69",
+   "name": "ΤΡΑΠΕΖΑ EUROBANK ΑΝΩΝΥΜΗ EΤΑΙΡΕΙΑ"
+  },
+  "ETHNGRAAXXX": {
+   "address": "86 EOLOU STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "5UMCZOEYKCVFAW8ZLO05",
+   "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε."
+  },
+  "EUEEGRA1XXX": {
+   "address": "MPAKOU 1 PSYCHIKO",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800TXIHXICIOAJC91",
+   "name": "EUROCORP FINANCE Α.Ε.Π.Ε.Υ."
+  },
+  "EUORGRA1XXX": {
+   "address": "14 SQ FILIKIS ETERIAS",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "21380064SUJ91D9D4V88",
+   "name": "EUROCORP ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "EUSSGRA1XXX": {
+   "address": "PALEOLOGOU 7 STREET",
+   "city": "CHALANDRI",
+   "country": "GR",
+   "lei": "213800K7TKCQHQ7V8Q83",
+   "name": "EUROXX ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "FFISGRA1XXX": {
+   "address": "L ALEXANDRAS 29 KAI VRAILA 0",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "21380051MF78L87PI591",
+   "name": "ΒΕΤΑ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "FIATGRA1XXX": {
+   "address": "LEOFOROS VOULIAGMENIS 580A",
+   "city": "ARGYROUPOLI",
+   "country": "GR",
+   "lei": "213800Y9IHU7Q1XX4527",
+   "name": "CA AUTO BANK S.P.A. ΕΛΛΗΝΙΚΌ ΥΠΟΚΑΤΆΣΤΗΜΑ ΥΠΟΚΑΤΑΣΤΗΜΑ ΑΛΛΟΔΑΠΗΣ"
+  },
+  "HEIEGR21XXX": {
+   "address": "26TH OKTOVRIOU 90",
+   "city": "THESSALONIKI",
+   "country": "GR",
+   "lei": "213800DRXFPTU91Z5S63",
+   "name": "ΕΛΛΑΣΦΙΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "HEPOGR21XXX": {
+   "address": "1 APELLOU STR",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800AFN5B5PXBI9Q38",
+   "name": "ΕΛΛΗΝΙΚΑ ΤΑΧΥΔΡΟΜΕΙΑ Α.Ε."
+  },
+  "HRAIGRA1XXX": {
+   "address": "1-3 KAROLOU STR",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800Q4D6TEW8UQLZ48",
+   "name": "ΟΡΓΑΝΙΣΜΟΣ ΣΙΔΗΡΟΔΡΟΜΩΝ ΕΛΛΑΔΟΣ"
+  },
+  "IBOGGRAAXXX": {
+   "address": "AIGIALEIAS 32",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138008NSD1X1XFUK750",
+   "name": "ΤΡΑΠΕΖΑ OPTIMA BANK A.E."
+  },
+  "ICGOGRA1XXX": {
+   "address": "2, ELEFTHERIOU VENIZELOU AVENUE",
+   "city": "KALLITHEA",
+   "country": "GR",
+   "lei": "2138008U6LKT8VG2UK85",
+   "name": "ICAP CRIF A.E."
+  },
+  "IEPIGRA2XXX": {
+   "address": "57TH MENANDROU & VILARA STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "21380089SXODJHI8OB46",
+   "name": "ΙΝΤΕΛ ΕΞΠΡΕΣ ΙΔΡΥΜΑ ΠΛΗΡΩΜΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "INLSGR21XXX": {
+   "address": "14 KLM THESSALONIKIS-N. MOUDANION, P.O. BOX 60553",
+   "city": "THESSALONIKI",
+   "country": "GR",
+   "lei": "213800YLY31JBQXIBV41",
+   "name": "INVESTMENTS ANALYSIS FINANCIAL SERVICES Α.Ε.Π.Ε.Υ."
+  },
+  "JCMSGRA1XXX": {
+   "address": "SOFOKLEOUS 5",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800RXNXMJB2ZSHA68",
+   "name": "Ι.Χ. ΜΑΥΡΙΚΗΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "KASNGRA1XXX": {
+   "address": "2, AG. THEODORON SQUARE",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800OIUUC13DOYFC20",
+   "name": "ΚΑΡΑΜΑΝΩΦ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΕΠΕΥ"
+  },
+  "LEDEGRA1XXX": {
+   "address": "1,CHRISTOU LADA STR",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800EEH345LAZ57T15",
+   "name": "ΛΕΩΝ ΔΕΠΟΛΑΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "MDPSGRA1XXX": {
+   "address": "57B, ETHNIKIS ANTISTASEOS STR.",
+   "city": "CHALANDRI",
+   "country": "GR",
+   "lei": "213800SS8FNQ24KTNB18",
+   "name": "CrediaPantelakis Χρηματιστηριακή Ανώνυμη Εταιρία Παροχής Επενδυτικών Υπηρεσιών"
+  },
+  "MEUEGRA1XXX": {
+   "address": "ΣΟΦΟΚΛΕΟΥΣ 5",
+   "city": "ΑΘΗΝΑΙΩΝ",
+   "country": "GR",
+   "lei": "21380052HNRVKOC1CI62",
+   "name": "MERIT ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ANΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "MNGTGRA2XXX": {
+   "address": "Καυκάσου, 9",
+   "city": "Αγλαντζιά",
+   "country": "CY",
+   "lei": "984500C98ZD3A9O6CE76",
+   "name": "MONEYGATE SOLUTIONS LIMITED"
+  },
+  "MOHCGR22XXX": {
+   "address": "12A IRODOU ATTIKOU STREET",
+   "city": "MAROUSI",
+   "country": "GR",
+   "lei": "213800U3Y9UL7Y4QVM11",
+   "name": "ΜΟΤΟΡ ΟΙΛ (ΕΛΛΑΣ) ΔΙΥΛΙΣΤΗΡΙΑ ΚΟΡΙΝΘΟΥ Α.Ε."
+  },
+  "NASOGRA1XXX": {
+   "address": "LEOFOROS ATHINON & IFIGENEIAS 128-132",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "549300YRQGC6ZFD7IN28",
+   "name": "Εθνική Χρηματιστηριακή Μονοπρόσωπη Ανώνυμη Εταιρία Παροχής Επενδυτικών Υπηρεσιών"
+  },
+  "NMAWGR21XXX": {
+   "address": "VAS. SOFIAS 37",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800P8QPUPE3SOGX14",
+   "name": "THETIS CAPITAL ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "NOGSGRA1XXX": {
+   "address": "OMIROU 8",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800AE7WZ7XD54KI94",
+   "name": "ΒΟΡΕΙΟΥ ΕΛΛΑΔΟΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "NUNTGRA1XXX": {
+   "address": "6, DRAGATSANIOY STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138004YRD2QPF95YH46",
+   "name": "NUNTIUS ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ"
+  },
+  "OTROGR22XXX": {
+   "address": "ΝΕΑΠΟΛΕΩΣ 12",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "9845005C8575ECGE3935",
+   "name": "OTRO PAY ΙΔΡΥΜΑ ΗΛΕΚΤΡΟΝΙΚΟΥ ΧΡΗΜΑΤΟΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "PANXGRA2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PESUGRA1XXX": {
+   "address": "VALAORITOU 17",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "21380024WQ7CDTHQ8Q92",
+   "name": "ΠΗΓΑΣΟΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ Α.Ε.Π.Ε.Υ."
+  },
+  "PIRBGRAAXXX": {
+   "address": "AMERIKIS 4",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800OYHR1MPQ5VJL60",
+   "name": "ΤΡΑΠΕΖΑ ΠΕΙΡΑΙΩΣ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ"
+  },
+  "PRCBGRAAXXX": {
+   "address": "T. Aleksandrov Nr. 26",
+   "city": "Sofia",
+   "country": "BG",
+   "lei": "529900NLNI85YIRQX052",
+   "name": "ПроКредит Банк (България)"
+  },
+  "PSIEGRA1XXX": {
+   "address": "SOFOKLEOUS 7-9",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800RTIU9M8KW52I52",
+   "name": "Γ. Α. ΠΕΡΒΑΝΑΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "PSISGRA1XXX": {
+   "address": "45 SOLONOS STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138003BPEJKCL54BL15",
+   "name": "(ΠΡΙΛΙΟΥΜ) PRELIUM ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "REVOGRG2XXX": {
+   "address": "Fidiou 9",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "485100EGDQ4XQJBPKU33",
+   "name": "Revolut Bank UAB ΥΠΟΚΑΤΑΣΤΗΜΑ ΑΛΛΟΔΑΠΗΣ"
+  },
+  "SDRRGRA1XXX": {
+   "address": "25-29 EL. VENIZELOU STR. (PANEPISTIMIOU)",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800IJGJFB3GND1T26",
+   "name": "ΤΡΑΠΕΖΑ ΣΑΝΤΕΡΑΤ ΙΡΑΝ"
+  },
+  "SECTGR21XXX": {
+   "address": "24A L. KIFISIAS",
+   "city": "MAROUSI",
+   "country": "GR",
+   "lei": "549300QUYBII2PQ4T727",
+   "name": "SAMSUNG ELECTRONICS ΕΛΛΑΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΙΣΑΓΩΓΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΗΛΕΚΤΡΙΚΩΝ ΚΑΙ ΗΛΕΚΤΡΟΝΙΚΩΝ ΕΙΔΩΝ"
+  },
+  "SELCGRA1XXX": {
+   "address": "SOPHOCLEOUS 7-9",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800OSQM1JJ4CCXK11",
+   "name": "ΣΤ. ΕΜΜ. ΛΑΥΡΕΝΤΑΚΗΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΕΠΕΥ"
+  },
+  "SIGSGRA1XXX": {
+   "address": "STADIOU 10",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800I9XHTVLX73Z109",
+   "name": "ΠΕΙΡΑΙΩΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "SIIUGRA1XXX": {
+   "address": "22 AKADIMIAS STREET",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800XAG4FBT63W3E98",
+   "name": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ(E-Ε.Φ.Κ.Α.)/ΛΟΓΑΡΙΑΣΜΟΣ ΕΙΔΙΚΟΥ ΚΕΦΑΛΑΙΟΥ E-Ε.Φ.Κ.Α."
+  },
+  "SNPIGR2AI01": {
+   "address": "KRYSTALLI 7A",
+   "city": "IOANNINA",
+   "country": "GR",
+   "lei": "213800FLZB75NI6NRO92",
+   "name": "SNAPPI ΤΡΑΠΕΖΑ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "SNPIGR2AXXX": {
+   "address": "KRYSTALLI 7A",
+   "city": "IOANNINA",
+   "country": "GR",
+   "lei": "213800FLZB75NI6NRO92",
+   "name": "SNAPPI ΤΡΑΠΕΖΑ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "SOSXGRA1XXX": {
+   "address": "LOUIZIS RIANKOUR 64",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800DF88N444TZD357",
+   "name": "SOLIDUS SECURITIES ΑΕΠΕΥ"
+  },
+  "STIOGR21XXX": {
+   "address": "P.IOAKIM & KARAPANOU 6,",
+   "city": "IOANNINA",
+   "country": "GR",
+   "lei": "213800AXQUILVAQS3374",
+   "name": "Τράπεζα Ηπείρου Ανώνυμη Τραπεζική Εταιρεία"
+  },
+  "STKAGRAXXXX": {
+   "address": "KOLOKOTRONI 01",
+   "city": "KARDITSA",
+   "country": "GR",
+   "lei": "213800WPA78FCDJEW825",
+   "name": "ΣΥΝΕΤΑΙΡΙΣΤΙΚΗ ΤΡΑΠΕΖΑ ΚΑΡΔΙΤΣΑΣ ΣΥΝ.Π.Ε."
+  },
+  "STPIGR21XXX": {
+   "address": "KASSANDROU 23",
+   "city": "KATERINI",
+   "country": "GR",
+   "lei": "213800MYGKX2HTG4WQ20",
+   "name": "ΣΥΝΕΤΑΙΡΙΣΤΙΚΗ ΤΡΑΠΕΖΑ ΠΙΕΡΙΑΣ - ΟΛΥΜΠΙΑΚΗ ΠΙΣΤΗ ΣΥΝ.Π.Ε."
+  },
+  "STTKGR22XXX": {
+   "address": "KONDYLI 61-63,",
+   "city": "TRIKALA",
+   "country": "GR",
+   "lei": "213800NAAYOQNIIUIS66",
+   "name": "ΣΥΝΕΤΑΙΡΙΣΤΙΚΗ ΤΡΑΠΕΖΑ ΘΕΣΣΑΛΙΑΣ ΣΥΝ. ΠΕ"
+  },
+  "TBIBGRAAXXX": {
+   "address": "L. Khfisias 196",
+   "city": "Chalandri",
+   "country": "GR",
+   "lei": "529900VMX7BC5SOAWX44",
+   "name": "TBI Bank EAD – Branch Greece"
+  },
+  "TCZBGRATXXX": {
+   "address": "ERMOU 2",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "2138007EX5VCR4QPB730",
+   "name": "TC ZIRAAT BANKASI AS"
+  },
+  "TFIMGRAAXXX": {
+   "address": "PINDAROU 27",
+   "city": "NICOSIA",
+   "country": "CY",
+   "lei": "213800QIJ8Y2MDAGUE12",
+   "name": "TFI ECOMMPAY LTD"
+  },
+  "TNPIGRA2XXX": {
+   "address": "TRHASIMACHOU 14",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800T9SJP3TKAM6Q96",
+   "name": "ΤΡΙΛΙΑ ΝΕΤ ΙΔΡΥΜΑ ΠΛΗΡΩΜΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "TSSCGRA1XXX": {
+   "address": "33 STADIOU STR.",
+   "city": "ATHENS",
+   "country": "GR",
+   "lei": "213800DGSMXUM6Q7U474",
+   "name": "ΔΗΜ. ΑΘ. ΤΣΕΚΟΥΡΑΣ ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΠΑΡΟΧΗΣ ΕΠΕΝΔΥΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ"
+  },
+  "VOWAGRA1XXX": {
+   "address": "Gifhorner Straße 57",
+   "city": "Braunschweig",
+   "country": "DE",
+   "lei": "529900GJD3OQLRZCKW37",
+   "name": "Volkswagen Bank Gesellschaft mit beschränkter Haftung"
+  },
+  "VPAYGRAAXXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  }
+ },
+ "country": "GR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

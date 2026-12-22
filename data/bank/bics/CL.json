@@ -1,0 +1,371 @@
+{
+ "bics": {
+  "AFNTCLRSXXX": {
+   "address": "20th Floor",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "041IN8UC0WSUI58P8Q64",
+   "name": "ADMINISTRADORA DE FONDOS DE PENSIONES CAPITAL S.A."
+  },
+  "AFPPCLR2XXX": {
+   "address": "Avenida Apoquindo 2730",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300FK7HEJO33J5N35",
+   "name": "ADMINISTRADORA DE FONDOS DE PENSIONES PROVIDA S.A."
+  },
+  "AGDSCLRSXXX": {
+   "address": "Apoquindo 4820, piso 16",
+   "city": "Santiago de Chile",
+   "country": "CL",
+   "lei": "984500CZF87YC87A7845",
+   "name": "ADMINISTRADORA GENERAL DE FONDOS SURA S.A."
+  },
+  "BATSCLR2XXX": {
+   "address": "British American Tobacco Chile, Casilla 267-V, Correo 21",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "984500614FA2A0464E35",
+   "name": "BRITISH AMERICAN TOBACCO CHILE OPERACIONES S.A."
+  },
+  "BATSCLR3XXX": {
+   "address": "Avenida Suiza 244",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "984500F71C4M9RDZ6B27",
+   "name": "BAT CHILE S.A."
+  },
+  "BCCSCLR1XXX": {
+   "address": "MAGDALENA 140 P",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "5493002Y7Y7SBTVAUW17",
+   "name": "BCI CORREDOR DE BOLSA S A"
+  },
+  "BCECCLRMXXX": {
+   "address": "Agustinas 1180",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "U5GM11MGWU2W8SI6OD15",
+   "name": "BANCO CENTRAL DE CHILE"
+  },
+  "BCHICLRMXXX": {
+   "address": "Paseo Ahumada 251",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "8B4EZFY8IHJC44TT2K84",
+   "name": "BANCO DE CHILE"
+  },
+  "BCOSCLR1XXX": {
+   "address": "Enrique Foster Sur 20",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "2549000OI9EV2K64W083",
+   "name": "BANCHILE CORREDORES DE BOLSA S A"
+  },
+  "BECHCLRMXXX": {
+   "address": "Avenida Libertador Bernardo O'Higgins 1111",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "5493004R4EJC0W0XVQ72",
+   "name": "BANCO DEL ESTADO DE CHILE"
+  },
+  "BICECLRMXXX": {
+   "address": "Piso 17 AV. Apoquindo 3846",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300GZLN4QH0YBEL90",
+   "name": "BANCO BICE"
+  },
+  "BICHCLRMXXX": {
+   "address": "Av. Apoquindo 6750",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "5493003V1TL4JIGNKM59",
+   "name": "BANCO INTERNACIONAL"
+  },
+  "BKCHCLRMXXX": {
+   "address": "Avenida Andres Bello 2457",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900UPN11UNQO28Z73",
+   "name": "Bank of China, Agencia en Chile"
+  },
+  "BKSACLRMXXX": {
+   "address": "Avenida Costanera Sur No. 2710",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "54930018SOOHBHRLWC16",
+   "name": "SCOTIABANK CHILE"
+  },
+  "BLICCLRMXXX": {
+   "address": "23rd Floor Isidora Goyenechea 2800 Las Condes",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300818FWC2UB73V44",
+   "name": "HSBC BANK (CHILE)"
+  },
+  "BPABCLRMXXX": {
+   "address": "19th Floor",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "5493007UH0TCCDZJ2987",
+   "name": "BANCO BTG PACTUAL CHILE"
+  },
+  "BSCHCLRMXXX": {
+   "address": "Bandera 140",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "3YJP8HORPAEXJ80D6368",
+   "name": "BANCO SANTANDER CHILE"
+  },
+  "CBSCCLR1XXX": {
+   "address": "Avenida Costanera",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900WL2JPH8E0K4E34",
+   "name": "Scotia Azul Corredores de Bolsa Limitada"
+  },
+  "CDERCLRMXXX": {
+   "address": "Piso 18",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300OO5RDECUYL6P03",
+   "name": "COMDER CONTRAPARTE CENTRAL S.A."
+  },
+  "CELFCLR1XXX": {
+   "address": "Piso 21",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300OOI2GKV3PJY748",
+   "name": "BTG PACTUAL CHILE SA CORREDORES DE BOLSA"
+  },
+  "CHASCLRMXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CNCCCLR1XXX": {
+   "address": "Huerfanos 1270",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300UVMBCBCIPSUI70",
+   "name": "CORP NACIONAL DEL COBRE DE CHILE"
+  },
+  "CNCOCLR1XXX": {
+   "address": "Avenida El Bosque Sur 130",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900X28H6K44YY9G67",
+   "name": "Consorcio Corredores de Bolsa S.A."
+  },
+  "CONBCLRMXXX": {
+   "address": "Avenida Presidente Riesco 5537",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300DDPTTIZ06NIV06",
+   "name": "Banco Itau Chile"
+  },
+  "CREDCLRMXXX": {
+   "address": "Avenida El Golf 125",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300E9E5Y3PKW24142",
+   "name": "BANCO DE CREDITO E INVERSIONES"
+  },
+  "DCVVCLRMXXX": {
+   "address": "AVENIDA APOQUINDO 4001 12",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "9598009TN7F4HTGJD246",
+   "name": "DEPOSITO CENTRAL DE VALORES S.A. DEPOSITO DE VALORES"
+  },
+  "EBPICLR2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "ECCVCLRMXXX": {
+   "address": "La Bolsa 64",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "54930003WCM4YZ84AU06",
+   "name": "CCLV Contraparte Central S. A."
+  },
+  "ENLCCLRMXXX": {
+   "address": "Piso 15",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300YM5CWCAUVOPB53",
+   "name": "ENEL CHILE S.A."
+  },
+  "EUOBCLR1XXX": {
+   "address": "Avenida Apoquindo 3885",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300M2FN8CTT8IDI14",
+   "name": "EUROAMERICA CORREDORES DE BOLSA S A"
+  },
+  "FALACLRMXXX": {
+   "address": "7th Floor Moneda 970",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300JGIJIWD1F37S39",
+   "name": "BANCO FALABELLA"
+  },
+  "FNOBCLR2XXX": {
+   "address": "Avenida Isidora Goyenechea 3747",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900WFC52K3EX1ZY39",
+   "name": "FINANZAS Y NEGOCIOS S A CORREDORES DE BOLSA"
+  },
+  "FTLNCLRMXXX": {
+   "address": "HUÉRFANOS 863, PISO 3",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "9845009C5A1DC3A0B871",
+   "name": "TANNER BANCO DIGITAL"
+  },
+  "ICCSCLR1XXX": {
+   "address": "Piso 16",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300626NYNXUSVCY49",
+   "name": "Itau Corredores de Bolsa Limitada"
+  },
+  "ICDGCLR1XXX": {
+   "address": "45 NOTARIA DE SANTIAGO RENE BENAVENTE CASH",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "5493007VQKMVEMWQ4445",
+   "name": "ITAU ADMINISTRADORA GENERAL DE FONDOS S.A."
+  },
+  "ITAUCLRMXXX": {
+   "address": "Avenida Presidente Riesco 5537",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300DDPTTIZ06NIV06",
+   "name": "Banco Itau Chile"
+  },
+  "LARVCLR1XXX": {
+   "address": "Av. El Bosque Norte 0177",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "2549003YW25MXGZRGR36",
+   "name": "Larrain Vial SpA"
+  },
+  "MAGDCLRMXXX": {
+   "address": "PISO 8",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "549300O3RIGG8W2NLH04",
+   "name": "MONEDA S.A. ADMINISTRADORA GENERAL DE FONDOS"
+  },
+  "MBCBCLR1XXX": {
+   "address": "AV. PRESIDENTE RIESCO 5711 OF 402",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "5493007OJ8G52XWUBI52",
+   "name": "M B I CORREDORES DE BOLSA S A"
+  },
+  "MCBBCLR1XXX": {
+   "address": "8TH FLOOR",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "549300OWSAW68CBJ3V37",
+   "name": "MONEDA CORREDORES DE BOLSA LIMITADA"
+  },
+  "MLOBCLR1XXX": {
+   "address": "Piso 9",
+   "city": "Las Condes",
+   "country": "CL",
+   "lei": "3TKNA5VH52S9WLWPMW19",
+   "name": "MERRILL LYNCH CORREDORES DE BOLSA SPA"
+  },
+  "MNEXCLRMXXX": {
+   "address": "Piso 7",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "549300HONNZES9JKE471",
+   "name": "Banco Consorcio"
+  },
+  "MOCBCLR1XXX": {
+   "address": "Apoquindo 2827, 13th Floor, Las Condes",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "984500F58560FCEC5A34",
+   "name": "J.P. MORGAN CORREDORES DE BOLSA SPA"
+  },
+  "NEVACLR1XXX": {
+   "address": "Avda. Rosario Norte 555",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900V8XJ2YJL3NGS70",
+   "name": "Nevasa S.A Corredores De Bolsa"
+  },
+  "PCBCCLRMXXX": {
+   "address": "Isidora Goyenechea 2800",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "2549001TWO8T8B6UMU91",
+   "name": "China Construction Bank, Agencia en Chile"
+  },
+  "PRBACLR1XXX": {
+   "address": "Guanahani 580",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100JDDBCKJJEJC067",
+   "name": "Banco De La Provincia De Buenos Aires"
+  },
+  "RPLYCLRMXXX": {
+   "address": "Alonso de Cordova 5320",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "2549006Z78UKVUDHTF79",
+   "name": "Banco Ripley"
+  },
+  "SANMCLR1XXX": {
+   "address": "Isidora Goyenechea Avenue N 2800",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "254900D2PCXK18D6K510",
+   "name": "SANTANDER CORREDORES DE BOLSA LIMITADA"
+  },
+  "SECTCLR1XXX": {
+   "address": "Cerro el plomo 6000, piso 6, Las condes",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "25490061U8AL49462B58",
+   "name": "Samsung Electronics Chile Limitada"
+  },
+  "TCBOCLR1XXX": {
+   "address": "Avenida El Golf 40,Oficina 902,Piso 9.",
+   "city": "Santiago",
+   "country": "CL",
+   "lei": "54930016J7G7U00BQZ41",
+   "name": "TANNER CORREDORES DE BOLSA S A"
+  },
+  "TENHCLRMXXX": {
+   "address": "PRESIDENTE RIESCO #5711 DEPTO. #804",
+   "city": "LAS COMUNA",
+   "country": "CL",
+   "lei": "9845003O37R79479FD63",
+   "name": "TENPO BANK CHILE"
+  },
+  "TROBCLR1XXX": {
+   "address": "APOQUINDO AVENUE 3721",
+   "city": "SANTIAGO",
+   "country": "CL",
+   "lei": "549300ZA4KG2U4B57V72",
+   "name": "CREDICORP CAPITAL ASSET MANAGEMENT S.A. ADMINISTRADORA GENERAL DE FONDOS"
+  }
+ },
+ "country": "CL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

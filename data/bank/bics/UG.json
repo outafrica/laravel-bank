@@ -1,0 +1,161 @@
+{
+ "bics": {
+  "AFDEUGKAXXX": {
+   "address": "4 Nile Avenue, EADB Building",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "894500E3HXI81E315894",
+   "name": "East African Development Bank"
+  },
+  "BARBUGKAXXX": {
+   "address": "Plot No.18 Kampala Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "254900NR8TBMC9P91B16",
+   "name": "BANK OF BARODA UGANDA LIMITED"
+  },
+  "BARCUGKXXXX": {
+   "address": "P.O. BOX 2971",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "213800LMXJM24T7BDV55",
+   "name": "Absa Bank Uganda Limited"
+  },
+  "BATSUGK1XXX": {
+   "address": "Lotis Towers 10th Floor, Plot 16 Mackinnon Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "2549003T6K5JUHG1O121",
+   "name": "British American Tobacco Uganda Limited"
+  },
+  "BKIDUGKAXXX": {
+   "address": "Plot 37, Jinja Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "9845007E66TG7RF6E276",
+   "name": "BANK OF INDIA (UGANDA) LIMITED"
+  },
+  "CBAFUGKAXXX": {
+   "address": "Kampala",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "89450094F2PCSDRDLA77",
+   "name": "NCBA BANK UGANDA LIMITED"
+  },
+  "CERBUGKAXXX": {
+   "address": "PLOT44-46 KAMPALA ROAD & PLOT 2 BURTON STREET",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "213800MZBUNKN3EE7Q48",
+   "name": "CENTENARY RURAL DEVELOPMENT BANK LIMITED"
+  },
+  "CITIUGKAXXX": {
+   "address": "Centre Court, Plot 4, Ternan Avenue",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "073LKXEKEP6T62NK2G42",
+   "name": "CITI BANK UGANDA LIMITED"
+  },
+  "CRKSUGK1XXX": {
+   "address": "13/15 Kimathi Avenue",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "254900N2GEBVVZ9F7D12",
+   "name": "CRESTED STOCKS AND SECURITIES LIMITED"
+  },
+  "DFCUUGKAXXX": {
+   "address": "PLOT 26 KYADONDO ROAD",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "5493002LY4Z4U13BM368",
+   "name": "DFCU BANK LIMITED"
+  },
+  "DTKEUGKAXXX": {
+   "address": "Plot 17/19 Kampala Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "254900JPXRS3WCA9JE95",
+   "name": "Diamond Trust Bank Uganda Limited"
+  },
+  "ECOCUGKAXXX": {
+   "address": "4 PARLIAMENTARY AVENUE",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "254900HELW4AWCU1ZK81",
+   "name": "Ecobank Uganda Limited"
+  },
+  "EQBLUGKAXXX": {
+   "address": "PLOT 34",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "635400ESKMK8UA8K7O87",
+   "name": "EQUITY BANK UGANDA LIMITED"
+  },
+  "EXTNUGKAXXX": {
+   "address": "Plot 6",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "254900MAXEP7F4MM9569",
+   "name": "Exim Bank (Uganda) Limited"
+  },
+  "GTBIUGKAXXX": {
+   "address": "56 Kira Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "9845000393CB6Z7B9B88",
+   "name": "GUARANTY TRUST BANK (UGANDA) LIMITED"
+  },
+  "HFINUGKAXXX": {
+   "address": "Investment House, Plot 4 Wampewo",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "635400IPSUQZJIN67K89",
+   "name": "Housing Finance Bank Limited"
+  },
+  "ORINUGKAXXX": {
+   "address": "3072 KAMPALA GPO, PLOT 31A/35A",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "635400XTDJWADGIGKZ68",
+   "name": "I&M BANK (UGANDA) LIMITED"
+  },
+  "SBICUGKXXXX": {
+   "address": "PLOT 17 HANNINGTON ROAD SHORT TOWER - CRESTED TOWERS",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "549300CU2GA4XCIHLV64",
+   "name": "STANBIC BANK UGANDA LIMITED"
+  },
+  "SCBLUGKASSU": {
+   "address": "PLOT 5 SPEKE ROAD BRANCH",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "549300W7CNYGJ68XGD27",
+   "name": "STANDARD CHARTERED BANK UGANDA LIMITED"
+  },
+  "SCBLUGKAXXX": {
+   "address": "PLOT 5 SPEKE ROAD BRANCH",
+   "city": "KAMPALA",
+   "country": "UG",
+   "lei": "549300W7CNYGJ68XGD27",
+   "name": "STANDARD CHARTERED BANK UGANDA LIMITED"
+  },
+  "UGBAUGKAXXX": {
+   "address": "45 Kampala Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "549300NF1DEFHG8XLQ11",
+   "name": "Bank of Uganda"
+  },
+  "UGSXUGKAXXX": {
+   "address": "Plot 3-5 New Port Bell Road",
+   "city": "Kampala",
+   "country": "UG",
+   "lei": "254900NHMHEXYAB2TT36",
+   "name": "Uganda Securities Exchange Limited"
+  }
+ },
+ "country": "UG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

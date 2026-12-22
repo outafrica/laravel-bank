@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "BKIGRWRWXXX": {
+   "address": "KN 4 Avenue",
+   "city": "Kigali",
+   "country": "RW",
+   "lei": "254900GUSB1Y1M7ES751",
+   "name": "BANK OF KIGALI PLC"
+  },
+  "BNRWRWRWXXX": {
+   "address": "HEADQUARTER, KN6 AVENUE 4",
+   "city": "KIGALI",
+   "country": "RW",
+   "lei": "213800AKFASSQE52AZ88",
+   "name": "NATIONAL BANK OF RWANDA"
+  },
+  "CBAFRWRWXXX": {
+   "address": "Kacyiru, Gasabo",
+   "city": "Kigali",
+   "country": "RW",
+   "lei": "254900QRT8PA15QWE923",
+   "name": "NCBA BANK RWANDA PLC"
+  },
+  "ECOCRWRWXXX": {
+   "address": "NYARUGENGE",
+   "city": "KIGALI",
+   "country": "RW",
+   "lei": "254900Y8OQY3L446ID31",
+   "name": "ECOBANK RWANDA PLC"
+  },
+  "EQBLRWRWXXX": {
+   "address": "PO Box: 494",
+   "city": "Kigali",
+   "country": "RW",
+   "lei": "254900TVUHFSJR0HN536",
+   "name": "Equity Bank Rwanda PLC"
+  },
+  "GTBIRWRKXXX": {
+   "address": "NYARUGENGE",
+   "city": "KIGALI",
+   "country": "RW",
+   "lei": "635400F7INLBPAACQO08",
+   "name": "GUARANTY TRUST BANK (RWANDA) PLC"
+  },
+  "IMRWRWRWXXX": {
+   "address": "NYARUGENGE",
+   "city": "KIGALI",
+   "country": "RW",
+   "lei": "5493007QZ3XVM5MJXY16",
+   "name": "I&M BANK (RWANDA) PLC"
+  }
+ },
+ "country": "RW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

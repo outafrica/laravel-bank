@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "ALIFTJ22XXX": {
+   "address": "Bagautdinova street 9",
+   "city": "Dushanbe",
+   "country": "TJ",
+   "lei": "254900WKR3ECCKB33968",
+   "name": "ALIF BANK OPEN JOINT STOCK COMPANY"
+  },
+  "BTEJTJ21XXX": {
+   "address": "NO. 130, TALEGHANI AVENUE",
+   "city": "TEHERAN",
+   "country": "IR",
+   "lei": "5493007MJ3BLX55XSZ63",
+   "name": "TEJARAT BANK"
+  },
+  "NATJTJ22XXX": {
+   "address": "AVENUE RUDAKI, 38/1",
+   "city": "DUSHANBE",
+   "country": "TJ",
+   "lei": "549300BD4QIHNP50TV34",
+   "name": "NATIONAL BANK OF TAJIKISTAN"
+  },
+  "SPRBTJ22XXX": {
+   "address": "45, Bobojon Gafurov Str",
+   "city": "Dushanbe",
+   "country": "TJ",
+   "lei": "2549004NPIB5I4TC2O29",
+   "name": "Closed Joint-Stock Company \"Spitamen Bank\""
+  }
+ },
+ "country": "TJ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

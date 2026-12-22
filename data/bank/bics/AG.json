@@ -1,0 +1,42 @@
+{
+ "bics": {
+  "BRSFAGAGXXX": {
+   "address": "Jasmine Court",
+   "city": "Saint John's",
+   "country": "AG",
+   "lei": "549300CQVWV4J8T6PL86",
+   "name": "BRS Banque S.A."
+  },
+  "DANLAGAGXXX": {
+   "address": "LONDON HOUSE BUILDING, SUITE #2",
+   "city": "ST JOHNS",
+   "country": "AG",
+   "lei": "21380056PF7L32XJYP53",
+   "name": "D BANK LTD"
+  },
+  "NOITAGAGXXX": {
+   "address": "44 CHURCH STREET",
+   "city": "ST. JOHN'S",
+   "country": "AG",
+   "lei": "21380044F9PCZ7L6F892",
+   "name": "NIBANK LTD."
+  },
+  "TBTLAGA1XXX": {
+   "address": "JASMINE COURT",
+   "city": "ST.JOHN'S",
+   "country": "AG",
+   "lei": "213800Q4M6JBU7AYVT66",
+   "name": "TRIUM BANK & TRUST LTD"
+  },
+  "TOLMAGAGXXX": {
+   "address": "10 REDCLIFFE QUAY",
+   "city": "SAINT JOHN",
+   "country": "AG",
+   "lei": "213800JZDXBI4OX4CI90",
+   "name": "TOLOMEO BANK LIMITED"
+  }
+ },
+ "country": "AG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

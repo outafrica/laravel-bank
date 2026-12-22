@@ -1,0 +1,294 @@
+{
+ "bics": {
+  "AMRRBSNSXXX": {
+   "address": "Buliding 2 Caves Village",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "5493008DI2IOX4G3I745",
+   "name": "Britannia Bank & Trust Ltd."
+  },
+  "ARUEBSNSXXX": {
+   "address": "C/O Delaney Corp. (Bahamas) Ltd.",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300YKIVVKJHDQP792",
+   "name": "Britannia Securities Limited"
+  },
+  "BASEBSNSXXX": {
+   "address": "C/O The New Providence Development Company Limited",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300CFUF38XUGZJO47",
+   "name": "Banca del Sempione (Overseas) Ltd."
+  },
+  "BAVOBSNSXXX": {
+   "address": "Montague Stearling Centre",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300B4NIZY3YQIWT67",
+   "name": "Banco Votorantim S.A. - Nassau Branch"
+  },
+  "BBINBSNSXXX": {
+   "address": "3rd Floor",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300V834DLWPYKXZ81",
+   "name": "BANCO BOCOM BBM S.A."
+  },
+  "BBINBSNXXXX": {
+   "address": "3rd Floor",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "5493001WWBCBCCDMD532",
+   "name": "BBM Bank Limited"
+  },
+  "BBVIBSN1XXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BIGABSNSXXX": {
+   "address": "The Bahamas Finanacial Cener",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300YV2LNLS7BBHF64",
+   "name": "Credit Suisse Brazil (Bahamas) Limited"
+  },
+  "BKPRBSN2XXX": {
+   "address": "C/O GRAHAM THOMPSON CORPORATE SERVICES LIMITED",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "2138008ZUXHJXU69LB74",
+   "name": "BANKPRO LIMITED"
+  },
+  "BLICBSN1XXX": {
+   "address": "QUAI DES BERGUES 9-17",
+   "city": "GENEVA",
+   "country": "CH",
+   "lei": "549300LM7URE8RZR5X06",
+   "name": "HSBC PRIVATE BANK (SUISSE) SA"
+  },
+  "BOTBBSNSXXX": {
+   "address": "Sassoon House",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "9845008A0C9E6B704461",
+   "name": "BANK OF THE BAHAMAS LIMITED"
+  },
+  "BSAFBSNSXXX": {
+   "address": "LYFORD FINANCIAL CENTRE, BUILDING 2",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "549300XFU1NPZZ47SX90",
+   "name": "BANK J. SAFRA SARASIN (BAHAMAS) LTD."
+  },
+  "BSSABSNSXXX": {
+   "address": "c/o CBH BAHAMAS LTD., CBH House, East Bay Street, P.O Box: N-1724",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "5299003TLCSK2I1VH406",
+   "name": "CBH Bahamas Ltd."
+  },
+  "CBBABSNSXXX": {
+   "address": "PC ALFREDO EGYDIO DE SOUZA ARANHA, 100",
+   "city": "SAO PAULO",
+   "country": "BR",
+   "lei": "BZO2P8KHO2O10H5QQ663",
+   "name": "ITAU UNIBANCO S.A."
+  },
+  "CBBHBSNSXXX": {
+   "address": "P. O. Box N-4868",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "254900U9EFW2UBUSD443",
+   "name": "THE CENTRAL BANK OF THE BAHAMAS"
+  },
+  "CBLUBSN2XXX": {
+   "address": "Lyford Cay House",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300TFG2CEPUPY4692",
+   "name": "Corner Bank (Overseas) Limited"
+  },
+  "CIBABSN1XXX": {
+   "address": "Caves Corporate Center, Building No. 2",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "549300ZFO413NG4Q2L67",
+   "name": "JTC Private Trust (Bahamas) Limited"
+  },
+  "CITIBSNAXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COMWBSNSXXX": {
+   "address": "Sassoon House",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "98450012BE64B2D15408",
+   "name": "COMMONWEALTH BANK LIMITED"
+  },
+  "CUBLBSNSXXX": {
+   "address": "c/o Isles of Knight Ltd., CUB Financial Center; Lyford Cay, P.O Box AP-59223",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "529900BY1XWL8AE7GG47",
+   "name": "Capital Union Bank Ltd."
+  },
+  "EQTTBSNSXXX": {
+   "address": "c/o EQUITY BANK BAHMAS LIMITED, Equity Trust House Caves Village, West Bay Street P.O. Box N-10697",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300QTC1F1LZ0Z8B30",
+   "name": "Equity Bank Bahamas Limited"
+  },
+  "EUBOBSNSXXX": {
+   "address": "C/O The Winterbotham Trust Company",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "254900LQ8TLT5UXJS333",
+   "name": "Eurobanco Bank Limited"
+  },
+  "FOBLBSNSXXX": {
+   "address": "Caves Village",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "2549000BVY0UENZ14355",
+   "name": "Mariva Bank Limited"
+  },
+  "GONEBSNSXXX": {
+   "address": "C/O GSO Corporate Services LTD",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "5493007GM874GLE2NS89",
+   "name": "Bank of Nassau 1982 Limited"
+  },
+  "HASEBSN1XXX": {
+   "address": "P.O. BOX N-3019 SUITE 306, CENTRE OF COMMERCE",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "213800LK2TGWU7FK8440",
+   "name": "HANG SENG BANK (BAHAMAS) LIMITED"
+  },
+  "IIBBBSNSXXX": {
+   "address": "GROUND FLOOR, 5 PINEAPPLE HOUSE",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "213800AHASVLW3QIYP34",
+   "name": "INTERCONTINENTAL INVESTMENT BANK LTD"
+  },
+  "LOCYBSNSXXX": {
+   "address": "LYFORD CAY HOUSE",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "549300EMB5H4RAJLUJ17",
+   "name": "LOMBARD ODIER & CIE (BAHAMAS) LIMITED"
+  },
+  "MMGBBSNSXXX": {
+   "address": "204 Church Street",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "254900YV5FRBVCBKV266",
+   "name": "MMG BANK & TRUST LTD."
+  },
+  "NFZBBSNSXXX": {
+   "address": "rue du Rhône 96-98",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "IPLPO8C7P68Q5FFRI280",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA"
+  },
+  "NOSCBSNSXXX": {
+   "address": "Scotiabank Building",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300H8VV043UPPN494",
+   "name": "Scotiabank (Bahamas) Limited"
+  },
+  "NOSCBSNTXXX": {
+   "address": "PO Box N3016",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300OM1MUSBTEGVV90",
+   "name": "The Bank of Nova Scotia Trust Company (Bahamas) Limited"
+  },
+  "PICTBSNXCOR": {
+   "address": "P.O. BOX N-4837, BAYSIDE EXECUTIVE PARK",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "549300K4BLURJJ58VL85",
+   "name": "PICTET BANK & TRUST LIMITED"
+  },
+  "PICTBSNXXXX": {
+   "address": "P.O. BOX N-4837, BAYSIDE EXECUTIVE PARK",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "549300K4BLURJJ58VL85",
+   "name": "PICTET BANK & TRUST LIMITED"
+  },
+  "PWOCBSNSXXX": {
+   "address": "216, WULFF ROAD",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "213800S7FPNAUPWJGT37",
+   "name": "PUBLIC WORKERS CO-OPERATIVE CREDIT UNION LIMITED"
+  },
+  "ROYCBSNSMAI": {
+   "address": "Royal Bank House",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300MCZ2H4EGT04V44",
+   "name": "RBC Royal Bank (Bahamas) Limited"
+  },
+  "ROYCBSNSOPC": {
+   "address": "Royal Bank House",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300MCZ2H4EGT04V44",
+   "name": "RBC Royal Bank (Bahamas) Limited"
+  },
+  "ROYCBSNSPAL": {
+   "address": "Royal Bank House",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300MCZ2H4EGT04V44",
+   "name": "RBC Royal Bank (Bahamas) Limited"
+  },
+  "ROYCBSNSXXX": {
+   "address": "Royal Bank House",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "549300MCZ2H4EGT04V44",
+   "name": "RBC Royal Bank (Bahamas) Limited"
+  },
+  "SYCOBSN1XXX": {
+   "address": "C/O Sterling (Bahamas) Limited",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "254900YWW595WMX0EF72",
+   "name": "NEXOR (BAHAMAS) LTD."
+  },
+  "USNABSN2XXX": {
+   "address": "C/O Secured Management Services Ltd",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "2549002WJYM18U2L8A24",
+   "name": "USTS Nassau, Bahamas Ltd."
+  },
+  "WNTRBSNSXXX": {
+   "address": "Marlborough & Queen Streets",
+   "city": "NASSAU",
+   "country": "BS",
+   "lei": "5493007ITLFKW1E98229",
+   "name": "THE WINTERBOTHAM TRUST COMPANY LIMITED"
+  }
+ },
+ "country": "BS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}
