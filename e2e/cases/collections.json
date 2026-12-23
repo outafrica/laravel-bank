@@ -1,0 +1,2391 @@
+[
+ {
+  "country": "AC",
+  "expect": null
+ },
+ {
+  "country": "AD",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AF",
+  "expect": null
+ },
+ {
+  "country": "AG",
+  "expect": null
+ },
+ {
+  "country": "AI",
+  "expect": null
+ },
+ {
+  "country": "AL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AM",
+  "expect": null
+ },
+ {
+  "country": "AO",
+  "expect": null
+ },
+ {
+  "country": "AR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "ar_cbu",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AS",
+  "expect": null
+ },
+ {
+  "country": "AT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "au_bsb",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AW",
+  "expect": null
+ },
+ {
+  "country": "AX",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "AZ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BB",
+  "expect": null
+ },
+ {
+  "country": "BD",
+  "expect": null
+ },
+ {
+  "country": "BE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BF",
+  "expect": null
+ },
+ {
+  "country": "BG",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BH",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BJ",
+  "expect": null
+ },
+ {
+  "country": "BL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BM",
+  "expect": null
+ },
+ {
+  "country": "BN",
+  "expect": null
+ },
+ {
+  "country": "BO",
+  "expect": null
+ },
+ {
+  "country": "BQ",
+  "expect": null
+ },
+ {
+  "country": "BR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BS",
+  "expect": null
+ },
+ {
+  "country": "BT",
+  "expect": null
+ },
+ {
+  "country": "BW",
+  "expect": null
+ },
+ {
+  "country": "BY",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "BZ",
+  "expect": null
+ },
+ {
+  "country": "CA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "ca_routing",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CC",
+  "expect": null
+ },
+ {
+  "country": "CD",
+  "expect": null
+ },
+ {
+  "country": "CF",
+  "expect": null
+ },
+ {
+  "country": "CG",
+  "expect": null
+ },
+ {
+  "country": "CH",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CI",
+  "expect": null
+ },
+ {
+  "country": "CK",
+  "expect": null
+ },
+ {
+  "country": "CL",
+  "expect": null
+ },
+ {
+  "country": "CM",
+  "expect": null
+ },
+ {
+  "country": "CN",
+  "expect": null
+ },
+ {
+  "country": "CO",
+  "expect": null
+ },
+ {
+  "country": "CR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CU",
+  "expect": null
+ },
+ {
+  "country": "CV",
+  "expect": null
+ },
+ {
+  "country": "CW",
+  "expect": null
+ },
+ {
+  "country": "CX",
+  "expect": null
+ },
+ {
+  "country": "CY",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "CZ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DJ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DM",
+  "expect": null
+ },
+ {
+  "country": "DO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "DZ",
+  "expect": null
+ },
+ {
+  "country": "EC",
+  "expect": null
+ },
+ {
+  "country": "EE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "EG",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "EH",
+  "expect": null
+ },
+ {
+  "country": "ER",
+  "expect": null
+ },
+ {
+  "country": "ES",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ET",
+  "expect": null
+ },
+ {
+  "country": "FI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FJ",
+  "expect": null
+ },
+ {
+  "country": "FK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FM",
+  "expect": null
+ },
+ {
+  "country": "FO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "FR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GA",
+  "expect": null
+ },
+ {
+  "country": "GB",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "gb_sort_code",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "gb_account",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GD",
+  "expect": null
+ },
+ {
+  "country": "GE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GF",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GG",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "gb_sort_code",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "gb_account",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GH",
+  "expect": null
+ },
+ {
+  "country": "GI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GM",
+  "expect": null
+ },
+ {
+  "country": "GN",
+  "expect": null
+ },
+ {
+  "country": "GP",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GQ",
+  "expect": null
+ },
+ {
+  "country": "GR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "GU",
+  "expect": null
+ },
+ {
+  "country": "GW",
+  "expect": null
+ },
+ {
+  "country": "GY",
+  "expect": null
+ },
+ {
+  "country": "HK",
+  "expect": null
+ },
+ {
+  "country": "HN",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "HT",
+  "expect": null
+ },
+ {
+  "country": "HU",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ID",
+  "expect": null
+ },
+ {
+  "country": "IE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IM",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "gb_sort_code",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "gb_account",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IN",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "in_ifsc",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_type",
+    "scheme": null,
+    "required": true,
+    "values": [
+     "savings",
+     "current",
+     "cash_credit",
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "country": "IO",
+  "expect": null
+ },
+ {
+  "country": "IQ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IR",
+  "expect": null
+ },
+ {
+  "country": "IS",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "IT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "JE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "gb_sort_code",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "gb_account",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "JM",
+  "expect": null
+ },
+ {
+  "country": "JO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "JP",
+  "expect": null
+ },
+ {
+  "country": "KE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "ke_bank_branch",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KG",
+  "expect": null
+ },
+ {
+  "country": "KH",
+  "expect": null
+ },
+ {
+  "country": "KI",
+  "expect": null
+ },
+ {
+  "country": "KM",
+  "expect": null
+ },
+ {
+  "country": "KN",
+  "expect": null
+ },
+ {
+  "country": "KP",
+  "expect": null
+ },
+ {
+  "country": "KR",
+  "expect": null
+ },
+ {
+  "country": "KW",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "KY",
+  "expect": null
+ },
+ {
+  "country": "KZ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LA",
+  "expect": null
+ },
+ {
+  "country": "LB",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LC",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LK",
+  "expect": null
+ },
+ {
+  "country": "LR",
+  "expect": null
+ },
+ {
+  "country": "LS",
+  "expect": null
+ },
+ {
+  "country": "LT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LU",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LV",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "LY",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MA",
+  "expect": null
+ },
+ {
+  "country": "MC",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MD",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ME",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MF",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MG",
+  "expect": null
+ },
+ {
+  "country": "MH",
+  "expect": null
+ },
+ {
+  "country": "MK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ML",
+  "expect": null
+ },
+ {
+  "country": "MM",
+  "expect": null
+ },
+ {
+  "country": "MN",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MO",
+  "expect": null
+ },
+ {
+  "country": "MP",
+  "expect": null
+ },
+ {
+  "country": "MQ",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MS",
+  "expect": null
+ },
+ {
+  "country": "MT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MU",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MV",
+  "expect": null
+ },
+ {
+  "country": "MW",
+  "expect": null
+ },
+ {
+  "country": "MX",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "mx_clabe",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "MY",
+  "expect": null
+ },
+ {
+  "country": "MZ",
+  "expect": null
+ },
+ {
+  "country": "NA",
+  "expect": null
+ },
+ {
+  "country": "NC",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NE",
+  "expect": null
+ },
+ {
+  "country": "NF",
+  "expect": null
+ },
+ {
+  "country": "NG",
+  "expect": null
+ },
+ {
+  "country": "NI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "NP",
+  "expect": null
+ },
+ {
+  "country": "NR",
+  "expect": null
+ },
+ {
+  "country": "NU",
+  "expect": null
+ },
+ {
+  "country": "NZ",
+  "expect": null
+ },
+ {
+  "country": "OM",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PA",
+  "expect": null
+ },
+ {
+  "country": "PE",
+  "expect": null
+ },
+ {
+  "country": "PF",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PG",
+  "expect": null
+ },
+ {
+  "country": "PH",
+  "expect": null
+ },
+ {
+  "country": "PK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PM",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PR",
+  "expect": null
+ },
+ {
+  "country": "PS",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "PW",
+  "expect": null
+ },
+ {
+  "country": "PY",
+  "expect": null
+ },
+ {
+  "country": "QA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RS",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RU",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "RW",
+  "expect": null
+ },
+ {
+  "country": "SA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SB",
+  "expect": null
+ },
+ {
+  "country": "SC",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SD",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SG",
+  "expect": null
+ },
+ {
+  "country": "SH",
+  "expect": null
+ },
+ {
+  "country": "SI",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SJ",
+  "expect": null
+ },
+ {
+  "country": "SK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SL",
+  "expect": null
+ },
+ {
+  "country": "SM",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SN",
+  "expect": null
+ },
+ {
+  "country": "SO",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SR",
+  "expect": null
+ },
+ {
+  "country": "SS",
+  "expect": null
+ },
+ {
+  "country": "ST",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SV",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "SX",
+  "expect": null
+ },
+ {
+  "country": "SY",
+  "expect": null
+ },
+ {
+  "country": "SZ",
+  "expect": null
+ },
+ {
+  "country": "TA",
+  "expect": null
+ },
+ {
+  "country": "TC",
+  "expect": null
+ },
+ {
+  "country": "TD",
+  "expect": null
+ },
+ {
+  "country": "TG",
+  "expect": null
+ },
+ {
+  "country": "TH",
+  "expect": null
+ },
+ {
+  "country": "TJ",
+  "expect": null
+ },
+ {
+  "country": "TK",
+  "expect": null
+ },
+ {
+  "country": "TL",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TM",
+  "expect": null
+ },
+ {
+  "country": "TN",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TO",
+  "expect": null
+ },
+ {
+  "country": "TR",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "TT",
+  "expect": null
+ },
+ {
+  "country": "TV",
+  "expect": null
+ },
+ {
+  "country": "TW",
+  "expect": null
+ },
+ {
+  "country": "TZ",
+  "expect": null
+ },
+ {
+  "country": "UA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "UG",
+  "expect": null
+ },
+ {
+  "country": "US",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "us_aba",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_type",
+    "scheme": null,
+    "required": true,
+    "values": [
+     "checking",
+     "savings"
+    ]
+   }
+  ]
+ },
+ {
+  "country": "UY",
+  "expect": null
+ },
+ {
+  "country": "UZ",
+  "expect": null
+ },
+ {
+  "country": "VA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VC",
+  "expect": null
+ },
+ {
+  "country": "VE",
+  "expect": null
+ },
+ {
+  "country": "VG",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "VI",
+  "expect": null
+ },
+ {
+  "country": "VN",
+  "expect": null
+ },
+ {
+  "country": "VU",
+  "expect": null
+ },
+ {
+  "country": "WF",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "WS",
+  "expect": null
+ },
+ {
+  "country": "XK",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "YE",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "YT",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ]
+ },
+ {
+  "country": "ZA",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "za_branch",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_type",
+    "scheme": null,
+    "required": true,
+    "values": [
+     "savings",
+     "current",
+     "cheque"
+    ]
+   }
+  ]
+ },
+ {
+  "country": "ZM",
+  "expect": null
+ },
+ {
+  "country": "ZW",
+  "expect": null
+ },
+ {
+  "country": "us",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "us_aba",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "account_type",
+    "scheme": null,
+    "required": true,
+    "values": [
+     "checking",
+     "savings"
+    ]
+   }
+  ],
+  "note": "lower case"
+ },
+ {
+  "country": "je",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "bank_code",
+    "scheme": "gb_sort_code",
+    "required": true
+   },
+   {
+    "field": "account_number",
+    "scheme": "gb_account",
+    "required": true
+   }
+  ],
+  "note": "lower case, a territory whose debits use UK sort codes"
+ },
+ {
+  "country": "nc",
+  "expect": [
+   {
+    "field": "account_holder",
+    "scheme": null,
+    "required": true
+   },
+   {
+    "field": "iban",
+    "scheme": "iban",
+    "required": true
+   }
+  ],
+  "note": "lower case, a territory with FR IBANs outside SEPA"
+ },
+ {
+  "country": "ZZ",
+  "expect": null,
+  "note": "no such country"
+ },
+ {
+  "country": "",
+  "expect": null,
+  "note": "empty"
+ },
+ {
+  "country": "KEN",
+  "expect": null,
+  "note": "three letters"
+ },
+ {
+  "country": " KE",
+  "expect": null,
+  "note": "a space"
+ },
+ {
+  "country": "K",
+  "expect": null,
+  "note": "one letter"
+ },
+ {
+  "country": "ＫＥ",
+  "expect": null,
+  "note": "full-width letters"
+ }
+]

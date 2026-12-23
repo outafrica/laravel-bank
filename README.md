@@ -165,6 +165,7 @@ Bank::iban($input);                  // an Answer
 Bank::bic($input);
 Bank::routing('gb_sort_code', $input);
 Bank::requirements('KE');            // the fields a payment to Kenya needs
+Bank::collectionRequirements('GB');  // the fields to collect from a UK account
 Bank::dataDate();                    // the date of the bank data in use
 ```
 
@@ -229,6 +230,30 @@ let fields = laravel_bank::requirements::international("KE");
 ```
 
 Each field has a `field` (`iban`, `bic`, `bank_code` or `account_number`), a `scheme` to check it with (`iban`, `bic`, a national scheme, or null when this package can't check it) and `required`. Countries with IBANs, and territories that use another country's, such as Jersey with GB IBANs, ask for an IBAN; the BIC is optional within SEPA. Elsewhere a form asks for the BIC and the account number, plus the national bank code where senders need one. Mexico's CLABE and Argentina's CBU take the account number's place. Payments within a country, which can need different fields (a UK sort code and account number rather than an IBAN), are not covered yet.
+
+## What to ask for when collecting from a country
+
+To collect money from a payer's account, such as by direct debit, `Requirements::collection()` lists what to ask the payer for. The answer is the same whatever rail the app later uses, so it names no rail:
+
+```php
+Requirements::collection('DE');
+// account_holder (required), iban (required)
+Requirements::collection('GB');
+// account_holder, bank_code gb_sort_code and account_number gb_account, all required
+Requirements::collection('US');
+// account_holder, bank_code us_aba, account_number, and account_type: one of checking or savings
+Requirements::collection('NG');      // null: no data for Nigeria yet
+```
+
+```go
+fields := bank.CollectionRequirements("GB")
+```
+
+```rust
+let fields = laravel_bank::requirements::collection("GB");
+```
+
+Every answer starts with `account_holder`, the payer's name as it is on the account. Countries whose debits use IBANs ask for the IBAN. The UK, Guernsey, Isle of Man and Jersey ask for the sort code and account number, which UK debits use. The US, Canada, Australia, India, Kenya and South Africa ask for their national bank code and the account number, and Mexico's CLABE and Argentina's CBU take the account number's place. Where a debit needs the account type (the US, India and South Africa), that field has `values`, the only answers it takes. A country this package has no data for answers `null`, so the app decides itself. Mandate details (references, creditor IDs, signatures and dates) and compliance details, such as the payer's address, come with the rail's own rules and are left out.
 
 ## Fast enough for every keystroke
 

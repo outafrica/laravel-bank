@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Writes e2e/cases/requirements.json: for each country, the fields a form needs to send money
-there from abroad, and the check that each field goes through.
+"""Writes e2e/cases/requirements.json and e2e/cases/collections.json: for each country, the fields a
+form needs to send money there from abroad, or to collect money from an account there, and the check
+that each field goes through.
 
 The answers are worked out here, apart from the PHP, Go and Rust code, from data/requirements.json,
 data/iban.json and laravel-country-utils' country list (run `composer install` first). Run it from anywhere:
@@ -39,6 +40,35 @@ def international(country):
     return fields
 
 
+def collection(country):
+    code = country.upper() if country.isascii() else country
+    if code not in COUNTRIES:
+        return None
+    # Every debit names the account's holder, whatever the rail.
+    holder = field('account_holder', None, True)
+    # Countries whose debits ask for national details, such as the UK's sort code, even where IBANs exist.
+    if code in REQUIREMENTS['collection']:
+        fields = []
+        for f in REQUIREMENTS['collection'][code]:
+            entry = field(f['field'], f['scheme'], f['required'])
+            if 'values' in f:
+                entry['values'] = f['values']
+            fields.append(entry)
+        return [holder] + fields
+    if code in IBAN or code in REQUIREMENTS['iban_territories']:
+        return [holder, field('iban', 'iban', True)]
+    return None
+
+
+ODD = [
+    ('ZZ', 'no such country'),
+    ('', 'empty'),
+    ('KEN', 'three letters'),
+    (' KE', 'a space'),
+    ('K', 'one letter'),
+    ('ＫＥ', 'full-width letters'),
+]
+
 cases = [{'country': code, 'expect': international(code)} for code in COUNTRIES]
 cases += [
     {'country': 'ke', 'expect': international('ke'), 'note': 'lower case'},
@@ -51,3 +81,12 @@ cases += [
     {'country': 'ＫＥ', 'expect': None, 'note': 'full-width letters'},
 ]
 (ROOT / 'e2e/cases/requirements.json').write_text(json.dumps(cases, indent=1, ensure_ascii=False) + '\n')
+
+collections = [{'country': code, 'expect': collection(code)} for code in COUNTRIES]
+collections += [
+    {'country': 'us', 'expect': collection('us'), 'note': 'lower case'},
+    {'country': 'je', 'expect': collection('je'), 'note': 'lower case, a territory whose debits use UK sort codes'},
+    {'country': 'nc', 'expect': collection('nc'), 'note': 'lower case, a territory with FR IBANs outside SEPA'},
+]
+collections += [{'country': code, 'expect': None, 'note': note} for code, note in ODD]
+(ROOT / 'e2e/cases/collections.json').write_text(json.dumps(collections, indent=1, ensure_ascii=False) + '\n')

@@ -56,6 +56,24 @@ class SharedCasesTest extends TestCase
         $this->assertSame([], $wrong);
     }
 
+    #[Test]
+    public function the_fields_to_collect_from_each_country_are_as_the_shared_cases_say(): void
+    {
+        /** @var list<array{country: string, expect: list<array<string, mixed>>|null, note?: string}> $cases */
+        $cases = json_decode((string) file_get_contents(__DIR__.'/../e2e/cases/collections.json'), true);
+        $this->assertNotEmpty($cases);
+
+        $wrong = [];
+        foreach ($cases as $case) {
+            $fields = Requirements::collection($case['country']);
+            $got = $fields === null ? null : array_map(fn (Requirement $field) => $field->toArray(), $fields);
+            if ($got !== $case['expect']) {
+                $wrong[] = json_encode($case['country']).': '.json_encode($got).', want '.json_encode($case['expect']);
+            }
+        }
+        $this->assertSame([], $wrong);
+    }
+
     /**
      * @param  callable(string): array<string, mixed>  $check
      */

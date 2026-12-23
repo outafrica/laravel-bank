@@ -10,6 +10,7 @@ use Illuminate\Support\Facades\Facade;
  * @method static \Outafrica\Bank\Answer routing(string $scheme, string $input)
  * @method static list<string> schemes()
  * @method static list<\Outafrica\Bank\Requirement>|null requirements(string $country)
+ * @method static list<\Outafrica\Bank\Requirement>|null collectionRequirements(string $country)
  * @method static string|null dataDate()
  *
  * @see \Outafrica\Bank\Bank

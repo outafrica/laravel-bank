@@ -18,5 +18,19 @@
         "MX": [{"field": "account_number", "scheme": "mx_clabe", "required": true}],
         "US": [{"field": "bank_code", "scheme": "us_aba", "required": true}],
         "ZA": [{"field": "bank_code", "scheme": "za_branch", "required": false}]
+    },
+    "collection": {
+        "AR": [{"field": "account_number", "scheme": "ar_cbu", "required": true}],
+        "AU": [{"field": "bank_code", "scheme": "au_bsb", "required": true}, {"field": "account_number", "scheme": null, "required": true}],
+        "CA": [{"field": "bank_code", "scheme": "ca_routing", "required": true}, {"field": "account_number", "scheme": null, "required": true}],
+        "GB": [{"field": "bank_code", "scheme": "gb_sort_code", "required": true}, {"field": "account_number", "scheme": "gb_account", "required": true}],
+        "GG": [{"field": "bank_code", "scheme": "gb_sort_code", "required": true}, {"field": "account_number", "scheme": "gb_account", "required": true}],
+        "IM": [{"field": "bank_code", "scheme": "gb_sort_code", "required": true}, {"field": "account_number", "scheme": "gb_account", "required": true}],
+        "IN": [{"field": "bank_code", "scheme": "in_ifsc", "required": true}, {"field": "account_number", "scheme": null, "required": true}, {"field": "account_type", "scheme": null, "required": true, "values": ["savings", "current", "cash_credit", "other"]}],
+        "JE": [{"field": "bank_code", "scheme": "gb_sort_code", "required": true}, {"field": "account_number", "scheme": "gb_account", "required": true}],
+        "KE": [{"field": "bank_code", "scheme": "ke_bank_branch", "required": true}, {"field": "account_number", "scheme": null, "required": true}],
+        "MX": [{"field": "account_number", "scheme": "mx_clabe", "required": true}],
+        "US": [{"field": "bank_code", "scheme": "us_aba", "required": true}, {"field": "account_number", "scheme": null, "required": true}, {"field": "account_type", "scheme": null, "required": true, "values": ["checking", "savings"]}],
+        "ZA": [{"field": "bank_code", "scheme": "za_branch", "required": true}, {"field": "account_number", "scheme": null, "required": true}, {"field": "account_type", "scheme": null, "required": true, "values": ["savings", "current", "cheque"]}]
     }
 }

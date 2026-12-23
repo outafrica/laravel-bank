@@ -42,6 +42,14 @@ class Bank
     }
 
     /**
+     * @return list<Requirement>|null
+     */
+    public function collectionRequirements(string $country): ?array
+    {
+        return Requirements::collection($country);
+    }
+
+    /**
      * The date of the bank data in use, or null if there is none.
      */
     public function dataDate(): ?string

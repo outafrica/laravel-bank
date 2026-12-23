@@ -200,6 +200,29 @@ func TestAnUnknownSchemeIsAnError(t *testing.T) {
 	}
 }
 
+func TestTheFieldsToCollectFromEachCountryAreAsTheSharedCasesSay(t *testing.T) {
+	var cases []struct {
+		Country string          `json:"country"`
+		Expect  json.RawMessage `json:"expect"`
+	}
+	readCases(t, "cases/collections.json", &cases)
+	if len(cases) == 0 {
+		t.Fatal("no cases")
+	}
+	for _, c := range cases {
+		got, err := json.Marshal(CollectionRequirements(c.Country))
+		if err != nil {
+			t.Fatal(err)
+		}
+		var want, have any
+		_ = json.Unmarshal(c.Expect, &want)
+		_ = json.Unmarshal(got, &have)
+		if !reflect.DeepEqual(have, want) {
+			t.Errorf("%q: %s, want %s", c.Country, got, c.Expect)
+		}
+	}
+}
+
 func TestTheFieldsForEachCountryAreAsTheSharedCasesSay(t *testing.T) {
 	var cases []struct {
 		Country string          `json:"country"`
