@@ -124,6 +124,7 @@ func FuzzCheck(f *testing.F) {
 		a := checkKind(t, kind, input)
 		keepsPromises(t, kind, a)
 		InternationalRequirements(input[:min(2, len(input))])
+		CollectionRequirements(input[:min(2, len(input))])
 		if !a.Valid {
 			return
 		}

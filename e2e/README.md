@@ -7,7 +7,7 @@ The PHP, Go and Rust tests each read these files, so the three give the same ans
 - `iban.py` writes `cases/iban.json`. It works the answers out in Python from `data/iban.json`, apart from the PHP, Go and Rust code. Run `python3 -I e2e/iban.py` after changing either, and look at what changed.
 - `schemes.py` writes `cases/<scheme>.json` for each scheme in `data/schemes.json`, with numbers that banks publish.
 - `bic.py` writes `cases/bic.json` the same way, from ISO 9362 and laravel-country-utils' country list, which `composer install` brings.
-- `requirements.py` writes `cases/requirements.json`: the fields a payment to each country needs.
+- `requirements.py` writes `cases/requirements.json` and `cases/collections.json`: the fields a payment to each country needs, and the fields to collect from an account there.
 - `modulus.py` writes a made-up copy of Vocalink's UK modulus rules in `data/modulus/` (every sort code starts with 99), and the cases that use it: `cases/modulus.json` (UK accounts and GB IBANs checked with it) and `cases/vocalink_updates.json` (what fetching Vocalink's files does). See [UK account numbers](../docs/uk-modulus.md). `no_vocalink.py` checks that no real Vocalink file is in the repository or a data release.
 - `data.py` writes signed test data releases in `data/releases/`, with test keys in `data/keys/`, and the cases that use them: `cases/updates.json` (which release an update takes or refuses) and `cases/lookups.json` (what checks answer from a release's data). It needs OpenSSL.
 

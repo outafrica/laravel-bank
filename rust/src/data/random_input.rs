@@ -289,9 +289,12 @@ fn random_typed_input_never_panics_and_answers_keep_their_promises() {
         |(input, kind), _| {
             let answer = check(kind, input);
             keeps_promises(kind, &answer);
-            let _ = requirements::international(&input.chars().take(2).collect::<String>());
+            let start: String = input.chars().take(2).collect();
+            let _ = requirements::international(&start);
+            let _ = requirements::collection(&start);
             if let Some(start) = input.get(..2) {
                 let _ = requirements::international(start);
+                let _ = requirements::collection(start);
             }
             answer.valid
         },

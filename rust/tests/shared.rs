@@ -121,6 +121,21 @@ fn an_unknown_scheme_is_an_error() {
 }
 
 #[test]
+fn the_fields_to_collect_from_each_country_are_as_the_shared_cases_say() {
+    let Some(cases) = read::<Vec<Value>>("cases/collections.json") else { return };
+    assert!(!cases.is_empty());
+    let wrong: Vec<String> = cases
+        .iter()
+        .filter_map(|case| {
+            let country = case["country"].as_str().unwrap();
+            let got = serde_json::to_value(laravel_bank::requirements::collection(country)).unwrap();
+            (got != case["expect"]).then(|| format!("{country:?}: {got}, want {}", case["expect"]))
+        })
+        .collect();
+    assert_eq!(wrong, Vec::<String>::new());
+}
+
+#[test]
 fn the_fields_for_each_country_are_as_the_shared_cases_say() {
     let Some(cases) = read::<Vec<Value>>("cases/requirements.json") else { return };
     assert!(!cases.is_empty());

@@ -13,7 +13,7 @@ What Laravel Bank plans for the year to December 2027, and what it won't do. Pla
 **More checks**
 
 - Check digits for more national schemes, where the rule is published.
-- What to ask for when paying within a country, such as a UK sort code and account number rather than an IBAN. Today only payments from abroad are covered.
+- What to ask a payer for when collecting from more countries, as public sources for their debits are found. Today the IBAN countries and twelve others are covered.
 
 **Correct data**
 
@@ -40,5 +40,7 @@ What Laravel Bank plans for the year to December 2027, and what it won't do. Pla
 
 - **Checking that an account exists, or who owns it.** That needs the bank, through services such as confirmation of payee, and sends what users type away from the app.
 - **Payments.** The package checks details; it never moves money.
+- **Fields for one rail's payments within a country**, such as a domestic transfer's own codes. They differ by rail, so apps add them when they integrate the rail. What a payer gives to be debited is covered, because it is the same whatever the rail.
+- **Mandate and compliance details**, such as mandate references, creditor IDs and the payer's address. They come with each rail's own rules.
 - **Shipping lists whose licences don't allow it**, such as SWIFT's BIC directory, or Vocalink's files.
 - **Scraping.** Lists come only from their publisher's own downloads, never from pages behind bot checks.

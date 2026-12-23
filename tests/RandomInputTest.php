@@ -77,6 +77,7 @@ class RandomInputTest extends TestCase
             $answer = $this->check($kind, $input);
             $this->assertPromises($kind, $input, $answer);
             Requirements::international(substr($input, 0, 2));
+            Requirements::collection(substr($input, 0, 2));
 
             return $answer->valid;
         });
