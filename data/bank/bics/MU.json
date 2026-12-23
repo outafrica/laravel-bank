@@ -1,0 +1,280 @@
+{
+ "bics": {
+  "ABCKMUMUXXX": {
+   "address": "WEAL HOUSE",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "13250000000000000980",
+   "name": "ABC BANKING CORPORATION LTD"
+  },
+  "AFBLMUMUXXX": {
+   "address": "AFRASIA TOWER",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "549300N8BDWE3MP97605",
+   "name": "AFRASIA BANK LIMITED"
+  },
+  "AXSOMUM1XXX": {
+   "address": "WALL STREET 3RD FLOOR",
+   "city": "QUATRE BORNES",
+   "country": "MU",
+   "lei": "254900A4F8L7587BJL14",
+   "name": "AXYS STOCKBROKING LTD"
+  },
+  "BAIMMUMUXXX": {
+   "address": "THE WORKPLACE 3RD FLOOR",
+   "city": "MOKA",
+   "country": "MU",
+   "lei": "213800B4JQSRXQZPLD35",
+   "name": "BCP BANK (MAURITIUS) LTD"
+  },
+  "BARBMUMUXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCMUMUXXX": {
+   "address": "Sir William Newton Street",
+   "city": "Quatre Bornes",
+   "country": "MU",
+   "lei": "549300X676P2CALWRI73",
+   "name": "Absa Bank (Mauritius) Limited"
+  },
+  "BKCHMUMUXXX": {
+   "address": "LEVEL 5",
+   "city": "PORT-LOUIS",
+   "country": "MU",
+   "lei": "213800CY7UK7DYGWPL83",
+   "name": "BANK OF CHINA (MAURITIUS) LIMITED"
+  },
+  "BKONMUMUXXX": {
+   "address": "16, Sir William Newton Street",
+   "city": "Port Louis",
+   "country": "MU",
+   "lei": "635400UMPJGL1BAXRX87",
+   "name": "BANK ONE LIMITED"
+  },
+  "BOMMMUPLXXX": {
+   "address": "Sir William Newton Street",
+   "city": "Port Louis",
+   "country": "MU",
+   "lei": "529900DKTUUL5IMHNC74",
+   "name": "Bank of Mauritius"
+  },
+  "CEDTMUM1XXX": {
+   "address": "4TH FLOOR, ONE CATHEDRAL SQUARE BUILDING",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "13250000000000000495",
+   "name": "CENTRAL DEPOSITORY & SETTLEMENT CO. LTD"
+  },
+  "CGMMMUM1XXX": {
+   "address": "5TH FLOOR, EBENE ESPLANADE, 24 BANK STREET",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "XHHJLS4K4RE32QO2EY65",
+   "name": "CITIGROUP GLOBAL MARKETS MAURITIUS PRIVATE LIMITED"
+  },
+  "CIHAMUM1XXX": {
+   "address": "5TH FLOOR",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "5493008T782BNFVY2R37",
+   "name": "CITIGROUP HOLDINGS MAURITIUS LTD"
+  },
+  "CSHMMUM1XXX": {
+   "address": "24 Bank Street, Cybercity 5th Floor",
+   "city": "Ebene",
+   "country": "MU",
+   "lei": "549300A1TY93TY4PV011",
+   "name": "Citigroup Strategic Holdings Mauritius Ltd"
+  },
+  "DEIMMUMUXXX": {
+   "address": "C/O IQ EQ FUND SERVICES (MAURITIUS) LTD",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "549300TNVH7BUVXVFO20",
+   "name": "DUNEARN INVESTMENTS (MAURITIUS) PTE LTD"
+  },
+  "ESATMUMUXXX": {
+   "address": "AFRICA FI PLACE, LOT NO. 13",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "2138004HC83AB2ENIZ64",
+   "name": "THE EASTERN AND SOUTHERN AFRICAN TRADE AND DEVELOPMENT BANK"
+  },
+  "FIRNMUMUXXX": {
+   "address": "SUITE 1, PERRIERI OFFICE SUITES",
+   "city": "GRAND BAY",
+   "country": "MU",
+   "lei": "213800SHVRXHARXXSU58",
+   "name": "RMB INTERNATIONAL (MAURITIUS) LTD"
+  },
+  "GENRMUM1XXX": {
+   "address": "10 INTENDANCE STREET",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "213800FDYJNDR4TU9E59",
+   "name": "SWAN CMB SECURITIES LTD"
+  },
+  "GOCLMUM1XXX": {
+   "address": "LEVEL 3, ALEXANDER HOUSE 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "549300CWUTEDC3CFJ739",
+   "name": "Goldman Sachs LLC"
+  },
+  "GRLOMUM1XXX": {
+   "address": "C/O INTERNATIONAL TRUST LIMITED",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "5493002F64FO6UPB2N52",
+   "name": "GREEN LOTUS LIMITED"
+  },
+  "GSIHMUM1XXX": {
+   "address": "LEVEL 3 ALEXANDER HOUSE 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "54930019YLFXVGDPDY98",
+   "name": "GSAM India Holdings Limited"
+  },
+  "GSMBMUM1XXX": {
+   "address": "LEVEL 3 ALEXANDER HOUSE 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "54930098885NDUCBXU44",
+   "name": "Goldman Sachs (Mauritius) NBFC L.L.C."
+  },
+  "GSMLMUM1XXX": {
+   "address": "Level 3, Alexander House",
+   "city": "Ebene",
+   "country": "MU",
+   "lei": "549300QR08KS0U3CJV92",
+   "name": "GOLDMAN SACHS (MAURITIUS) L.L.C."
+  },
+  "GSNMMUM1XXX": {
+   "address": "LEVEL 3 ALEXANDER HOUSE 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "B3YMDTGLQBI8P83MLI39",
+   "name": "GOLDMAN SACHS INVESTMENTS (MAURITIUS) I LIMITED"
+  },
+  "HSBCMUMUXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "INHGMUM1XXX": {
+   "address": "C/O INTERCONTINENTAL TRUST LIMITED",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "JXVDGS5S9B24GX37XG09",
+   "name": "N.S. INVESTMENTS HOLDING LIMITED"
+  },
+  "INHTMUM1XXX": {
+   "address": "LEVEL 3, ALEXANDER HOUSE 35",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "BTTMB0NK8Z95AV16HC04",
+   "name": "Goldman Sachs Investments Holdings (Asia) Limited"
+  },
+  "INILMUMUXXX": {
+   "address": "7th Floor",
+   "city": "Ebene",
+   "country": "MU",
+   "lei": "5493006KZ40X6P1L9E81",
+   "name": "SBI (Mauritius) Ltd"
+  },
+  "IVESMUMUXXX": {
+   "address": "OFFICE 2",
+   "city": "PAMPLEMOUSSES",
+   "country": "MU",
+   "lei": "213800VEN92NOOOJF520",
+   "name": "INVESTEC BANK (MAURITIUS) LIMITED"
+  },
+  "LOHOMUM1XXX": {
+   "address": "C/O INTERCONTINENTAL TRUST LIMITED",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "549300HPPHXGN29XSC24",
+   "name": "GS LOGISTICS HOLDINGS LTD"
+  },
+  "MCBLMUMUXXX": {
+   "address": "C/O MCB CENTRE",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "13250000000000000204",
+   "name": "THE MAURITIUS COMMERCIAL BANK LIMITED"
+  },
+  "MCSOMUM1XXX": {
+   "address": "9TH FLOOR MCB CENTRE",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "213800WXX2IQ9KUTMP52",
+   "name": "MCB SECURITIES LTD"
+  },
+  "MPCBMUMUXXX": {
+   "address": "25 BANK STREET, CYBERCITY",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "2138002FGKUFD9BPZ711",
+   "name": "MAUBANK LTD"
+  },
+  "PLLPMUMUXXX": {
+   "address": "LEVEL 4, MINDSPACE SBI TOWER",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "213800D9NCAPJ37UN538",
+   "name": "PROVIDENCE LIFE LIMITED, PCC"
+  },
+  "SBICMUMUXXX": {
+   "address": "WALL STREET, LEVEL 9, TOWER A, 1 EXCHANGE SQUARE",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "5493008BYVT0QNR4H747",
+   "name": "STANDARD BANK (MAURITIUS) LIMITED"
+  },
+  "SCBLMUMUXXX": {
+   "address": "19, BANK STREET 6TH FLOOR. STANDARD CHARTERED TOWER CYBERCITY",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "549300R0Q58QYRNZLS10",
+   "name": "STANDARD CHARTERED BANK (MAURITIUS) LIMITED"
+  },
+  "STCBMUMUXXX": {
+   "address": "STATE BANK TOWER",
+   "city": "PORT LOUIS",
+   "country": "MU",
+   "lei": "254900SV9QJQHITJSN59",
+   "name": "SBM BANK (MAURITIUS) LTD"
+  },
+  "STVTMUM1XXX": {
+   "address": "LEVEL 3, ALEXANDER HOUSE 35, CYBERCITY",
+   "city": "EBENE",
+   "country": "MU",
+   "lei": "8RQVVYJLCZQ72HWNXT16",
+   "name": "GS Strategic Investments Limited"
+  },
+  "WPBLMUMUXXX": {
+   "address": "NALLETAMBY ROAD, WARWYCK HOUSE",
+   "city": "PHOENIX",
+   "country": "MU",
+   "lei": "213800ZRN9VPAEIME121",
+   "name": "WARWYCK PRIVATE BANK LTD"
+  },
+  "WWRUMUM1XXX": {
+   "address": "35 Cybercity Level 3, Alexander House",
+   "city": "Ebene",
+   "country": "MU",
+   "lei": "NS06VQ44R3RZCX46T398",
+   "name": "WWD RUBY LIMITED"
+  }
+ },
+ "country": "MU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

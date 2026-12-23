@@ -1,0 +1,91 @@
+{
+ "bics": {
+  "CECBMK22XXX": {
+   "address": "Ул.Столтенбергова бр.2",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "747800S0149RV19MR714",
+   "name": "Централна кооперативна банка АД Скопје"
+  },
+  "EXPCMK22XXX": {
+   "address": "Str. Vodnjanska no. 1/2",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "48510000S29NIYSNRM02",
+   "name": "ХАЛК БАНКА АД Скопје"
+  },
+  "INSBMK22XXX": {
+   "address": "Str. Vasil Iljoski 14",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "529900XZX5N4NAI6CC60",
+   "name": "Шпаркасе Банка Македонија АД Скопје"
+  },
+  "KAPBMK22XXX": {
+   "address": "Nikola Kljusev 1",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "529900FYI69CU0Y5JE57",
+   "name": "Капитал банка АД Скопје"
+  },
+  "KOBSMK2XXXX": {
+   "address": "Vasil Iljoski 3",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "48510000UPXPWPPR9439",
+   "name": "Комерцијална банка АД Скопје"
+  },
+  "KRSKMK2XXXX": {
+   "address": "DAME GRUEV 1",
+   "city": "SKOPJE",
+   "country": "MK",
+   "lei": "875500X06TCIHBLC2F61",
+   "name": "Силк Роуд Банка АД Скопје"
+  },
+  "NBRMMK2XXXX": {
+   "address": "Blvd Kuzman Josifovski Pitu 1",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "529900FA29F5OY2J7P74",
+   "name": "Народна банка на Република Северна Македонија"
+  },
+  "PRBUMK22XXX": {
+   "address": "Manapo 7, Karposh",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "529900KV2PIIIY2GBT84",
+   "name": "ПроКредит Банка АД Скопје"
+  },
+  "STBBMK22XXX": {
+   "address": "Dobrivoe Radosavljevikj No.21",
+   "city": "Bitola",
+   "country": "MK",
+   "lei": "5299004CWE6GT1472X86",
+   "name": "АЛТА банка АД Битола"
+  },
+  "STOBMK2XXXX": {
+   "address": "11 ОКТОМВРИ",
+   "city": "ШУТАЊЕ",
+   "country": "MK",
+   "lei": "549300YJCGVJY9R30103",
+   "name": "СТОПАНСКА БАНКА АД - СКОПЈЕ"
+  },
+  "TUTNMK22XXX": {
+   "address": "Vodnjanska no.1",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "48510000156ESYOBV122",
+   "name": "НЛБ Банка АД Скопје"
+  },
+  "UIBMMK22XXX": {
+   "address": "str. Maksim Gorki no.6",
+   "city": "Skopje",
+   "country": "MK",
+   "lei": "485100SS4O8FAV63WY17",
+   "name": "Универзална Инвестициона Банка АД Скопј"
+  }
+ },
+ "country": "MK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

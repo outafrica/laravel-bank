@@ -1,0 +1,770 @@
+{
+ "bics": {
+  "ABSDIDJ1XXX": {
+   "address": "OCBC NISP Tower 21st Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900LR9K5SVPP8BP79",
+   "name": "PT NISP Sekuritas"
+  },
+  "AGTBIDJAXXX": {
+   "address": "Gedung Menara BRILiaN. Jl Gatot Subroto No 177A Menteng Dalam, Kecamatan Tebet",
+   "city": "JAKARTA SELATAN",
+   "country": "ID",
+   "lei": "254900SLQYK109C48E67",
+   "name": "PT BANK RAYA INDONESIA, Tbk"
+  },
+  "AGVAIDJ2XXX": {
+   "address": "Revenue Tower 11th Floor (Suite E-H)",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "2549009XL8YAWSBQOS45",
+   "name": "PT Allianz Global Investors Asset Management Indonesia"
+  },
+  "AIACIDJAXXX": {
+   "address": "GEDUNG AIA CENTRAL LANTAI 18",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300PSGUCZV4QKZQ41",
+   "name": "PT AIA FINANCIAL"
+  },
+  "AMTAIDJ2XXX": {
+   "address": "Jalan Raya Pangeran Drajat Nomor: 301",
+   "city": "Cirebon",
+   "country": "ID",
+   "lei": "98450052C6188DBRE612",
+   "name": "PT Amanah Antar Arta"
+  },
+  "ANZBIDJXXXX": {
+   "address": "WORLD TRADE CENTER 3, 30TH-31ST FLOORS, JL. JEND. SUDIRMAN KAV.",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "54930062386KQGFPW043",
+   "name": "PT BANK ANZ INDONESIA"
+  },
+  "AWANIDJAXXX": {
+   "address": "Revenue Tower 8th Floor, District 8 - SCBD Lot 13",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300L0HN6HS5QSDL27",
+   "name": "PT. Bank QNB Indonesia Tbk."
+  },
+  "BATSID21XXX": {
+   "address": "JL. RAYA KARANGLO, 1ST FLOOR, BANJARARUM, SINGOSARI, MALANG",
+   "city": "JAWA TIMUR",
+   "country": "ID",
+   "lei": "213800NW5WGGPPYLR183",
+   "name": "PT BENTOEL PRIMA"
+  },
+  "BATSIDA1XXX": {
+   "address": "CAPITAL PLACE OFFICE LANTAI 6, JALAN GATOT SUBROTO KAVLING 18",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "2138008Z54IOGPGG1838",
+   "name": "PT BENTOEL INTERNASIONAL INVESTAMA"
+  },
+  "BBASIDJAXXX": {
+   "address": "Jalan Jenderal Sudirman Kavling 25",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900AYE19EEY8D6C14",
+   "name": "PT BANK ALADIN SYARIAH Tbk."
+  },
+  "BBBAIDJAXXX": {
+   "address": "WTC II BUILDING",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "5493003MGU02RFSRZT53",
+   "name": "PT BANK PERMATA TBK"
+  },
+  "BBIJIDJAXXX": {
+   "address": "UOB PLAZA, JALAN MH THAMRIN NOMOR 10, KEBON MELATI",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300EZ5250PHXCJ452",
+   "name": "PT BANK UOB INDONESIA"
+  },
+  "BBUKIDJAXXX": {
+   "address": "BANK KB BUKOPIN BUILDING FL 8",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "254900AMT6QDVD6GO926",
+   "name": "PT BANK KB INDONESIA Tbk."
+  },
+  "BDINIDJAXXX": {
+   "address": "Menara Bank Danamon",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900XB9K06L7PWEP97",
+   "name": "PT Bank Danamon Indonesia"
+  },
+  "BDKIIDJAXXX": {
+   "address": "GEDUNG PRASADA SASANA KARYA",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "254900LD41X5SQ939O73",
+   "name": "PT BANK DKI"
+  },
+  "BDPAIDJAXXX": {
+   "address": "Jl. Achmad Yani No. 5 - 7",
+   "city": "Jayapura",
+   "country": "ID",
+   "lei": "254900OEB0IJKHV2HS97",
+   "name": "PT Bank Pembangunan Daerah Papua"
+  },
+  "BHAGIDS1XXX": {
+   "address": "30th Floor, Noble House",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300CSSXBX5D7HKJ69",
+   "name": "PT Bank Rabobank International Indonesia"
+  },
+  "BHANIDJ1XXX": {
+   "address": "Jalan Kebon Sirih Kav. 21-27",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900QZTRB37BYXEL30",
+   "name": "PT MNC Asia Holding Tbk"
+  },
+  "BKCHIDJAXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDIDJAXXX": {
+   "address": "JL. H. SAMANHUDI",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "2549000O3QUBVISG0051",
+   "name": "PT BANK OF INDIA INDONESIA TBK"
+  },
+  "BMRIIDJAXXX": {
+   "address": "Plaza Mandiri",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300RSKQN4Z5ZSGH94",
+   "name": "PT. Bank Mandiri (Persero) Tbk."
+  },
+  "BMSIIDJAXXX": {
+   "address": "MENARA BANK MEGA SYARIAH",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "254900GXN8DMDAD6NG09",
+   "name": "PT Bank Mega Syariah"
+  },
+  "BNIAIDJAXXX": {
+   "address": "GRAHA NIAGA JL JEND SUDIRMAN KAV.58 KEB. BARU",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300NZ97UNGBXAPM35",
+   "name": "BANK CIMB NIAGA"
+  },
+  "BNIKIDJ2XXX": {
+   "address": "JL. Jend. Sudirman Kav. 76-78",
+   "city": "South Jakarta",
+   "country": "ID",
+   "lei": "254900D9H215LB8QCK18",
+   "name": "PT BNI Sekuritas"
+  },
+  "BNINIDJAXXX": {
+   "address": "JL JENDRAL SUDIRMAN KAV : 1, TANAH ABANG",
+   "city": "JAKARTA PUSAT",
+   "country": "ID",
+   "lei": "549300HZ8J3MLVXQ8F85",
+   "name": "PT BANK NEGARA INDONESIA (PERSERO) TBK"
+  },
+  "BNPAIDJAXXX": {
+   "address": "28TH FLOOR",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "5493005YXREMPPQK3G72",
+   "name": "PT BANK BNP PARIBAS INDONESIA"
+  },
+  "BOFAID2XXXX": {
+   "address": "Sequis Tower Level 25",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900UJSGYIL5JU7B49",
+   "name": "Bank of America National Association"
+  },
+  "BOTKIDJXXXX": {
+   "address": "Trinity Tower, Lt. 6-9",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900EV5JZKVXIBIB09",
+   "name": "MUFG Bank Ltd, Jakarta Branch"
+  },
+  "BPIAIDJAXXX": {
+   "address": "Jakarta Mori Tower 30,31 & 32 Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900V6IIYF1T4IY412",
+   "name": "PT. Bank Resona Perdania"
+  },
+  "BPIEIDJ1XXX": {
+   "address": "SEQUIS TOWER LT. 28 JALAN. JEND.",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "213800LXP1J51ILX9Y54",
+   "name": "BNP PARIBAS ASSET MANAGEMENT, PT"
+  },
+  "BRINIDJAXXX": {
+   "address": "JL, Jend Sudirman Kav 44-46",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900HB6S4B12GBNP64",
+   "name": "Bank Rakyat Indonesia (Persero) Tbk, PT"
+  },
+  "BSMDIDJAXXX": {
+   "address": "Gedung The Tower, Jalan Gatot Subroto No.27",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "9845009CD3B814E04066",
+   "name": "PT Bank Syariah Indonesia"
+  },
+  "BSSPIDSPXXX": {
+   "address": "JL. GUBERNUR H. AHMAD BASTARI",
+   "city": "PALEMBANG",
+   "country": "ID",
+   "lei": "254900ZET0PTVUNKS173",
+   "name": "PT BANK PEMBANGUNAN DAERAH SUMATERA SELATAN DAN BANGKA BELITUNG"
+  },
+  "BTANIDJAXXX": {
+   "address": "BTN Tower 10th Floor",
+   "city": "Central Jakarta",
+   "country": "ID",
+   "lei": "2549009BLYOGL9ZLAW17",
+   "name": "PT BANK TABUNGAN NEGARA (PERSERO) TBK"
+  },
+  "BUMIIDJAXXX": {
+   "address": "Gedung MNC Financial Center",
+   "city": "Central Jakarta",
+   "country": "ID",
+   "lei": "254900KYY1D87FVC4E69",
+   "name": "PT Bank MNC Internasional"
+  },
+  "BWKIIDJAXXX": {
+   "address": "Sahid Sudirman Center Lt. 15",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "254900N240CIN0O2PC47",
+   "name": "BANK CHINA CONSTRUCTION BANK INDONESIA, PT TBK"
+  },
+  "CENAIDJAXXX": {
+   "address": "Menara BCA - Grand Indonesia",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900BR956G2OHVOM21",
+   "name": "PT Bank Central Asia Tbk."
+  },
+  "CHASIDJXXXX": {
+   "address": "The Energy Building SCBD Lot 11A, 5th and 6th Floor, Jl. Jendral Sudirman Kav 52-53",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "984500653R409CC5AB28",
+   "name": "JP MORGAN CHASE BANK, NA"
+  },
+  "CHASIDS1XXX": {
+   "address": "SEQUIS TOWER, LEVEL 27 UNIT 2, JALAN JENDERAL SUDIRMAN KAVLING NO. 71",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "5493007LXG64XO75DS75",
+   "name": "JP MORGAN SECURITIES INDONESIA"
+  },
+  "CICTIDJAXXX": {
+   "address": "Jl.Jend Sudirman Gedung Sahid Sudirman Centre",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900BSXH48I6ILDH73",
+   "name": "PT BANK JTRUST INDONESIA Tbk."
+  },
+  "CITIIDJXXXX": {
+   "address": "Citibank Tower Iantai 9",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "984500E7FX6880WAFF95",
+   "name": "Citibank N.A."
+  },
+  "CITIIDX1XXX": {
+   "address": "Citibank Tower Lt.10 Pacific Century Place",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "5493000QY2EN4QDHTJ68",
+   "name": "PT Citigroup Sekuritas Indonesia"
+  },
+  "CIUEIDJ1XXX": {
+   "address": "GD. PLAZA ABDA, OFFICE PARK 2, JL. JEND. SUDIRMAN KAV. 59",
+   "city": "South Jakarta",
+   "country": "ID",
+   "lei": "254900B0BC746Z5PRZ45",
+   "name": "PT Ciptadana Sekuritas Asia"
+  },
+  "CLSAIDJ1XXX": {
+   "address": "SEQUIS TOWER, SUITE 16-01",
+   "city": "JAKARTA SELATAN",
+   "country": "ID",
+   "lei": "213800O9OO4VS2MUDX27",
+   "name": "CLSA SEKURITAS INDONESIA, PT"
+  },
+  "CRESIDJ1XXX": {
+   "address": "SAMPOERNA STRATEGIC TOWER B",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300XDRUL0TUQLQY80",
+   "name": "PT CREDIT SUISSE SEKURITAS INDONESIA"
+  },
+  "CTCBIDJAXXX": {
+   "address": "GD.TAMARA CENTER LT. 15, 16, 17",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300FJZHS98VKJKA72",
+   "name": "PT BANK CTBC INDONESIA"
+  },
+  "DANCIDJ1XXX": {
+   "address": "Gedung BRI II lantai 23",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "254900DGBG74IW7KHK66",
+   "name": "PT BRI Danareksa Sekuritas"
+  },
+  "DBSBIDJAXXX": {
+   "address": "GEDUNG DBS BANK TOWER LT. 32-35 & 37, CIPUTRA WORLD 1, JL. PROF. DR.",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300O6CSI01N2D1257",
+   "name": "PT BANK DBS INDONESIA"
+  },
+  "DEUTIDJAXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DINUIDJ1XXX": {
+   "address": "MENARA BCA LT 41, GRAND INDONESIA",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "5493009U1I66SH2N8B13",
+   "name": "PT BCA SEKURITAS"
+  },
+  "DUTKIDJ2XXX": {
+   "address": "Jalan Raya By Paas Juanda Baru No. 19",
+   "city": "Kabupaten Sidoarjo",
+   "country": "ID",
+   "lei": "984500AE075F612FC872",
+   "name": "PT Duta Teknologi Kreatif"
+  },
+  "EAIIIDJ1XXX": {
+   "address": "GEDUNG PRUDENTIAL TOWER, LANTAI 23",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "213800DEGR1LRZNWUP58",
+   "name": "PT. EASTSPRING INVESTMENTS INDONESIA"
+  },
+  "FISNIDJ1XXX": {
+   "address": "WISMA BUMIPUTERA 17TH FLOOR",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "2138006REDF2GHELSE07",
+   "name": "PT BUMIPUTERA SEKURITAS"
+  },
+  "GINDIDJ2XXX": {
+   "address": "Sequis Tower Lt.8 Unit 6",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "254900HOIFQ7755KTX11",
+   "name": "PT Grow Investments Indonesia"
+  },
+  "GOHOIDJ1XXX": {
+   "address": "Idx Tower II 20 Fl",
+   "city": "DKI JAKARTA",
+   "country": "ID",
+   "lei": "2549009PL37PSF69QF42",
+   "name": "CGS International Sekuritas Indonesia, PT"
+  },
+  "GOSDIDJ1XXX": {
+   "address": "GD. ONE PACIFIC PLACE LT.15, JL.JEND. SUDIRMAN KAV.52-53",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300MV6H0LW0X8GG54",
+   "name": "PT Goldman Sachs Indonesia"
+  },
+  "GSIEIDJ1XXX": {
+   "address": "Equity Tower Lantai 40 Suite D, SCBD Lot 9",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300KLGSXQ8Q35LD60",
+   "name": "PT GOLDMAN SACHS INDONESIA SEKURITAS"
+  },
+  "HNBNIDJAXXX": {
+   "address": "Mangkuluhur City-Tower One",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900EXSRDIFS7Y9A46",
+   "name": "PT Bank KEB Hana Indonesia"
+  },
+  "HSBCIDJAXXX": {
+   "address": "WORLD TRADE CENTER 1 BUILDING, 3RD FLOOR",
+   "city": "JAKARTA SELATAN",
+   "country": "ID",
+   "lei": "213800HW5IDIRLWH1203",
+   "name": "PT BANK HSBC INDONESIA"
+  },
+  "HSSEIDJ1XXX": {
+   "address": "GD. WORLD TRADE CENTER LT. 4, J1",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "2138007FKYFDIXTWQZ43",
+   "name": "HSBC SECURITIES INDONESIA, PT"
+  },
+  "HVBKIDJAXXX": {
+   "address": "Treasury Tower 26th Floor, District 8",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900YU4JXL8FJN1F96",
+   "name": "PT.Bank Woori Saudara Indonesia 1906 Tbk"
+  },
+  "IBBKIDJAXXX": {
+   "address": "SENTRAL SENAYAN III LT.26",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "549300RHDK5D1O3JHU60",
+   "name": "PT BANK MAYBANK INDONESIA"
+  },
+  "IBKOIDJAXXX": {
+   "address": "WISMA GKBI SUITE JL. JENDERAL SUDIRMAN KAV. 28",
+   "city": "JAKARTA PUSAT",
+   "country": "ID",
+   "lei": "894500L1ZXDRWZGS4Z20",
+   "name": "PT BANK IBK INDONESIA TBK"
+  },
+  "IBSEIDJ1XXX": {
+   "address": "GEDUNG BURSA EFEK INDONESIA",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300434FE1HMW4ZD75",
+   "name": "MACQUARIE SEKURITAS INDONESIA"
+  },
+  "ICBKIDJAXXX": {
+   "address": "THE CITY TOWER 32ND FLOOR",
+   "city": "JAKARTA PUSAT",
+   "country": "ID",
+   "lei": "529900C7G31XDC574160",
+   "name": "PT BANK ICBC INDONESIA"
+  },
+  "INDOIDJAXXX": {
+   "address": "Sjafruddin Prawiranegara Tower",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "OUB893BYM4R6CVFWWL56",
+   "name": "Bank Indonesia"
+  },
+  "INPUIDJ1XXX": {
+   "address": "WISMA GKBI LT.7 SUITE 718, JEND SUDIRMAN KAV 28, BENDUNGAN HILIR, TNH ABANG",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300C02MIZ7K4Z1B81",
+   "name": "PT INDO PREMIER SEKURITAS"
+  },
+  "KASDIDJ2XXX": {
+   "address": "TREASURY TOWER 28TH FLOOR UNIT D",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300RK1K905795P160",
+   "name": "PT KAF SEKURITAS INDONESIA"
+  },
+  "KGSIIDJ2XXX": {
+   "address": "SONA TOPAS TOWER 11TH FLOOR",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300RV35EPTV9IUT09",
+   "name": "PT KGI SEKURITAS INDONESIA"
+  },
+  "KISIIDJ2XXX": {
+   "address": "Equity Tower",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900N1NUHJBRYGMI34",
+   "name": "PT Korea Investment and Sekuritas Indonesia"
+  },
+  "KIWOIDJ2XXX": {
+   "address": "Gedung Treasury Tower Lantai 27 District 8 Kawasan SCBD Lot 28",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "254900ID7MGTMZI92B10",
+   "name": "PT KIWOOM SEKURITAS INDONESIA"
+  },
+  "KMESIDJ1XXX": {
+   "address": "GD. Sentral Senayan III",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900MPS07NJI5QEM82",
+   "name": "PT Maybank Sekuritas Indonesia"
+  },
+  "KSEIIDJAXXX": {
+   "address": "Gedung Bursa Efek Indonesia Tower 2 lantai 3",
+   "city": "KOTA ADM. JAKARTA SELATAN",
+   "country": "ID",
+   "lei": "254900S3M4RPY4ZKHJ38",
+   "name": "PT Kustodian Sentral Efek Indonesia"
+  },
+  "LAUSIDJ1XXX": {
+   "address": "Wisma Keiai 15th Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900PE46F2TQK7MT39",
+   "name": "PT Lotus Andalan Sekuritas"
+  },
+  "LIPSIDJ1XXX": {
+   "address": "Ruko Pinangsia, Karawaci Office Park Blok M No.38/39",
+   "city": "Tangerang",
+   "country": "ID",
+   "lei": "529900SEQXDO9VI8LW72",
+   "name": "PT Lippo Securities Tbk"
+  },
+  "MAKNIDJ1XXX": {
+   "address": "DISTRICT 8 TREASURY TOWER LT 50,SCBD LOT. 28",
+   "city": "SOUTH JAKARTA",
+   "country": "ID",
+   "lei": "2549004VBR76MR9RPW07",
+   "name": "PT Mirae Asset Sekuritas Indonesia"
+  },
+  "MASKIDJ1XXX": {
+   "address": "MENARA MANDIRI 1, LANTAI 24-25 JL. JEND SUDIRMAN KAV 54-55",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300YKAFEBK0ZWO192",
+   "name": "PT MANDIRI SEKURITAS"
+  },
+  "MEGAIDJAXXX": {
+   "address": "Menara Bank Mega",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "25490075PGS91BAA5X57",
+   "name": "PT Bank Mega Tbk"
+  },
+  "MGIAIDJ1XXX": {
+   "address": "Jalan Imam Bonjol No. 80 Deutsche Bank Building 6th Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "529900BYFVEGGOM24P36",
+   "name": "PT Deutsche Sekuritas Indonesia"
+  },
+  "MHCCIDJAXXX": {
+   "address": "MENARA ASTRA LANTAI 53",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300ODYYY8HGVS6190",
+   "name": "PT BANK MIZUHO INDONESIA"
+  },
+  "MKUAIDJ2XXX": {
+   "address": "Jalan Lodaya Nomor 46",
+   "city": "Lengkong",
+   "country": "ID",
+   "lei": "984500JD1B92DCB19383",
+   "name": "PT Multi Karya Utama Abadi"
+  },
+  "MLIOIDJ1XXX": {
+   "address": "Sequis Tower Lantai 25",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "54930014OI89O4JR0V94",
+   "name": "PT MERRILL LYNCH SEKURITAS INDONESIA"
+  },
+  "MUABIDJAXXX": {
+   "address": "Muamalat Tower",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900E8L4WOY6QRR728",
+   "name": "PT BANK MUAMALAT INDONESIA"
+  },
+  "NISPIDJAXXX": {
+   "address": "JL PROF. SATRIO NOMOR 25",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300RBYAFM3PQZB872",
+   "name": "PT BANK OCBC NISP TBK."
+  },
+  "NOMIIDJ1XXX": {
+   "address": "Sentral Senayan II, Floor 16",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300HLRMSZ6BUWED14",
+   "name": "PT NOMURA SEKURITAS INDONESIA"
+  },
+  "ONSNIDJ1XXX": {
+   "address": "REVENUE TOWER Lantai 10-11",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "254900EVT56ZHA1VGZ28",
+   "name": "PT RHB SEKURITAS INDONESIA"
+  },
+  "PBPEIDJ1XXX": {
+   "address": "SEQUIS TOWER LEVEL 28",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "213800EM4GB3UD5XEE29",
+   "name": "PT BNP PARIBAS SEKURITAS INDONESIA"
+  },
+  "PDJBIDJAXXX": {
+   "address": "Menara bank bjb",
+   "city": "Bandung",
+   "country": "ID",
+   "lei": "254900JENDVZGXOAND36",
+   "name": "PT. BANK PEMBANGUNAN DAERAH JAWA BARAT dan BANTEN, Tbk."
+  },
+  "PDJGIDJAXXX": {
+   "address": "Jalan Pemuda Nomor 142, Kel. Sekayu",
+   "city": "Semarang",
+   "country": "ID",
+   "lei": "254900A6T3DFUFIE5Y90",
+   "name": "PT Bank Pembangunan Daerah Jawa Tengah"
+  },
+  "PEKUIDL1XXX": {
+   "address": "GEDUNG CYBER 2 TOWER LT.20 JL.H.R.RASUNA SAID BLOK X-5 NO. 13",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "9845000CE7A911JD7821",
+   "name": "PT PARAMITRA ALFA SEKURITAS"
+  },
+  "PINBIDJAXXX": {
+   "address": "Panin Bank Center",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900RSQN7ERKIDPJ14",
+   "name": "PT. Bank Pan Indonesia Tbk."
+  },
+  "REKSIDJ1XXX": {
+   "address": "GRAHA NIAGA LANTAI 18, JL. JEND. SUDIRMAN KAV.58",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "549300Q4GC0J1AKMXF46",
+   "name": "PT Bahana Sekuritas"
+  },
+  "SAHMIDJAXXX": {
+   "address": "Sampoerna Strategic Square Building",
+   "city": "South Jakarta",
+   "country": "ID",
+   "lei": "254900GPTI0EIL781U88",
+   "name": "PT. BANK SAHABAT SAMPOERNA"
+  },
+  "SAKIIDJ1XXX": {
+   "address": "MENARA IMPERIUM LANTAI 25",
+   "city": "SOUTH JAKARTA",
+   "country": "ID",
+   "lei": "2549008YV7LSNJCZ0E18",
+   "name": "PT Samuel Sekuritas Indonesia"
+  },
+  "SBIDIDJAXXX": {
+   "address": "Gedung Graha Mandiri Lantai 1",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900VW6GQHGKK3KG59",
+   "name": "PT Bank SBI Indonesia"
+  },
+  "SBJKIDJAXXX": {
+   "address": "SINAR MAS LAND PLAZA JL. M.H THAMRIN KAV 51",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "549300PE6VHJOCMGQW39",
+   "name": "PT BANK SINARMAS"
+  },
+  "SBWNIDJ1XXX": {
+   "address": "Sequis Tower",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "5493000CQ6HDGVNGXM84",
+   "name": "PT UBS Sekuritas Indonesia"
+  },
+  "SCBLIDJXXXX": {
+   "address": "World Trade Centre II, Lantai 4",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "254900XJQ7BKPSDXNP74",
+   "name": "Standard Chartered Bank"
+  },
+  "SECTIDJ1XXX": {
+   "address": "JL. Jababeka Raya Blok F 29-33",
+   "city": "Bekasi",
+   "country": "ID",
+   "lei": "254900BF3C7SLPH8G631",
+   "name": "PT SAMSUNG ELECTRONICS INDONESIA"
+  },
+  "SHBKIDJAXXX": {
+   "address": "International Financial Centre 2, 31st Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900GZHQ7RDBDWKJ22",
+   "name": "PT Bank Shinhan Indonesia"
+  },
+  "SIMDIDJ1XXX": {
+   "address": "30TH FLOOR, INDONESIA STOCK EXCHANGE BUILDING, TOWER 1",
+   "city": "JAKARTA",
+   "country": "ID",
+   "lei": "213800E5SMXAVTVHI943",
+   "name": "PT SCHRODER INVESTMENT MANAGEMENT INDONESIA"
+  },
+  "SINKIDJ1XXX": {
+   "address": "Sinarmas Land Plaza Tower 3, 5th Floor, Jl. MH. Thamrin No. 51",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "8945002TLZJXJBRDRM08",
+   "name": "PT Sinarmas Sekuritas"
+  },
+  "SSPIIDJAXXX": {
+   "address": "Gama Tower",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "254900VFHQ11RO0U2773",
+   "name": "PT Bank Seabank Indonesia"
+  },
+  "SUCGIDJ1XXX": {
+   "address": "Sahid Sudirman Center, Lantai 12/Unit A, E, F, G",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "2549007459TPK026M577",
+   "name": "PT Sucor Sekuritas"
+  },
+  "SUNIIDJAXXX": {
+   "address": "MENARA BTPN",
+   "city": "JAKARTA SELATAN",
+   "country": "ID",
+   "lei": "254900PLQ2RDXAKEZT67",
+   "name": "PT Bank SMBC Indonesia Tbk"
+  },
+  "TRSEIDJ1XXX": {
+   "address": "DBS Bank Tower 32nd Floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900YY2P0TIC394P65",
+   "name": "PT DBS Vickers Sekuritas Indonesia"
+  },
+  "TRSSIDJ1XXX": {
+   "address": "Artha Graha 18-19th floor",
+   "city": "Jakarta",
+   "country": "ID",
+   "lei": "254900XL7TAV3VN78240",
+   "name": "PT TRIMEGAH SEKURITAS INDONESIA Tbk."
+  },
+  "UKHEIDJ1XXX": {
+   "address": "UOB Plaza Thamrin Nine Lv 36",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "254900JNJQ4VYZ3SAA89",
+   "name": "PT Kay Hian Sekuritas"
+  },
+  "VESNIDJ2XXX": {
+   "address": "Deutsche Bank Building Lt. 18",
+   "city": "Jakarta Pusat",
+   "country": "ID",
+   "lei": "25490065XGJV695OQV71",
+   "name": "PT Verdhana Sekuritas Indonesia"
+  }
+ },
+ "country": "ID",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

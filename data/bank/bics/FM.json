@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "BOHIFMP1XXX": {
+   "address": "111 S King St",
+   "city": "Honolulu",
+   "country": "US",
+   "lei": "XJCRTTYJVBMA22IXL619",
+   "name": "Bank of Hawaii"
+  }
+ },
+ "country": "FM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

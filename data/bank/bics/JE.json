@@ -1,0 +1,644 @@
+{
+ "bics": {
+  "ACTWJESHXXX": {
+   "address": "ONE THE ESPLANADE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800WBOKEV18VYWR51",
+   "name": "ACCURO TRUST (JERSEY) LTD AS TRUSTEES OF THE KCANPAT TRUST"
+  },
+  "AFEEJESHXXX": {
+   "address": "VANTAGE HOUSE, THIRD FLOOR",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800DSKO9YRDOUWU96",
+   "name": "AFEX OFFSHORE LIMITED"
+  },
+  "ANILJESHTSY": {
+   "address": "2 TRITON SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "R83QYRLEMH4ZSHI0L097",
+   "name": "SANTANDER FINANCIAL SERVICES PLC"
+  },
+  "ANILJESHXXX": {
+   "address": "2 TRITON SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "R83QYRLEMH4ZSHI0L097",
+   "name": "SANTANDER FINANCIAL SERVICES PLC"
+  },
+  "ASHMJES1XXX": {
+   "address": "28 Esplanade",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "213800BHPTQXE7XZTU83",
+   "name": "ASHBURTON (JERSEY) LIMITED"
+  },
+  "BARCJES1022": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJES1023": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJES1026": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJES10S3": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJES10WJ": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BARCJESAXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BBMJJES2XXX": {
+   "address": "3RD FLOOR",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "2549005K3BDXG7E6N416",
+   "name": "BLOOMSBURY MONEY JERSEY LIMITED"
+  },
+  "BEDLJESHXXX": {
+   "address": "26 NEW STREET",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800499ZFMADCY7Q89",
+   "name": "OCORIAN LIMITED"
+  },
+  "BHIRJES1XXX": {
+   "address": "6TH FLOOR",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "5493002E7TNTNXY7TG04",
+   "name": "BREVAN HOWARD INVESTMENT PRODUCTS LIMITED"
+  },
+  "CFPEJES1XXX": {
+   "address": "FIFTH FLOOR, 37 ESPLANADE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "21380071OC6R1N8EPX06",
+   "name": "CFP ENERGY LIMITED"
+  },
+  "CHASJESXENQ": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHASJESXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIJESXEFX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITIJESXLPN": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITIJESXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CNIGJEH1XXX": {
+   "address": "2 BOND STREET",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "5493005PEHQ4G2TSFK84",
+   "name": "CONTRARIUS INVESTMENT MANAGEMENT LIMITED"
+  },
+  "EFGBJESHXXX": {
+   "address": "5TH FLOOR",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "2138003O6LNVBPNZPP60",
+   "name": "EFG PRIVATE BANK LIMITED, JERSEY BRANCH"
+  },
+  "FOSNJES1XXX": {
+   "address": "44 ESPLANADE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380034DOJHZ2T7BN13",
+   "name": "FORTEN ASSET MANAGEMENT LIMITED"
+  },
+  "FUSJJES1XXX": {
+   "address": "ORDNANCE HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "213800CPGWUNNOVIMK75",
+   "name": "SUMMIT FUND SERVICES JERSEY LIMITED"
+  },
+  "GLAJJES1XXX": {
+   "address": "2ND FLOOR",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "5493007QX2HNK8310373",
+   "name": "COINSHARES (JERSEY) LIMITED"
+  },
+  "GSFTJES1XXX": {
+   "address": "22 Grenville Street",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "549300KQWCT26VXWW684",
+   "name": "GOLDMAN SACHS FINANCE CORP INTERNATIONAL LTD"
+  },
+  "HAMBJESXXXX": {
+   "address": "ONE BANK STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "549300KR3CB1AXT4LT74",
+   "name": "UNION BANCAIRE PRIVEE (UK) LIMITED"
+  },
+  "HSAMJESHXXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LBFJJES1XXX": {
+   "address": "9 BROAD STREET",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800HWU1V2FUDJKU06",
+   "name": "LLOYDS INTERNATIONAL MANAGEMENT SERVICES (JERSEY) LIMITED"
+  },
+  "LOYDJE32XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJEH1XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJEJJXXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1001": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1002": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1003": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1004": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1005": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1006": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1007": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1008": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJES1009": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LOYDJESHXXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800MBWEIJDM5CU638",
+   "name": "LLOYDS BANK CORPORATE MARKETS PLC"
+  },
+  "LUMIJES1XXX": {
+   "address": "2 HILL STREET",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "5493006FPX2VGLX4G623",
+   "name": "BANK LEUMI (JERSEY) LIMITED"
+  },
+  "LYDAJES1XXX": {
+   "address": "PO BOX 197",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "W463RBJCCG6EN0SH0D70",
+   "name": "LYXOR/BLACK DIAMOND ARBITRAGE FUND LIMITED"
+  },
+  "MGTCJES1XXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "MIDLJEH104A": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJEH105A": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJEH106A": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJEH1XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJEJ1XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJES201G": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJES2XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJESH01A": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MIDLJESHXXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "MOIEJES1XXX": {
+   "address": "15 Esplanade",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "Z01USBBL6F1B8YY65Y44",
+   "name": "J.P. MORGAN INTERNATIONAL DERIVATIVES LTD."
+  },
+  "MTCSJESHXXX": {
+   "address": "28 Esplanade",
+   "city": "St Helier",
+   "country": "JE",
+   "lei": "2138003L16TYQQA1YN24",
+   "name": "JTC (Jersey) Limited"
+  },
+  "PASDJES1XXX": {
+   "address": "IFC 5",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800KFFNB48JLNWC19",
+   "name": "PALA ASSETS HOLDINGS LIMITED"
+  },
+  "PAVVJES1XXX": {
+   "address": "IFC 5",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "213800DV1EMZCVD53742",
+   "name": "PALA INVESTMENTS LIMITED"
+  },
+  "PEFOJESHXXX": {
+   "address": "FORUM 3, GRENVILLE STREET",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "2138004624W8CKCSJ177",
+   "name": "PETROFAC LIMITED"
+  },
+  "PEITJEJ2XXX": {
+   "address": "3RD FLOOR EAST",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "213800ZRZLK2WDBS1B37",
+   "name": "MORNINGSTAR WEALTH INTERNATIONAL LIMITED"
+  },
+  "PEITJES2XXX": {
+   "address": "3RD FLOOR EAST",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "213800ZRZLK2WDBS1B37",
+   "name": "MORNINGSTAR WEALTH INTERNATIONAL LIMITED"
+  },
+  "PERLJESHXXX": {
+   "address": "PO BOX 171",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "2138009CM5DCI2OQW132",
+   "name": "PERSHING (CHANNEL ISLANDS) LIMITED"
+  },
+  "PLSIJEJ1XXX": {
+   "address": "The View",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "2138004HYX8L6R78JV97",
+   "name": "PLATFORM SECURITIES INTERNATIONAL LIMITED"
+  },
+  "PLSNJEJ2XXX": {
+   "address": "The View",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "2138004HYX8L6R78JV97",
+   "name": "PLATFORM SECURITIES INTERNATIONAL LIMITED"
+  },
+  "PXISJESHXXX": {
+   "address": "CHARTER PLACE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800JAQKUZDEEDAS79",
+   "name": "PRAXISIFM TRUST LIMITED"
+  },
+  "QUITJES1XXX": {
+   "address": "3RD FLOOR, WINDWARD HOUSE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "2138006EK4WLNRQNJ364",
+   "name": "QUILTER CHEVIOT INTERNATIONAL LIMITED"
+  },
+  "RBOSJE41XXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJES1028": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJES1560": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJES1891": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJES1893": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJES1XXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJESHXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJESJXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RBOSJESXXXX": {
+   "address": "ROYAL BANK HOUSE",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "21380078CCZSEEIIKA41",
+   "name": "THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED"
+  },
+  "RFLCJESXXXX": {
+   "address": "31 ESPLANADE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800LISYCOUHWK7S47",
+   "name": "NEDBANK PRIVATE WEALTH"
+  },
+  "ROYCJESHXXX": {
+   "address": "GASPE HOUSE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "549300DI4WYFV640XM34",
+   "name": "ROYAL BANK OF CANADA (CHANNEL ISLANDS) LIMITED"
+  },
+  "SBICJESHXXX": {
+   "address": "STANDARD BANK HOUSE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "213800H3MQH718V43A59",
+   "name": "STANDARD BANK JERSEY LIMITED"
+  },
+  "SCBLJESHXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SDTSJESHXXX": {
+   "address": "FLOOR 4, LIBERATION HOUSE",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "549300J5T6BQEV7FBF42",
+   "name": "CORIENT DEALING AND TREASURY SERVICES (JERSEY) LIMITED"
+  },
+  "SGIMJES1XXX": {
+   "address": "PO BOX 78",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "5493004824NEPWMYXT49",
+   "name": "SG KLEINWORT HAMBROS (CI) LIMITED"
+  },
+  "SMIWJESHXXX": {
+   "address": "1 GRENVILLE STREET",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "213800H98CXW8UMB9D39",
+   "name": "EVELYN PARTNERS INTERNATIONAL LIMITED"
+  },
+  "SNLTJESHXXX": {
+   "address": "IFC 5",
+   "city": "ST. HELIER",
+   "country": "JE",
+   "lei": "2138003GCEENOS7F9B70",
+   "name": "APEX GROUP FIDUCIARY SERVICES LIMITED"
+  },
+  "SOFLJES1XXX": {
+   "address": "27 Hill Street",
+   "city": "St. Helier",
+   "country": "JE",
+   "lei": "254900ZYVQ1FL3LQKP90",
+   "name": "SODITIC FINANCIAL SERVICES LTD"
+  },
+  "TCMJJES2XXX": {
+   "address": "47",
+   "city": "St Helier",
+   "country": "JE",
+   "lei": "89450070IGVAYQP4L117",
+   "name": "Taula Capital Management (Jersey) Limited"
+  },
+  "TINRJES1XXX": {
+   "address": "22-24 SEALE STREET",
+   "city": "ST HELIER",
+   "country": "JE",
+   "lei": "549300WO86V3TP8VZX52",
+   "name": "TINTRADE LIMITED"
+  },
+  "UBPGJESXXXX": {
+   "address": "rue du Rhône 96-98",
+   "city": "Genève",
+   "country": "CH",
+   "lei": "IPLPO8C7P68Q5FFRI280",
+   "name": "UNION BANCAIRE PRIVEE, UBP SA"
+  },
+  "UBSWJEJBXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "549300WOIFUSNYH0FL22",
+   "name": "UBS Switzerland AG"
+  },
+  "UBSWJESHSCI": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UBSWJESHXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "XBIJJES1XXX": {
+   "address": "2ND FLOOR, 2 HILL STREET",
+   "city": "SAINT HELIER",
+   "country": "JE",
+   "lei": "549300XGLVZM5QOG2M52",
+   "name": "COINSHARES CAPITAL MARKETS (JERSEY) LIMITED"
+  }
+ },
+ "country": "JE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BRAZCGCGXXX": {
+   "address": "AVENUE AMILCAR CABRAL",
+   "city": "BRAZZAVILLE",
+   "country": "CG",
+   "lei": "549300PMQ1JXI1QR5649",
+   "name": "SOCIÉTÉ GÉNÉRALE CONGO"
+  },
+  "ECOCCGCGXXX": {
+   "address": "AVENUE DU CAMP CENTRE - VILLE",
+   "city": "Brazzzaville",
+   "country": "CG",
+   "lei": "254900UO606W4KFY4828",
+   "name": "ECOBANK CONGO S.A."
+  }
+ },
+ "country": "CG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

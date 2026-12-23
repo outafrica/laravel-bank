@@ -1,0 +1,588 @@
+{
+ "bics": {
+  "ACAOMXM1XXX": {
+   "address": "GUILLERMO GONZALEZ CAMARENA 1200",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300089R7PP6M16N81",
+   "name": "ACTINVER CASA DE BOLSA S.A DE C.V. GRUPO FINANCIERO ACTINVER"
+  },
+  "ACEPMXMMXXX": {
+   "address": "AV. INSURGENTES SUR 553",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "254900WDUDNSVE3QM765",
+   "name": "AFORE COPPEL S.A. DE C.V."
+  },
+  "ACIOMXMMXXX": {
+   "address": "GUILLERMO GONZALEZ CAMARENA 1200 PISO 10",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BLWI4LQJ08",
+   "name": "BANCO ACTINVER SA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO ACTINVER"
+  },
+  "ACVLMXMMXXX": {
+   "address": "Avenida Paseo De La Reforma 398",
+   "city": "Juarez",
+   "country": "MX",
+   "lei": "549300DU66GWKF0AZQ89",
+   "name": "CITI MEXICO CASA DE BOLSA, S.A. DE C.V., GRUPO FINANCIERO CITI MEXICO"
+  },
+  "AFIRMXMTXXX": {
+   "address": "AVE. JUAREZ 800 SUR PISO 9",
+   "city": "Monterrey",
+   "country": "MX",
+   "lei": "4469000001BI636I1557",
+   "name": "BANCA AFIRME SA"
+  },
+  "AFXBMXMRXXX": {
+   "address": "PASEO DE LA REFORMA 489",
+   "city": "CIUDAD DE MEXICO",
+   "country": "MX",
+   "lei": "549300UOVN71BXMSEL32",
+   "name": "AFORE XXI BANORTE SA DE CV"
+  },
+  "AUMXMXM1XXX": {
+   "address": "Boulevard Q5 No. 1",
+   "city": "San Jose Chiapa",
+   "country": "MX",
+   "lei": "5493001LIRZ9RO7Q4P56",
+   "name": "AUDI MEXICO SA DE CV"
+  },
+  "AUUAMXMMXXX": {
+   "address": "Paseo de la Reforma No. 222",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300NLQXERSJ2AGN81",
+   "name": "AFORE SURA SA DE CV"
+  },
+  "AZTKMXMMXXX": {
+   "address": "FFCC DE RIO FRIO 419 A10",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300180D5WNOPAQP68",
+   "name": "BANCO AZTECA SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BAOTMXM1XXX": {
+   "address": "PROLONGACION PASEO DE LA REFORMA 1230",
+   "city": "CIUDAD DE MEXICO",
+   "country": "MX",
+   "lei": "5493002C56S2RYRKJ580",
+   "name": "CASA DE BOLSA BANORTE, SOCIEDAD ANONIMA DE CAPITAL VARIABLE, GRUPO FINANCIERO BANORTE"
+  },
+  "BARCMXMMXXX": {
+   "address": "PASEO DE LA REFORMA 505",
+   "city": "COLONA CUAUHTÉMOC",
+   "country": "MX",
+   "lei": "549300TMH5W90U8OTT58",
+   "name": "BARCLAYS BANK MEXICO S.A. INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO BARCLAYS MEXICO"
+  },
+  "BBSEMXMXXXX": {
+   "address": "Av. Arq. Pedro Ramirez Vazquez 200-4",
+   "city": "Monterrey",
+   "country": "MX",
+   "lei": "549300X18Z5X1NCMDE76",
+   "name": "BANCO BASE, S.A., INSTITUCION DE BANCA MULTIPLE, GRUPO FINANCIERO BASE"
+  },
+  "BCMRMXMMXXX": {
+   "address": "PASEO DE LA REFORMA 510",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300WIWQK5Q9MCUN92",
+   "name": "BBVA MEXICO SA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO BBVA MEXICO"
+  },
+  "BDEMMXMMXXX": {
+   "address": "AVENIDA 5 DE MAYO 2",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "5493000PF3WCYN9ML549",
+   "name": "BANCO DE MEXICO"
+  },
+  "BIAFMXMTXXX": {
+   "address": "AVE. JUAREZ 800 SUR PISO 9",
+   "city": "Monterrey",
+   "country": "MX",
+   "lei": "4469000001BV19OYVQ77",
+   "name": "BANCO DE INVERSION AFIRME S.A. INSTITUCION DE BANCA MULTIPLE AFIRME GRUPO FINANCIERO"
+  },
+  "BIBPMXMMXXX": {
+   "address": "AVENIDA LAZARO CARDENAS 303 PISO 29",
+   "city": "San Pedro Garza García",
+   "country": "MX",
+   "lei": "4469000001BTVQ0NZM92",
+   "name": "BANCO BANCREA S.A. INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BIDSMXMMXXX": {
+   "address": "Boulevard. M. Avila Camacho No. 36-24",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "YH0V7ZHY352ITDGEYB83",
+   "name": "Braskem Idesa, S.A.P.I."
+  },
+  "BIMEMXMMXXX": {
+   "address": "AVENIDA PASEO DE LA REFORMA 347",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "549300ALY1LDVQGKWL18",
+   "name": "HSBC MÉXICO SA INSTITUCIÓN DE BANCA MÚLTIPLE GRUPO FINANCIERO HSBC"
+  },
+  "BIVLMXMMXXX": {
+   "address": "Manuel Avila Camacho 36, Piso 22, 01",
+   "city": "Mexico",
+   "country": "MX",
+   "lei": "984500C8D7KE6EA35784",
+   "name": "BOLSA INSTITUCIONAL DE VALORES SA DE CV"
+  },
+  "BJIOMXMLXXX": {
+   "address": "MANUEL J. CLOUTHIER 402",
+   "city": "León de los Aldama",
+   "country": "MX",
+   "lei": "4469000001BD95FFLY16",
+   "name": "BANCO DEL BAJIO SA"
+  },
+  "BKCHMXMXXXX": {
+   "address": "AV PASEO DE LA REFORMA 243, PISO 24",
+   "city": "CUAUHTEMOC",
+   "country": "MX",
+   "lei": "254900D11TSZOW6U1Y83",
+   "name": "BANK OF CHINA MEXICO, SOCIEDAD ANONIMA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BKOLMXMMXXX": {
+   "address": "AV DEL PARQUE OTE 1035",
+   "city": "Delicias",
+   "country": "MX",
+   "lei": "4469000001DLR4JDKK90",
+   "name": "BANKAOOL SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BMSXMXMMXXX": {
+   "address": "PROLG PASEO DE LA REFORMA NO 500",
+   "city": "MEXICO",
+   "country": "MX",
+   "lei": "SCRYQ25DTVRHYYMM6P89",
+   "name": "Banco Santander México S.A., Institución De Banca Múltiple, Grupo Financiero Santander México"
+  },
+  "BNCEMXMMXXX": {
+   "address": "PERIFERICO SUR 4333",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BL6VG3DH44",
+   "name": "BANCO NACIONAL DE COMERCIO EXTERIOR SNC"
+  },
+  "BNMXMXMMXXX": {
+   "address": "Isabel la Católica 44.",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "2SFFM4FUIE05S37WFU55",
+   "name": "BANCO NACIONAL DE MEXICO SA"
+  },
+  "BNPAMXMM2SS": {
+   "address": "Avenida Paseo de Las Palmas 340",
+   "city": "Ciudad de Mexico",
+   "country": "MX",
+   "lei": "254900MIFN5HHADBV135",
+   "name": "BNP PARIBAS MEXICO SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BNPAMXMMXXX": {
+   "address": "Avenida Paseo de Las Palmas 340",
+   "city": "Ciudad de Mexico",
+   "country": "MX",
+   "lei": "254900MIFN5HHADBV135",
+   "name": "BNP PARIBAS MEXICO SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BOFAMXMXXXX": {
+   "address": "Piso 22",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "HDUQYNW53X081TMBDI48",
+   "name": "BANK OF AMERICA MEXICO SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BOTKMXMXXXX": {
+   "address": "AVENIDA PASEO DE LA REFORMA 250 PISO 11 TORRE A",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "213800PRXJ7WA41AIN67",
+   "name": "MUFG BANK MEXICO SOCIEDAD ANONIMA INSTITUCION DE BANCA MULTIPLE FILIAL"
+  },
+  "BPAOMXM1XXX": {
+   "address": "Piso 23",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300NWLIYW5EWZ5B14",
+   "name": "BTG PACTUAL CASA DE BOLSA SA DE CV"
+  },
+  "BSABMXMMXXX": {
+   "address": "MIGUEL DE CERVANTES SAAVEDRA 193 PISO 15",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300R1UMENGYBJDQ03",
+   "name": "BANCO SABADELL S A INSTITUCION DE BANCA MULTIPLE"
+  },
+  "BSMXMXMMXXX": {
+   "address": "AVENIDA VASCO DE QUIROGA 3900 TORRE A PISO 20",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BLMDZKCP57",
+   "name": "BANCO S3 CACEIS MEXICO, S.A., INSTITUCION DE BANCA MULTIPLE"
+  },
+  "CBAKMXM1XXX": {
+   "address": "EMILIO CASTELAR 71 P. 1",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BMQNRDI377",
+   "name": "CASA DE BOLSA VE POR MAS SA DE CV GRUPO FINANCIERO VE POR MAS"
+  },
+  "CBFAMXM1XXX": {
+   "address": "AV AMERICAS 1545 PISO 18 Y 19",
+   "city": "Guadalajara",
+   "country": "MX",
+   "lei": "549300PD0IHUIB4I9X69",
+   "name": "CASA DE BOLSA FINAMEX S A B DE C V"
+  },
+  "CBMMMXMMXXX": {
+   "address": "Prolongacion Paseo de la Reforma 1000",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "254900G59U6IJQLWAV79",
+   "name": "Corporativo Bimbo SA de CV"
+  },
+  "CBOBMXM1XXX": {
+   "address": "AVENIDA PASEO DE LA REFORMA 510",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300HUQGP330HMFS40",
+   "name": "CASA DE BOLSA BBVA MEXICO SA DE CV GRUPO FINANCIERO BBVA MEXICO"
+  },
+  "CBOIMXM1XXX": {
+   "address": "AVENIDA LORENZO BOTURINI NO. 202",
+   "city": "CIUDAD DE MEXICO",
+   "country": "MX",
+   "lei": "5493001DQYQ5GT8RL036",
+   "name": "SCOTIA INVERLAT CASA DE BOLSA SA DE CV GRUPO FINANCIERO SCOTIABANK INVERLAT"
+  },
+  "CHASMXMXXXX": {
+   "address": "14th Floor, Paseo de las Palmas 405",
+   "city": "Colonia Lomas de Chapultepec",
+   "country": "MX",
+   "lei": "549300OA79DKM2EKBT58",
+   "name": "BANCO J P MORGAN SA INSTITUCION DE BANCA MULTIPLE J P MORGAN GRUPO FINANCIERO"
+  },
+  "CITIMXMMXXX": {
+   "address": "CALLE MORAS NUMERO 850, COLONIA ACACIAS, BENITO JUAREZ",
+   "city": "MEXICO",
+   "country": "MX",
+   "lei": "529900H31AYI6WA1J534",
+   "name": "BANCO CITI MÉXICO S.A. INSTITUCIÓN DE BANCA MÚLTIPLE, GRUPO FINANCIERO CITI MÉXICO"
+  },
+  "CTIBMXM1XXX": {
+   "address": "Piso 17",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "5493000YLXFX2EQDZF80",
+   "name": "Casa de Cambio Tiber S.A. de C.V."
+  },
+  "CXCXMXMTXXX": {
+   "address": "Avenida Constitucion 444",
+   "city": "Monterrey",
+   "country": "MX",
+   "lei": "549300RIG2CXWN6IV731",
+   "name": "CEMEX, S.A.B. DE C.V."
+  },
+  "DCAGMXMMXXX": {
+   "address": "Santa Fe 428 Torre 3 Piso 7, Cuajimalpa",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BRB4C9S895",
+   "name": "DAIMLER MEXICO SA DE CV"
+  },
+  "DEUTMXM2XXX": {
+   "address": "Pedregal No. 24, Torre Virreyes, Floor 20 (Col. Molino del Rey)",
+   "city": "México D.F.",
+   "country": "MX",
+   "lei": "529900G9Z4I79FGUE649",
+   "name": "Deutsche Securities, S.A. de C.V., Casa de Bolsa"
+  },
+  "FEMXMXMTXXX": {
+   "address": "General Anaya 601 Pte.",
+   "city": "Monterrey",
+   "country": "MX",
+   "lei": "549300A8MDWDJNMLV153",
+   "name": "FOMENTO ECONOMICO MEXICANO S A B DE C V"
+  },
+  "FRIPMXM1XXX": {
+   "address": "AVENIDA PROLONGACION ALFONSO REYES 2612",
+   "city": "MONTERREY",
+   "country": "MX",
+   "lei": "2138001XORMFD3NPVT36",
+   "name": "FITCH MEXICO SA DE CV"
+  },
+  "GBMSMXMXXXX": {
+   "address": "Av. Javier Barros Sierra 540 Torre 2 Piso 9 Oficina 901",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300NV1Y88Z56VSC97",
+   "name": "GRUPO BURSATIL MEXICANO, S.A. DE C.V. CASA DE BOLSA"
+  },
+  "GKUOMXMMXXX": {
+   "address": "Piso 31",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300WIYIAVCFZI6Z04",
+   "name": "KUO SAB DE CV GROUP"
+  },
+  "GSGCMXM1XXX": {
+   "address": "Prado Sur 250 Piso 1",
+   "city": "Ciudad de Mexico",
+   "country": "MX",
+   "lei": "54930090WAOK86CFFU95",
+   "name": "GOLDMAN SACHS GLOBAL COMMODITIES, MEXICO, S. DE R.L. DE C.V."
+  },
+  "GSMSMXM1XXX": {
+   "address": "Piso 1 Lomas de Chapultepec IV Seccion",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300N4N8Z6E2PYR089",
+   "name": "GOLDMAN SACHS MEXICO, CASA DE BOLSA SA DE CV"
+  },
+  "HSBCMXMMXXX": {
+   "address": "PASEO DE LA REFORMA 347",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "213800APBQ4LDMURMV76",
+   "name": "HSBC CASA DE BOLSA SA DE CV GRUPO FINANCIERO HSBC"
+  },
+  "ICABMXMMXXX": {
+   "address": "LAGO ZURICH 219 PISO 3",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300VQPBNVKWTN8091",
+   "name": "KAPITAL MEXICO CASA DE BOLSA, S.A. DE C.V, KAPITAL MEXICO GRUPO FINANCIERO"
+  },
+  "INBUMXMMXXX": {
+   "address": "PASEO DE LAS PALMAS 750",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "9598007PWYZP4GP23S45",
+   "name": "BANCO INBURSA S A INSTITUCIÓN DE BANCA MÚLTIPLE GRUPO FINANCIERO INBURSA"
+  },
+  "INDEMXMMXXX": {
+   "address": "AVENIDA (AV.) P DE LA REFORMA 255 PISO 3 CUAUHTEMOC",
+   "city": "CIUDAD DE MÉXICO",
+   "country": "MX",
+   "lei": "529900LXYUUH8THE2P87",
+   "name": "S.D. INDEVAL INSTITUCIÓN PARA EL DEPOSITO DE VALORES SA DE CV"
+  },
+  "INTEMXMMXXX": {
+   "address": "LAGO ZURICH 219 PISO 3",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "549300SHR0URTIFB5Z32",
+   "name": "INTERCAM BANCO S.A., INSTITUCION DE BANCA MULTIPLE, INTERCAM GRUPO FINANCIERO"
+  },
+  "INXXMXMMXXX": {
+   "address": "BLVD MANUEL AVILA CAMACHO 40 PISO 9",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BCNG57T785",
+   "name": "BANCO INVEX SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "IVSBMXM1XXX": {
+   "address": "PASEO DE LAS PALMAS 736",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BMZDOZ6863",
+   "name": "INVERSORA BURSATIL SA DE CV CASA DE BOLSA GRUPO FINANCIERO INBURSA"
+  },
+  "MBCOMXMMXXX": {
+   "address": "AVENIDA LORENZO BOTURINI",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "549300T60BY4RTBQCL56",
+   "name": "SCOTIABANK INVERLAT, S.A., INSTITUCION DE BANCA MULTIPLE, GRUPO FINANCIERO SCOTIABANK INVERLAT"
+  },
+  "MENOMXMTXXX": {
+   "address": "REVOLUCION",
+   "city": "MONTERREY",
+   "country": "MX",
+   "lei": "549300QTVYRPFHS0J362",
+   "name": "BANCO MERCANTIL DEL NORTE SA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO BANORTE"
+  },
+  "MHBMMXMMXXX": {
+   "address": "AVENIDA PASEO DE LA REFORMA 342 PISO 10",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BJ30Z4YI41",
+   "name": "MIZUHO BANK MEXICO SA INSTITUCION DE BANCA MULTIPLE"
+  },
+  "MIFEMXMMXXX": {
+   "address": "AVENIDA PRESIDENTE MASARYK 214 PISO 2",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BGCAL5BC62",
+   "name": "BANCA MIFEL SA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO MIFEL"
+  },
+  "MIMMMXMXXXX": {
+   "address": "MONTES URALES 350",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "5493009N12FP681FLO96",
+   "name": "BANCO MULTIVA SOCIEDAD ANONIMA INSTITUCION DE BANCA MULTIPLE GRUPO FINANCIERO MULTIVA"
+  },
+  "MLMXMXMMXXX": {
+   "address": "Pedregal 24",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "SKAWBH4Z0RECR2N34P32",
+   "name": "MERRILL LYNCH MEXICO SA DE CV CASA DE BOLSA"
+  },
+  "MLVLMXM1XXX": {
+   "address": "MONTES URALES 350",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001C2RUJA9J20",
+   "name": "CASA DE BOLSA MULTIVA SA DE CV GRUPO FINANCIERO MULTIVA"
+  },
+  "MOMXMXM1XXX": {
+   "address": "Aveienda Paseo de las Palmas No. 405 - 502",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300HN4MS4YAV3YF72",
+   "name": "Moody’s Local MX S.A. de C.V.I. Calificadora de Valores"
+  },
+  "MONXMXMMXXX": {
+   "address": "AVENIDA PASEO DE LA REFORMA, AVENIDA (AV.)",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "549300T8MOVNV08XF242",
+   "name": "BANCO MONEX S.A. INSTITUCION DE BANCA MULTIPLE, MONEX GRUPO FINANCIERO"
+  },
+  "MSMCMXMMXXX": {
+   "address": "Avenida Paseo De Los Tamarindos No. 90",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "FHYNAGT8UJJJOGL0BI58",
+   "name": "MORGAN STANLEY MEXICO, CASA DE BOLSA SA DE CV"
+  },
+  "MTASMXMTXXX": {
+   "address": "Carretera Miguel Aleman Km. 16",
+   "city": "Apodaca",
+   "country": "MX",
+   "lei": "549300F2FONGJR575V67",
+   "name": "METALSA SAPI DE CV"
+  },
+  "NFSAMXMMXXX": {
+   "address": "8th Floor, Torre IV, Avenida Insurgentes Sur 1971",
+   "city": "Mexico city",
+   "country": "MX",
+   "lei": "549300T46KUP3OWN3O73",
+   "name": "NACIONAL FINANCIERA SNC"
+  },
+  "NIKEMXM1XXX": {
+   "address": "Ontario 1107",
+   "city": "Guadalajara",
+   "country": "MX",
+   "lei": "549300CRTC7W0TDTWX06",
+   "name": "NIKE DE MEXICO S DE RL DE CV"
+  },
+  "PAPGMXMMXXX": {
+   "address": "CALZADA DEL VALLE 112",
+   "city": "San Pedro Garza García",
+   "country": "MX",
+   "lei": "4469000001CM6KZWXJ61",
+   "name": "PRINCIPAL AFORE S.A. DE C.V."
+  },
+  "PLTAMXM2XXX": {
+   "address": "MARIANO ESCOBEDO 476 COL ANZURES PISO 1",
+   "city": "MIGUEL HIDALGO",
+   "country": "MX",
+   "lei": "9845009PA41B5EJ8DC26",
+   "name": "BANCO PLATA S.A., INSTITUCION DE BANCA MULTIPLE"
+  },
+  "PUCBMXM1XXX": {
+   "address": "AV. FC DE RIO FRIO, 419 INT B16, CUCHILLA DEL MORAL 1",
+   "city": "MEXICO CITY",
+   "country": "MX",
+   "lei": "98450082650D46CC3887",
+   "name": "PUNTO CASA DE BOLSA SA DE CV"
+  },
+  "RAMXMXM1XXX": {
+   "address": "Guillermo Gonzalez Camarena 1200 Floor 10",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "549300IFL3XJKTRHZ480",
+   "name": "HR RATINGS DE MEXICO SA DE CV"
+  },
+  "REVOMXM2XXX": {
+   "address": "VARSOVIA 36 PISO 6 OFICINA 603-W",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001DLLEVX7C37",
+   "name": "REVOLUT BANK, SOCIEDAD ANONIMA, INSTITUCION DE BANCA MULTIPLE"
+  },
+  "RGIOMXMTXXX": {
+   "address": "AVENIDA PEDRO RAMIREZ VAZQUEZ",
+   "city": "SAN PEDRO GARZA GARCIA",
+   "country": "MX",
+   "lei": "54930088R4YQVV0P9F21",
+   "name": "Banco Regional SA Institución de Banca Múltiple Banregio Grupo Financiero"
+  },
+  "SNABMXM1XXX": {
+   "address": "Avenida Adolfo Lopez Mateos Norte 391",
+   "city": "Guadalajara",
+   "country": "MX",
+   "lei": "549300DPLZKV9AMND314",
+   "name": "BANSI SA"
+  },
+  "UFIAMXMMXXX": {
+   "address": "AVENIDA PRESIDENTE MASARYK 111 5",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "5493007GRMPGDJG93Z17",
+   "name": "UNIFIN FINANCIERA SAB DE CV"
+  },
+  "VACLMXM1XXX": {
+   "address": "MARIANO ESCOBEDO 595",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "2549000H0WG6XTA5IV30",
+   "name": "TRF CASA DE BOLSA SA DE CV"
+  },
+  "VFMXMXM1XXX": {
+   "address": "AV AMERICAS 1545 PISO 18 Y 19",
+   "city": "Guadalajara",
+   "country": "MX",
+   "lei": "549300PD0IHUIB4I9X69",
+   "name": "CASA DE BOLSA FINAMEX S A B DE C V"
+  },
+  "VMXSMXM1XXX": {
+   "address": "CALZADA LEGARIA 549 TORRE 2 PISO 7",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "4469000001BI51XS0L85",
+   "name": "VALORES MEXICANOS CASA DE BOLSA SA DE CV"
+  },
+  "VWAGMXMMXXX": {
+   "address": "Autopista Mexico-Puebla KM116",
+   "city": "Cuautlancingo",
+   "country": "MX",
+   "lei": "5493005PNZ5EWLO94074",
+   "name": "VOLKSWAGEN DE MEXICO SA DE CV"
+  },
+  "XEMDMXM1XXX": {
+   "address": "Avenida Paseo De La Reforma",
+   "city": "Mexico City",
+   "country": "MX",
+   "lei": "5493003M56ZNEEL5EQ10",
+   "name": "MEXDER, MERCADO MEXICANO DE DERIVADOS SA DE CV"
+  },
+  "XMEXMXMMXXX": {
+   "address": "Paseo de la Reforma 255",
+   "city": "Ciudad de México",
+   "country": "MX",
+   "lei": "894500CS2D6RLGW61A19",
+   "name": "Bolsa Mexicana de Valores S.A.B. de C.V."
+  }
+ },
+ "country": "MX",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

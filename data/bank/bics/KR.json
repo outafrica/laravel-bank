@@ -1,0 +1,1197 @@
+{
+ "bics": {
+  "ABOCKRSEXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ANZBKRSXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "APIMKR22XXX": {
+   "address": "경기도 성남시 분당구 판교역로192번길 14 (삼평동)",
+   "city": "Seongnam",
+   "country": "KR",
+   "lei": "988400LNV2HDRKV1CX25",
+   "name": "에셋플러스자산운용주식회사"
+  },
+  "ASGTKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884008CWUPRJHIDDT21",
+   "name": "주식회사 더블유자산운용"
+  },
+  "ASNMKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400TIJQ7OXV27CO29",
+   "name": "브이아이자산운용(주)"
+  },
+  "BATSKR21XXX": {
+   "address": "141, GONGDAN1-RO, SANAM-MYUN",
+   "city": "SACHEON",
+   "country": "KR",
+   "lei": "213800FGCC5R3KOEJ353",
+   "name": "브리티쉬아메리칸토바코코라아제조주식회사"
+  },
+  "BATSKR31XXX": {
+   "address": "MIREA ASSET CENTER1 WEST TOWER",
+   "city": "SEOUL",
+   "country": "KR",
+   "lei": "2138008TNTD8XDWP4Y26",
+   "name": "로스만스파이브스트비브이 (영업소)"
+  },
+  "BKCHKRSEXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BNKSKR22XXX": {
+   "address": "부산광역시 부산진구 새싹로 1 (부전동)",
+   "city": "Busan Metropolitan City",
+   "country": "KR",
+   "lei": "9884003BDN8IHOGQD988",
+   "name": "주식회사 비엔케이투자증권"
+  },
+  "BNPAKRS2XXX": {
+   "address": "25FLOOR, STATE TOWER NAMSAN",
+   "city": "SEOUL",
+   "country": "KR",
+   "lei": "213800O95EHO85XS2U17",
+   "name": "비엔피파리바증권주식회사"
+  },
+  "BNPAKRSEXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOFAKR2XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOKRKRSEXXX": {
+   "address": "중구 남대문로 39",
+   "city": "서울",
+   "country": "KR",
+   "lei": "RVHOHKPBCJ2GSJ37YH94",
+   "name": "한국은행"
+  },
+  "BOOSKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로6길 17 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400L9OXZRT6KP2E12",
+   "name": "부국증권(주)"
+  },
+  "BOTKKRSXXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BRIUKRS1XXX": {
+   "address": "경기도 성남시 분당구 판교역로 166(백현동)",
+   "city": "Gyeonggi-do",
+   "country": "KR",
+   "lei": "988400DGSKKAL7QI7830",
+   "name": "주식회사 카카오페이증권"
+  },
+  "BRNAKRS1XXX": {
+   "address": "서울특별시 영등포구 여의나루로 60 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400IHZEWTN9N0WY45",
+   "name": "다올투자증권"
+  },
+  "BSKLKRS1XXX": {
+   "address": "우정국로 26, 에이동(공평동, 센트로폴리스)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "ELIVI87TQRWDXCF1XT74",
+   "name": "맥쿼리증권 주식회사"
+  },
+  "CEMMKRSEXXX": {
+   "address": "서울특별시 영등포구 여의대로 128 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400IES4EIG7O06940",
+   "name": "(주) 엘지화학"
+  },
+  "CHASKRSEXXX": {
+   "address": "LEVEL 12, TOWER 2, THE QUAYSIDE 77 HOI BUN ROAD, KWUN TONG, KLN",
+   "city": "HONG KONG",
+   "country": "HK",
+   "lei": "549300PH8W6E9DMTQ364",
+   "name": "J.P. MORGAN SECURITIES (FAR EAST) LIMITED"
+  },
+  "CHASKRSXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIKRSXWLS": {
+   "address": "새문안로50(신문로2가, 한국씨티은행 본점)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "745P3MMS7E8CUVXDRJ82",
+   "name": "주식회사 한국씨티은행"
+  },
+  "CITIKRSXXXX": {
+   "address": "새문안로50(신문로2가, 한국씨티은행 본점)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "745P3MMS7E8CUVXDRJ82",
+   "name": "주식회사 한국씨티은행"
+  },
+  "CJCCKRSSXXX": {
+   "address": "서울특별시 중구 동호로 330 (쌍림동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884008938PK154I3A92",
+   "name": "씨제이제일제당(주)"
+  },
+  "CLSAKRS1XXX": {
+   "address": "30TH FLOOR, ONE IFC",
+   "city": "SEOUL",
+   "country": "KR",
+   "lei": "213800B1PHY5T6364353",
+   "name": "씨틱코리아증권 주식회사"
+  },
+  "COMMKRSEXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "CRLYKRSEXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "CRUVKRS1XXX": {
+   "address": "15TH FLOOR",
+   "city": "JUNG-GU",
+   "country": "KR",
+   "lei": "549300L5L2B7LJ7VK287",
+   "name": "CORVUS CO., LTD."
+  },
+  "CSAKKRS2XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400WRFB76BCL1CF93",
+   "name": "셀레니언자산운용 주식회사"
+  },
+  "CSKRKRS1XXX": {
+   "address": "15TH FLOOR",
+   "city": "JONGNO-GU",
+   "country": "KR",
+   "lei": "5493002AJT27XQ94VI22",
+   "name": "씨지에스 인터내셔널증권 홍콩 한국지점"
+  },
+  "CZNBKRSEXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 26 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300XXMOJSIW8P4769",
+   "name": "(주) 국민은행"
+  },
+  "DAEBKR22XXX": {
+   "address": "대구광역시 수성구 달구벌대로 2310 (수성동2가)",
+   "city": "Daegu Metropolitan City",
+   "country": "KR",
+   "lei": "9884007K3OQBSO71FR40",
+   "name": "주식회사 아이엠뱅크"
+  },
+  "DAMSKRS1XXX": {
+   "address": "서울특별시 중구 삼일대로 343",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400T354OS9KEUI974",
+   "name": "대신자산운용 (주)"
+  },
+  "DBMNKRS2XXX": {
+   "address": "서울특별시 영등포구 여의대로 24 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400A4IF6CUX39VR74",
+   "name": "디비자산운용 주식회사"
+  },
+  "DBSSKRSEXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DEUTKRSEXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DSALKRS1XXX": {
+   "address": "41 Cheonggyecheon-ro Jongro-ku Young-Poong Building 17/F",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "529900J0N5FYROZOL786",
+   "name": "도이치증권(주)"
+  },
+  "DSCCKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400ELY3V7JJ4IMZ89",
+   "name": "다이와증권캐피탈마켓코리아 주식회사"
+  },
+  "DSEUKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 32 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400AGT3JXQYVF5146",
+   "name": "디비증권(주)"
+  },
+  "DSSCKRS3XXX": {
+   "address": "서울특별시 중구 삼일대로 343 (저동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300A0MNIZNJBONO78",
+   "name": "대신증권(주)"
+  },
+  "EASMKRS2XXX": {
+   "address": "서울특별시 영등포구 국제금융로 39 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400JDQ0WGIZL7RZ16",
+   "name": "유진자산운용(주)"
+  },
+  "ETSIKRS1XXX": {
+   "address": "서울시 영등포구 여의나루로 60",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300NDCSLSCUI14L89",
+   "name": "엘에스증권(주)"
+  },
+  "EVERKRSEXXX": {
+   "address": "西城区太平桥大街25号、甲25号中国光大中心",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "549300U6PKQ4H1P34E17",
+   "name": "中国光大银行股份有限公司"
+  },
+  "EXIKKRSEXXX": {
+   "address": "서울특별시 영등포구 은행로 38 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300APVP4R32PI3Y06",
+   "name": "한국수출입은행"
+  },
+  "FIHBKRS2XXX": {
+   "address": "서울특별시 강남구 테헤란로 207 (역삼동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884003QI97V522SG241",
+   "name": "주식회사 유핀테크허브"
+  },
+  "GCLFKR22XXX": {
+   "address": "175 Art center-daero, 12F",
+   "city": "Incheon",
+   "country": "KR",
+   "lei": "254900P2NP6UHWVRVX59",
+   "name": "GREEN CLIMATE FUND"
+  },
+  "GSALKRSEXXX": {
+   "address": "CORPORATION TRUST CENTER 1209 ORANGE ST",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "549300NIUPNUFRZ8LJ52",
+   "name": "GOLDMAN SACHS (ASIA) L.L.C."
+  },
+  "HAATKRS2XXX": {
+   "address": "영등포구 63로 50 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884006CMDI1H9SN2072",
+   "name": "한화자산운용 주식회사"
+  },
+  "HAFVKRS3XXX": {
+   "address": "서울특별시 영등포구 의사당대로 82 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300EYQ6V322IGFP59",
+   "name": "하나증권(주)"
+  },
+  "HEANKRS2XXX": {
+   "address": "서울특별시 종로구 새문안로 68 (신문로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KJ8W8L5SJ29X98",
+   "name": "흥국자산운용(주)"
+  },
+  "HEGCKRSEXXX": {
+   "address": "서울특별시 종로구 율곡로 75 (계동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400CEQG9N710HN313",
+   "name": "현대건설(주)"
+  },
+  "HEKOKRS1XXX": {
+   "address": "국제금융로8길 31, 14층(여의도동, 에스케이증권빌딩)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "5493006FDRQEXC0ZBN68",
+   "name": "한국휴렛팩커드 유한회사"
+  },
+  "HESTKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로2길 32(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400TV7PA9U9PUTQ56",
+   "name": "흥국증권 주식회사"
+  },
+  "HGLOKRSEXXX": {
+   "address": "서울특별시 성동구 왕십리로 83-21",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400U6RDXNJ5ZRN304",
+   "name": "현대글로비스 주식회사"
+  },
+  "HNWSKRSSXXX": {
+   "address": "서울특별시 영등포구 여의대로 56",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KXJ03CDTKDV406",
+   "name": "한화투자증권 주식회사"
+  },
+  "HSBCKRSEXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSECKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로6길 7 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400YSNC2GPYHOYM09",
+   "name": "한양증권(주)"
+  },
+  "HVBKKRSECUS": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HVBKKRSEXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HWLIKRSEXXX": {
+   "address": "서울특별시 영등포구 63로 50 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400ZKCI3R9DQHR320",
+   "name": "한화생명보험 (주)"
+  },
+  "HYAMKRS1XXX": {
+   "address": "서울특별시 영등포구 여의대로24 (여의도동, 전국경제인연합회)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400EPSI5KXNVPID11",
+   "name": "현대자산운용 주식회사"
+  },
+  "HYECKRSEXXX": {
+   "address": "서울특별시 종로구 율곡로 75 (계동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884000FA36R0MQ6BS39",
+   "name": "현대엔지니어링(주)"
+  },
+  "HYMOKRSEXXX": {
+   "address": "서울특별시 강남구 테헤란로 203, 서울인터내셔널타워 (역삼동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400HJA9E0ZVDHRS65",
+   "name": "현대모비스(주)"
+  },
+  "HYSEKRSEXXX": {
+   "address": "서울특별시 영등포구 여의나루로 50 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300Q7SEZ32KPGBL06",
+   "name": "케이비증권 주식회사"
+  },
+  "HYUNKRS2XXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 16 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400XRZR2TLX3GLG53",
+   "name": "현대인베스트먼트자산운용(주)"
+  },
+  "IBKMKRS2XXX": {
+   "address": "서울특별시 영등포구 은행로 30 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400F25DEHZ2XONM95",
+   "name": "아이비케이자산운용 주식회사"
+  },
+  "IBKOKRSEXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "IBKSKRSEXXX": {
+   "address": "서울특별시 영등포구 국제금융로6길",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400YGTKWY5K5CP805",
+   "name": "아이비케이투자증권 주식회사"
+  },
+  "ICBKKRSEXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "IGAAKRS2XXX": {
+   "address": "서울특별시 영등포구 여의공원로 115",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884003EXVX59QZ8G195",
+   "name": "이지스자산운용 주식회사"
+  },
+  "INGBKRSEXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IOCOKRSEXXX": {
+   "address": "서울특별시 종로구 종로 26 (서린동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400PXP70BWVSJVF07",
+   "name": "SK이노베이션 주식회사"
+  },
+  "IRVTKRSXXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "IVCEKRS2XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400I0G9CMEALRXU49",
+   "name": "디에스투자증권(주)"
+  },
+  "JEONKRSEXXX": {
+   "address": "전라북도 전주시 덕진구 백제대로 566 (금암동)",
+   "city": "Jeonju-si",
+   "country": "KR",
+   "lei": "988400Q859G2UG51UX20",
+   "name": "(주)전북은행"
+  },
+  "KAIGKRS1XXX": {
+   "address": "서울특별시 종로구 종로 1 (종로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400SR8XGNC82K2Y53",
+   "name": "교보자산운용(주)"
+  },
+  "KAKOKR22XXX": {
+   "address": "경기도 성남시 분당구 분당내곡로 131 (백현동)",
+   "city": "Gyeonggi-do",
+   "country": "KR",
+   "lei": "988400VAVCFSK6VF9Q87",
+   "name": "주식회사 카카오뱅크"
+  },
+  "KBAMKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884004XGHBLMVZ1XS10",
+   "name": "케이비자산운용 주식회사"
+  },
+  "KBSSKRS1XXX": {
+   "address": "새문안로50, 15층 (신문로2가, 씨티뱅크센터)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "DYDGRK7GSRNXQ5UFWV53",
+   "name": "씨티그룹글로벌마켓증권 주식회사"
+  },
+  "KCGCKRSEXXX": {
+   "address": "서울특별시 강남구 언주로 711 (논현동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400662OOI21B0TO06",
+   "name": "건설공제조합"
+  },
+  "KFBCKRSEXXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400WORE06JMSEKC47",
+   "name": "메리츠증권 주식회사"
+  },
+  "KFTCKRS1XXX": {
+   "address": "서울특별시 강남구",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "98840020G1SNQHQVFV92",
+   "name": "사단법인 금융결제원"
+  },
+  "KGACKR22XXX": {
+   "address": "대구광역시 동구 첨단로 120",
+   "city": "Daegu Metropolitan City",
+   "country": "KR",
+   "lei": "988400TFZILHBD5M3R71",
+   "name": "한국가스공사"
+  },
+  "KISEKRSEXXX": {
+   "address": "서울특별시 영등포구 의사당대로 88 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300R8VJDW3X6CD250",
+   "name": "한국투자증권 주식회사"
+  },
+  "KIWCKRSEXXX": {
+   "address": "서울특별시 영등포구 의사당대로 96 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400O27CNGJA2QWJ18",
+   "name": "키움증권(주)"
+  },
+  "KIWMKRS2XXX": {
+   "address": "서울특별시 영등포구 의사당대로 96 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KT463JESBH1R48",
+   "name": "키움투자자산운용(주)"
+  },
+  "KODBKRSEXXX": {
+   "address": "서울특별시 영등포구 은행로 14 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300ML2LNRZUCS7149",
+   "name": "한국산업은행"
+  },
+  "KOEXKRSEXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KOICKRSEXXX": {
+   "address": "15, 17, 18, 19F",
+   "city": "JUNG-GU",
+   "country": "KR",
+   "lei": "3R3ONDQY8DVH8ZQMP532",
+   "name": "한국투자공사"
+  },
+  "KOPOKRS1XXX": {
+   "address": "세종특별자치시 도움5로 19 (어진동)",
+   "city": "Sejong Special Autonomous City",
+   "country": "KR",
+   "lei": "988400G2OSO7PF901308",
+   "name": "우정사업본부"
+  },
+  "KOSFKRSKXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400YQ1HB57UBCGL88",
+   "name": "한국증권금융(주)"
+  },
+  "KSDCKRSEXXX": {
+   "address": "부산광역시 남구 문현금융로 40 (문현동)",
+   "city": "Busan Metropolitan City",
+   "country": "KR",
+   "lei": "9884008RRMX1X5HV6625",
+   "name": "한국예탁결제원"
+  },
+  "KSGIKRSEXXX": {
+   "address": "서울특별시 종로구 김상옥로 29 (연지동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400VEX1D4FMHJ8002",
+   "name": "서울보증보험(주)"
+  },
+  "KTAMKRS1XXX": {
+   "address": "서울특별시 영등포구 여의나루로 60 (여의도동, 여의도우체국)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400XVFBKLEN3H6407",
+   "name": "다올 자산운용 주식회사"
+  },
+  "KTASKRS1XXX": {
+   "address": "15TH FLOOR",
+   "city": "JUNG-GU",
+   "country": "KR",
+   "lei": "549300ZDTX9TQMBREN18",
+   "name": "KOH THIRD ASSET SECURITIZATION SPECIALTY COMPANY"
+  },
+  "KTGCKRSEXXX": {
+   "address": "대전광역시 대덕구 벚꽃길 71 (평촌동, KT&G)",
+   "city": "Daejeon Metropolitan City",
+   "country": "KR",
+   "lei": "988400ZJV6ISYBLQX875",
+   "name": "주식회사 케이티앤지"
+  },
+  "KWABKRSEXXX": {
+   "address": "광주광역시 동구 제봉로 225 (대인동)",
+   "city": "Gwangju Metropolitan City",
+   "country": "KR",
+   "lei": "9884003ZDFKPSMHI6K41",
+   "name": "(주)광주은행"
+  },
+  "KYBOKRSEXXX": {
+   "address": "서울특별시 종로구 종로 1 (종로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400Y298KYBHWRBS28",
+   "name": "교보생명보험 (주)"
+  },
+  "KYNAKR22XXX": {
+   "address": "642, 3 . 15-DAREO",
+   "city": "CHANG-WON-SI",
+   "country": "KR",
+   "lei": "213800PL9UJMEOI4DN65",
+   "name": "경남 은행"
+  },
+  "KYOBKRS1XXX": {
+   "address": "서울특별시 영등포구 의사당대로 97 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300NMJPJ4Z5SPCZ73",
+   "name": "교보증권㈜"
+  },
+  "LGDTKRSEXXX": {
+   "address": "서울특별시 영등포구 여의대로 128 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400P37K91W0SABO95",
+   "name": "엘지디스플레이 주식회사"
+  },
+  "LGETKRSEXXX": {
+   "address": "서울특별시 영등포구 여의대로 128 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RMQFTGZIOG0609",
+   "name": "LG전자(주)"
+  },
+  "LISCKRS1XXX": {
+   "address": "서울특별시 영등포구 여의대로 108 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RJMAA73U397325",
+   "name": "리딩투자증권(주)"
+  },
+  "LNNOKRSEXXX": {
+   "address": "서울특별시 강서구 마곡중앙10로 30 (마곡동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KTHH2LMUX7EB48",
+   "name": "엘지이노텍 주식회사"
+  },
+  "LOYDKRS1XXX": {
+   "address": "25 GRESHAM STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "H7FNTJ4851HG0EXQ1Z70",
+   "name": "LLOYDS BANK PLC"
+  },
+  "LTCHKRSEXXX": {
+   "address": "서울특별시 송파구 올림픽로 300 (신천동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400TPNFJZDPI94Y56",
+   "name": "롯데케미칼주식회사"
+  },
+  "MAONKRS1XXX": {
+   "address": "서울특별시 종로구 종로 33 (청진동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400XS10PE37QW6R37",
+   "name": "미래에셋자산운용 (주)"
+  },
+  "MBTCKRSEXXX": {
+   "address": "GT TOWER INTERNATIONAL, 6813 AYALA AVE.",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "549300SQYI82RVWFN715",
+   "name": "METROPOLITAN BANK & TRUST COMPANY"
+  },
+  "MCRAKR2KXXX": {
+   "address": "경기도 평택시 포승읍 하만호길 32",
+   "city": "Pyeongtaek-si",
+   "country": "KR",
+   "lei": "988400P5GM9DGVVOJQ79",
+   "name": "에이치엘만도 주식회사"
+  },
+  "MEEMKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400PHWH9YL15DSD57",
+   "name": "케이씨지아이자산운용 주식회사"
+  },
+  "MHCBKRSEXXX": {
+   "address": "136, Sejong-daero, Jung-gu, Seoul",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400JA8GW5JM9DFW54",
+   "name": "주식회사 미즈호은행"
+  },
+  "MIAEKRSEXXX": {
+   "address": "서울특별시 중구 을지로 5길 26",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "98840072S6T63E2V1291",
+   "name": "미래에셋증권 주식회사"
+  },
+  "MLCOKRS1XXX": {
+   "address": "C/O THE CORPORATION TRUST COMPANY",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "9DJT3UXIJIZJI4WXO774",
+   "name": "BANK OF AMERICA CORPORATION"
+  },
+  "MLKRKRS1XXX": {
+   "address": "2 King Edward Street",
+   "city": "London",
+   "country": "GB",
+   "lei": "GGDZP1UYGU9STUHRDP48",
+   "name": "MERRILL LYNCH INTERNATIONAL"
+  },
+  "MNNNKRS2XXX": {
+   "address": "서울특별시 강남구 선릉로111길 32 (논현동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400TQBSBIY8BALO31",
+   "name": "주식회사 모인"
+  },
+  "MSBKKRSEXXX": {
+   "address": "25 Cabot Square",
+   "city": "London",
+   "country": "GB",
+   "lei": "Z06S12H6N9QRJ8HHN626",
+   "name": "MORGAN STANLEY BANK INTERNATIONAL LIMITED"
+  },
+  "MSKRKRSXXXX": {
+   "address": "Legal Department",
+   "city": "London",
+   "country": "GB",
+   "lei": "4PQUHN3JPFGFNF3BB653",
+   "name": "MORGAN STANLEY & CO. INTERNATIONAL PLC"
+  },
+  "MSNYKRS1XXX": {
+   "address": "C/O THE CORPORATION TRUST COMPANY",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "9R7GPTSO7KV3UQJZQ078",
+   "name": "MORGAN STANLEY & CO. LLC"
+  },
+  "NACEKRS1XXX": {
+   "address": "서울특별시 중구 새문안로 16 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300G4NQWALE3GBW70",
+   "name": "농업협동조합중앙회"
+  },
+  "NACFKRSEXXX": {
+   "address": "서울특별시 중구 통일로 120 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GSDJCW3LKJBD20",
+   "name": "농협은행 주식회사"
+  },
+  "NBPAKRSIXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NFFCKRSEXXX": {
+   "address": "서울특별시 송파구 오금로 62 (신천동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884007XHIYD533HQV15",
+   "name": "수협은행"
+  },
+  "NFIKKRSEXXX": {
+   "address": "17층",
+   "city": "서울",
+   "country": "KR",
+   "lei": "549300BYOD6JPDH1Y529",
+   "name": "노무라금융투자 주식회사"
+  },
+  "NHAMKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 2 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400MDI0VPQMW49822",
+   "name": "엔에이치아문디자산운용 주식회사"
+  },
+  "OCBCKRSEXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "PCBCKRSEXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PMCFKRSEXXX": {
+   "address": "서울특별시 강남구 학동로 429(청담동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KGTFIQBMUD0106",
+   "name": "기계설비건설공제조합"
+  },
+  "PSCCKRSEXXX": {
+   "address": "경상북도 포항시 남구 동해안로 6261 (괴동동)",
+   "city": "Gyeongsangbuk-do",
+   "country": "KR",
+   "lei": "988400E5HRVX81AYLM04",
+   "name": "포스코홀딩스 주식회사"
+  },
+  "PUSBKR2PXXX": {
+   "address": "부산광역시 남구 문현금융로 30 (문현동)",
+   "city": "Busan Metropolitan City",
+   "country": "KR",
+   "lei": "98840019Y9P721BO0L96",
+   "name": "(주)부산은행"
+  },
+  "QIMCKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 10 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400414BC6YYX2DV16",
+   "name": "쿼드자산운용(주)"
+  },
+  "SAMCKRSLXXX": {
+   "address": "서울특별시 서초구 서초대로74길 11 (서초동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBTJTHNUOHE716",
+   "name": "삼성증권주식회사"
+  },
+  "SBINKRSEXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBOSKRSEXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SCBLKRSEXXX": {
+   "address": "47 JONGNO",
+   "city": "JONGNO-GU",
+   "country": "KR",
+   "lei": "NUXTG47HHHM1K2L0SG39",
+   "name": "한국스탠다드차타드은행"
+  },
+  "SCKRKRS1XXX": {
+   "address": "47 JONGNO",
+   "city": "JONGNO-GU",
+   "country": "KR",
+   "lei": "549300VJGFAO55EWKF41",
+   "name": "한국스탠다드차타드증권"
+  },
+  "SCNTKRSEXXX": {
+   "address": "서울특별시 강동구 상일로6길 26 (상일동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GFRE4IDFPE9E64",
+   "name": "삼성물산 주식회사"
+  },
+  "SECTKRS2XXX": {
+   "address": "서울특별시 서초구 서초대로74길 11(서초동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400SM6BU7Q5ZQRV92",
+   "name": "삼성액티브자산운용(주)"
+  },
+  "SECTKRSEXXX": {
+   "address": "경기도 수원시 영통구 삼성로 129 (매탄동)",
+   "city": "Suwon",
+   "country": "KR",
+   "lei": "9884007ER46L6N7EI764",
+   "name": "삼성전자(주)"
+  },
+  "SEOSKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로 24 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "98840001WHNDKDPRG163",
+   "name": "유진투자증권"
+  },
+  "SFMIKRSEXXX": {
+   "address": "서울특별시 서초구 서초대로74길 14(서초동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400JMBDK47EW0Z936",
+   "name": "삼성화재해상보험 주식회사"
+  },
+  "SGSEKRSLXXX": {
+   "address": "24TH FLOOR",
+   "city": "JONGNO-GU",
+   "country": "KR",
+   "lei": "549300WT2A7OFEK0ML22",
+   "name": "한국에스지증권"
+  },
+  "SHBKKRSEXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SHHEKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로2길 28(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400V56O5EZ2OFVO54",
+   "name": "현대차증권(주)"
+  },
+  "SHSEKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 16 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400QC6B9Y6NV55763",
+   "name": "신영증권 주식회사"
+  },
+  "SITAKRS2XXX": {
+   "address": "서울특별시 서초구 서초대로74길 11 (서초동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400QR5Y4VT749PV71",
+   "name": "삼성자산운용 (주)"
+  },
+  "SKSEKRS1XXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 31 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400DJJ9SUL3GA8E54",
+   "name": "SK증권(주)"
+  },
+  "SMBCKRSEXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMIEKRS2XXX": {
+   "address": "서울특별시 강남구 테헤란로 217",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884005V7R53DST09B80",
+   "name": "스마일게이트자산운용"
+  },
+  "SMSGKRSEXXX": {
+   "address": "서울특별시 강동구 상일로6길 26 (상일동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400HDAY5KIVHGZ188",
+   "name": "삼성이앤에이 주식회사"
+  },
+  "SNTBKRS2XXX": {
+   "address": "45 CENTUM DONG-RO",
+   "city": "HAEUNDAE-GU",
+   "country": "KR",
+   "lei": "549300OCBOJOTTXNSK53",
+   "name": "센트비"
+  },
+  "SOLAKRSEXXX": {
+   "address": "Am Hauptbahnhof 2",
+   "city": "Stuttgart",
+   "country": "DE",
+   "lei": "B81CK4ESI35472RHJ606",
+   "name": "Landesbank Baden-Württemberg"
+  },
+  "SSATKRSEXXX": {
+   "address": "서울특별시 영등포구 의사당대로 96 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KREXMGP83RA206",
+   "name": "신한자산운용(주)"
+  },
+  "SSDIKR22XXX": {
+   "address": "경기도 용인시 기흥구 공세로 150-20 (공세동)",
+   "city": "YONGIN",
+   "country": "KR",
+   "lei": "9884002AESDO4YW87G32",
+   "name": "삼성에스디아이(주)"
+  },
+  "SSHIKRSEXXX": {
+   "address": "경기도 성남시 분당구 판교로227번길 23 (삼평동)",
+   "city": "Seongnam",
+   "country": "KR",
+   "lei": "988400OSK0T9LDTWNC20",
+   "name": "삼성중공업 (주)"
+  },
+  "SSISKRSSXXX": {
+   "address": "서울시 영등포구 의사당대로 96",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300V9UF8T93ZZH315",
+   "name": "신한투자증권(주)"
+  },
+  "SSLIKRSEXXX": {
+   "address": "서울특별시 서초구 서초대로74길 11 (서초동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400VYE6E0WYSM4S92",
+   "name": "삼성생명보험 (주)"
+  },
+  "TAUSKRS2XXX": {
+   "address": "서울특별시 영등포구 여의대로 14(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884003BST95MRI0WC08",
+   "name": "토러스자산운용 주식회사"
+  },
+  "THAOKRS1XXX": {
+   "address": "영등포로 162, 11층(당산동1가, 엠지신용정보)",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "549300XIIOMBI2YP3680",
+   "name": "타노스 주식회사"
+  },
+  "TIAEKRS2XXX": {
+   "address": "서울특별시 영등포구 여의대로 24(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400LAJVLLUZX59929",
+   "name": "티아이자산운용주식회사"
+  },
+  "TOBNKRSEXXX": {
+   "address": "서울특별시 강남구 테헤란로 131 (역삼동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400WVSFOKQKHY2D37",
+   "name": "토스뱅크 주식회사"
+  },
+  "TOYIKRS1XXX": {
+   "address": "서울특별시 영등포구 여의대로 108(여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884006EZCR1XJ6KJB50",
+   "name": "우리자산운용 (주)"
+  },
+  "TRTMKRS1XXX": {
+   "address": "서울특별시 성동구 뚝섬로1길 10 (성수동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400TCDOXEUPWQR670",
+   "name": "트러스톤자산운용(주)"
+  },
+  "TRWLKRS2XXX": {
+   "address": "서울특별시 강남구 강남대로 542",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400V4GKRHB27A6T36",
+   "name": "주식회사 트래블월렛"
+  },
+  "TYMBKRSEXXX": {
+   "address": "서울특별시 영등포구 국제금융로 39 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300RUX2WQHK226B73",
+   "name": "유안타증권 주식회사"
+  },
+  "UBAFKRSXXXX": {
+   "address": "2 AVENUE GAMBETTA",
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "lei": "9695003L8X241KRTAG54",
+   "name": "UNION DE BANQUES ARABES ET FRANCAISES"
+  },
+  "UOVBKRSEXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "WAREKRS1XXX": {
+   "address": "센트로폴리스 B동 9층",
+   "city": "서울특별시",
+   "country": "KR",
+   "lei": "5493003VITE2RS406E89",
+   "name": "UBS Securities Pte Ltd., Seoul Branch"
+  },
+  "WIOOKRS2XXX": {
+   "address": "서울특별시 강남구 강남대로94길 10 (역삼동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "9884002PK8LBY3KYPR47",
+   "name": "(주)와이어바알리"
+  },
+  "WISHKRSEXXX": {
+   "address": "서울특별시 영등포구 여의대로 108 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300LQ6NXDW1B8NT42",
+   "name": "엔에이치투자증권(주)"
+  },
+  "YUAMKRS2XXX": {
+   "address": "서울특별시 영등포구 국제금융로6길 17 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400KRF0GT8EY7B414",
+   "name": "유리자산운용(주)"
+  }
+ },
+ "country": "KR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

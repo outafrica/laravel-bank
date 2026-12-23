@@ -1,0 +1,203 @@
+{
+ "bics": {
+  "AUBOOMRUXXX": {
+   "address": "Wattaya",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "254900EURQ4S250H9B62",
+   "name": "Ahlibank S.A.O.G"
+  },
+  "BABEOMRXXXX": {
+   "address": "PO BOX 11-7354",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300IOQIYE6OVIZL48",
+   "name": "BANK OF BEIRUT S.A.L"
+  },
+  "BDOFOMRUXXX": {
+   "address": "P.O. Box 1507",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "6354004C6R7INCP4CN20",
+   "name": "Bank Dhofar SAOG"
+  },
+  "BMUSOMRXXXX": {
+   "address": "PO BOX 134",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300HC6W6OEXV7SY67",
+   "name": "بنك مسقط"
+  },
+  "BNZWOMRXXXX": {
+   "address": "PO Box 1423",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "254900DVQY8B2OTR7I47",
+   "name": "Bank Nizwa"
+  },
+  "BSHROMRUXXX": {
+   "address": "PO Box 44",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "YZ5LCPJYQSK6OCUD1D21",
+   "name": "بنك صحار الدولي"
+  },
+  "FIVOOMR1XXX": {
+   "address": "Muttrah",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "894500PLZKDELTG9KK48",
+   "name": "Financial Services Company SAOG"
+  },
+  "GISCOMR1XXX": {
+   "address": "AL GAZAL TOWER 7 FLOOR BUILDING NO:1540, WAY NO. 2724",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "213800MYMN5ZDJKFCU24",
+   "name": "GULF INVESTMENT SERVICES HOLDING CO SAOG"
+  },
+  "GULFOMRXXXX": {
+   "address": "AI-Dowali Building",
+   "city": "Manama",
+   "country": "BH",
+   "lei": "558600JW2XPMLG97TV14",
+   "name": "Gulf International Bank B.S.C"
+  },
+  "HBMEOMRXXXX": {
+   "address": "UNIT 401, LEVEL 4",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300F99IL9YJDWH369",
+   "name": "HSBC BANK MIDDLE EAST LIMITED"
+  },
+  "HBZUOMM1XXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "MELIOMR1XXX": {
+   "address": "FERDOWSI AVE N 140",
+   "city": "TEHRAN",
+   "country": "IR",
+   "lei": "549300DK3GGPVDIPPV39",
+   "name": "BANK MELLI IRAN"
+  },
+  "MINIOMRUXXX": {
+   "address": "PO BOX 506",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "4UI3TWMNJSWCWPXDN652",
+   "name": "MINISTRY OF FINANCE"
+  },
+  "MSHQOMRXXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "NBADOMRXXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBOMOMRXXXX": {
+   "address": "PO BOX 751",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300D3B4GI1CT73Z02",
+   "name": "NATIONAL BANK OF OMAN"
+  },
+  "OCIAOMRXXXX": {
+   "address": "Road No 2, PO BOX 25, Rusayl",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "254900HB4P24CJZF0532",
+   "name": "Oman Cables Industry (SAOG)"
+  },
+  "OCOCOMRXXXX": {
+   "address": "PO Box 261",
+   "city": "Bawshar",
+   "country": "OM",
+   "lei": "549300YK417GKI6EQ392",
+   "name": "OQ SAOC"
+  },
+  "OHSAOMRUXXX": {
+   "address": "P.O. Box 2555",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "2549000RNFUNT5TMDC84",
+   "name": "بنك الاسكان العماني"
+  },
+  "OIBBOMRXXXX": {
+   "address": "South AL-Khuwair ,Bousher",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "894500LMY396K3WEPH78",
+   "name": "Oman Investment Bank SAOC"
+  },
+  "OMABOMRUXXX": {
+   "address": "North Alghubra",
+   "city": "Ruwi",
+   "country": "OM",
+   "lei": "254900P5EQ20DLW75N30",
+   "name": "بنك عمان العربي"
+  },
+  "OPCFOMRXXXX": {
+   "address": "Risot, Salalah, Dhofar Governorate",
+   "city": "Salalah",
+   "country": "OM",
+   "lei": "2549000Z769QHSX2KP78",
+   "name": "OCTAL SAOC FZC"
+  },
+  "QNBAOMRXXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "SBINOMRXXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SCBLOMRXXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SGRFOMRAXXX": {
+   "address": "70 JAMIAT AL DUWAL AL ARABIAH",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300E7KUFOFLU7LC38",
+   "name": "OMAN INVESTMENT AUTHORITY"
+  },
+  "USECOMR1XXX": {
+   "address": "BUILDING 299",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "549300Z0H15P7ZLU2G11",
+   "name": "UNITED SECURITIES"
+  },
+  "VISIOMR1XXX": {
+   "address": "PO BOX 713",
+   "city": "MUSCAT",
+   "country": "OM",
+   "lei": "54930083FYWG28VYH380",
+   "name": "VISION INVESTMENT SERVICES COMPANY S.A.O.C"
+  }
+ },
+ "country": "OM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

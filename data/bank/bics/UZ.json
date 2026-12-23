@@ -1,0 +1,98 @@
+{
+ "bics": {
+  "ASACUZ22XXX": {
+   "address": "Makhtumkuli 2A",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "2549008TGRJ60HAHDT33",
+   "name": "ASIA ALLIANCE BANK"
+  },
+  "ASBKUZ22XXX": {
+   "address": "67, Nukus Street",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "2534004Q8CZQUFSL5U63",
+   "name": "“Асакабанк” акциядорлик жамияти"
+  },
+  "CBUZUZ22XXX": {
+   "address": "6 Islam Karimov Street",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "254900E3FCPG1RJPRK67",
+   "name": "узбекистон Республикаси марказий банки"
+  },
+  "GJSOUZ22XXX": {
+   "address": "18A, Navoi Street",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "254900QY9X6ROR3LMK58",
+   "name": "Joint-Stock Commercial Bank \"Business Development Bank\""
+  },
+  "HSBKUZ22XXX": {
+   "address": "PARKENT ST, 66",
+   "city": "TASHKENT",
+   "country": "UZ",
+   "lei": "213800OQBGR93O2MAS20",
+   "name": "JOINT-STOCK COMMERCIAL BANK \"TENGE BANK\""
+  },
+  "INFBUZ2XXXX": {
+   "address": "17-B",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "254900TRFDM80XIUTU57",
+   "name": "\"Invest Finance Bank\" AJ"
+  },
+  "KACHUZ22XXX": {
+   "address": "7, Sayilgokh Street",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "25340010D9W9PXFT0W10",
+   "name": "Акционерный коммерческий банк \"Капиталбанк\""
+  },
+  "KHKKUZ22XXX": {
+   "address": "85, Babura Avenue",
+   "city": "Andijan",
+   "country": "UZ",
+   "lei": "253400QLNK164AFJ2E30",
+   "name": "Joint Stock Commercial Bank with Foreign Capital \"Hamkorbank\""
+  },
+  "NBFAUZ2XXXX": {
+   "address": "101, Amir Temur Avenue",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "253400TZJ7T1YULTGN68",
+   "name": "\"Ўзбекистон Республикаси Ташқи иқтисодий фаолият миллий банки\" акциядорлик жамияти"
+  },
+  "PAKHUZ22XXX": {
+   "address": "2A Botir Zakirov Street",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "254900JPMU0LFCP18673",
+   "name": "JSCB \"Agrobank\""
+  },
+  "SCPEUZ22XXX": {
+   "address": "46, Katortal street",
+   "city": "Tashkent city",
+   "country": "UZ",
+   "lei": "254900YAEH45ZUQ3XI14",
+   "name": "O‘zbekiston Republikasi aksiyadorlik tijorat Xalq banki"
+  },
+  "SNCUUZ22XXX": {
+   "address": "Mustaqillik Ave 107",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "253400SW1QJQSB3A2U49",
+   "name": "\"Qimmatli qog'ozlar markaziy depozitariysi\" aksiyadorlik jamiyati"
+  },
+  "UZHOUZ22XXX": {
+   "address": "30 Shahrisabz Str.",
+   "city": "Tashkent",
+   "country": "UZ",
+   "lei": "213800UWVX5JSNXJS434",
+   "name": "Ipoteka-Bank ATIB"
+  }
+ },
+ "country": "UZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "AFRINENIXXX": {
+   "address": "RUE DU GAWEYE, IMMEUBLE BOA-NIGER",
+   "city": "NIAMEY",
+   "country": "NE",
+   "lei": "2138002KSVYO8VKTEK05",
+   "name": "BANK OF AFRICA-NIGER"
+  },
+  "CORINENIXXX": {
+   "address": "1242 AVENUE KWAME N'KRUMAH NASSA",
+   "city": "OUAGADOUGOU",
+   "country": "BF",
+   "lei": "549300QJCTKN5P6Y1H64",
+   "name": "CORIS BANK INTERNATIONAL"
+  },
+  "ECOCNENIXXX": {
+   "address": "Angle Boulevard De La Liberte",
+   "city": "NIAMEY",
+   "country": "NE",
+   "lei": "254900999KZWUWIQ1466",
+   "name": "ECOBANK-NIGER SA"
+  },
+  "NIBANEN1XXX": {
+   "address": "27, KOFO ABAYOMI STREET",
+   "city": "VICTORIA ISLAND",
+   "country": "NG",
+   "lei": "029200343C4N7D2E6H83",
+   "name": "CITIBANK NIGERIA LIMITED"
+  }
+ },
+ "country": "NE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

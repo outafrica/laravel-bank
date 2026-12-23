@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "BBNLNANAXXX": {
+   "address": "AV DR AGOSTINHO NETO ROAD, UNIT 6 - AUSSPANNPLATZ",
+   "city": "WINDHOEK",
+   "country": "NA",
+   "lei": "549300EKSPGLIOFNIL18",
+   "name": "BANK BIC NAMIBIA LIMITED"
+  },
+  "BWLINANXXXX": {
+   "address": "6th Floor",
+   "city": "Windhoek",
+   "country": "NA",
+   "lei": "254900EMS4ER3PNV8B15",
+   "name": "Bank Windhoek Limited"
+  },
+  "CBKNNANXXXX": {
+   "address": "PO BOX 2882",
+   "city": "WINDHOEK",
+   "country": "NA",
+   "lei": "549300DZ1EJ2E3OFRX83",
+   "name": "BANK OF NAMIBIA"
+  },
+  "FIRNNANXXXX": {
+   "address": "@PARKSIDE, 130 INDEPENDENCE AVENUE , C/O FIDEL CASTRO",
+   "city": "WINDHOEK",
+   "country": "NA",
+   "lei": "213800LOOIKEUNRJNB34",
+   "name": "FIRST NATIONAL BANK OF NAMIBIA LIMITED"
+  },
+  "FLMSNANXXXX": {
+   "address": "4 Koch Street",
+   "city": "Windhoek",
+   "country": "NA",
+   "lei": "549300UU5CUEOOXQU935",
+   "name": "Simonis Storm Securities (Proprietary) Limited"
+  },
+  "SBNMNANXXXX": {
+   "address": "1 Chasie Street",
+   "city": "WINDHOEK",
+   "country": "NA",
+   "lei": "254900K6TJFDYKSQWV49",
+   "name": "Standard Bank Namibia Limited"
+  },
+  "XNAMNAN1XXX": {
+   "address": "4 ROBERT MUGABE AVENUE",
+   "city": "WINDHOEK",
+   "country": "NA",
+   "lei": "213800YEVZJ54GZQT342",
+   "name": "NAMIBIA SECURITIES EXCHANGE"
+  }
+ },
+ "country": "NA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

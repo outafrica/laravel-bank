@@ -1,0 +1,98 @@
+{
+ "bics": {
+  "ACBYKG22XXX": {
+   "address": "Apartment 10",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "254900VZYI77F49H3S18",
+   "name": "Общество с ограниченной ответственностью \"АВАЕ Кэпитал\""
+  },
+  "ACJSKG22XXX": {
+   "address": "55 Abaya Street",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "2549000KIQ4DPHTBE746",
+   "name": "\"Асман Банкы\" жабык акционердик коому"
+  },
+  "AIYLKG22XXX": {
+   "address": "Logvinenko, 14",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900QSMGGZKS41CI95",
+   "name": "АБанк Ачык акционердик коому"
+  },
+  "ASCJKG22XXX": {
+   "address": "Ch. Aytmatov ave. 303",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900E6GLTP8Y5KQI59",
+   "name": "CJSC Bank of Asia"
+  },
+  "BAKAKG22XXX": {
+   "address": "Michurina street, 56",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900ZSXJ2YEXA3QS56",
+   "name": "\"БАКАЙ БАНК\" ачык акционердик коому"
+  },
+  "DEMIKG22XXX": {
+   "address": "Chui ave. 245, 2-d and 3-d floors",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900TFQBRPQR2M5C71",
+   "name": "\"Демир Кыргыз Эл Аралык Банкы\" жабык акционердик коому"
+  },
+  "ENEJKG22XXX": {
+   "address": "Jibek Jolu Avenue, 493",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900XIC696LPI1WA67",
+   "name": "Открытое акционерное общество \"Оптима Банк\""
+  },
+  "FBANKG22XXX": {
+   "address": "st. Shopokova 93/2",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900JHENZKBB6G6W98",
+   "name": "\"ФИНКА Банкы\" жабык акционердик коом"
+  },
+  "KICBKG22XXX": {
+   "address": "prospekt Erkindik 21",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900O177OLJOX8DO62",
+   "name": "CJSC Kyrgyz Investment and Credit Bank"
+  },
+  "KSBCKG22XXX": {
+   "address": "68, Baytik Baatyra Street",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "253400UB8VXT708U1C76",
+   "name": "\"КСБ Коммерциялык Банк\" Жабык акционердик коому"
+  },
+  "KYRSKG22XXX": {
+   "address": "Ankara St. 223",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900NODN3Z8J8BO346",
+   "name": "ОАО \"Мбанк\""
+  },
+  "NBKIKG22XXX": {
+   "address": "101, Umetaliyeva Street",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "253400QJNKYYP2C7PA85",
+   "name": "Кыргыз Республикасынын Улуттук Банкы Кыргыз Республикасынын Борбордук банкы"
+  },
+  "SESVKG22XXX": {
+   "address": "Moskovskaya str.,80/1",
+   "city": "Bishkek",
+   "country": "KG",
+   "lei": "529900MRXI5QEMS86V46",
+   "name": "\"Элдик Банк\" ачык акционердик коому"
+  }
+ },
+ "country": "KG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,105 @@
+{
+ "bics": {
+  "AFPUBBB2XXX": {
+   "address": "Fairchild Street",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "9845008B7D0BCD2C0361",
+   "name": "AffinityPlus Credit Union Limited"
+  },
+  "AMIBBBBBXXX": {
+   "address": "Ficus House, Sunset Crest",
+   "city": "St. James",
+   "country": "BB",
+   "lei": "213800USD6DCMLLYBV59",
+   "name": "AMICORP BANK AND TRUST LIMITED"
+  },
+  "BPWCBBB2XXX": {
+   "address": "\"Olive Trotman House\", Keith Bourne Complex, Belmont Road",
+   "city": "Saint Michael",
+   "country": "BB",
+   "lei": "984500439798F767EA23",
+   "name": "Barbados Public Workers' Co-operative Credit Union Limited"
+  },
+  "CBABBBBBXXX": {
+   "address": "Tom Adams Financial Centre",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "254900OC8SFXXEHYNM65",
+   "name": "Central Bank Of Barbados"
+  },
+  "CBCCBBBBXXX": {
+   "address": "C.O.B. Business Centre",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "254900R1W3VBPFR8LK18",
+   "name": "City of Bridgetown Co-operative Credit Union Limited"
+  },
+  "CDEVBBBBXXX": {
+   "address": "PO BOX 408",
+   "city": "BRIDGETOWN",
+   "country": "BB",
+   "lei": "549300TSCH0ZTLR5W421",
+   "name": "CARIBBEAN DEVELOPMENT BANK"
+  },
+  "CNDCBBBBXXX": {
+   "address": "The Corporate Centre",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "2549006BDDX0A6DA6H12",
+   "name": "CONCORDE BANK LIMITED"
+  },
+  "CTBLBBBBXXX": {
+   "address": "Suite 100",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "549300MATQ2L03SLFT65",
+   "name": "Cidel Bank & Trust Inc."
+  },
+  "FCTTBBBBXXX": {
+   "address": "No. 2 Broad Street",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "5493000IRFIVUIJMD206",
+   "name": "FIRST CITIZENS BANK (BARBADOS) LIMITED"
+  },
+  "MERMBBB1XXX": {
+   "address": "Carleton Court High Street",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "549300FH38RNS5EFI263",
+   "name": "MERCOM BANK LTD."
+  },
+  "MFCTBBBBXXX": {
+   "address": "The Goddard Building",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "549300ZWV5M8BDGDXG64",
+   "name": "MANUFACTURERS LIFE REINSURANCE LIMITED"
+  },
+  "OCCIBBBBXXX": {
+   "address": "Regus (Barbados)",
+   "city": "St. Thomas",
+   "country": "BB",
+   "lei": "254900CFCVJKF3VNAG73",
+   "name": "Occidental Bank (Barbados) Ltd."
+  },
+  "RBTOBBBBXXX": {
+   "address": "Limegrove Lifestyle Centre",
+   "city": "Saint James",
+   "country": "BB",
+   "lei": "549300KQ38UGDJPWLM29",
+   "name": "RBC (BARBADOS) TRADING BANK CORPORATION"
+  },
+  "ROYCBBBBXXX": {
+   "address": "Royal Bank Building",
+   "city": "Bridgetown",
+   "country": "BB",
+   "lei": "549300KMTLEZ7POU8H05",
+   "name": "RBC Royal Bank (Barbados) Limited"
+  }
+ },
+ "country": "BB",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,476 @@
+{
+ "bics": {
+  "ACCNNZ2BXXX": {
+   "address": "Justice Centre",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "VURY5GY8X0LH5X1N8S52",
+   "name": "Accident Compensation Corporation"
+  },
+  "ANZBNZ22XXX": {
+   "address": "Ground Floor",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "HZSN7FQBPO5IEWYIGC72",
+   "name": "ANZ BANK NEW ZEALAND LIMITED"
+  },
+  "ANZINZ21XXX": {
+   "address": "Ground Floor",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "549300D3RZ437284E744",
+   "name": "ANZ NEW ZEALAND INVESTMENTS LIMITED"
+  },
+  "ASBBNZ2AXXX": {
+   "address": "LEVEL 2, ASB NORTH WHARF",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300IBZWZL1KTPF918",
+   "name": "ASB BANK LIMITED"
+  },
+  "BATSNZA1XXX": {
+   "address": "2 WATT STREET",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "213800SC2Q1PYBJHEG17",
+   "name": "BAT (NEW ZEALAND) LIMITED"
+  },
+  "BKCHNZ22XXX": {
+   "address": "Level 19",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "2549006YVUACKNYWLP55",
+   "name": "Bank of China (New Zealand) Limited"
+  },
+  "BKCHNZ2AXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIDNZ2AXXX": {
+   "address": "10 Manukau Road",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "98450041K9Z4FHD66021",
+   "name": "BANK OF INDIA (NEW ZEALAND) LIMITED"
+  },
+  "BKNZNZ22XXX": {
+   "address": "LEVEL 4, 80 QUEEN STREET",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "N7LGVZM7X4UQ66T7LT74",
+   "name": "BANK OF NEW ZEALAND"
+  },
+  "BOTKNZ2AXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BUTWNZ21XXX": {
+   "address": "Level 27",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "254900X0LC9DCRPO7X16",
+   "name": "UBS NEW ZEALAND LIMITED"
+  },
+  "CGIPNZ22XXX": {
+   "address": "158 Cameron Road",
+   "city": "Tauranga",
+   "country": "NZ",
+   "lei": "254900O8DEEDCQZFLK81",
+   "name": "CRAIGS INVESTMENT PARTNERS LIMITED"
+  },
+  "CHASNZ2AXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITINZ2XXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "DEFMNZ21XXX": {
+   "address": "TRACY ROWSELL",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "2549008RP1KXMQJNSF63",
+   "name": "DEVON FUNDS MANAGEMENT LIMITED"
+  },
+  "FCASNZ22XXX": {
+   "address": "LEVEL 32 PWC TOWER",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "213800SE4KPTY278KZ54",
+   "name": "JARDEN SECURITIES LIMITED"
+  },
+  "FONTNZ2AXXX": {
+   "address": "109 FANSHAWE STREET, AUCKLAND CENTRAL",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300NCQQ9E4O5JX172",
+   "name": "FONTERRA CO-OPERATIVE GROUP LIMITED"
+  },
+  "FORBNZ23XXX": {
+   "address": "35 The Octagon",
+   "city": "Dunedin",
+   "country": "NZ",
+   "lei": "213800B5JIJ6CLE1UB91",
+   "name": "FORSYTH BARR LIMITED"
+  },
+  "FPNZNZ2AXXX": {
+   "address": "830 GREAT SOUTH ROAD",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300T1G0CXYKKCSK12",
+   "name": "FISHER & PAYKEL APPLIANCES LIMITED"
+  },
+  "FRFMNZ2AXXX": {
+   "address": "LEVEL 1,67-73 HURSTMERE ROAD",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300BSTL6BZIIPLY69",
+   "name": "FISHER FUNDS MANAGEMENT LIMITED"
+  },
+  "GINMNZ22XXX": {
+   "address": "Generate, Floor 9",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "254900ELE1DAXSZWYW02",
+   "name": "Generate Investment Management Limited"
+  },
+  "GMIPNZ21XXX": {
+   "address": "KIWI WEALTH, LEVEL 13, 20 BALLANCE STREET",
+   "city": "WELLINGTON",
+   "country": "NZ",
+   "lei": "549300DSAWCVMN6QNX57",
+   "name": "KIWI WEALTH INVESTMENTS LIMITED PARTNERSHIP"
+  },
+  "GNZSNZ2AXXX": {
+   "address": "CHIEF POST OFFICE",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "1QUOWSL4BB7F7HSZZ890",
+   "name": "GUARDIANS OF NEW ZEALAND SUPERANNUATION"
+  },
+  "GOUSNZ21XXX": {
+   "address": "60 HARBOUR VIEW ROAD",
+   "city": "WELLINGTON",
+   "country": "NZ",
+   "lei": "213800N42HSNX3DVQ324",
+   "name": "GOULD STEELE & COMPANY LIMITED"
+  },
+  "GSNZNZ21XXX": {
+   "address": "Level 39, Vero Centre, 48 Shortland Street",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "5493003ZCWT6KYU7FW22",
+   "name": "GOLDMAN SACHS NEW ZEALAND LIMITED"
+  },
+  "HAAMNZ2BXXX": {
+   "address": "Level 16",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "254900K546ZU4TYK3I91",
+   "name": "Harbour Asset Management Limited"
+  },
+  "HEATNZ22XXX": {
+   "address": "LEVEL 3, HEARTLAND HOUSE, 35 TEED STREET, NEWMARKET",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300QLG2MA77DKS538",
+   "name": "HEARTLAND BANK LIMITED"
+  },
+  "HIFXNZ2AXXX": {
+   "address": "Level 4, 2 Commerce Street",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "549300FGJQRYGGI0WU25",
+   "name": "HIFX LIMITED"
+  },
+  "HSBCNZ2AXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "ICBKNZ2AXXX": {
+   "address": "Level 11",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "254900IBC9MLP53WI933",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (NEW ZEALAND) LIMITED"
+  },
+  "JBNMNZ21XXX": {
+   "address": "LEVEL 21, 171 FEATHERSTON STREET",
+   "city": "WELLINGTON",
+   "country": "NZ",
+   "lei": "549300LKNMTCNMPT7A11",
+   "name": "JBWERE (NZ) NOMINEES LIMITED"
+  },
+  "KIWINZ22XXX": {
+   "address": "LEVEL 9, 20 CUSTOMHOUSE QUAY",
+   "city": "WELLINGTON",
+   "country": "NZ",
+   "lei": "549300Z5CJRTI3CSS791",
+   "name": "KIWIBANK LIMITED"
+  },
+  "KTECNZ21XXX": {
+   "address": "24 BLACKWOOD CRESCENT",
+   "city": "HAMILTON",
+   "country": "NZ",
+   "lei": "213800F1GA4FGFBINP91",
+   "name": "KTEC NZ LIMITED"
+  },
+  "LIMVNZ22XXX": {
+   "address": "LEVEL 30, PWC TOWER",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "213800C6EJ416VA4M180",
+   "name": "MUFG PENSION & MARKET SERVICES (NZ) LIMITED"
+  },
+  "MIANNZ21XXX": {
+   "address": "Albert St 50",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "549300R1WLMS6CLE8M77",
+   "name": "MILFORD ASSET MANAGEMENT LIMITED"
+  },
+  "MLSDNZ22XXX": {
+   "address": "4b Rarangi Road",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "984500C7UCA79D8D1483",
+   "name": "MEL DUCATTI LIMITED"
+  },
+  "MMIANZ22XXX": {
+   "address": "C/O Wen Soo Lo",
+   "city": "Porirua",
+   "country": "NZ",
+   "lei": "549300LRFPSC0IOE0112",
+   "name": "MIMAII NZ LIMITED"
+  },
+  "MSNZNZ21XXX": {
+   "address": "Level 13, Pwc Tower",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "5493004AU6K20VKPDF17",
+   "name": "MACQUARIE SECURITIES (NZ) LIMITED"
+  },
+  "NBSENZ22XXX": {
+   "address": "111 Trafalgar Street",
+   "city": "Nelson",
+   "country": "NZ",
+   "lei": "984500AA8455D76B1X94",
+   "name": "NELSON BUILDING SOCIETY"
+  },
+  "NIKENZ21XXX": {
+   "address": "DELOITTE, LEVEL 20, 1 QUEEN STREET",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300VEVWWZL81W0D92",
+   "name": "NIKE NEW ZEALAND COMPANY"
+  },
+  "NZLGNZ22XXX": {
+   "address": "Grant Thornton House",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "254900ZJG39H1CAH6K02",
+   "name": "NEW ZEALAND LOCAL GOVERNMENT FUNDING AGENCY LIMITED"
+  },
+  "NZRCNZ2WXXX": {
+   "address": "LEVEL 1, KIWIRAIL BUILDING, 604 GREAT SOUTH, ROAD, ELLERSLIE",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300JFPLM3K1EQT363",
+   "name": "KIWIRAIL HOLDINGS LIMITED"
+  },
+  "ORBINZ22XXX": {
+   "address": "Tommy Heptinstall, Level 1, 182 Vivian Street, Te Aro, Wellington",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "875500O7WGQZPX7ED709",
+   "name": "OrbitRemit Limited"
+  },
+  "PADWNZ22XXX": {
+   "address": "C/O Bell Gully",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "549300BGNISXOPGDOT04",
+   "name": "PACIFIC DAWN LIMITED"
+  },
+  "PCBCNZ22XXX": {
+   "address": "Level 29",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "2549008XLHWW5H9K1389",
+   "name": "CHINA CONSTRUCTION BANK (NEW ZEALAND) LIMITED"
+  },
+  "PCBCNZ2AXXX": {
+   "address": "C/O China Construction Bank",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "2549006EHFY98CQJZN84",
+   "name": "China Construction Bank Corporation"
+  },
+  "PIFANZ22XXX": {
+   "address": "LEVEL ONE, 1 BYRON AVENUE",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "213800T4YBMQPBTOSS68",
+   "name": "PIE FUNDS MANAGEMENT LIMITED"
+  },
+  "PUTSNZ22XXX": {
+   "address": "LEVEL 16, SAP TOWER, 151 QUEEN STREET",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300MPAQJSEDSFFI93",
+   "name": "PUBLIC TRUST LIMITED"
+  },
+  "QUDDNZ22XXX": {
+   "address": "Level 1, Findex House, 57 Willis Street",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "984500E46098Q9OYAD50",
+   "name": "QUID NZ LIMITED"
+  },
+  "RABONZ2WXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RBNZNZ2WXXX": {
+   "address": "2 THE TERRACE",
+   "city": "WELLINGTON",
+   "country": "NZ",
+   "lei": "54930066LV3G32L0HB48",
+   "name": "RESERVE BANK OF NEW ZEALAND"
+  },
+  "RPNZNZ22XXX": {
+   "address": "Revolut, Level 1, 40 Bowen Street",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "984500FAKD92ED3B9484",
+   "name": "REVOLUT BANK NEW ZEALAND LIMITED"
+  },
+  "SAUMNZ21XXX": {
+   "address": "Level 37, Pwc Tower",
+   "city": "Auckland",
+   "country": "NZ",
+   "lei": "254900PZZMISWSH5A790",
+   "name": "Salt Funds Management Limited"
+  },
+  "SBSYNZ22XXX": {
+   "address": "51 Don Street",
+   "city": "Invercargill",
+   "country": "NZ",
+   "lei": "984500E0454539C47582",
+   "name": "SOUTHLAND BUILDING SOCIETY"
+  },
+  "SCUINZ22XXX": {
+   "address": "Level 7, 25 Victoria Street",
+   "city": "Lower Hutt",
+   "country": "NZ",
+   "lei": "9845006CE43B8F0D9551",
+   "name": "SECURITEASE INTERNATIONAL LIMITED"
+  },
+  "SECTNZ21XXX": {
+   "address": "24 The Warehouse Way",
+   "city": "Northcote",
+   "country": "NZ",
+   "lei": "254900PSD7OUQ0ZJ0R03",
+   "name": "Samsung Electronics New Zealand Limited"
+  },
+  "SKTENZ22XXX": {
+   "address": "Floor 10, Tower Two, 205 Queen Street",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "875500ZFN323WQTMR357",
+   "name": "SKYLINE TECH LIMITED"
+  },
+  "SMASNZ21XXX": {
+   "address": "Level 2",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "549300MX0QKP6GD7TZ73",
+   "name": "SMARTSHARES LIMITED"
+  },
+  "SUTONZ22XXX": {
+   "address": "220 Queen Street",
+   "city": "Auckland Central",
+   "country": "NZ",
+   "lei": "836800A9MENCENV0OW23",
+   "name": "Supay Technology Limited"
+  },
+  "TECDNZ21XXX": {
+   "address": "C/O Trustees Executors Limited",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "254900Q2WSDFXE20WM39",
+   "name": "T.E.A.CUSTODIANS LIMITED"
+  },
+  "TRWINZ21XXX": {
+   "address": "1St Floor",
+   "city": "London",
+   "country": "GB",
+   "lei": "213800U4GNTXRFYZKG18",
+   "name": "WISE PAYMENTS LIMITED"
+  },
+  "TSBANZ22XXX": {
+   "address": "Level 5, Tsb Centre, 120 Devon Street East",
+   "city": "New Plymouth",
+   "country": "NZ",
+   "lei": "2549005UO0MSGJ2M7O07",
+   "name": "TSB Bank Limited"
+  },
+  "UNRNNZ22XXX": {
+   "address": "100 ST AUBYN STREET EAST",
+   "city": "HASTINGS",
+   "country": "NZ",
+   "lei": "213800V6EW8MXEVQ7K55",
+   "name": "UNITY CREDIT UNION"
+  },
+  "WOPSNZ21XXX": {
+   "address": "Level 10, Legal House",
+   "city": "Wellington",
+   "country": "NZ",
+   "lei": "2549005A2JLYOCK58T76",
+   "name": "Woodward Partners Securities Limited"
+  },
+  "WPACNZ2WXXX": {
+   "address": "WESTPAC ON TAKUTAI SQUARE",
+   "city": "AUCKLAND",
+   "country": "NZ",
+   "lei": "549300MW73M5PK1PNG73",
+   "name": "WESTPAC NEW ZEALAND LIMITED"
+  },
+  "XFICNZ22XXX": {
+   "address": "38 Richardson Street",
+   "city": "Whakatane",
+   "country": "NZ",
+   "lei": "254900Q64Z4S2SK7FV05",
+   "name": "Xceda Finance Limited"
+  },
+  "ZEGRNZ22XXX": {
+   "address": "400 MAUNGANUI ROAD",
+   "city": "MOUNT MAUNGANUI",
+   "country": "NZ",
+   "lei": "549300XLB24KXX8Y5Z68",
+   "name": "ZESPRI GROUP LIMITED"
+  }
+ },
+ "country": "NZ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

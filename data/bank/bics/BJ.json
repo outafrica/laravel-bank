@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "CORIBJBJXXX": {
+   "address": "122-ZA-Immeuble Saizonou Magloire",
+   "city": "Cotonou",
+   "country": "BJ",
+   "lei": "254900SDV3QO33BL3037",
+   "name": "CORIS BANK INTERNATIONAL BENIN"
+  },
+  "ECOCBJBJXXX": {
+   "address": "Rue du Gouverneur Bayol",
+   "city": "Cotonou",
+   "country": "BJ",
+   "lei": "2549008736DL2TJMUA03",
+   "name": "ECOBANK BENIN"
+  },
+  "SOGEBJBJXXX": {
+   "address": "01 BP 585 COTONOU",
+   "city": "COTONOU",
+   "country": "BJ",
+   "lei": "5493005XZNYY159PNZ09",
+   "name": "SOCIETE GENERALE BENIN"
+  }
+ },
+ "country": "BJ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

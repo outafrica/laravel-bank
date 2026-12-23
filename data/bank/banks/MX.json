@@ -1,0 +1,301 @@
+{
+ "banks": {
+  "002": {
+   "name": "BANAMEX"
+  },
+  "006": {
+   "name": "BANCOMEXT"
+  },
+  "009": {
+   "name": "BANOBRAS"
+  },
+  "012": {
+   "name": "BBVA MEXICO"
+  },
+  "014": {
+   "name": "SANTANDER"
+  },
+  "019": {
+   "name": "BANJERCITO"
+  },
+  "021": {
+   "name": "HSBC"
+  },
+  "030": {
+   "name": "BAJIO"
+  },
+  "036": {
+   "name": "INBURSA"
+  },
+  "042": {
+   "name": "MIFEL"
+  },
+  "044": {
+   "name": "SCOTIABANK"
+  },
+  "058": {
+   "name": "BANREGIO"
+  },
+  "059": {
+   "name": "INVEX"
+  },
+  "060": {
+   "name": "BANSI"
+  },
+  "062": {
+   "name": "AFIRME"
+  },
+  "072": {
+   "name": "BANORTE"
+  },
+  "106": {
+   "name": "BANK OF AMERICA"
+  },
+  "108": {
+   "name": "MUFG"
+  },
+  "110": {
+   "name": "JP MORGAN"
+  },
+  "112": {
+   "name": "BMONEX"
+  },
+  "113": {
+   "name": "VE POR MAS"
+  },
+  "124": {
+   "name": "CITI MEXICO"
+  },
+  "127": {
+   "name": "AZTECA"
+  },
+  "128": {
+   "name": "KAPITAL"
+  },
+  "129": {
+   "name": "BARCLAYS"
+  },
+  "130": {
+   "name": "COMPARTAMOS"
+  },
+  "132": {
+   "name": "MULTIVA BANCO"
+  },
+  "133": {
+   "name": "ACTINVER"
+  },
+  "135": {
+   "name": "NAFIN"
+  },
+  "136": {
+   "name": "INTERCAM BANCO"
+  },
+  "137": {
+   "name": "BANCOPPEL"
+  },
+  "138": {
+   "name": "UALA"
+  },
+  "140": {
+   "name": "CONSUBANCO"
+  },
+  "141": {
+   "name": "VOLKSWAGEN"
+  },
+  "145": {
+   "name": "BBASE"
+  },
+  "147": {
+   "name": "BANKAOOL"
+  },
+  "148": {
+   "name": "PAGATODO"
+  },
+  "150": {
+   "name": "INMOBILIARIO"
+  },
+  "151": {
+   "name": "DONDE"
+  },
+  "152": {
+   "name": "BANCREA"
+  },
+  "154": {
+   "name": "BANCO COVALTO"
+  },
+  "155": {
+   "name": "ICBC"
+  },
+  "156": {
+   "name": "SABADELL"
+  },
+  "157": {
+   "name": "SHINHAN"
+  },
+  "158": {
+   "name": "MIZUHO BANK"
+  },
+  "159": {
+   "name": "BANK OF CHINA"
+  },
+  "160": {
+   "name": "BANCO S3"
+  },
+  "166": {
+   "name": "BaBien"
+  },
+  "167": {
+   "name": "HEY BANCO"
+  },
+  "168": {
+   "name": "HIPOTECARIA FED"
+  },
+  "170": {
+   "name": "REVOLUT BANK"
+  },
+  "600": {
+   "name": "MONEXCB"
+  },
+  "601": {
+   "name": "GBM"
+  },
+  "602": {
+   "name": "MASARI"
+  },
+  "605": {
+   "name": "VALUE"
+  },
+  "616": {
+   "name": "FINAMEX"
+  },
+  "617": {
+   "name": "VALMEX"
+  },
+  "620": {
+   "name": "PROFUTURO"
+  },
+  "631": {
+   "name": "TRF"
+  },
+  "634": {
+   "name": "FINCOMUN"
+  },
+  "638": {
+   "name": "NUBANK"
+  },
+  "646": {
+   "name": "STP"
+  },
+  "652": {
+   "name": "CREDICAPITAL"
+  },
+  "653": {
+   "name": "KUSPIT"
+  },
+  "656": {
+   "name": "UNAGRA"
+  },
+  "659": {
+   "name": "ASP INTEGRA OPC"
+  },
+  "660": {
+   "name": "Altor"
+  },
+  "661": {
+   "name": "KLAR"
+  },
+  "670": {
+   "name": "LIBERTAD"
+  },
+  "677": {
+   "name": "CAJA POP MEXICA"
+  },
+  "680": {
+   "name": "CRISTOBAL COLON"
+  },
+  "683": {
+   "name": "CAJA TELEFONIST"
+  },
+  "684": {
+   "name": "TRANSFER"
+  },
+  "685": {
+   "name": "FONDO (FIRA)"
+  },
+  "688": {
+   "name": "CREDICLUB"
+  },
+  "699": {
+   "name": "FONDEADORA"
+  },
+  "703": {
+   "name": "COBRE"
+  },
+  "706": {
+   "name": "ARCUS FI"
+  },
+  "710": {
+   "name": "NVIO"
+  },
+  "714": {
+   "name": "PPBALANCEMX"
+  },
+  "715": {
+   "name": "CASHI CUENTA"
+  },
+  "720": {
+   "name": "MexPago"
+  },
+  "721": {
+   "name": "albo"
+  },
+  "722": {
+   "name": "Mercado Pago W"
+  },
+  "723": {
+   "name": "Cuenca"
+  },
+  "725": {
+   "name": "COOPDESARROLLO"
+  },
+  "727": {
+   "name": "TRANSFER DIRECT"
+  },
+  "728": {
+   "name": "SPIN BY OXXO"
+  },
+  "729": {
+   "name": "Dep y Pag Dig"
+  },
+  "730": {
+   "name": "Clip"
+  },
+  "732": {
+   "name": "Peibo"
+  },
+  "734": {
+   "name": "FINCO PAY"
+  },
+  "738": {
+   "name": "FINTOC"
+  },
+  "901": {
+   "name": "CLS"
+  },
+  "902": {
+   "name": "INDEVAL"
+  },
+  "903": {
+   "name": "CoDi Valida"
+  }
+ },
+ "code_at": {
+  "mx_clabe": [
+   0,
+   3
+  ]
+ },
+ "country": "MX",
+ "date": "2026-12-18",
+ "source": "banxico"
+}

@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "BSOMSYDAXXX": {
+   "address": "KHAZANA BUILDING",
+   "city": "DAMASCUS",
+   "country": "SY",
+   "lei": "549300OMC8R4W0GLBW81",
+   "name": "بنك سورية والمهجر ش م م ع"
+  },
+  "QNBASYDAXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  }
+ },
+ "country": "SY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

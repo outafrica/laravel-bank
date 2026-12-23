@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "ABDISDKHXXX": {
+   "address": "PO Box 313",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lei": "5493006DOLY8O98XHD74",
+   "name": "Abu Dhabi Islamic Bank"
+  },
+  "AGBNSDKHXXX": {
+   "address": "Building No.2",
+   "city": "Khartoum",
+   "country": "SD",
+   "lei": "254900DI2IJ2MZY24774",
+   "name": "Africa & Gulf Bank CO.LTD"
+  },
+  "CBSKSDKHXXX": {
+   "address": "Plot 411",
+   "city": "Khartoum",
+   "country": "SD",
+   "lei": "2549007EDCA3WF0HP490",
+   "name": "United Capital Bank Co. LTD"
+  },
+  "NBEKSDKHXXX": {
+   "address": "NATIONAL BANK OF EGYPT TOWER",
+   "city": "CAIRO",
+   "country": "EG",
+   "lei": "2138001QZGOK42KGQM03",
+   "name": "NATIONAL BANK OF EGYPT"
+  },
+  "NILESDKHXXX": {
+   "address": "Al Nile Tower",
+   "city": "Khartoum",
+   "country": "SD",
+   "lei": "549300I6K3WGNOSQZB08",
+   "name": "Al Nile Bank for Commerce & Development CO."
+  },
+  "QIBSSDKHXXX": {
+   "address": "Qatar Islamic Bank Building",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "254900CFGPXJI71OHT95",
+   "name": "QATAR ISLAMIC BANK (Q.P.S.C.)"
+  },
+  "QNBASDKHXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  }
+ },
+ "country": "SD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

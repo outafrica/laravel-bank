@@ -1,0 +1,287 @@
+{
+ "bics": {
+  "ABPAPKKAXXX": {
+   "address": "3 Tipu Block, Main Boulevard, New Garden Town",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "529900X6XIDYH83WGV81",
+   "name": "Allied Bank Limited"
+  },
+  "AKDBPKK1XXX": {
+   "address": "602, Continental Trade Center",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900UYF310MAALU252",
+   "name": "AKD Securities Limited"
+  },
+  "ALEVPKK1XXX": {
+   "address": "8th Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900DF9SOT6NONIB40",
+   "name": "ALFALAH SECURITIES (PVT.) LIMITED"
+  },
+  "ALFHPKKAXXX": {
+   "address": "B.A. Building",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "2549007VBBNOQL2IVZ08",
+   "name": "Bank Alfalah Limited"
+  },
+  "ARHAPKK1XXX": {
+   "address": "Plot # 23, M.T. Khan Road",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900GIIV6QIW46XH35",
+   "name": "Arif Habib Limited"
+  },
+  "ASCMPKKAXXX": {
+   "address": "AWT PLAZA",
+   "city": "Rawalpindi",
+   "country": "PK",
+   "lei": "254900NIUB1LTWMDVR47",
+   "name": "Askari Bank Limited"
+  },
+  "BAHLPKKAXXX": {
+   "address": "126-C OLD BAHAWALPUR ROAD",
+   "city": "MULTAN",
+   "country": "PK",
+   "lei": "213800OL96O67MO6RY80",
+   "name": "BANK AL HABIB LIMITED"
+  },
+  "BKCHPKKAXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKIPPKKAXXX": {
+   "address": "11th Floor, Executive Tower, Dolmen City, Marine Drive, Block-4, Clifton, Karachi",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200Q6B1CPR7CYSV50",
+   "name": "BANKISLAMI PAKISTAN LIMITED"
+  },
+  "BMCMPKK1XXX": {
+   "address": "Unitower, I.I Chundrigar Road",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "2549006CZMUKQ9A1QY90",
+   "name": "BMA Capital Management Limited"
+  },
+  "BPUNPKKAXXX": {
+   "address": "Main Boulevard Gulberg III Lahore BOP Tower, 10-B,Block E-II,",
+   "city": "LAHORE",
+   "country": "PK",
+   "lei": "391200VEAKJE1YXTYP65",
+   "name": "THE BANK OF PUNJAB"
+  },
+  "CITIPKKXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CSPVPKK2XXX": {
+   "address": "Office No 402, 4th Floor, Clifton Diamond Building",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "2549000VTAZVMQ1H0A12",
+   "name": "Chase Securities Pakistan (Private) Limited"
+  },
+  "DEUTPKKAXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DUIBPKKAXXX": {
+   "address": "Plot No. DC-7, Block-7",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900KFKLQ9PRGBM123",
+   "name": "Dubai Islamic Bank Pakistan Limited"
+  },
+  "FAYSPKKAXXX": {
+   "address": "FAYSAL HOUSE",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "984500A11BDF72FA9789",
+   "name": "Faysal Bank Limited"
+  },
+  "HABBPKKAXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "ICBKPKKAXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ISSTPKK1XXX": {
+   "address": "Suite 509, 5th Floor,",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900JMR30Q3KA4X587",
+   "name": "Insight Securities (Private) Limited"
+  },
+  "ITSRPKK1XXX": {
+   "address": "5th FLOOR",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "25490078AFJM7QYBG842",
+   "name": "Intermarket Securities Limited"
+  },
+  "JSBLPKKAXXX": {
+   "address": "SHAHEEN COMMERCIAL COMPLEX",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "549300KKIZ6TSRIP5898",
+   "name": "JS BANK LIMITED"
+  },
+  "JSCMPKK1XXX": {
+   "address": "17TH FLOOR, THE CENTER",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "213800A6ROLXD5G13B92",
+   "name": "JS GLOBAL CAPITAL LIMITED"
+  },
+  "KHYBPKKAXXX": {
+   "address": "The Mall",
+   "city": "Peshawar",
+   "country": "PK",
+   "lei": "25490085YEKHP961Y751",
+   "name": "THE BANK OF KHYBER"
+  },
+  "KTSEPKK2XXX": {
+   "address": "Office No.101 and 105",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900JR2FS3J8HOEB78",
+   "name": "Ktrade Securities Limited"
+  },
+  "MEZNPKKAXXX": {
+   "address": "Meezan House, C-25, Estate Avenue, S.I.T.E.",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900Y8S03SVOEXXP61",
+   "name": "Meezan Bank Limited"
+  },
+  "MPBLPKKAXXX": {
+   "address": "Metropolitan Bank Limited",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900NDHHY8HLQP0U64",
+   "name": "Habib Metropolitan Bank Limited"
+  },
+  "MSHQPKKKXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "MUCBPKKAXXX": {
+   "address": "MCB Building",
+   "city": "Lahore",
+   "country": "PK",
+   "lei": "2549002SIFOER1TFOK04",
+   "name": "MCB Bank Limited"
+  },
+  "NAYAPKK2XXX": {
+   "address": "10TH FLOOR, LAKSON SQUARE BUILDING 3",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "549300U773X8YFSV7135",
+   "name": "NAYAPAY (PRIVATE) LIMITED"
+  },
+  "NBPAPKKAXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NEAIPKK1XXX": {
+   "address": "8th Floor Horizon Tower",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900L5T9B9NWEG1589",
+   "name": "Next Capital Limited"
+  },
+  "OCMVPKK1XXX": {
+   "address": "1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "254900GRKNDTFB7SYB48",
+   "name": "Optimus Capital Management (Pvt.) Limited"
+  },
+  "OIBAPKK1XXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "SAMBPKKAXXX": {
+   "address": "6TH FLOOR, SIDCO AVENUE CENTRE",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "2138007CNPNW8FJ7KI18",
+   "name": "SAMBA BANK LIMITED"
+  },
+  "SBPPPKKAXXX": {
+   "address": "I.I. CHUNDRIGAR ROAD",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "TZY4KQ6WP35IRETGM191",
+   "name": "THE STATE BANK OF PAKISTAN"
+  },
+  "SCBLPKKXXXX": {
+   "address": "P. O. BOX 5556, I. I. CHUNDRIGAR ROAD",
+   "city": "KARACHI",
+   "country": "PK",
+   "lei": "549300YTOMKUNPUTB551",
+   "name": "STANDARD CHARTERED BANK (PAKISTAN) LIMITED"
+  },
+  "SONEPKKAXXX": {
+   "address": "RUPALI HOUSE",
+   "city": "LAHORE",
+   "country": "PK",
+   "lei": "984500903F95XF12CC40",
+   "name": "SONERI BANK LIMITED"
+  },
+  "TOSVPKK1XXX": {
+   "address": "8th Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "2549000HYYAUPFRFTQ09",
+   "name": "Topline Securities Limited"
+  },
+  "UNILPKKAXXX": {
+   "address": "13TH FLOOR, UBL BUILDING",
+   "city": "ISLAMABAD",
+   "country": "PK",
+   "lei": "25490030EXC4CQV3JH29",
+   "name": "UNITED BANK LIMITED"
+  },
+  "WICAPKK1XXX": {
+   "address": "DAWOOD CENTRE",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "25490075YO15PEHSJS37",
+   "name": "ELIXIR SECURITIES PAKISTAN (PVT.) LIMITED"
+  }
+ },
+ "country": "PK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

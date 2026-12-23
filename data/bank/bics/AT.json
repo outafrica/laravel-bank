@@ -1,0 +1,3878 @@
+{
+ "bics": {
+  "ABADATW1XXX": {
+   "address": "Am Tabor 19",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299003Z257L424WU915",
+   "name": "ABBAG - Abbaumanagementgesellschaft des Bundes"
+  },
+  "ABVRATW1XXX": {
+   "address": "Wiedner Gürtel 11",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900TPGMMB7GRJQB55",
+   "name": "start:bausparkasse AG"
+  },
+  "AFFAATWWXXX": {
+   "address": "Johannesgasse 5",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900BJCD2GG630LG79",
+   "name": "Bundesministerium für Finanzen"
+  },
+  "AGRXATWWXXX": {
+   "address": "Friedrich-Wilhelm-Raiffeisen-Platz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299006C0EVA5LAYOR30",
+   "name": "AGRANA Beteiligungs-Aktiengesellschaft"
+  },
+  "AITFATW1XXX": {
+   "address": "Leopold-Moses-Gasse 4/Stiege 2",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299009C18DLOVA63Y86",
+   "name": "UNIVERSALE International Realitäten GmbH"
+  },
+  "ALGAAT21XXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900PS1VCZ3U4XOF09",
+   "name": "ALPENLÄNDISCHE GARANTIE - GESELLSCHAFT m.b.H."
+  },
+  "ALIKATW2XXX": {
+   "address": "Wiedner Gürtel 9-13",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900Y5ZGJRS7GG0D68",
+   "name": "Allianz Invest Kapitalanlagegesellschaft mbH"
+  },
+  "ALPEAT22XXX": {
+   "address": "Walserstraße 61",
+   "city": "Riezlern",
+   "country": "AT",
+   "lei": "529900G8QD457M2SW556",
+   "name": "Alpen Privatbank Aktiengesellschaft"
+  },
+  "ANIIAT2GXXX": {
+   "address": "Stattegger Str. 18",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "549300VZKC61IR5U8G96",
+   "name": "Andritz AG"
+  },
+  "APOSATWWXXX": {
+   "address": "Rochusplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900MVUWACNUTK8467",
+   "name": "Österreichische Post Aktiengesellschaft"
+  },
+  "ASPKAT2LXXX": {
+   "address": "PROMENADE 11-13",
+   "city": "LINZ",
+   "country": "AT",
+   "lei": "V0VY22PV9D0HFTF8EI62",
+   "name": "SPARKASSE OBERÖSTERREICH BANK AG"
+  },
+  "AUTOATW1XXX": {
+   "address": "Gertrude-Fröhlich-Sandner-Straße 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900PBZ8SJWIJ40119",
+   "name": "Autobank Aktiengesellschaft"
+  },
+  "AUTUATW1XXX": {
+   "address": "Rothschildplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900JMJSBZQ87VS279",
+   "name": "Bank Austria Real Invest Immobilien-Management GmbH"
+  },
+  "AWGTATWWXXX": {
+   "address": "Rechte Wienzeile 225",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900C7QGEF2IG78324",
+   "name": "Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung"
+  },
+  "BAOSATWWXXX": {
+   "address": "Am Belvedere 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900GZ42KYYPY7HZ06",
+   "name": "Bausparkasse der österreichischen Sparkassen Aktiengesellschaft"
+  },
+  "BAWAATWWXXX": {
+   "address": "Wiedner Gürtel 11",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900ICA8XQYGIKR372",
+   "name": "BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft"
+  },
+  "BAWOATW1XXX": {
+   "address": "Wiedner Gürtel 11",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900Y43E48WFXS1P45",
+   "name": "BAWAG P.S.K. Wohnbaubank Aktiengesellschaft"
+  },
+  "BFKKAT2KXXX": {
+   "address": "St. Veiter Ring 43",
+   "city": "Klagenfurt",
+   "country": "AT",
+   "lei": "529900B9P29R8W03IX88",
+   "name": "BKS Bank AG"
+  },
+  "BGENATWWXXX": {
+   "address": "Landskrongasse 1-3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900MTQXTM5IIGOI81",
+   "name": "Generali Bank AG"
+  },
+  "BIIWATWWXXX": {
+   "address": "Omniturm,Große Gallusstraße 16-18",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "529900MKYC1FZ83V3121",
+   "name": "flatexDEGIRO Bank SE"
+  },
+  "BIPGATW2XXX": {
+   "address": "Stella-Klein-Löw-Weg 17",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "984500EC4A4A3EACED91",
+   "name": "Bitpanda Financial Services GmbH"
+  },
+  "BIPGATW3XXX": {
+   "address": "Stella-Klein-Löw-Weg 17",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "984500D896B3F6O74248",
+   "name": "Bitpanda Payments GmbH"
+  },
+  "BIPGATWWXXX": {
+   "address": "Stella-Klein-Löw-Weg 17",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "98450086582EV2FFC109",
+   "name": "Bitpanda GmbH"
+  },
+  "BKAUATWWXXX": {
+   "address": "Rothschildplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "D1HEB8VEU6D9M8ZUXG17",
+   "name": "UniCredit Bank Austria AG"
+  },
+  "BLFLATWWXXX": {
+   "address": "Bankgasse 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "54930032WVQDN7YNRI13",
+   "name": "LGT Bank AG, Zweigniederlassung Österreich"
+  },
+  "BMASAT21XXX": {
+   "address": "Siegfried-Marcus-Str. 24",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900SHKXCII9J8CF28",
+   "name": "BMW Austria Bank GmbH"
+  },
+  "BOALAT2LXXX": {
+   "address": "St.-Peter-Str. 25",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "5299000Z9E031RBH9L23",
+   "name": "LAT Nitrogen Austria GmbH"
+  },
+  "BRASATWWXXX": {
+   "address": "Stallburggasse 4",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900WSSQ6JIRC66D02",
+   "name": "Banco do Brasil Aktiengesellschaft"
+  },
+  "BSSWATWWXXX": {
+   "address": "Goldschmiedgasse 3-5",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "52990010T57RAF234Z30",
+   "name": "Schelhammer Capital Bank AG"
+  },
+  "BTVAAT22XXX": {
+   "address": "Stadtforum 1",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "5299003ATVTQVPTW4735",
+   "name": "BTV Vier Länder Bank AG"
+  },
+  "BUNDATWWXXX": {
+   "address": "Seilerstätte 24",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900QWWUI4XRVR7I03",
+   "name": "Republik Österreich"
+  },
+  "BWFBATW1XXX": {
+   "address": "Spitalgasse 31",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900X1F1MUXHHDIV43",
+   "name": "Österreichische Ärzte- und Apothekerbank AG"
+  },
+  "CAAHATWWXXX": {
+   "address": "Strauchgasse 1-3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900QF6QY66QULSI15",
+   "name": "CCP Austria Abwicklungsstelle für Börsengeschäfte GmbH"
+  },
+  "CAHMATW1XXX": {
+   "address": "CALLE PINTOR SOROLLA 2 - 4",
+   "city": "Valencia",
+   "country": "ES",
+   "lei": "7CUNS533WID6K7DGFI87",
+   "name": "CAIXABANK SA"
+  },
+  "CENBATWWRDB": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900M2F7D5795H1A49",
+   "name": "Raiffeisen Digital Bank AG"
+  },
+  "CENBATWWXXX": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900M2F7D5795H1A49",
+   "name": "Raiffeisen Digital Bank AG"
+  },
+  "CITIATWXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CIVTATWWXXX": {
+   "address": "Schwarzenbergplatz 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "2138003627XTQM6CSN30",
+   "name": "Amundi Austria GmbH"
+  },
+  "COBAATWXXXX": {
+   "address": "Kaiserstraße 16",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "851WYGNLUQLFZBSYGB56",
+   "name": "COMMERZBANK Aktiengesellschaft"
+  },
+  "COPRATWWXXX": {
+   "address": "Hessgasse 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900MZNQDC3A3WSZ72",
+   "name": "Liechtensteinische Landesbank (Österreich) AG"
+  },
+  "CPKPATW1XXX": {
+   "address": "Wipplingerstraße 35",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900V7GI37S96T5I03",
+   "name": "LLB Invest Kapitalanlagegesellschaft m.b.H."
+  },
+  "CTBTATWWXXX": {
+   "address": "Vienna International Centre",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "254900M5F2STTFUYKM29",
+   "name": "Preparatory Commission for the Comprehensive Nuclear-Test-Ban Treaty Organization"
+  },
+  "DENEATW1XXX": {
+   "address": "Erdbergstraße 189-193",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "52990022SP6JDAZ2DP74",
+   "name": "Bankhaus Denzel Aktiengesellschaft"
+  },
+  "DEUTATWWXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DOPHAT22XXX": {
+   "address": "Konrad-Doppelmayr-Straße 1",
+   "city": "Wolfurt",
+   "country": "AT",
+   "lei": "529900SB73J7QI8EZG57",
+   "name": "Doppelmayr Holding SE"
+  },
+  "DOSPAT2DXXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Dornbirn",
+   "country": "AT",
+   "lei": "529900HC8KY7N0HNY191",
+   "name": "Dornbirner Sparkasse Bank AG"
+  },
+  "EAMHATWWXXX": {
+   "address": "Am Belvedere 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "52990086YE3BU6UKPL70",
+   "name": "Erste Asset Management GmbH"
+  },
+  "EHBBAT2EXXX": {
+   "address": "Neusiedler Straße 33",
+   "city": "Eisenstadt",
+   "country": "AT",
+   "lei": "529900AUL2XTLS3EM992",
+   "name": "HYPO-BANK BURGENLAND Aktiengesellschaft"
+  },
+  "ESBKATWWXXX": {
+   "address": "Thomas-Klestil-Platz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900ZVK4VTIS0TOT43",
+   "name": "DenizBank AG"
+  },
+  "EUAAATWWXXX": {
+   "address": "Schottenring 18",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900DCLXJSTQZ14I97",
+   "name": "European American Investment Bank Aktiengesellschaft in Abwicklung"
+  },
+  "EUINATW1XXX": {
+   "address": "Grüngasse 16 / 6",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "8945009JTHHKIPDJLD41",
+   "name": "Blue Rock Capital GmbH"
+  },
+  "FACBATW1XXX": {
+   "address": "Rothschildplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "52990028YYXNOY4VCL59",
+   "name": "FactorBank Aktiengesellschaft"
+  },
+  "FACGAT21XXX": {
+   "address": "Urstein Süd 9",
+   "city": "Puch bei Hallein",
+   "country": "AT",
+   "lei": "529900288MYT7RTLTQ67",
+   "name": "A.B.S. Factoring AG"
+  },
+  "FITTATW1XXX": {
+   "address": "Schönbrunner Straße 297-307",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900BNZ2L0825XXU59",
+   "name": "CA Auto Bank S.p.A."
+  },
+  "FSGGATW2XXX": {
+   "address": "Servitengasse 17/8",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900HFZVLB2JUVNM50",
+   "name": "FSG Sustainable GmbH"
+  },
+  "GEBAATWWXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GEINATW1XXX": {
+   "address": "Untere Donaulände 36",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "5299006S3ALB1X1PU159",
+   "name": "3 Banken-Generali Investment-Gesellschaft m.b.H."
+  },
+  "GIBAAT21XXX": {
+   "address": "Am Schweizer Garten 1, Objekt 2",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900Z9G1PRYZSX4O63",
+   "name": "Die Zweite Wiener Vereins-Sparcasse"
+  },
+  "GIBAATWGXXX": {
+   "address": "AM BELVEDERE 1",
+   "city": "WIEN",
+   "country": "AT",
+   "lei": "PQOH26KWDF7CG10L6792",
+   "name": "ERSTE GROUP BANK AG"
+  },
+  "GIBAATWWXXX": {
+   "address": "AM BELVEDERE 1",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "549300HUKIA1IZQHFZ83",
+   "name": "ERSTE BANK DER OESTERREICHISCHEN SPARKASSEN AG"
+  },
+  "GUKAATW1XXX": {
+   "address": "Schwarzenbergplatz 16",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900V407C1OMTH8586",
+   "name": "Gutmann Kapitalanlagegesellschaft m.b.H."
+  },
+  "GUTBATWWXXX": {
+   "address": "Schwarzenbergpl. 16",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "549300KFLI6V2PUY8522",
+   "name": "Bank Gutmann Aktiengesellschaft"
+  },
+  "HAABAT2KXXX": {
+   "address": "Inglitschstraße 5A",
+   "city": "Klagenfurt am Wörthersee",
+   "country": "AT",
+   "lei": "529900DADVVDC7X65L89",
+   "name": "Austrian Anadi Bank AG"
+  },
+  "HOLVATW2XXX": {
+   "address": "KAIKUKATU 2 C",
+   "city": "HELSINKI",
+   "country": "FI",
+   "lei": "2549005IM0O4GMSQDJ13",
+   "name": "Holvi Payment Services Oy"
+  },
+  "HSEEAT2KXXX": {
+   "address": "Canetti Tower, Canettistraße 5/OG 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900UKZBMDBDZIXD62",
+   "name": "Addiko Bank AG"
+  },
+  "HYPGATW1XXX": {
+   "address": "Landstraßer Hauptstraße 1, Top 27",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299000SPV9W5FRWSN48",
+   "name": "MASTERINVEST Kapitalanlage GmbH"
+  },
+  "HYPNATWWXXX": {
+   "address": "Hypogasse 1",
+   "city": "St.Pölten",
+   "country": "AT",
+   "lei": "5493007BWYDPQZLZ0Y27",
+   "name": "HYPO NOE Landesbank für Niederösterreich und Wien AG"
+  },
+  "HYPTAT22XXX": {
+   "address": "Meraner Straße 8",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "0W5QHUNYV4W7GJO62R27",
+   "name": "HYPO TIROL BANK AG"
+  },
+  "HYPVAT2BXXX": {
+   "address": "HYPO-PASSAGE 1",
+   "city": "BREGENZ",
+   "country": "AT",
+   "lei": "NS54DT27LJMDYN1YFP35",
+   "name": "HYPO VORARLBERG BANK AG"
+  },
+  "HYWOATW1XXX": {
+   "address": "Brucknerstraße 8",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299003LP3FEIX2HYD09",
+   "name": "Hypo-Wohnbaubank Aktiengesellschaft"
+  },
+  "IAEAATWWXXX": {
+   "address": "Vienna International Centre",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "254900LA8J6AFBG2V690",
+   "name": "International Atomic Energy Agency"
+  },
+  "ICBKATWWXXX": {
+   "address": "Kolingasse 4",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900VJJC1WXQU3Y063",
+   "name": "ICBC Austria Bank GmbH"
+  },
+  "IMKAATW1XXX": {
+   "address": "Am Belvedere 8",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299009RUTKNMW4WEV79",
+   "name": "Union Investment Real Estate Austria AG"
+  },
+  "INGBATWWXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INKMATW2XXX": {
+   "address": "Am Belvedere 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900ESJVT9HW4HRE24",
+   "name": "Intermarket Bank AG"
+  },
+  "INOJAT2JXXX": {
+   "address": "Achenseestraße 1-3",
+   "city": "Jenbach",
+   "country": "AT",
+   "lei": "ZYD50HD5BLUKX115L075",
+   "name": "INNIO Jenbacher GmbH & Co OG"
+  },
+  "INVOATWWXXX": {
+   "address": "Türkenstraße 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "549300IEVCBWVV97WC81",
+   "name": "Kommunalkredit Austria AG"
+  },
+  "IQAMATWWXXX": {
+   "address": "Franz Josef-Straße 22",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900W18I98LQ7Q5541",
+   "name": "IQAM Invest GmbH"
+  },
+  "ITBAATWWXXX": {
+   "address": "Stallburggasse 4",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900JPKYD3K9OY2W04",
+   "name": "Ithuba Capital AG"
+  },
+  "KAFNAT21XXX": {
+   "address": "Lakeside B01a",
+   "city": "Klagenfurt am Wörthersee",
+   "country": "AT",
+   "lei": "5299005K04JUZBZIIE85",
+   "name": "KAF Kärntner Ausgleichszahlungs-Fonds"
+  },
+  "KEFKAT21XXX": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900B4Z5NCZ5H6DE14",
+   "name": "KEPLER-FONDS Kapitalanlagegesellschaft m.b.H."
+  },
+  "KOCHAT2HXXX": {
+   "address": "Embracer Platz 1",
+   "city": "Höfen",
+   "country": "AT",
+   "lei": "529900PKNCNQABVRZ015",
+   "name": "PLAION GmbH"
+  },
+  "KSPKAT2KXXX": {
+   "address": "Neuer Platz 14",
+   "city": "Klagenfurt",
+   "country": "AT",
+   "lei": "529900TKQRJNCFUQI507",
+   "name": "Kärntner Sparkasse Aktiengesellschaft"
+  },
+  "KTBKATWWXXX": {
+   "address": "Wipplingerstraße 25",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900TXPMGGJR19EY42",
+   "name": "Kathrein Privatbank Aktiengesellschaft"
+  },
+  "LISPAT21XXX": {
+   "address": "Johannesplatz 6",
+   "city": "Lienz",
+   "country": "AT",
+   "lei": "529900L8FZJJC3JGYK56",
+   "name": "Lienzer Sparkasse AG"
+  },
+  "LPAGATW1XXX": {
+   "address": "WALLNERSTRAßE 3/21",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5493002EQ39H5SB63L02",
+   "name": "LANSDOWNE PARTNERS AUSTRIA GMBH"
+  },
+  "MEVRAT21XXX": {
+   "address": "Conrad-von-Hötzendorf-Straße 84",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900EJ7YPUKHGI1W50",
+   "name": "Merkur Versicherung Aktiengesellschaft"
+  },
+  "MMAGATWWXXX": {
+   "address": "Brahmsplatz 6",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299001AMHDLKUM80611",
+   "name": "Mayr-Melnhof Karton Aktiengesellschaft"
+  },
+  "MMCAATWWXXX": {
+   "address": "Brahmsplatz 6",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299005B0T51VB4HUH74",
+   "name": "MM BOARD & PAPER GmbH"
+  },
+  "MMPAATWWXXX": {
+   "address": "Brahmsplatz 6",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299009YN457BZZD0Y08",
+   "name": "MM PACKAGING GmbH"
+  },
+  "MTTAAT22XXX": {
+   "address": "Schmiedgasse 40",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900RIGMGG0X4EVH07",
+   "name": "CMTA AG"
+  },
+  "MVOGAT22XXX": {
+   "address": "Marchfelder-Platz 1-2",
+   "city": "Gänserndorf",
+   "country": "AT",
+   "lei": "549300MD0MH7D38WOH93",
+   "name": "Marchfelder Bank eG"
+  },
+  "NABAATWWXXX": {
+   "address": "Otto-Wagner-Platz 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299001Z8JOKGWV5O949",
+   "name": "Oesterreichische Nationalbank"
+  },
+  "NTBAATWWXXX": {
+   "address": "Landesgerichtsstraße 20",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900RVK6LBT03TLA42",
+   "name": "NOTARTREUHANDBANK AG"
+  },
+  "OBKLAT2LXXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "RRUN0TCQ1K2JDV7MXO75",
+   "name": "Oberbank AG"
+  },
+  "OBLAAT2LXXX": {
+   "address": "Landstraße 38",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900BI5KIGX6YLX375",
+   "name": "Oberösterreichische Landesbank Aktiengesellschaft"
+  },
+  "OCSDATWWXXX": {
+   "address": "Strauchgasse 1-3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900UXJ594WXFBTF87",
+   "name": "OeKB CSD GmbH"
+  },
+  "OEHTATW1XXX": {
+   "address": "Strauchgasse 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900ANOYN8YYBSCC45",
+   "name": "Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H."
+  },
+  "OEKOATWWXXX": {
+   "address": "Strauchgasse 1-3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299000OVRLMF858L016",
+   "name": "Oesterreichische Kontrollbank Aktiengesellschaft"
+  },
+  "OFIDATWWXXX": {
+   "address": "PARKRING 8",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "HHX3T53LK1P186EUNV37",
+   "name": "THE OPEC FUND FOR INTERNATIONAL DEVELOPMENT"
+  },
+  "OMVVATWWXXX": {
+   "address": "TRABRENNSTRAßE 6-8",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "549300V62YJ9HTLRI486",
+   "name": "OMV AKTIENGESELLSCHAFT"
+  },
+  "OPBAATW2XXX": {
+   "address": "Schönbrunner Straße 297",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299005FT5U0QSJSN049",
+   "name": "Stellantis Bank SA (Niederlassung Österreich)"
+  },
+  "OVLIAT21XXX": {
+   "address": "Südtiroler Platz 9",
+   "city": "Lienz",
+   "country": "AT",
+   "lei": "529900QC8RSY99BN3H06",
+   "name": "DolomitenBank Osttirol-Westkärnten eG"
+  },
+  "PABAAT2LXXX": {
+   "address": "Goethestr. 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900GIW7IGDLAYP075",
+   "name": "PARTNER BANK AKTIENGESELLSCHAFT"
+  },
+  "PABXATW1XXX": {
+   "address": "Lassallestraße 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900C567TZ45W7GV69",
+   "name": "A1 Bank AG"
+  },
+  "PORCAT21XXX": {
+   "address": "Vogelweiderstraße 75",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900L89TGSPV9OU151",
+   "name": "Porsche Bank Aktiengesellschaft"
+  },
+  "PSSAATWWXXX": {
+   "address": "Handelskai 92, Gate 2, 6. OG",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900RX4K761L5DB983",
+   "name": "PSA Payment Services Austria GmbH"
+  },
+  "RAIKATW1XXX": {
+   "address": "Mooslackengasse 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900L30N0TJ50JWQ32",
+   "name": "Raiffeisen Immobilien Kapitalanlage-Gesellschaft m.b.H."
+  },
+  "RAKGAT21XXX": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900XK5AQ9WTUK6D09",
+   "name": "Raiffeisen-Kredit-Garantie-gesellschaft m.b.H."
+  },
+  "RANJAT2BXXX": {
+   "address": "Walserstraße 263",
+   "city": "Hirschegg",
+   "country": "AT",
+   "lei": "5299003IDL6A65WOLV68",
+   "name": "Walser Raiffeisen Bank Aktiengesellschaft"
+  },
+  "RANMAT21XXX": {
+   "address": "Schillerallee 1",
+   "city": "Hohenems",
+   "country": "AT",
+   "lei": "529900L0C41F3FUM7O57",
+   "name": "RAIFFEISENBANK HOHENEMS eGen"
+  },
+  "RAWHATW1XXX": {
+   "address": "Mooslackengasse 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299009L8Q1CHXAMM161",
+   "name": "Raiffeisen Wohnbaubank Aktiengesellschaft"
+  },
+  "RBDMAT22XXX": {
+   "address": "AM Brunnen 1",
+   "city": "Fuschl am See",
+   "country": "AT",
+   "lei": "5299000HTNHA5ACH9N32",
+   "name": "Red Bull GmbH"
+  },
+  "RBRTAT22BHJ": {
+   "address": "Untermarkt 3",
+   "city": "Reutte",
+   "country": "AT",
+   "lei": "529900QGUU1U8P6VE060",
+   "name": "Raiffeisenbank Oberland-Reutte eGen"
+  },
+  "RBRTAT22XXX": {
+   "address": "Untermarkt 3",
+   "city": "Reutte",
+   "country": "AT",
+   "lei": "529900QGUU1U8P6VE060",
+   "name": "Raiffeisenbank Oberland-Reutte eGen"
+  },
+  "RBSKATW1XXX": {
+   "address": "Mooslackengasse 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900WEWTWSNCK1VE42",
+   "name": "Raiffeisen Bausparkasse Gesellschaft m.b.H."
+  },
+  "RCNOATW1XXX": {
+   "address": "Laaer Berg-Straße 64",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900EL3KKJRKOK2637",
+   "name": "RCI Banque SA"
+  },
+  "REVOATWWXXX": {
+   "address": "Fleischmarkt 1",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "48510024PVT69A3YAP81",
+   "name": "Revolut Bank UAB, Zweigniederlassung Österreich"
+  },
+  "RIIKATW1XXX": {
+   "address": "Rothschildplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299009WEG9Y48MIK570",
+   "name": "Bank Austria Real Invest Immobilien-Kapitalanlage GmbH"
+  },
+  "RKAGATWWXXX": {
+   "address": "Mooslackengasse 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "549300O2MVAMFR6BH208",
+   "name": "Raiffeisen Kapitalanlage-Gesellschaft m.b.H."
+  },
+  "RLBBAT2E012": {
+   "address": "Hauptstraße 39",
+   "city": "Donnerskirchen",
+   "country": "AT",
+   "lei": "529900O1U4B6CE4BZD76",
+   "name": "Raiffeisenbank Neusiedlersee-Hügelland eGen"
+  },
+  "RLBBAT2E014": {
+   "address": "Hauptstraße 29",
+   "city": "Draßmarkt",
+   "country": "AT",
+   "lei": "529900BKH5J6E9QK3O80",
+   "name": "Raiffeisenbank Draßmarkt-Kobersdorf- St. Martin eGen"
+  },
+  "RLBBAT2E027": {
+   "address": "Hauptstraße 3",
+   "city": "Güssing",
+   "country": "AT",
+   "lei": "529900XW859RR8KRJQ73",
+   "name": "Raiffeisen Regionalbank Güssing-Jennersdorf eGen"
+  },
+  "RLBBAT2E038": {
+   "address": "Untere Hauptstraße 36",
+   "city": "Nickelsdorf an der Leitha",
+   "country": "AT",
+   "lei": "529900R8A17HZU8IB793",
+   "name": "Raiffeisen Bezirksbank Neusiedl Ost eGen"
+  },
+  "RLBBAT2E054": {
+   "address": "Amtshausgasse 2",
+   "city": "Frauenkirchen",
+   "country": "AT",
+   "lei": "52990025MUV1CHF0Y448",
+   "name": "Raiffeisenbank Frauenkirchen-Mönchhof-Podersdorf am See eGen"
+  },
+  "RLBBAT2E055": {
+   "address": "Hauptstraße 39",
+   "city": "Donnerskirchen",
+   "country": "AT",
+   "lei": "529900O1U4B6CE4BZD76",
+   "name": "Raiffeisenbank Neusiedlersee-Hügelland eGen"
+  },
+  "RLBBAT2E065": {
+   "address": "Hauptstraße 34",
+   "city": "Oberpullendorf",
+   "country": "AT",
+   "lei": "529900ZLDHV67QISV317",
+   "name": "Raiffeisenbank Burgenland Mitte eGen"
+  },
+  "RLBBAT2E072": {
+   "address": "Hauptstraße 63",
+   "city": "Parndorf",
+   "country": "AT",
+   "lei": "529900EWQDZH4T7BC218",
+   "name": "Raiffeisenbank Region Parndorf - Weiden am See eG"
+  },
+  "RLBBAT2E074": {
+   "address": "Amtshausgasse 2",
+   "city": "Frauenkirchen",
+   "country": "AT",
+   "lei": "52990025MUV1CHF0Y448",
+   "name": "Raiffeisenbank Frauenkirchen-Mönchhof-Podersdorf am See eGen"
+  },
+  "RLBBAT2E078": {
+   "address": "Hauptgasse 19",
+   "city": "Purbach am Neusiedlersee",
+   "country": "AT",
+   "lei": "5299007BZWKYYR5NCU63",
+   "name": "Raiffeisenbank Purbach eGen"
+  },
+  "RLBBAT2E085": {
+   "address": "Hauptstraße 39",
+   "city": "Donnerskirchen",
+   "country": "AT",
+   "lei": "529900O1U4B6CE4BZD76",
+   "name": "Raiffeisenbank Neusiedlersee-Hügelland eGen"
+  },
+  "RLBBAT2E116": {
+   "address": "Amtshausgasse 2",
+   "city": "Frauenkirchen",
+   "country": "AT",
+   "lei": "52990025MUV1CHF0Y448",
+   "name": "Raiffeisenbank Frauenkirchen-Mönchhof-Podersdorf am See eGen"
+  },
+  "RLBBAT2E125": {
+   "address": "Wiener Straße 5",
+   "city": "Oberwart",
+   "country": "AT",
+   "lei": "529900UFR4VRQYMN1D26",
+   "name": "Raiffeisenbezirksbank Oberwart eGen"
+  },
+  "RLBBAT2EXXX": {
+   "address": "Friedrich Wilhelm Raiffeisen-Straße 1",
+   "city": "Eisenstadt",
+   "country": "AT",
+   "lei": "529900VUMWR5RIA1I644",
+   "name": "Raiffeisenlandesbank Burgenland und Revisionsverband eGen"
+  },
+  "RLNWATW1002": {
+   "address": "Bahnhofstraße 12",
+   "city": "Absdorf",
+   "country": "AT",
+   "lei": "529900TXERM62NN2XR18",
+   "name": "Raiffeisenbank Wagram-Schmidatal eGen"
+  },
+  "RLNWATW1059": {
+   "address": "Hauptstraße 40",
+   "city": "Blindenmarkt",
+   "country": "AT",
+   "lei": "529900YEF6WYOHE9PX96",
+   "name": "Raiffeisenkasse Blindenmarkt eGen"
+  },
+  "RLNWATW1145": {
+   "address": "Hauptpl. 11",
+   "city": "Ernstbrunn",
+   "country": "AT",
+   "lei": "529900Q12376FYIQE036",
+   "name": "Raiffeisenkasse Ernstbrunn eGen"
+  },
+  "RLNWATW1242": {
+   "address": "Bahnhofstraße 12",
+   "city": "Absdorf",
+   "country": "AT",
+   "lei": "529900TXERM62NN2XR18",
+   "name": "Raiffeisenbank Wagram-Schmidatal eGen"
+  },
+  "RLNWATW1275": {
+   "address": "Hauptplatz 103",
+   "city": "Hadres",
+   "country": "AT",
+   "lei": "529900WDQXD1PFX4Z714",
+   "name": "Raiffeisenbank Seefeld-Hadres eGen"
+  },
+  "RLNWATW1286": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Heiligeneich",
+   "country": "AT",
+   "lei": "529900NHKL8DBSHOLY20",
+   "name": "Raiffeisenkasse Heiligeneich eGen"
+  },
+  "RLNWATW1300": {
+   "address": "Friedrich-Wilhelm-Raiffeisen-Platz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900SXEWPJ1MRRX537",
+   "name": "RAIFFEISEN-HOLDING NIEDERÖSTERREICH-WIEN registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RLNWATW1414": {
+   "address": "Hauptstr. 62",
+   "city": "Pressbaum",
+   "country": "AT",
+   "lei": "529900UY9ALV06KXQA86",
+   "name": "Raiffeisenbank Wienerwald eGen"
+  },
+  "RLNWATW1477": {
+   "address": "Linzer Straße 6",
+   "city": "Loosdorf/ Bez. Melk",
+   "country": "AT",
+   "lei": "5299000DNBTCYOMV1W76",
+   "name": "Raiffeisenbank Region Schallaburg eGen"
+  },
+  "RLNWATW1589": {
+   "address": "Hauptplatz 47",
+   "city": "Groß Gerungs",
+   "country": "AT",
+   "lei": "529900YQLHW3085F3J71",
+   "name": "Raiffeisenbank Gross Gerungs eGen"
+  },
+  "RLNWATW1615": {
+   "address": "Landstraße 23, Postfach 10",
+   "city": "Zwettl",
+   "country": "AT",
+   "lei": "5299008NEDOORP72F645",
+   "name": "Raiffeisenbank Region Waldviertel Mitte eGen"
+  },
+  "RLNWATW1631": {
+   "address": "Bahnstraße 3",
+   "city": "Aspang",
+   "country": "AT",
+   "lei": "529900RFVP5GLLQOIN21",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "RLNWATW1647": {
+   "address": "Bahnstraße 3",
+   "city": "Aspang",
+   "country": "AT",
+   "lei": "529900RFVP5GLLQOIN21",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "RLNWATW1660": {
+   "address": "Bahnstraße 3",
+   "city": "Aspang",
+   "country": "AT",
+   "lei": "529900RFVP5GLLQOIN21",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "RLNWATW1715": {
+   "address": "Hauptplatz 33",
+   "city": "Retz",
+   "country": "AT",
+   "lei": "5299003KMEKIYNEIJN24",
+   "name": "Raiffeisenkasse Retz-Pulkautal eGen"
+  },
+  "RLNWATW1880": {
+   "address": "Bahnhofstraße 9",
+   "city": "Tulln",
+   "country": "AT",
+   "lei": "52990017AXISC0US4773",
+   "name": "Raiffeisenbank Tulln-Klosterneuburg eGen"
+  },
+  "RLNWATW1901": {
+   "address": "Hauptplatz 30",
+   "city": "Vitis",
+   "country": "AT",
+   "lei": "529900ZIRPCT06LI2591",
+   "name": "Raiffeisenbank Vitis eGen"
+  },
+  "RLNWATW1936": {
+   "address": "Hauptplatz 22",
+   "city": "Schrems",
+   "country": "AT",
+   "lei": "5299009C948WQ740IL34",
+   "name": "Raiffeisenbank Oberes Waldviertel eGen"
+  },
+  "RLNWATW1940": {
+   "address": "Luchspergergasse 2 - 4",
+   "city": "Wiener Neustadt",
+   "country": "AT",
+   "lei": "529900PYOALDPA9SZA21",
+   "name": "Raiffeisenbank Wr. Neustadt-Schneebergland eGen"
+  },
+  "RLNWATWW123": {
+   "address": "Hauptplatz 24-26",
+   "city": "Eggenburg",
+   "country": "AT",
+   "lei": "529900AIK6F1A360D784",
+   "name": "Raiffeisenbank Eggenburg eGen"
+  },
+  "RLNWATWW278": {
+   "address": "Haidershofen 100",
+   "city": "Haidershofen",
+   "country": "AT",
+   "lei": "529900GWQUM8QE89CX95",
+   "name": "Raiffeisenkasse Haidershofen eGen"
+  },
+  "RLNWATWW318": {
+   "address": "Hauptpl. 37",
+   "city": "Mistelbach",
+   "country": "AT",
+   "lei": "5299006CGNTOG0DLV470",
+   "name": "Raiffeisenbank im Weinviertel eGen"
+  },
+  "RLNWATWW426": {
+   "address": "Kornplatz 9",
+   "city": "Langenlois",
+   "country": "AT",
+   "lei": "529900NGXFVA0XEAJM19",
+   "name": "Raiffeisenbank Langenlois eGen"
+  },
+  "RLNWATWW455": {
+   "address": "Linzer Straße 6",
+   "city": "Loosdorf/ Bez. Melk",
+   "country": "AT",
+   "lei": "5299000DNBTCYOMV1W76",
+   "name": "Raiffeisenbank Region Schallaburg eGen"
+  },
+  "RLNWATWW642": {
+   "address": "Luchspergergasse 2 - 4",
+   "city": "Wiener Neustadt",
+   "country": "AT",
+   "lei": "529900PYOALDPA9SZA21",
+   "name": "Raiffeisenbank Wr. Neustadt-Schneebergland eGen"
+  },
+  "RLNWATWW651": {
+   "address": "Scheibbser Straße 4",
+   "city": "Wieselburg",
+   "country": "AT",
+   "lei": "529900Y3Z5A9HLAUEP44",
+   "name": "Raiffeisenbank Mittleres Mostviertel eGen"
+  },
+  "RLNWATWW769": {
+   "address": "Kremser Landstraße 18",
+   "city": "St. Pölten",
+   "country": "AT",
+   "lei": "529900YKWSR6JLGDW672",
+   "name": "Raiffeisenbank Region St. Pölten eGen"
+  },
+  "RLNWATWW823": {
+   "address": "Bruck-Hainburger Str. 5",
+   "city": "Schwechat",
+   "country": "AT",
+   "lei": "529900N9DET1J9AK9J78",
+   "name": "Raiffeisenbank Region Schwechat eGen"
+  },
+  "RLNWATWW939": {
+   "address": "Scheibbser Straße 4",
+   "city": "Wieselburg",
+   "country": "AT",
+   "lei": "529900Y3Z5A9HLAUEP44",
+   "name": "Raiffeisenbank Mittleres Mostviertel eGen"
+  },
+  "RLNWATWWAMS": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Amstetten",
+   "country": "AT",
+   "lei": "529900OCFXUE12L42K23",
+   "name": "Raiffeisenbank Region Amstetten eGen"
+  },
+  "RLNWATWWASC": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Amstetten",
+   "country": "AT",
+   "lei": "529900OCFXUE12L42K23",
+   "name": "Raiffeisenbank Region Amstetten eGen"
+  },
+  "RLNWATWWASP": {
+   "address": "Bahnstraße 3",
+   "city": "Aspang",
+   "country": "AT",
+   "lei": "529900RFVP5GLLQOIN21",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "RLNWATWWAUE": {
+   "address": "Hauptstr. 5",
+   "city": "Wolkersdorf",
+   "country": "AT",
+   "lei": "529900ELZ6BTRTP6ID16",
+   "name": "Raiffeisenbank Wolkersdorf - Auersthal eGen"
+  },
+  "RLNWATWWBAD": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Baden bei Wien",
+   "country": "AT",
+   "lei": "529900V3U02PY23N1L13",
+   "name": "Raiffeisenbank Region Baden eGen"
+  },
+  "RLNWATWWBGA": {
+   "address": "Hauptstr. 39",
+   "city": "Zistersdorf",
+   "country": "AT",
+   "lei": "529900W1A4T0O6Z1NS59",
+   "name": "Raiffeisenbank Weinviertel Nordost eGen"
+  },
+  "RLNWATWWBRL": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Bruck an der Leitha",
+   "country": "AT",
+   "lei": "529900YCZ4T4BKB8PI34",
+   "name": "Raiffeisenbank Bruck-Carnuntum eGen"
+  },
+  "RLNWATWWEBD": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Baden bei Wien",
+   "country": "AT",
+   "lei": "529900V3U02PY23N1L13",
+   "name": "Raiffeisenbank Region Baden eGen"
+  },
+  "RLNWATWWGAE": {
+   "address": "Bahnstraße 8",
+   "city": "Gänserndorf",
+   "country": "AT",
+   "lei": "529900DHP7HRRD2NH428",
+   "name": "Raiffeisen-Regionalbank Gänserndorf eGen"
+  },
+  "RLNWATWWGTD": {
+   "address": "Hauptstraße 27-29",
+   "city": "Mödling",
+   "country": "AT",
+   "lei": "529900CDXQSKWSVDVH81",
+   "name": "Raiffeisen Regionalbank Mödling eGen"
+  },
+  "RLNWATWWGUE": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Baden bei Wien",
+   "country": "AT",
+   "lei": "529900V3U02PY23N1L13",
+   "name": "Raiffeisenbank Region Baden eGen"
+  },
+  "RLNWATWWKIG": {
+   "address": "Bahnstraße 3",
+   "city": "Aspang",
+   "country": "AT",
+   "lei": "529900RFVP5GLLQOIN21",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "RLNWATWWKOR": {
+   "address": "Stockerauer Straße 94",
+   "city": "Korneuburg",
+   "country": "AT",
+   "lei": "529900CN08EYK9HTYJ53",
+   "name": "Raiffeisenbank Korneuburg-Kreuzenstein eGen"
+  },
+  "RLNWATWWKRE": {
+   "address": "Dreifaltigkeitsplatz 8",
+   "city": "Krems an der Donau",
+   "country": "AT",
+   "lei": "529900DXV1NWTZEU7N92",
+   "name": "Raiffeisenbank Krems eGen"
+  },
+  "RLNWATWWLAA": {
+   "address": "Stadtplatz 56",
+   "city": "Laa a.d. Thaya",
+   "country": "AT",
+   "lei": "5299001U8PWEULH63086",
+   "name": "Raiffeisenbank Laa/Thaya eGen"
+  },
+  "RLNWATWWLFD": {
+   "address": "Babenbergerstraße 5",
+   "city": "Lilienfeld",
+   "country": "AT",
+   "lei": "529900QBRRD2OSTO1J36",
+   "name": "Raiffeisenbank Traisen-Gölsental eGen"
+  },
+  "RLNWATWWMIB": {
+   "address": "Hauptpl. 37",
+   "city": "Mistelbach",
+   "country": "AT",
+   "lei": "5299006CGNTOG0DLV470",
+   "name": "Raiffeisenbank im Weinviertel eGen"
+  },
+  "RLNWATWWNSD": {
+   "address": "Hauptpl. 3",
+   "city": "Neusiedl an der Zaya",
+   "country": "AT",
+   "lei": "529900EWO973VIBUH148",
+   "name": "Raiffeisenkasse Neusiedl a.d.Zaya eGen"
+  },
+  "RLNWATWWNSM": {
+   "address": "Luchspergergasse 2 - 4",
+   "city": "Wiener Neustadt",
+   "country": "AT",
+   "lei": "529900PYOALDPA9SZA21",
+   "name": "Raiffeisenbank Wr. Neustadt-Schneebergland eGen"
+  },
+  "RLNWATWWOBG": {
+   "address": "Kremser Landstraße 18",
+   "city": "St. Pölten",
+   "country": "AT",
+   "lei": "529900YKWSR6JLGDW672",
+   "name": "Raiffeisenbank Region St. Pölten eGen"
+  },
+  "RLNWATWWODO": {
+   "address": "Am Markt 21",
+   "city": "Orth/Donau",
+   "country": "AT",
+   "lei": "529900WA7GAUPFZW3G52",
+   "name": "Raiffeisenkasse Orth a.d. Donau eGen"
+  },
+  "RLNWATWWOWS": {
+   "address": "Hauptplatz 22",
+   "city": "Schrems",
+   "country": "AT",
+   "lei": "5299009C948WQ740IL34",
+   "name": "Raiffeisenbank Oberes Waldviertel eGen"
+  },
+  "RLNWATWWPOY": {
+   "address": "Hauptpl. 37",
+   "city": "Mistelbach",
+   "country": "AT",
+   "lei": "5299006CGNTOG0DLV470",
+   "name": "Raiffeisenbank im Weinviertel eGen"
+  },
+  "RLNWATWWPRB": {
+   "address": "Hauptstr. 62",
+   "city": "Pressbaum",
+   "country": "AT",
+   "lei": "529900UY9ALV06KXQA86",
+   "name": "Raiffeisenbank Wienerwald eGen"
+  },
+  "RLNWATWWPZD": {
+   "address": "Linzer Straße 6",
+   "city": "Loosdorf/ Bez. Melk",
+   "country": "AT",
+   "lei": "5299000DNBTCYOMV1W76",
+   "name": "Raiffeisenbank Region Schallaburg eGen"
+  },
+  "RLNWATWWSGY": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Amstetten",
+   "country": "AT",
+   "lei": "529900OCFXUE12L42K23",
+   "name": "Raiffeisenbank Region Amstetten eGen"
+  },
+  "RLNWATWWSTO": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Hollabrunn",
+   "country": "AT",
+   "lei": "52990025Y7T5V0W00H04",
+   "name": "Raiffeisenbank Stockerau-Hollabrunn eGen"
+  },
+  "RLNWATWWSVH": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Amstetten",
+   "country": "AT",
+   "lei": "529900OCFXUE12L42K23",
+   "name": "Raiffeisenbank Region Amstetten eGen"
+  },
+  "RLNWATWWWDF": {
+   "address": "Hauptstr. 5",
+   "city": "Wolkersdorf",
+   "country": "AT",
+   "lei": "529900ELZ6BTRTP6ID16",
+   "name": "Raiffeisenbank Wolkersdorf - Auersthal eGen"
+  },
+  "RLNWATWWWEB": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Baden bei Wien",
+   "country": "AT",
+   "lei": "529900V3U02PY23N1L13",
+   "name": "Raiffeisenbank Region Baden eGen"
+  },
+  "RLNWATWWWHY": {
+   "address": "Oberer Stadtplatz 22",
+   "city": "Waidhofen an der Ybbs",
+   "country": "AT",
+   "lei": "529900BW63FASOB0IV66",
+   "name": "Raiffeisenbank Ybbstal eGen"
+  },
+  "RLNWATWWWRN": {
+   "address": "Luchspergergasse 2 - 4",
+   "city": "Wiener Neustadt",
+   "country": "AT",
+   "lei": "529900PYOALDPA9SZA21",
+   "name": "Raiffeisenbank Wr. Neustadt-Schneebergland eGen"
+  },
+  "RLNWATWWWTH": {
+   "address": "Raiffeisenpromenade 1",
+   "city": "Waidhofen an der Thaya",
+   "country": "AT",
+   "lei": "529900Q2R5PBFJM74T48",
+   "name": "Raiffeisenbank im Thayatal eGen"
+  },
+  "RLNWATWWXXX": {
+   "address": "Friedrich-Wilhelm-Raiffeisenplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900GPOO9ISPD1EE83",
+   "name": "RAIFFEISENLANDESBANK NIEDERÖSTERREICH-WIEN AG"
+  },
+  "RLNWATWWZDF": {
+   "address": "Hauptstr. 39",
+   "city": "Zistersdorf",
+   "country": "AT",
+   "lei": "529900W1A4T0O6Z1NS59",
+   "name": "Raiffeisenbank Weinviertel Nordost eGen"
+  },
+  "RVSAAT2S001": {
+   "address": "Markt 49",
+   "city": "Abtenau",
+   "country": "AT",
+   "lei": "529900B1I234XFGXB654",
+   "name": "Raiffeisenbank Lammertal eGen"
+  },
+  "RVSAAT2S004": {
+   "address": "Marktplatz 5",
+   "city": "Altenmarkt im Pongau",
+   "country": "AT",
+   "lei": "529900WKMGV4YQB28F12",
+   "name": "Raiffeisenbank Altenmarkt-Flachau-Eben eGen"
+  },
+  "RVSAAT2S007": {
+   "address": "Salzburger Straße 6",
+   "city": "Anthering",
+   "country": "AT",
+   "lei": "529900PY8HJ7S90H3468",
+   "name": "Raiffeisenbank Anthering -Elixhausen eGen"
+  },
+  "RVSAAT2S012": {
+   "address": "Wilhelm-Fazokas-Straße 2c",
+   "city": "Kaprun",
+   "country": "AT",
+   "lei": "529900LKC78RCPF4OP49",
+   "name": "Raiffeisenbank Hohe Tauern eGen"
+  },
+  "RVSAAT2S015": {
+   "address": "Dorf 1",
+   "city": "Eugendorf",
+   "country": "AT",
+   "lei": "529900N9C4Q1U8GYMT96",
+   "name": "Raiffeisenbank Flachgau Mitte eGen"
+  },
+  "RVSAAT2S016": {
+   "address": "Am Lindenplatz 2",
+   "city": "Faistenau",
+   "country": "AT",
+   "lei": "529900SBTI63M33ETL90",
+   "name": "Raiffeisenbank Faistenau-Hintersee eGen"
+  },
+  "RVSAAT2S017": {
+   "address": "Markt 45",
+   "city": "Golling an der Salzach",
+   "country": "AT",
+   "lei": "529900KN7BJCPCXNHH34",
+   "name": "Raiffeisenbank Golling-Scheffau-Kellau eGen"
+  },
+  "RVSAAT2S018": {
+   "address": "Hauptstraße 28",
+   "city": "Grödig",
+   "country": "AT",
+   "lei": "529900TN0TW2D7KQBH06",
+   "name": "Raiffeisenbank Untersberg eGen"
+  },
+  "RVSAAT2S019": {
+   "address": "Marktstraße 8",
+   "city": "Großarl",
+   "country": "AT",
+   "lei": "5299000DS6PEAJA28H06",
+   "name": "Raiffeisenbank Großarl-Hüttschlag eGen"
+  },
+  "RVSAAT2S020": {
+   "address": "Salzburger Straße 53",
+   "city": "Großgmain",
+   "country": "AT",
+   "lei": "529900IN46275E6A7F39",
+   "name": "Raiffeisenbank Großgmain eGen"
+  },
+  "RVSAAT2S021": {
+   "address": "Hauptstraße 39",
+   "city": "Neumarkt am Wallersee",
+   "country": "AT",
+   "lei": "529900WAA7HEARUX0S78",
+   "name": "Raiffeisenbank Wallersee eGen"
+  },
+  "RVSAAT2S022": {
+   "address": "Justin-Robert-Platz 1",
+   "city": "Hallein",
+   "country": "AT",
+   "lei": "529900EO4WC4F1KM1F38",
+   "name": "Raiffeisenbank Hallein-Oberalm eGen"
+  },
+  "RVSAAT2S026": {
+   "address": "Kaiser Franz-Platz 4",
+   "city": "Bad Hofgastein",
+   "country": "AT",
+   "lei": "529900CYGULV4U54UT27",
+   "name": "Raiffeisenbank Gastein eGen"
+  },
+  "RVSAAT2S027": {
+   "address": "Hüttau Nr. 35",
+   "city": "Hüttau",
+   "country": "AT",
+   "lei": "529900YXRNPC5YDM1P93",
+   "name": "Raiffeisenbank Hüttau-St. Martin eGen"
+  },
+  "RVSAAT2S029": {
+   "address": "Markt 222",
+   "city": "Kuchl",
+   "country": "AT",
+   "lei": "529900ZRHSL769NX0G06",
+   "name": "Raiffeisenbank Kuchl-St. Koloman eGen"
+  },
+  "RVSAAT2S030": {
+   "address": "Hauptstr. 3",
+   "city": "Lamprechtshausen",
+   "country": "AT",
+   "lei": "529900351GPS9WXA2C05",
+   "name": "Raiffeisenbank Flachgau Nord eGen"
+  },
+  "RVSAAT2S034": {
+   "address": "Münchner Bundesstraße 1B",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "5299006VR0N8XB1AYR69",
+   "name": "Raiffeisenbank Salzburg Liefering-Maxglan-Siezenheim eGen"
+  },
+  "RVSAAT2S039": {
+   "address": "Kirchgasse 12",
+   "city": "Mittersill",
+   "country": "AT",
+   "lei": "529900RD4I6JQDY6HA87",
+   "name": "Raiffeisenbank Oberpinzgau eGen"
+  },
+  "RVSAAT2S047": {
+   "address": "Hauptstraße 52",
+   "city": "Seekirchen am Wallersee",
+   "country": "AT",
+   "lei": "529900HQQ5B304CEBH51",
+   "name": "Raiffeisenbank Salzburger Seenland eGen"
+  },
+  "RVSAAT2S049": {
+   "address": "Stadtplatz 6/7",
+   "city": "Radstadt",
+   "country": "AT",
+   "lei": "529900EHKIU0WY56RO78",
+   "name": "Raiffeisenbank Radstadt-Untertauern-Filzmoos-Forstau registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RVSAAT2S051": {
+   "address": "Marktstr. 32",
+   "city": "Rauris",
+   "country": "AT",
+   "lei": "5299004ZU2QE5YME0H22",
+   "name": "Raiffeisenbank Rauris-Bucheben eGen"
+  },
+  "RVSAAT2S052": {
+   "address": "Dorfplatz 311",
+   "city": "Saalbach-Hinterglemm",
+   "country": "AT",
+   "lei": "529900RZCTL7FS07IX41",
+   "name": "Raiffeisenbank Saalbach-Hinterglemm-Viehhofen eGen"
+  },
+  "RVSAAT2S053": {
+   "address": "Lofererstr. 5",
+   "city": "Saalfelden am Stein. Meer",
+   "country": "AT",
+   "lei": "5299001R65GPN5AW9T45",
+   "name": "Raiffeisenbank Pinzgau Mitte eGen"
+  },
+  "RVSAAT2S055": {
+   "address": "Salzburgerstraße 39b",
+   "city": "Schwarzach",
+   "country": "AT",
+   "lei": "5299009P3E3YVMYOMP72",
+   "name": "Raiffeisenbank Pongau Mitte eGen"
+  },
+  "RVSAAT2S056": {
+   "address": "Mozartplatz 4",
+   "city": "St. Gilgen",
+   "country": "AT",
+   "lei": "529900P6ELWHYX9UA822",
+   "name": "Raiffeisenbank St.Gilgen-Fuschl-Strobl eGen"
+  },
+  "RVSAAT2S060": {
+   "address": "St. Martin Nr. 7",
+   "city": "St. Martin bei Lofer",
+   "country": "AT",
+   "lei": "5299006QOEXB5SXL4028",
+   "name": "Raiffeisenbank St. Martin-Lofer-Weißbach eGen"
+  },
+  "RVSAAT2S062": {
+   "address": "Salzburger Str. 3",
+   "city": "Straßwalchen",
+   "country": "AT",
+   "lei": "529900KELJW0X5IGKS48",
+   "name": "Raiffeisenbank Straßwalchen eGen"
+  },
+  "RVSAAT2S063": {
+   "address": "Kirchengasse 9",
+   "city": "Tamsweg",
+   "country": "AT",
+   "lei": "529900PN604MO3H4BI83",
+   "name": "Raiffeisenbank Lungau eGen"
+  },
+  "RVSAAT2S064": {
+   "address": "Raiffeisenstr. 1",
+   "city": "Taxenbach",
+   "country": "AT",
+   "lei": "529900L2BWCD9XBNJL68",
+   "name": "Raiffeisenbank Taxenbach eGen"
+  },
+  "RVSAAT2S065": {
+   "address": "Wolfgangseestr. 26",
+   "city": "Hof bei Salzburg",
+   "country": "AT",
+   "lei": "529900FPB63BJZ91F272",
+   "name": "Raiffeisenbank Fuschlsee West eGen"
+  },
+  "RVSAAT2S066": {
+   "address": "Niederland 103",
+   "city": "Unken",
+   "country": "AT",
+   "lei": "529900BIJJGJJXO33652",
+   "name": "Raiffeisenbank Unken eGen"
+  },
+  "RVSAAT2S069": {
+   "address": "Ing. Ludwig Pech-Straße 1",
+   "city": "St. Johann im Pongau",
+   "country": "AT",
+   "lei": "529900TM5Z07RGPDPP86",
+   "name": "Raiffeisenbank St. Johann-Wagrain- Kleinarl eGen"
+  },
+  "RVSAAT2S071": {
+   "address": "Hauptstraße 13",
+   "city": "Wals bei Salzburg",
+   "country": "AT",
+   "lei": "5299008KTG5Y94Z10032",
+   "name": "Raiffeisenbank Wals-Himmelreich eGen"
+  },
+  "RVSAAT2SXXX": {
+   "address": "Schwarzstr. 13-15",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900LU7D396TOO3B50",
+   "name": "Raiffeisenverband Salzburg eGen"
+  },
+  "RVVGAT2B401": {
+   "address": "Hof 18",
+   "city": "Alberschwende",
+   "country": "AT",
+   "lei": "529900B8ZPQXSPCLTD68",
+   "name": "Raiffeisenbank Alberschwende eGen"
+  },
+  "RVVGAT2B402": {
+   "address": "Ringstraße 8",
+   "city": "Rankweil",
+   "country": "AT",
+   "lei": "529900QPSJDW4Z12VO64",
+   "name": "Raiffeisenbank Montfort eGen"
+  },
+  "RVVGAT2B406": {
+   "address": "Nr. 398",
+   "city": "Bezau",
+   "country": "AT",
+   "lei": "529900OCERC8S9IGQJ90",
+   "name": "Raiffeisenbank Bezau-Mellau-Bizau eGen"
+  },
+  "RVVGAT2B410": {
+   "address": "Werdenbergerstraße 9",
+   "city": "Bludenz",
+   "country": "AT",
+   "lei": "529900YZ7SCJRD675M60",
+   "name": "Raiffeisenbank Bludenz-Montafon eGen"
+  },
+  "RVVGAT2B420": {
+   "address": "Rathausplatz 8",
+   "city": "Dornbirn",
+   "country": "AT",
+   "lei": "529900EWR06UH8ANH691",
+   "name": "Raiffeisenbank Im Rheintal eGen"
+  },
+  "RVVGAT2B422": {
+   "address": "Ringstraße 8",
+   "city": "Rankweil",
+   "country": "AT",
+   "lei": "529900QPSJDW4Z12VO64",
+   "name": "Raiffeisenbank Montfort eGen"
+  },
+  "RVVGAT2B423": {
+   "address": "Loco 12",
+   "city": "Egg (Vbg.)",
+   "country": "AT",
+   "lei": "529900L1D5CYVFE95A28",
+   "name": "Raiffeisenbank Mittel- und Hinterbregenzerwald eGen"
+  },
+  "RVVGAT2B429": {
+   "address": "Ringstraße 8",
+   "city": "Rankweil",
+   "country": "AT",
+   "lei": "529900QPSJDW4Z12VO64",
+   "name": "Raiffeisenbank Montfort eGen"
+  },
+  "RVVGAT2B431": {
+   "address": "Seestraße 1",
+   "city": "Hard (Vbg.)",
+   "country": "AT",
+   "lei": "529900W4Z3RNACRRNH50",
+   "name": "Raiffeisenbank Bodensee-Leiblachtal eGen"
+  },
+  "RVVGAT2B435": {
+   "address": "Platz 186",
+   "city": "Hittisau",
+   "country": "AT",
+   "lei": "529900HDXLRETP3GDZ20",
+   "name": "Raiffeisenbank Vorderbregenzerwald eGen"
+  },
+  "RVVGAT2B439": {
+   "address": "Seestraße 1",
+   "city": "Hard (Vbg.)",
+   "country": "AT",
+   "lei": "529900W4Z3RNACRRNH50",
+   "name": "Raiffeisenbank Bodensee-Leiblachtal eGen"
+  },
+  "RVVGAT2B449": {
+   "address": "Dorf 90",
+   "city": "Lech",
+   "country": "AT",
+   "lei": "529900HI0747ZYOLS056",
+   "name": "Raiffeisenbank Lech am Arlberg eGen"
+  },
+  "RVVGAT2B458": {
+   "address": "Bahnhofstraße 2",
+   "city": "Nenzing",
+   "country": "AT",
+   "lei": "529900XI27JP2V48OI16",
+   "name": "RAIFFEISENBANK im Walgau eGen"
+  },
+  "RVVGAT2B461": {
+   "address": "Ringstraße 8",
+   "city": "Rankweil",
+   "country": "AT",
+   "lei": "529900QPSJDW4Z12VO64",
+   "name": "Raiffeisenbank Montfort eGen"
+  },
+  "RVVGAT2B468": {
+   "address": "Werdenbergerstraße 9",
+   "city": "Bludenz",
+   "country": "AT",
+   "lei": "529900YZ7SCJRD675M60",
+   "name": "Raiffeisenbank Bludenz-Montafon eGen"
+  },
+  "RVVGAT2B474": {
+   "address": "Dorf 245",
+   "city": "Sulzberg (Vbg.)",
+   "country": "AT",
+   "lei": "52990011EY5WB0027820",
+   "name": "Raiffeisenbank Weissachtal eGen"
+  },
+  "RVVGAT2B475": {
+   "address": "Müsinenstraße 43",
+   "city": "Sulz",
+   "country": "AT",
+   "lei": "529900F4PAS0XF12N781",
+   "name": "Raiffeisenbank Vorderland eGen"
+  },
+  "RVVGAT2B482": {
+   "address": "Kellhofstraße 12",
+   "city": "Wolfurt",
+   "country": "AT",
+   "lei": "529900E4S292AUEPOA58",
+   "name": "Raiffeisenbank am Hofsteig eGen"
+  },
+  "RVVGAT2BXXX": {
+   "address": "Rheinstraße 11",
+   "city": "Bregenz",
+   "country": "AT",
+   "lei": "529900FEID5L4H2T2L70",
+   "name": "Raiffeisen Landesbank Vorarlberg mit Revisionsverband eGen"
+  },
+  "RZBAATWWA01": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWA02": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWA03": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWGFA": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWGPL": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWPOP": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWRCB": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWREC": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWSEC": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWT2S": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWTRE": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWVAM": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZBAATWWXXX": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "9ZHRYM6F437SQJ6OUG95",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "RZKTAT2K254": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K255": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K267": {
+   "address": "Burgplatz 2",
+   "city": "Spittal an der Drau",
+   "country": "AT",
+   "lei": "529900LYL30YXPC9A987",
+   "name": "Raiffeisen-Bezirksbank Spittal/Drau, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K288": {
+   "address": "Bahnstraße 22",
+   "city": "Eberndorf",
+   "country": "AT",
+   "lei": "529900SB2SZS3VO8TA36",
+   "name": "Raiffeisenbank Eberndorf registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K292": {
+   "address": "Lavamünd 41",
+   "city": "Lavamünd",
+   "country": "AT",
+   "lei": "529900RXFRWBLUILY550",
+   "name": "Raiffeisenbank Unteres Lavanttal eGen"
+  },
+  "RZKTAT2K320": {
+   "address": "Klopeiner Straße 3",
+   "city": "Grafenstein",
+   "country": "AT",
+   "lei": "529900LYICCHVV23LU18",
+   "name": "Raiffeisenbank Grafenstein-Magdalens-berg und Umgebung, registrierte Ge-nossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K340": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K364": {
+   "address": "Gasserplatz 4",
+   "city": "Hermagor",
+   "country": "AT",
+   "lei": "529900BHW28OSHOYIN59",
+   "name": "Raiffeisenbank Karnische Region eG"
+  },
+  "RZKTAT2K384": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K390": {
+   "address": "Karawankenplatz 2",
+   "city": "Velden am Wörther See",
+   "country": "AT",
+   "lei": "52990082FUIF8HZHY732",
+   "name": "Raiffeisenbank Wörthersee-Landskron-Gegendtal eG"
+  },
+  "RZKTAT2K400": {
+   "address": "Rennweg 6",
+   "city": "Rennweg",
+   "country": "AT",
+   "lei": "529900S1E4L6A03YXJ15",
+   "name": "Raiffeisenbank Lieser-Maltatal eG"
+  },
+  "RZKTAT2K404": {
+   "address": "Villacher Straße 74",
+   "city": "Feistritz an der Drau",
+   "country": "AT",
+   "lei": "529900I5VIERNMU0B764",
+   "name": "Raiffeisenbank Drautal registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K407": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K411": {
+   "address": "Klagenfurter Str. 5",
+   "city": "Moosburg (Ktn.)",
+   "country": "AT",
+   "lei": "529900NOCM598IG2HZ91",
+   "name": "Raiffeisenbank Moosburg-Tigring, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K412": {
+   "address": "Hauptstr. 23",
+   "city": "Möllbrücke",
+   "country": "AT",
+   "lei": "529900A1B1P6M9M0WA86",
+   "name": "Raiffeisen Bank Lurnfeld-Mölltal eGen"
+  },
+  "RZKTAT2K442": {
+   "address": "Villacher Straße 74",
+   "city": "Feistritz an der Drau",
+   "country": "AT",
+   "lei": "529900I5VIERNMU0B764",
+   "name": "Raiffeisenbank Drautal registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K457": {
+   "address": "Hauptstr. 41",
+   "city": "Radenthein",
+   "country": "AT",
+   "lei": "529900B7B1J8IEHUNI05",
+   "name": "Raiffeisenbank Nockberge eGen"
+  },
+  "RZKTAT2K461": {
+   "address": "Hauptstr. 41",
+   "city": "Radenthein",
+   "country": "AT",
+   "lei": "529900B7B1J8IEHUNI05",
+   "name": "Raiffeisenbank Nockberge eGen"
+  },
+  "RZKTAT2K464": {
+   "address": "Rennweg 6",
+   "city": "Rennweg",
+   "country": "AT",
+   "lei": "529900S1E4L6A03YXJ15",
+   "name": "Raiffeisenbank Lieser-Maltatal eG"
+  },
+  "RZKTAT2K465": {
+   "address": "St. Andrä 76",
+   "city": "St. Andrä im Lavanttal",
+   "country": "AT",
+   "lei": "529900ISXKZVQAY6KO53",
+   "name": "Raiffeisenbank Koralpe-Klopeiner See eG"
+  },
+  "RZKTAT2K475": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K479": {
+   "address": "Hauptstr. 82",
+   "city": "Seeboden",
+   "country": "AT",
+   "lei": "529900WWA9MN29QT8B70",
+   "name": "RAIFFEISENBANK MILLSTÄTTERSEE EG"
+  },
+  "RZKTAT2K481": {
+   "address": "St. Andrä 76",
+   "city": "St. Andrä im Lavanttal",
+   "country": "AT",
+   "lei": "529900ISXKZVQAY6KO53",
+   "name": "Raiffeisenbank Koralpe-Klopeiner See eG"
+  },
+  "RZKTAT2K487": {
+   "address": "Feistritz 126",
+   "city": "Feistritz im Rosental",
+   "country": "AT",
+   "lei": "5299009F7ZI3COCVHS41",
+   "name": "Raiffeisenbank Rosental, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K491": {
+   "address": "Hauptstraße 26",
+   "city": "St. Paul im Lavanttal",
+   "country": "AT",
+   "lei": "529900O280AF6DZYQG85",
+   "name": "Raiffeisenbank Oberes Lavanttal -St. Paul eG"
+  },
+  "RZKTAT2K496": {
+   "address": "Nikolaig. 4",
+   "city": "Villach",
+   "country": "AT",
+   "lei": "529900UVX2XR8Y4ZUQ97",
+   "name": "Raiffeisenbank Region Villach eG"
+  },
+  "RZKTAT2K501": {
+   "address": "Hauptplatz 13",
+   "city": "Friesach (Ktn.)",
+   "country": "AT",
+   "lei": "52990001X55ZFHKXU724",
+   "name": "Raiffeisenbank Friesach-Metnitztal, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2K505": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K510": {
+   "address": "10.-Oktober-Straße 2",
+   "city": "Bodensdorf am Ossiacher See",
+   "country": "AT",
+   "lei": "5299006LX0E5G7H3GA67",
+   "name": "Raiffeisenbank Ossiacher See eG"
+  },
+  "RZKTAT2K511": {
+   "address": "Oktoberplatz 1",
+   "city": "St. Veit an der Glan",
+   "country": "AT",
+   "lei": "529900FT8EQ3UTVPCG65",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "RZKTAT2K546": {
+   "address": "Hauptplatz 12",
+   "city": "Völkermarkt",
+   "country": "AT",
+   "lei": "5299000LO77G7PYWD232",
+   "name": "Raiffeisenbank Völkermarkt-Bleiburg-Brückl eGen"
+  },
+  "RZKTAT2K559": {
+   "address": "Wernberger Straße 1",
+   "city": "Wernberg",
+   "country": "AT",
+   "lei": "52990010KATB4A736397",
+   "name": "Raiffeisenbank Wernberg, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZKTAT2KXXX": {
+   "address": "Kardinalplatz 5",
+   "city": "Klagenfurt am Wörthersee",
+   "country": "AT",
+   "lei": "5299009EHB4RBGMI5828",
+   "name": "Raiffeisen Landesbank Kärnten und Revisionsverband eGen"
+  },
+  "RZOOAT2L016": {
+   "address": "Marktplatz 3",
+   "city": "Aspach im Innkreis",
+   "country": "AT",
+   "lei": "529900CH2SLJSZMJ0661",
+   "name": "Raiffeisenbank Aspach-Wildenau eGen"
+  },
+  "RZOOAT2L030": {
+   "address": "Braunauer Straße 22",
+   "city": "Altheim",
+   "country": "AT",
+   "lei": "529900C8IAWZ6WEV8M89",
+   "name": "Raiffeisenbank Region Altheim eGen"
+  },
+  "RZOOAT2L060": {
+   "address": "Salzburger Straße 4",
+   "city": "Braunau am Inn",
+   "country": "AT",
+   "lei": "529900ONK58CVJYL2G05",
+   "name": "Raiffeisenbank Region Braunau eGen"
+  },
+  "RZOOAT2L068": {
+   "address": "Hauptstr. 25",
+   "city": "Grein",
+   "country": "AT",
+   "lei": "52990071PNK8TE25EM38",
+   "name": "Raiffeisenbank Grein eGen"
+  },
+  "RZOOAT2L075": {
+   "address": "Marktplatz 10",
+   "city": "Sarleinsbach",
+   "country": "AT",
+   "lei": "529900S6MFG60PNF4258",
+   "name": "Raiffeisenbank Donau-Ameisberg eGen"
+  },
+  "RZOOAT2L080": {
+   "address": "Kirchenplatz 11",
+   "city": "Ternberg",
+   "country": "AT",
+   "lei": "529900VD28IW1IHAKM38",
+   "name": "Raiffeisenbank Ennstal eGen"
+  },
+  "RZOOAT2L081": {
+   "address": "Eberschwang 116",
+   "city": "Eberschwang",
+   "country": "AT",
+   "lei": "529900AUJCEJQ71UCR09",
+   "name": "Raiffeisenbank Eberschwang-Pramet eGen"
+  },
+  "RZOOAT2L083": {
+   "address": "Marktplatz 14",
+   "city": "Lambach",
+   "country": "AT",
+   "lei": "529900PE90YKMGGZMM05",
+   "name": "Raiffeisenbank Region Traun-Alm eGen"
+  },
+  "RZOOAT2L100": {
+   "address": "Hauptstr. 2",
+   "city": "Feldkirchen an der Donau",
+   "country": "AT",
+   "lei": "529900K1JBMMT2QTSF23",
+   "name": "Raiffeisenbank Feldkirchen-Goldwörth eGen"
+  },
+  "RZOOAT2L110": {
+   "address": "Linzer Straße 15",
+   "city": "Freistadt (OÖ)",
+   "country": "AT",
+   "lei": "529900EBSULTTNS1NE94",
+   "name": "Raiffeisenbank Region Freistadt eGen"
+  },
+  "RZOOAT2L111": {
+   "address": "Reichenauerstr. 6-8",
+   "city": "Gallneukirchen",
+   "country": "AT",
+   "lei": "529900RK0V6Z8BYXRO14",
+   "name": "Raiffeisenbank Region Gallneukirchen eGen"
+  },
+  "RZOOAT2L113": {
+   "address": "Hauptstraße 16",
+   "city": "Gampern",
+   "country": "AT",
+   "lei": "52990034MAUYMF1FE979",
+   "name": "Raiffeisenbank Gampern eGen"
+  },
+  "RZOOAT2L114": {
+   "address": "Bergerweg 1",
+   "city": "Steyr",
+   "country": "AT",
+   "lei": "529900GEAFEARYCL2131",
+   "name": "Raiffeisenbank Steyr eGen"
+  },
+  "RZOOAT2L118": {
+   "address": "Geretsberg 3",
+   "city": "Geretsberg",
+   "country": "AT",
+   "lei": "52990015I96TLGKUIX18",
+   "name": "Raiffeisenbank Geretsberg eGen"
+  },
+  "RZOOAT2L127": {
+   "address": "Im Dorf 15",
+   "city": "Grünau im Almtal",
+   "country": "AT",
+   "lei": "529900ZBDIG1HKCZ8X35",
+   "name": "Raiffeisenbank Almtal eGen"
+  },
+  "RZOOAT2L135": {
+   "address": "Marktstr. 41",
+   "city": "Gramastetten",
+   "country": "AT",
+   "lei": "529900EKSYVO11PXHY85",
+   "name": "Raiffeisenbank Gramastetten Rodltal eGen"
+  },
+  "RZOOAT2L155": {
+   "address": "Baumgartnerstraße 1",
+   "city": "Handenberg",
+   "country": "AT",
+   "lei": "529900TRSKXWKPSSOP03",
+   "name": "Raiffeisenbank Handenberg -St. Georgen a. F. eGen"
+  },
+  "RZOOAT2L161": {
+   "address": "Reichenauerstr. 6-8",
+   "city": "Gallneukirchen",
+   "country": "AT",
+   "lei": "529900RK0V6Z8BYXRO14",
+   "name": "Raiffeisenbank Region Gallneukirchen eGen"
+  },
+  "RZOOAT2L170": {
+   "address": "Stadtpl. 4",
+   "city": "Leonding",
+   "country": "AT",
+   "lei": "529900A455AYF41M8I62",
+   "name": "Raiffeisenbank Linz-Land West eGen"
+  },
+  "RZOOAT2L180": {
+   "address": "Schiferplatz 24",
+   "city": "Eferding",
+   "country": "AT",
+   "lei": "529900QRUZGO2FG88U17",
+   "name": "Raiffeisenbank Region Eferding eGen"
+  },
+  "RZOOAT2L200": {
+   "address": "Nr. 7",
+   "city": "Ort im Innkreis",
+   "country": "AT",
+   "lei": "5299003CGERWU3RQT216",
+   "name": "Raiffeisenbank Innkreis Mitte eGen"
+  },
+  "RZOOAT2L214": {
+   "address": "Steyrer Straße 1",
+   "city": "Neuhofen an der Krems",
+   "country": "AT",
+   "lei": "529900DBO0R9X5EZBF88",
+   "name": "Raiffeisenbank Kematen-Neuhofen eGen"
+  },
+  "RZOOAT2L226": {
+   "address": "Salzburger Str. 5",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900EZ238BZ9Q5DV15",
+   "name": "Raiffeisenbank Kleinmünchen/Linz eGen"
+  },
+  "RZOOAT2L231": {
+   "address": "Markt 4",
+   "city": "Kollerschlag",
+   "country": "AT",
+   "lei": "5299006VZVXT7MYYUM62",
+   "name": "RAIFFEISENBANK KOLLERSCHLAG EGEN"
+  },
+  "RZOOAT2L250": {
+   "address": "Marktplatz 6",
+   "city": "Haag am Hausruck",
+   "country": "AT",
+   "lei": "5299004J5SVYYCFJ2M33",
+   "name": "Raiffeisenbank Region Hausruck eGen"
+  },
+  "RZOOAT2L276": {
+   "address": "Stadtpl. 4",
+   "city": "Leonding",
+   "country": "AT",
+   "lei": "529900A455AYF41M8I62",
+   "name": "Raiffeisenbank Linz-Land West eGen"
+  },
+  "RZOOAT2L277": {
+   "address": "Hauptpl. 2",
+   "city": "Bad Leonfelden",
+   "country": "AT",
+   "lei": "529900F9ZP0XDKL33R63",
+   "name": "Raiffeisenbank Region Bad Leonfelden eGen"
+  },
+  "RZOOAT2L284": {
+   "address": "Friedrich-Thurner-Straße 14",
+   "city": "Ried im Innkreis",
+   "country": "AT",
+   "lei": "529900FVKXNY159SQ550",
+   "name": "RAIFFEISENBANK REGION RIED I.I. EGEN"
+  },
+  "RZOOAT2L290": {
+   "address": "Ringstraße 5",
+   "city": "Lochen am See",
+   "country": "AT",
+   "lei": "5299008SBQ9VIEKB8J49",
+   "name": "Raiffeisenbank Lochen am See eGen"
+  },
+  "RZOOAT2L300": {
+   "address": "Markt 17",
+   "city": "St. Martin im Mühlkreis",
+   "country": "AT",
+   "lei": "529900XUR3TQNOWU1A10",
+   "name": "Raiffeisenbank Region Neufelden eGen"
+  },
+  "RZOOAT2L303": {
+   "address": "Hauptstraße 6a",
+   "city": "Schalchen",
+   "country": "AT",
+   "lei": "529900C8QKEEBKIW8L39",
+   "name": "Raiffeisenbank Mattigtal eGen"
+  },
+  "RZOOAT2L312": {
+   "address": "Nr. 68",
+   "city": "Maria Schmolln",
+   "country": "AT",
+   "lei": "529900ALBHVM45LNKA06",
+   "name": "Raiffeisenbank Maria Schmolln-St. Johann eGen"
+  },
+  "RZOOAT2L322": {
+   "address": "Rainerstr. 11",
+   "city": "Mondsee",
+   "country": "AT",
+   "lei": "529900QKLWKZ49J6PF68",
+   "name": "Raiffeisenbank Mondseeland eGen"
+  },
+  "RZOOAT2L330": {
+   "address": "Schulstr. 2",
+   "city": "Königswiesen",
+   "country": "AT",
+   "lei": "5299007JS6F7MGJNN453",
+   "name": "Raiffeisenbank Mühlviertler Alm eGen"
+  },
+  "RZOOAT2L361": {
+   "address": "Markt 17",
+   "city": "St. Martin im Mühlkreis",
+   "country": "AT",
+   "lei": "529900XUR3TQNOWU1A10",
+   "name": "Raiffeisenbank Region Neufelden eGen"
+  },
+  "RZOOAT2L363": {
+   "address": "Dorfstraße 50",
+   "city": "Nussdorf am Attersee",
+   "country": "AT",
+   "lei": "529900JQOOP40RCT9O97",
+   "name": "Raiffeisenbank Attersee-Süd eGen"
+  },
+  "RZOOAT2L370": {
+   "address": "Siedlungsstraße 1",
+   "city": "Eggelsberg",
+   "country": "AT",
+   "lei": "529900KVZTRFYOIY3C40",
+   "name": "Raiffeisenbank Oberes Innviertel eGen"
+  },
+  "RZOOAT2L380": {
+   "address": "Garnisonstraße 1",
+   "city": "Kirchdorf an der Krems",
+   "country": "AT",
+   "lei": "529900YTBQ5AY4TZKS87",
+   "name": "Raiffeisenbank Region Kirchdorf eGen"
+  },
+  "RZOOAT2L383": {
+   "address": "Marktstr. 41",
+   "city": "Gramastetten",
+   "country": "AT",
+   "lei": "529900EKSYVO11PXHY85",
+   "name": "Raiffeisenbank Gramastetten Rodltal eGen"
+  },
+  "RZOOAT2L390": {
+   "address": "Hauptstraße 22",
+   "city": "Ohlsdorf",
+   "country": "AT",
+   "lei": "52990092G3O6HWRIDF18",
+   "name": "Raiffeisenbank Ohlsdorf eGen"
+  },
+  "RZOOAT2L400": {
+   "address": "Stadtpl. 25-26",
+   "city": "Schwanenstadt",
+   "country": "AT",
+   "lei": "529900TC3EY5B3RLQ506",
+   "name": "Raiffeisenbank Region Schwanenstadt eGen"
+  },
+  "RZOOAT2L410": {
+   "address": "Stadtplatz 30",
+   "city": "Rohrbach-Berg",
+   "country": "AT",
+   "lei": "5299004J3SBQE609PM70",
+   "name": "Raiffeisenbank Region Rohrbach eGen"
+  },
+  "RZOOAT2L434": {
+   "address": "Pöndorf 4",
+   "city": "Pöndorf",
+   "country": "AT",
+   "lei": "5299005EA9T38I7XR654",
+   "name": "Raiffeisenbank Pöndorf - Frankenmarkt eGen"
+  },
+  "RZOOAT2L437": {
+   "address": "Hauptstraße 18",
+   "city": "Prambachkirchen",
+   "country": "AT",
+   "lei": "529900AOZMITAMK18X23",
+   "name": "Raiffeisenbank Prambachkirchen eGen"
+  },
+  "RZOOAT2L442": {
+   "address": "Hauptstraße 14/1",
+   "city": "Peuerbach",
+   "country": "AT",
+   "lei": "529900WF4Z4DH3I27N63",
+   "name": "Raiffeisenbank Region Peuerbach eGen"
+  },
+  "RZOOAT2L450": {
+   "address": "Friedrich-Thurner-Straße 14",
+   "city": "Ried im Innkreis",
+   "country": "AT",
+   "lei": "529900FVKXNY159SQ550",
+   "name": "RAIFFEISENBANK REGION RIED I.I. EGEN"
+  },
+  "RZOOAT2L455": {
+   "address": "Oberer Stadtplatz 42",
+   "city": "Schärding",
+   "country": "AT",
+   "lei": "529900HO75COKM8A9M61",
+   "name": "Raiffeisenbank Region Schärding eGen"
+  },
+  "RZOOAT2L460": {
+   "address": "Innovationsplatz 2",
+   "city": "Wartberg ob der Aist",
+   "country": "AT",
+   "lei": "529900KUZWNTDRVVC681",
+   "name": "RAIFFEISENBANK AIST EGEN"
+  },
+  "RZOOAT2L475": {
+   "address": "Reichenauerstr. 6-8",
+   "city": "Gallneukirchen",
+   "country": "AT",
+   "lei": "529900RK0V6Z8BYXRO14",
+   "name": "Raiffeisenbank Region Gallneukirchen eGen"
+  },
+  "RZOOAT2L491": {
+   "address": "Bahnhofstraße 6",
+   "city": "Windischgarsten",
+   "country": "AT",
+   "lei": "529900I4P8L3QJ7U7U57",
+   "name": "Raiffeisenbank Pyhrn-Priel eGen"
+  },
+  "RZOOAT2L510": {
+   "address": "Klosterplatz 1",
+   "city": "Gmunden",
+   "country": "AT",
+   "lei": "529900MOXX01XJZWOQ09",
+   "name": "Raiffeisenbank Salzkammergut eGen"
+  },
+  "RZOOAT2L521": {
+   "address": "Hauptstraße 14/1",
+   "city": "Peuerbach",
+   "country": "AT",
+   "lei": "529900WF4Z4DH3I27N63",
+   "name": "Raiffeisenbank Region Peuerbach eGen"
+  },
+  "RZOOAT2L522": {
+   "address": "St. Florian 50",
+   "city": "St. Florian am Inn",
+   "country": "AT",
+   "lei": "5299004MQEQMFM5P7A39",
+   "name": "Raiffeisenbank St.Florian am Inn eGen"
+  },
+  "RZOOAT2L523": {
+   "address": "Attergaustraße 38a",
+   "city": "St. Georgen im Attergau",
+   "country": "AT",
+   "lei": "529900GA6PI4RR9P1615",
+   "name": "Raiffeisenbank Attergau eGen"
+  },
+  "RZOOAT2L530": {
+   "address": "Nr. 19",
+   "city": "St. Marien bei Neuhofen",
+   "country": "AT",
+   "lei": "5299005TKVFZBU7P6A67",
+   "name": "Raiffeisenbank St. Marien eGen"
+  },
+  "RZOOAT2L535": {
+   "address": "Markt 17",
+   "city": "St. Martin im Mühlkreis",
+   "country": "AT",
+   "lei": "529900XUR3TQNOWU1A10",
+   "name": "Raiffeisenbank Region Neufelden eGen"
+  },
+  "RZOOAT2L540": {
+   "address": "Altendorf 7",
+   "city": "St. Roman bei Schärding",
+   "country": "AT",
+   "lei": "529900AIY0IED6IR0W74",
+   "name": "Raiffeisenbank St. Roman eGen"
+  },
+  "RZOOAT2L543": {
+   "address": "Bergerweg 1",
+   "city": "Steyr",
+   "country": "AT",
+   "lei": "529900GEAFEARYCL2131",
+   "name": "Raiffeisenbank Steyr eGen"
+  },
+  "RZOOAT2L545": {
+   "address": "Kreuzplatz 20",
+   "city": "Bad Ischl",
+   "country": "AT",
+   "lei": "529900ZF1HXFXZ5JBG77",
+   "name": "Raiffeisenbank Inneres Salzkammergut eGen"
+  },
+  "RZOOAT2L560": {
+   "address": "Neustr. 5",
+   "city": "Sierning",
+   "country": "AT",
+   "lei": "5299009I080H47W23Y06",
+   "name": "Raiffeisenbank Region Sierning-Enns eGen"
+  },
+  "RZOOAT2L608": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Seewalchen am Attersee",
+   "country": "AT",
+   "lei": "5299001QR2L8V0XJTV10",
+   "name": "RAIFFEISENBANK ATTERSEE-NORD EGEN"
+  },
+  "RZOOAT2L613": {
+   "address": "Innovationsplatz 2",
+   "city": "Wartberg ob der Aist",
+   "country": "AT",
+   "lei": "529900KUZWNTDRVVC681",
+   "name": "RAIFFEISENBANK AIST EGEN"
+  },
+  "RZOOAT2L630": {
+   "address": "Stadtpl. 25-26",
+   "city": "Schwanenstadt",
+   "country": "AT",
+   "lei": "529900TC3EY5B3RLQ506",
+   "name": "Raiffeisenbank Region Schwanenstadt eGen"
+  },
+  "RZOOAT2L633": {
+   "address": "Hauptstraße 35",
+   "city": "Grünburg",
+   "country": "AT",
+   "lei": "529900E9VBPRCM1ALD35",
+   "name": "Raiffeisenbank Steinbach-Grünburg eGen"
+  },
+  "RZOOAT2L669": {
+   "address": "Pollheimerstr. 1",
+   "city": "Timelkam",
+   "country": "AT",
+   "lei": "5299009TR67CC0B9DH43",
+   "name": "Raiffeisenbank Timelkam-Lenzing-Puchkirchen eGen"
+  },
+  "RZOOAT2L680": {
+   "address": "Kaiser-Josef-Pl. 58",
+   "city": "Wels",
+   "country": "AT",
+   "lei": "529900X0E841KVE4VX13",
+   "name": "Raiffeisenbank Wels eGen"
+  },
+  "RZOOAT2L710": {
+   "address": "Salzburger Straße 1",
+   "city": "Vöcklabruck",
+   "country": "AT",
+   "lei": "529900H4VZFCVFKLDA98",
+   "name": "Raiffeisenbank Region Vöcklabruck eGen"
+  },
+  "RZOOAT2L732": {
+   "address": "Raiffeisenpl. 2",
+   "city": "Walding",
+   "country": "AT",
+   "lei": "529900KNDF2BG6A18Q42",
+   "name": "Raiffeisenbank Walding-Ottensheim eGen"
+  },
+  "RZOOAT2L735": {
+   "address": "Friedrich-Thurner-Straße 14",
+   "city": "Ried im Innkreis",
+   "country": "AT",
+   "lei": "529900FVKXNY159SQ550",
+   "name": "RAIFFEISENBANK REGION RIED I.I. EGEN"
+  },
+  "RZOOAT2L736": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Grieskirchen",
+   "country": "AT",
+   "lei": "5299005FGMOKS2X2XW30",
+   "name": "Raiffeisenbank Region Grieskirchen eGen"
+  },
+  "RZOOAT2L738": {
+   "address": "Hauptstr. 23",
+   "city": "Wartberg an der Krems",
+   "country": "AT",
+   "lei": "5299007DEXXIPXREO072",
+   "name": "Raiffeisenbank Wartberg an der Krems eGen"
+  },
+  "RZOOAT2L741": {
+   "address": "Raiffeisenweg 1",
+   "city": "Weißkirchen an der Traun",
+   "country": "AT",
+   "lei": "529900DUYNT6E3JH8B81",
+   "name": "Raiffeisenbank Weißkirchen a.d. Traun eGen"
+  },
+  "RZOOAT2L747": {
+   "address": "Marktplatz 11",
+   "city": "Weyer (OÖ)",
+   "country": "AT",
+   "lei": "529900IRWR9MEXI1D219",
+   "name": "Raiffeisenbank Weyer eGen"
+  },
+  "RZOOAT2L770": {
+   "address": "P.-B.-Rodlberger-Straße 25",
+   "city": "Thalheim bei Wels",
+   "country": "AT",
+   "lei": "529900IE8J660F7TG961",
+   "name": "Raiffeisenbank Wels Süd eGen"
+  },
+  "RZOOAT2L777": {
+   "address": "Linzerstr. 14",
+   "city": "Perg",
+   "country": "AT",
+   "lei": "529900YEZT2PSKDO2832",
+   "name": "Raiffeisenbank Perg eGen"
+  },
+  "RZOOAT2L796": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "RZOOAT2L920": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "RZOOAT2L921": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "RZOOAT2L950": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "RZOOAT2LXXX": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "RZSTAT2G023": {
+   "address": "Raiffeisenplatz 200",
+   "city": "Pöllau bei Hartberg",
+   "country": "AT",
+   "lei": "5299006SI21AP8AO6N63",
+   "name": "Raiffeisenbank Oststeiermark Nord eGen"
+  },
+  "RZSTAT2G056": {
+   "address": "Oberer Markt 9",
+   "city": "Wies (Stmk.)",
+   "country": "AT",
+   "lei": "529900S7RDLH962SLR89",
+   "name": "Raiffeisenbank Süd-Weststeiermark eGen"
+  },
+  "RZSTAT2G071": {
+   "address": "Taborstraße 1",
+   "city": "Fehring",
+   "country": "AT",
+   "lei": "529900G6PA459NC9MA06",
+   "name": "Raiffeisenbank Region Fehring eGen"
+  },
+  "RZSTAT2G075": {
+   "address": "Paldau 40",
+   "city": "Paldau",
+   "country": "AT",
+   "lei": "529900RQ94JHBXLQYS17",
+   "name": "Raiffeisenbank Mittlere Südoststeiermark eGen"
+  },
+  "RZSTAT2G077": {
+   "address": "Stadt-Zug-Platz 4",
+   "city": "Fürstenfeld",
+   "country": "AT",
+   "lei": "529900KM8P1Q4L0HCX48",
+   "name": "Raiffeisenbank Region Fürstenfeld eGen"
+  },
+  "RZSTAT2G094": {
+   "address": "Obere Hauptstraße 210",
+   "city": "Gamlitz",
+   "country": "AT",
+   "lei": "5299006WFYWBOMDCHA64",
+   "name": "Raiffeisenbank Gamlitz eGen"
+  },
+  "RZSTAT2G103": {
+   "address": "Florianiplatz 18-19",
+   "city": "Gleisdorf",
+   "country": "AT",
+   "lei": "529900Y5NUIF87YASP37",
+   "name": "Raiffeisenbank Region Gleisdorf-Pischelsdorf eGen"
+  },
+  "RZSTAT2G111": {
+   "address": "Grazer Straße 5",
+   "city": "Gratkorn",
+   "country": "AT",
+   "lei": "529900R2QL3C2AINYG94",
+   "name": "Raiffeisenbank Gratkorn eGen"
+  },
+  "RZSTAT2G113": {
+   "address": "Hauptstraße 279",
+   "city": "Gröbming",
+   "country": "AT",
+   "lei": "529900OB49JFT03YO325",
+   "name": "Raiffeisenbank Schladming-Gröbming eGen"
+  },
+  "RZSTAT2G129": {
+   "address": "Hauptplatz 1",
+   "city": "Mariazell",
+   "country": "AT",
+   "lei": "529900S2OJ5QFB1T2N70",
+   "name": "Raiffeisenbank Mariazellerland eGen"
+  },
+  "RZSTAT2G133": {
+   "address": "Grazer Staße 6",
+   "city": "Hausmannstätten",
+   "country": "AT",
+   "lei": "529900BE5LJFTFGTT751",
+   "name": "Raiffeisenbank Hausmannstätten eGen"
+  },
+  "RZSTAT2G138": {
+   "address": "Bahnhofstrasse 22",
+   "city": "Gratwein-Straßengel",
+   "country": "AT",
+   "lei": "5299007D752OSBB86237",
+   "name": "Raiffeisenbank Gratwein-Hitzendorf eGen"
+  },
+  "RZSTAT2G151": {
+   "address": "Ilz 39",
+   "city": "Ilz",
+   "country": "AT",
+   "lei": "529900PPVG3BDSDC4D89",
+   "name": "Raiffeisenbank Ilz-Großsteinbach-Riegersburg eGen"
+  },
+  "RZSTAT2G170": {
+   "address": "Kirchbach 12",
+   "city": "Kirchbach (Stmk.)",
+   "country": "AT",
+   "lei": "529900SATWR4ODD5IU36",
+   "name": "Raiffeisenbank Heiligenkreuz-Kirchbach -St. Georgen eGen"
+  },
+  "RZSTAT2G186": {
+   "address": "Grazer Straße 19",
+   "city": "Mürzzuschlag",
+   "country": "AT",
+   "lei": "529900FS1NI3QY3KFM24",
+   "name": "Raiffeisenbank Mürztal eGen"
+  },
+  "RZSTAT2G187": {
+   "address": "Kapruner Generator Straße 10",
+   "city": "Weiz",
+   "country": "AT",
+   "lei": "5299000OBYTT24O0ST84",
+   "name": "Raiffeisenbank Weiz-Anger eGen"
+  },
+  "RZSTAT2G206": {
+   "address": "Bahnhofstraße 2",
+   "city": "Leibnitz",
+   "country": "AT",
+   "lei": "529900JVEDZDVL51Z085",
+   "name": "Raiffeisenbank Leibnitz eGen"
+  },
+  "RZSTAT2G210": {
+   "address": "Packer Straße 131",
+   "city": "Lieboch",
+   "country": "AT",
+   "lei": "529900QLEC5P826ESS32",
+   "name": "Raiffeisenbank Kalsdorf-Lieboch-Stainz eGen"
+  },
+  "RZSTAT2G215": {
+   "address": "Hauptplatz 11",
+   "city": "Liezen",
+   "country": "AT",
+   "lei": "529900H59EKJMH0GFO68",
+   "name": "Raiffeisenbank Region Liezen eGen"
+  },
+  "RZSTAT2G227": {
+   "address": "Raiffeisen-Platz 1",
+   "city": "Sankt Michael in Obersteiermark",
+   "country": "AT",
+   "lei": "529900J5TTRCNNV7T835",
+   "name": "Raiffeisenbank Liesingtal-St. Stefan eGen"
+  },
+  "RZSTAT2G238": {
+   "address": "Bundesstraße 5",
+   "city": "Murau",
+   "country": "AT",
+   "lei": "529900OWAHL9U8K9E874",
+   "name": "Raiffeisenbank Murau eGen"
+  },
+  "RZSTAT2G249": {
+   "address": "Bad Mitterndorf 13",
+   "city": "Bad Mitterndorf",
+   "country": "AT",
+   "lei": "529900YKUKGMCT6COC26",
+   "name": "Raiffeisenbank Steirisches Salzkammergut-Öblarn eGen"
+  },
+  "RZSTAT2G252": {
+   "address": "Schemerlhöhe 71",
+   "city": "Nestelbach bei Graz",
+   "country": "AT",
+   "lei": "529900EDACO4YT5O9K42",
+   "name": "Raiffeisenbank Nestelbach-Eggersdorf eGen"
+  },
+  "RZSTAT2G282": {
+   "address": "Markt 15",
+   "city": "Passail",
+   "country": "AT",
+   "lei": "529900QRFKD32R2U5K09",
+   "name": "Raiffeisenbank Passail eGen"
+  },
+  "RZSTAT2G285": {
+   "address": "Florianiplatz 18-19",
+   "city": "Gleisdorf",
+   "country": "AT",
+   "lei": "529900Y5NUIF87YASP37",
+   "name": "Raiffeisenbank Region Gleisdorf-Pischelsdorf eGen"
+  },
+  "RZSTAT2G312": {
+   "address": "Halbenrainer Straße 2",
+   "city": "Bad Radkersburg",
+   "country": "AT",
+   "lei": "529900ROD7LCYFUHIV64",
+   "name": "Raiffeisenbank Region Radkersburg eGen"
+  },
+  "RZSTAT2G346": {
+   "address": "Kärntner Straße 2",
+   "city": "Knittelfeld",
+   "country": "AT",
+   "lei": "529900KKMSLF6I7F5T86",
+   "name": "Raiffeisenbank Aichfeld eGen"
+  },
+  "RZSTAT2G347": {
+   "address": "Hauptstraße 21",
+   "city": "St. Marein im Mürztal",
+   "country": "AT",
+   "lei": "529900BTDS34PLCQRX17",
+   "name": "Raiffeisenbank Turnau-St. Lorenzen eGen"
+  },
+  "RZSTAT2G367": {
+   "address": "St. Peter Hauptstr. 55",
+   "city": "Graz-St. Peter",
+   "country": "AT",
+   "lei": "529900EE7UGTSIXNVP60",
+   "name": "Raiffeisenbank Graz-St. Peter eGen"
+  },
+  "RZSTAT2G368": {
+   "address": "Hauptplatz 12",
+   "city": "Judenburg",
+   "country": "AT",
+   "lei": "529900KYPXTATAT5ZN25",
+   "name": "Raiffeisenbank Zirbenland eGen"
+  },
+  "RZSTAT2G370": {
+   "address": "Hauptplatz 8",
+   "city": "Mureck",
+   "country": "AT",
+   "lei": "52990059EQPS5XDTSY92",
+   "name": "Raiffeisenbank Mureck eGen"
+  },
+  "RZSTAT2G374": {
+   "address": "Paldau 40",
+   "city": "Paldau",
+   "country": "AT",
+   "lei": "529900RQ94JHBXLQYS17",
+   "name": "Raiffeisenbank Mittlere Südoststeiermark eGen"
+  },
+  "RZSTAT2G377": {
+   "address": "Grazer Straße 62",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900CUU4JC0MBXOU43",
+   "name": "Raiffeisenbank Region Graz Nord eGen"
+  },
+  "RZSTAT2G402": {
+   "address": "Bundesstraße 5",
+   "city": "Murau",
+   "country": "AT",
+   "lei": "529900OWAHL9U8K9E874",
+   "name": "Raiffeisenbank Murau eGen"
+  },
+  "RZSTAT2G403": {
+   "address": "Wiesengasse 2",
+   "city": "Hartberg",
+   "country": "AT",
+   "lei": "529900G0O4D2ZDKYAM83",
+   "name": "Raiffeisenbank Region Hartberg eGen"
+  },
+  "RZSTAT2G420": {
+   "address": "Hauptstraße 59",
+   "city": "Straß",
+   "country": "AT",
+   "lei": "5299000ZVON1HSFMRU07",
+   "name": "Raiffeisenbank Straß-Spielfeld eGen"
+  },
+  "RZSTAT2G433": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Stallhofen",
+   "country": "AT",
+   "lei": "529900X110E4BDKR0G09",
+   "name": "Raiffeisenbank Stallhofen eGen"
+  },
+  "RZSTAT2G439": {
+   "address": "Kärntner Straße 394",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "52990002L2FUVOJEWS11",
+   "name": "Raiffeisenbank Graz-Straßgang eGen"
+  },
+  "RZSTAT2G460": {
+   "address": "Grazerstraße 63",
+   "city": "Kapfenberg",
+   "country": "AT",
+   "lei": "529900GC5ZDA0LHHIK36",
+   "name": "Raiffeisenbank Leoben-Bruck eGen"
+  },
+  "RZSTAT2G487": {
+   "address": "Conrad-von-Hötzendorf-Straße 5",
+   "city": "Voitsberg",
+   "country": "AT",
+   "lei": "529900XS6MCV68IFRW92",
+   "name": "Raiffeisenbank Weststeiermark eGen"
+  },
+  "RZSTAT2G497": {
+   "address": "Hauptplatz 18",
+   "city": "Feldbach",
+   "country": "AT",
+   "lei": "5299009VLI8ZROIK9N78",
+   "name": "Raiffeisenbank Region Feldbach eGen"
+  },
+  "RZSTAT2GXXX": {
+   "address": "Radetzkystraße 15",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900UNUKYZ9HND3309",
+   "name": "Raiffeisen-Landesbank Steiermark AG"
+  },
+  "RZTIAT22200": {
+   "address": "Schulgasse 14",
+   "city": "Thaur",
+   "country": "AT",
+   "lei": "52990020D0OVJ59CJ526",
+   "name": "Raiffeisenbank Absam-Thaur-Volders eGen"
+  },
+  "RZTIAT22203": {
+   "address": "Alpbach 177",
+   "city": "Alpbach",
+   "country": "AT",
+   "lei": "529900D6A0T7DWDKI482",
+   "name": "Raiffeisenbank Alpbachtal eGen"
+  },
+  "RZTIAT22215": {
+   "address": "Dorfstraße 92",
+   "city": "Brixen im Thale",
+   "country": "AT",
+   "lei": "5299009T4E9DGUM3SB85",
+   "name": "Raiffeisenbank Brixen im Thale eGen"
+  },
+  "RZTIAT22218": {
+   "address": "Dorfstraße 38",
+   "city": "Maurach",
+   "country": "AT",
+   "lei": "5299008X2NKH3ND4EX77",
+   "name": "Raiffeisen Regionalbank Achensee eGen"
+  },
+  "RZTIAT22229": {
+   "address": "Franziskusweg 10",
+   "city": "Fügen",
+   "country": "AT",
+   "lei": "5299005434158TH0MT43",
+   "name": "Raiffeisen Regionalbank Fügen-Kaltenbach-Zell eGen"
+  },
+  "RZTIAT22230": {
+   "address": "Brennerstraße 52",
+   "city": "Steinach a.Br.",
+   "country": "AT",
+   "lei": "529900PUH54CHFZDH147",
+   "name": "Raiffeisenbank Wipptal - Stubaital Mitte eGen"
+  },
+  "RZTIAT22232": {
+   "address": "Dorfstraße 25",
+   "city": "Going am W.K.",
+   "country": "AT",
+   "lei": "529900QOLXPM7KG1E873",
+   "name": "RaiffeisenBank Going eGen"
+  },
+  "RZTIAT22240": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Ramsau im Zillertal",
+   "country": "AT",
+   "lei": "529900KGROBWC23LXL85",
+   "name": "Raiffeisenbank Hippach-Hart eGen"
+  },
+  "RZTIAT22241": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Ramsau im Zillertal",
+   "country": "AT",
+   "lei": "529900KGROBWC23LXL85",
+   "name": "Raiffeisenbank Hippach-Hart eGen"
+  },
+  "RZTIAT22245": {
+   "address": "Brixentalerstraße 15",
+   "city": "Hopfgarten",
+   "country": "AT",
+   "lei": "529900VO5UQH96VLTA87",
+   "name": "Raiffeisenbank Wilder Kaiser -Brixental West eGen"
+  },
+  "RZTIAT22248": {
+   "address": "Dorfstraße 24",
+   "city": "St. Anton am Arlberg",
+   "country": "AT",
+   "lei": "529900YRK4IO35RLYM24",
+   "name": "Raiffeisenbank Arlberg Silvretta eGen"
+  },
+  "RZTIAT22252": {
+   "address": "Dorfstraße 24",
+   "city": "St. Anton am Arlberg",
+   "country": "AT",
+   "lei": "529900YRK4IO35RLYM24",
+   "name": "Raiffeisenbank Arlberg Silvretta eGen"
+  },
+  "RZTIAT22262": {
+   "address": "Dorf 4",
+   "city": "Kössen",
+   "country": "AT",
+   "lei": "5299007DOUWDSEQN8L36",
+   "name": "Raiffeisenbank Kössen-Kirchdorf eGen"
+  },
+  "RZTIAT22263": {
+   "address": "Achenweg 16",
+   "city": "Kitzbühel",
+   "country": "AT",
+   "lei": "529900XG9P1JQ1NMJ395",
+   "name": "Raiffeisenbank Kitzbühel -St. Johann eGen"
+  },
+  "RZTIAT22264": {
+   "address": "Dorf 4",
+   "city": "Kössen",
+   "country": "AT",
+   "lei": "5299007DOUWDSEQN8L36",
+   "name": "Raiffeisenbank Kössen-Kirchdorf eGen"
+  },
+  "RZTIAT22267": {
+   "address": "Dorfstraße 14",
+   "city": "Kundl",
+   "country": "AT",
+   "lei": "529900JRPX3ZQ025KP77",
+   "name": "Raiffeisenbank Kundl-Münster eGen"
+  },
+  "RZTIAT22268": {
+   "address": "Bahnhofplatz 1",
+   "city": "Ötztal Bahnhof",
+   "country": "AT",
+   "lei": "5299007ST2V666DOLE22",
+   "name": "Raiffeisenbank im Ötztal und Umgebung eGen"
+  },
+  "RZTIAT22273": {
+   "address": "Raiffeisenplatz 43a",
+   "city": "Matrei am Brenner",
+   "country": "AT",
+   "lei": "529900NPXLPY9ZGPM933",
+   "name": "Raiffeisenbank Matrei am Brenner und Umgebung eGen"
+  },
+  "RZTIAT22274": {
+   "address": "Hauptstraße 401",
+   "city": "Mayrhofen",
+   "country": "AT",
+   "lei": "529900E207YAMW45CB47",
+   "name": "Raiffeisenbank Mayrhofen und Umgebung eGen"
+  },
+  "RZTIAT22279": {
+   "address": "Dorfstraße 14",
+   "city": "Kundl",
+   "country": "AT",
+   "lei": "529900JRPX3ZQ025KP77",
+   "name": "Raiffeisenbank Kundl-Münster eGen"
+  },
+  "RZTIAT22281": {
+   "address": "Kirchplatz 10",
+   "city": "Mutters",
+   "country": "AT",
+   "lei": "529900JSUX30WA3SLJ75",
+   "name": "Raiffeisenkasse für Mutters, Natters und Kreith registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZTIAT22283": {
+   "address": "Dr.-Tschiggfrey-Straße 66",
+   "city": "Nauders",
+   "country": "AT",
+   "lei": "529900Z10JDBSAQJ4L06",
+   "name": "Raiffeisenbank Nauders eGen"
+  },
+  "RZTIAT22285": {
+   "address": "Dorf 2",
+   "city": "Neustift im Stubaital",
+   "country": "AT",
+   "lei": "5299005D7BSJAXC1U023",
+   "name": "Raiffeisenbank Neustift-Mieders-Schönberg im Stubaital eGen"
+  },
+  "RZTIAT22310": {
+   "address": "Dörferstr. 10a",
+   "city": "Rum",
+   "country": "AT",
+   "lei": "5299001AH9W3WV8CMJ04",
+   "name": "Raiffeisenkasse Rum-Innsbruck/Arzl eGen"
+  },
+  "RZTIAT22314": {
+   "address": "Münchner Straße 38",
+   "city": "Seefeld",
+   "country": "AT",
+   "lei": "529900UKPGGXLL5DS585",
+   "name": "Raiffeisenbank Seefeld-Leutasch-Reith-Scharnitz registrierte Genossen-schaft mit beschränkter Haftung"
+  },
+  "RZTIAT22315": {
+   "address": "Dorfbahnstraße 41-43",
+   "city": "Serfaus",
+   "country": "AT",
+   "lei": "529900PRWY39ZU97UW60",
+   "name": "Raiffeisenbank Serfaus-Fiss-Ried-Nauders eGen"
+  },
+  "RZTIAT22320": {
+   "address": "Bruggenweg 2",
+   "city": "Schlitters",
+   "country": "AT",
+   "lei": "529900LX5BCXIMF39933",
+   "name": "Raiffeisenkasse Schlitters, Bruck und Strass registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZTIAT22322": {
+   "address": "Innsbrucker Straße 11",
+   "city": "Schwaz",
+   "country": "AT",
+   "lei": "529900PI0PFKC7SJX125",
+   "name": "Raiffeisen Regionalbank Schwaz-Wattens eGen"
+  },
+  "RZTIAT22324": {
+   "address": "Dorfstraße 88",
+   "city": "Sölden",
+   "country": "AT",
+   "lei": "529900UV9NELX3COCG58",
+   "name": "Raiffeisenbank Sölden eGen"
+  },
+  "RZTIAT22329": {
+   "address": "Brennerstraße 52",
+   "city": "Steinach a.Br.",
+   "country": "AT",
+   "lei": "529900PUH54CHFZDH147",
+   "name": "Raiffeisenbank Wipptal - Stubaital Mitte eGen"
+  },
+  "RZTIAT22332": {
+   "address": "Dorfstraße 17",
+   "city": "Stumm",
+   "country": "AT",
+   "lei": "5299003XVYDWYG79FM37",
+   "name": "Raiffeisenkasse Stumm, Stummerberg und Umgebung registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "RZTIAT22333": {
+   "address": "Höf 35",
+   "city": "Tannheim",
+   "country": "AT",
+   "lei": "52990049GGPZL58BKE94",
+   "name": "Raiffeisenbank Tannheimertal eGen"
+  },
+  "RZTIAT22336": {
+   "address": "Untermarktstraße 6",
+   "city": "Telfs",
+   "country": "AT",
+   "lei": "529900MNB4WYVQMHEP34",
+   "name": "Raiffeisenbank Tirol Mitte West eGen"
+  },
+  "RZTIAT22339": {
+   "address": "Vorderthiersee 40",
+   "city": "Thiersee",
+   "country": "AT",
+   "lei": "529900H4WKIZQYKYTF25",
+   "name": "Raiffeisenbank Langkampfen-Thiersee eGen"
+  },
+  "RZTIAT22342": {
+   "address": "Lanersbach 464",
+   "city": "Tux",
+   "country": "AT",
+   "lei": "52990001LP4SHV9LRI48",
+   "name": "Raiffeisenbank Tux eGen"
+  },
+  "RZTIAT22349": {
+   "address": "Dorfstraße 5 a",
+   "city": "Waidring",
+   "country": "AT",
+   "lei": "529900B11OPJRIMVPA37",
+   "name": "RaiffeisenBank St. Ulrich - Waidring eGen"
+  },
+  "RZTIAT22353": {
+   "address": "Unterdorf 18",
+   "city": "Wenns",
+   "country": "AT",
+   "lei": "529900UL1TXJ2CX4G795",
+   "name": "Raiffeisenbank Pitztal eGen"
+  },
+  "RZTIAT22357": {
+   "address": "Kirchen, Oberau 314",
+   "city": "Wildschönau",
+   "country": "AT",
+   "lei": "529900PAQ1Q90FL2SR40",
+   "name": "Raiffeisenbank Wildschönau eGen"
+  },
+  "RZTIAT22358": {
+   "address": "Oberer Stadtplatz 1a",
+   "city": "Kufstein",
+   "country": "AT",
+   "lei": "529900283EG8U91F0U08",
+   "name": "Raiffeisen Bezirksbank Kufstein eGen"
+  },
+  "RZTIAT22359": {
+   "address": "Untermarkt 3",
+   "city": "Reutte",
+   "country": "AT",
+   "lei": "529900QGUU1U8P6VE060",
+   "name": "Raiffeisenbank Oberland-Reutte eGen"
+  },
+  "RZTIAT22362": {
+   "address": "Zollstraße 1",
+   "city": "Hall in Tirol",
+   "country": "AT",
+   "lei": "529900C2O38FO5AWTF91",
+   "name": "Raiffeisen Regionalbank Hall in Tirol eGen"
+  },
+  "RZTIAT22368": {
+   "address": "Marktplatz 10",
+   "city": "Sillian",
+   "country": "AT",
+   "lei": "529900P3CZ7LEADT4B05",
+   "name": "Raiffeisenbank Sillian - Lienzer Talboden eGen"
+  },
+  "RZTIAT22373": {
+   "address": "Marktplatz 10",
+   "city": "Sillian",
+   "country": "AT",
+   "lei": "529900P3CZ7LEADT4B05",
+   "name": "Raiffeisenbank Sillian - Lienzer Talboden eGen"
+  },
+  "RZTIAT22378": {
+   "address": "Rauterplatz 4",
+   "city": "Matrei in Osttirol",
+   "country": "AT",
+   "lei": "529900GM7ROAY9MPT913",
+   "name": "Raiffeisen Regionalbank Matrei i.O. eGen"
+  },
+  "RZTIAT22386": {
+   "address": "Nr. 79",
+   "city": "Innervillgraten",
+   "country": "AT",
+   "lei": "529900ZLBMGIJKNXSD23",
+   "name": "Raiffeisenkasse Villgratental eGen"
+  },
+  "RZTIAT22XXX": {
+   "address": "Raiffeisenplatz 1",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "5299005OACOC1C1OFJ11",
+   "name": "Raiffeisen-Landesbank Tirol AG"
+  },
+  "SANTATWWXXX": {
+   "address": "Wagramer Straße 19",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "5299000I7Y60A8273788",
+   "name": "Santander Consumer Bank GmbH"
+  },
+  "SCABATW2XXX": {
+   "address": "Wohllebengasse 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "391200F1AJKSV2QD7P05",
+   "name": "Scalable Capital Bank GmbH - Zweigniederlassung Österreich"
+  },
+  "SCHOATWWXXX": {
+   "address": "Renngasse 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900ESWL1AEC189F69",
+   "name": "Schoellerbank Aktiengesellschaft"
+  },
+  "SECTATW1XXX": {
+   "address": "PRATERSTRASSE 31/14. UPPER FLOOR",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "549300H3Y6CV0C6O2A59",
+   "name": "SAMSUNG ELECTRONICS AUSTRIA GMBH."
+  },
+  "SEKIAT2GXXX": {
+   "address": "Burgring 16",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900Q16HN85F0S8T95",
+   "name": "Security Kapitalanlage Aktiengesellschaft"
+  },
+  "SEMPATWWXXX": {
+   "address": "Am Belvedere 10",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900PG9O7YFYX5UM88",
+   "name": "Semperit Aktiengesellschaft Holding"
+  },
+  "SFIVATW1XXX": {
+   "address": "Europastraße 3",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900AZFXT8865M6B67",
+   "name": "SPAR-FINANZ BANK AG"
+  },
+  "SKBIAT21XXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Bad Ischl",
+   "country": "AT",
+   "lei": "5299006ORDZE7VB1WT33",
+   "name": "Sparkasse Salzkammergut AG"
+  },
+  "SKSIAT21XXX": {
+   "address": "Sterneckstraße 5",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900T860I1EGF4AB55",
+   "name": "UniCredit Schoellerbank Invest AG"
+  },
+  "SLHYAT2S500": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "SLHYAT2SXXX": {
+   "address": "Europaplatz 1a",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "I6SS27Q1Q3385V753S50",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "SMWRAT21XXX": {
+   "address": "Stadtplatz 24",
+   "city": "Rohrbach-Berg",
+   "country": "AT",
+   "lei": "529900JJ5V5FF6B1BP91",
+   "name": "Sparkasse Mühlviertel-West Bank Aktiengesellschaft"
+  },
+  "SPAEAT2SXXX": {
+   "address": "Schwarzstraße 1",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900CCYCFJRG4F2935",
+   "name": "Bankhaus Carl Spängler & Co. Aktiengesellschaft"
+  },
+  "SPAHAT22XXX": {
+   "address": "Europastraße 3",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900GTYCD01GHW1H66",
+   "name": "SPAR HOLDING AG"
+  },
+  "SPAMAT21XXX": {
+   "address": "Hauptplatz 31",
+   "city": "Amstetten (NÖ)",
+   "country": "AT",
+   "lei": "529900XA7RHLU8ECBK28",
+   "name": "Sparkasse Amstetten Scheibbs AG"
+  },
+  "SPBAATWWB99": {
+   "address": "Praterstraße 31",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900RCLERIIXF4QM23",
+   "name": "bank99 AG"
+  },
+  "SPBAATWWXXX": {
+   "address": "Praterstraße 31",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900RCLERIIXF4QM23",
+   "name": "bank99 AG"
+  },
+  "SPBDAT21XXX": {
+   "address": "HAUPTPLATZ 15",
+   "city": "BADEN",
+   "country": "AT",
+   "lei": "549300X1FFW399TI1820",
+   "name": "SPARKASSE BADEN"
+  },
+  "SPBRAT2BXXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Bregenz",
+   "country": "AT",
+   "lei": "529900IZ69LR7SRU9V71",
+   "name": "Sparkasse Bregenz Bank Aktiengesellschaft"
+  },
+  "SPEGAT21XXX": {
+   "address": "Nr. 873",
+   "city": "Egg (Vbg.)",
+   "country": "AT",
+   "lei": "5299007CQAM6HN45CF82",
+   "name": "Sparkasse der Gemeinde Egg"
+  },
+  "SPFKAT2BXXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Feldkirch",
+   "country": "AT",
+   "lei": "5299007FR13EUF82L493",
+   "name": "Sparkasse der Stadt Feldkirch"
+  },
+  "SPFNAT21XXX": {
+   "address": "Sparkassenstraße 1 a",
+   "city": "Feldkirchen (Ktn.)",
+   "country": "AT",
+   "lei": "5299004LQR2P5LDTH233",
+   "name": "Sparkasse Feldkirchen/Kärnten"
+  },
+  "SPFRAT21XXX": {
+   "address": "Hauptstraße 94",
+   "city": "Frankenmarkt",
+   "country": "AT",
+   "lei": "529900408LYNP1ETAV33",
+   "name": "SPARKASSE FRANKENMARKT AKTIENGESELLSCHAFT"
+  },
+  "SPHAAT21XXX": {
+   "address": "Hauptplatz 1",
+   "city": "Haugsdorf",
+   "country": "AT",
+   "lei": "529900F5XFD7D1PQS086",
+   "name": "Sparkasse Haugsdorf Privatstiftung"
+  },
+  "SPHBAT21XXX": {
+   "address": "Pressburger Reichsstraße 1/Top 23",
+   "city": "Hainburg an der Donau",
+   "country": "AT",
+   "lei": "529900HFS7EV7VIALL43",
+   "name": "Sparkasse Hainburg-Bruck-Neusiedl Aktiengesellschaft"
+  },
+  "SPHEAT21XXX": {
+   "address": "Rathausplatz 9-10",
+   "city": "Herzogenburg",
+   "country": "AT",
+   "lei": "529900LC50TXB405RY86",
+   "name": "Sparkasse Herzogenburg-Neulengbach Bank Aktiengesellschaft"
+  },
+  "SPHNAT21XXX": {
+   "address": "Kirchenplatz 12",
+   "city": "Horn",
+   "country": "AT",
+   "lei": "529900YFDTTO5R71VW86",
+   "name": "Sparkasse Horn-Ravelsbach-Kirchberg Aktiengesellschaft"
+  },
+  "SPIHAT22XXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "529900HGWNOHNJP3D185",
+   "name": "Tiroler Sparkasse Bankaktiengesellschaft Innsbruck"
+  },
+  "SPIMAT21XXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Imst",
+   "country": "AT",
+   "lei": "529900WSPO88HBNY6S36",
+   "name": "Sparkasse Imst AG"
+  },
+  "SPKDAT21XXX": {
+   "address": "Ringstraße 5-7",
+   "city": "Krems an der Donau",
+   "country": "AT",
+   "lei": "52990080J4AQ0O07WO29",
+   "name": "KREMSER BANK UND SPARKASSEN AKTIENGESELLSCHAFT"
+  },
+  "SPKIAT2KXXX": {
+   "address": "Bahnhofplatz 4",
+   "city": "Kitzbühel",
+   "country": "AT",
+   "lei": "5299005F2A4SAXE4PE25",
+   "name": "Sparkasse der Stadt Kitzbühel"
+  },
+  "SPKUAT22XXX": {
+   "address": "Oberer Stadtplatz 1",
+   "city": "Kufstein",
+   "country": "AT",
+   "lei": "529900PMGP6HWEDQW939",
+   "name": "Sparkasse Kufstein Tiroler Sparkasse von 1877"
+  },
+  "SPLAAT21XXX": {
+   "address": "Klosterpl. 3",
+   "city": "Lambach",
+   "country": "AT",
+   "lei": "5299009MP8BA1UW56F78",
+   "name": "Sparkasse Lambach Bank Aktiengesellschaft"
+  },
+  "SPLSAT21XXX": {
+   "address": "Kornplatz 2a",
+   "city": "Langenlois",
+   "country": "AT",
+   "lei": "529900Z4R67VBTGVH491",
+   "name": "Sparkasse Langenlois"
+  },
+  "SPMIAT21XXX": {
+   "address": "Stadtplatz 4",
+   "city": "Mittersill",
+   "country": "AT",
+   "lei": "52990073IQ71941QXH68",
+   "name": "Sparkasse Mittersill Bank AG"
+  },
+  "SPMZAT21XXX": {
+   "address": "Mariazeller Straße 4a",
+   "city": "Mürzzuschlag",
+   "country": "AT",
+   "lei": "529900T3GEQTBTM4VF20",
+   "name": "Sparkasse Mürzzuschlag Aktiengesellschaft"
+  },
+  "SPNGAT21XXX": {
+   "address": "Hauptplatz 2",
+   "city": "Neunkirchen/ NÖ",
+   "country": "AT",
+   "lei": "529900JSHYRHGDZL1753",
+   "name": "Sparkasse Neunkirchen"
+  },
+  "SPNKAT21XXX": {
+   "address": "Marktplatz 18",
+   "city": "Neuhofen an der Krems",
+   "country": "AT",
+   "lei": "529900QU5N4XMZ1M8Y58",
+   "name": "Sparkasse Neuhofen Bank Aktiengesellschaft"
+  },
+  "SPPBAT21XXX": {
+   "address": "Stadtplatz 1",
+   "city": "Eferding",
+   "country": "AT",
+   "lei": "529900XDISRMBH5UBL39",
+   "name": "Sparkasse Eferding-Peuerbach-Waizenkirchen"
+  },
+  "SPPDAT21XXX": {
+   "address": "Dreifaltigkeitsplatz 2",
+   "city": "Poysdorf",
+   "country": "AT",
+   "lei": "529900ZKIMUP9PHZIY83",
+   "name": "Sparkasse Poysdorf AG"
+  },
+  "SPPLAT21XXX": {
+   "address": "Hauptplatz 2",
+   "city": "Pöllau",
+   "country": "AT",
+   "lei": "529900XW4Z6DFWK42X08",
+   "name": "Sparkasse Pöllau AG"
+  },
+  "SPPOAT21XXX": {
+   "address": "Hauptplatz 5",
+   "city": "Pottenstein a.d. Triesting",
+   "country": "AT",
+   "lei": "5299004T81B4514RAQ13",
+   "name": "Sparkasse Pottenstein N.Ö. Privatstiftung"
+  },
+  "SPPRAT21XXX": {
+   "address": "Stadtplatz 19",
+   "city": "Pregarten",
+   "country": "AT",
+   "lei": "529900A3V7234Q3DNK66",
+   "name": "Sparkasse Pregarten - Unterweißenbach AG"
+  },
+  "SPREAT21XXX": {
+   "address": "Obermarkt 51",
+   "city": "Reutte",
+   "country": "AT",
+   "lei": "5299002Q3XW9T7PSYJ07",
+   "name": "Sparkasse Reutte AG"
+  },
+  "SPRHAT21XXX": {
+   "address": "Marktplatz 2",
+   "city": "Ried im Innkreis",
+   "country": "AT",
+   "lei": "529900JQ18IUYNKUIP97",
+   "name": "Sparkasse Ried im Innkreis-Haag am Hausruck"
+  },
+  "SPRTAT21XXX": {
+   "address": "Sparkassenplatz 69",
+   "city": "Rattenberg",
+   "country": "AT",
+   "lei": "5299001G7RXMGFNQBO33",
+   "name": "Sparkasse Rattenberg Bank AG"
+  },
+  "SPSCAT22XXX": {
+   "address": "Franz-Josef-Straße 8-10",
+   "city": "Schwaz",
+   "country": "AT",
+   "lei": "529900P4VO14SV3AUU56",
+   "name": "Sparkasse Schwaz AG"
+  },
+  "SPSPAT21XXX": {
+   "address": "Domgasse 5",
+   "city": "St.Pölten",
+   "country": "AT",
+   "lei": "549300FVPWXG57TWN385",
+   "name": "SPARKASSE NIEDERÖSTERREICH MITTE WEST AKTIENGESELLSCHAFT"
+  },
+  "SPVOAT21XXX": {
+   "address": "Bahnhofstraße 2",
+   "city": "Voitsberg",
+   "country": "AT",
+   "lei": "529900ZOABQITI07W206",
+   "name": "Sparkasse Voitsberg-Köflach Bankaktiengesellschaft"
+  },
+  "SPWTAT21XXX": {
+   "address": "Sparkassenplatz 3",
+   "city": "Zwettl",
+   "country": "AT",
+   "lei": "529900K5H0F7K9SBO784",
+   "name": "Waldviertler Sparkasse Bank AG"
+  },
+  "SPZWAT21XXX": {
+   "address": "Sparkassenplatz 3",
+   "city": "Zwettl",
+   "country": "AT",
+   "lei": "529900K5H0F7K9SBO784",
+   "name": "Waldviertler Sparkasse Bank AG"
+  },
+  "SSBLAT21XXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Bludenz",
+   "country": "AT",
+   "lei": "5299006FZT79EKTMK255",
+   "name": "Sparkasse Bludenz Bank AG"
+  },
+  "SSKOAT21XXX": {
+   "address": "Sparkassenplatz 1",
+   "city": "Korneuburg",
+   "country": "AT",
+   "lei": "529900L5GWPLRF3T6825",
+   "name": "Sparkasse Korneuburg AG"
+  },
+  "STSPAT2GXXX": {
+   "address": "Sparkassenplatz 4",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "549300DVPJYGNF2P7B03",
+   "name": "Steiermärkische Bank und Sparkassen Aktiengesellschaft"
+  },
+  "SWACAT22XXX": {
+   "address": "Blattenwaldweg 8",
+   "city": "Wattens",
+   "country": "AT",
+   "lei": "529900BTWJ6SISLJ5854",
+   "name": "SWARCO AG"
+  },
+  "TKOMATWWXXX": {
+   "address": "Lassallestraße 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900KCNFQU5OJH7L33",
+   "name": "Telekom Austria Aktiengesellschaft"
+  },
+  "TRBKATW2XXX": {
+   "address": "Kärntner Ring 5-7",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "391200WIW9BI64SHLU69",
+   "name": "Trade Republic Bank GmbH"
+  },
+  "TVBAATWWXXX": {
+   "address": "Prinz-Eugen-Straße 8-10/Top 17",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "52990056W0VDKEDYUY83",
+   "name": "VakifBank International AG"
+  },
+  "UINGATWWXXX": {
+   "address": "Untere Donaustraße 21",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900OOW8ELHOXWZP82",
+   "name": "UNIQA Insurance Group AG"
+  },
+  "VBOEATWWGRA": {
+   "address": "Schmiedgasse 31",
+   "city": "Graz",
+   "country": "AT",
+   "lei": "529900AB1TM69EG83E75",
+   "name": "Volksbank Steiermark AG"
+  },
+  "VBOEATWWINN": {
+   "address": "Meinhardstraße 1",
+   "city": "Innsbruck",
+   "country": "AT",
+   "lei": "529900CYHTDIZTXAFW51",
+   "name": "Volksbank Tirol AG"
+  },
+  "VBOEATWWKLA": {
+   "address": "Pernhartgasse 7",
+   "city": "Klagenfurt am Wörthersee",
+   "country": "AT",
+   "lei": "529900GXZM8IKP4S7O11",
+   "name": "Volksbank Kärnten eG"
+  },
+  "VBOEATWWNOM": {
+   "address": "Bahnhofplatz 10",
+   "city": "St. Pölten",
+   "country": "AT",
+   "lei": "529900TJVZO6PPBYKU80",
+   "name": "Volksbank Niederösterreich AG"
+  },
+  "VBOEATWWOOE": {
+   "address": "Pfarrgasse 5",
+   "city": "Wels",
+   "country": "AT",
+   "lei": "5299002O43DCLC2NJV75",
+   "name": "Volksbank Oberösterreich AG"
+  },
+  "VBOEATWWSAL": {
+   "address": "St. Julien-Str. 12",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900P1U3D3OR1TG879",
+   "name": "Volksbank Salzburg eG"
+  },
+  "VBOEATWWVBG": {
+   "address": "Ringstraße 27",
+   "city": "Rankweil",
+   "country": "AT",
+   "lei": "529900Z809LC9QNOR649",
+   "name": "VOLKSBANK VORARLBERG e. Gen."
+  },
+  "VBOEATWWXXX": {
+   "address": "Dietrichgasse 25",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900D4CD6DIB3CI904",
+   "name": "VOLKSBANK WIEN AG"
+  },
+  "VEVHATW1XXX": {
+   "address": "Landskrongasse 2",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900LWRTFMBYOUSM96",
+   "name": "XENEX Verlags- und Handelsges.m.b.H."
+  },
+  "VIAUATW1XXX": {
+   "address": "Lassallestraße 3",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900PFZ21Q6MS9E857",
+   "name": "card complete Service Bank AG"
+  },
+  "VKBLAT2LXXX": {
+   "address": "Rudigierstr. 5-7",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900990PPI3K3RDT23",
+   "name": "Volkskreditbank AG"
+  },
+  "VOINATW1XXX": {
+   "address": "Kroißberggasse 13",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900IZ8TASAYR3A694",
+   "name": "MeSoFa Vermögensverwaltungs AG in Abwicklung"
+  },
+  "VPAYATW2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VSGKAT2KXXX": {
+   "address": "Paulitschg. 5-7",
+   "city": "Klagenfurt am Wörthersee",
+   "country": "AT",
+   "lei": "529900KD0L0FDTDAPJ25",
+   "name": "Posojilnica eGen"
+  },
+  "WELCATW1XXX": {
+   "address": "Mercedes-Benz Platz 1",
+   "city": "Eugendorf",
+   "country": "AT",
+   "lei": "529900M7J7I20TXW8M17",
+   "name": "Mercedes-Benz Mobility Austria GmbH"
+  },
+  "WIENATWWXXX": {
+   "address": "Wienerbergerplatz 1",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900OS67T49AW45S74",
+   "name": "Wienerberger Finanz Service GmbH"
+  },
+  "WIEWATW1XXX": {
+   "address": "Getreidemarkt 10",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900JBDP8PXS7ZIS21",
+   "name": "WIENWERT AG"
+  },
+  "WINSATWNXXX": {
+   "address": "Neunkirchnerstraße 4",
+   "city": "Wiener Neustadt",
+   "country": "AT",
+   "lei": "529900TZVDFQV1D69R57",
+   "name": "Wiener Neustädter Sparkasse"
+  },
+  "WIPBATWWXXX": {
+   "address": "Parkring 12",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900VYY1MRNR59PN57",
+   "name": "Wiener Privatbank SE"
+  },
+  "WISMATWWXXX": {
+   "address": "Singerstraße 10",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900VJCGLCR4SHRC78",
+   "name": "Bank Winter & Co. AG"
+  },
+  "WOHAAT21XXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "529900PI87XKBZZXQZ41",
+   "name": "3-Banken Wohnbaubank AG"
+  },
+  "WOHNATW1XXX": {
+   "address": "ROTHSCHILDPLATZ 1",
+   "city": "VIENNA",
+   "country": "AT",
+   "lei": "549300ZQ6ICBM18UBN91",
+   "name": "BANK AUSTRIA WOHNBAUBANK AG"
+  },
+  "WSPKATW1XXX": {
+   "address": "Weimarer Straße 26-28",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900SRZ6M5Q9BO3131",
+   "name": "WSK Bank AG"
+  },
+  "WUBUAT2SXXX": {
+   "address": "Alpenstraße 70",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900V2939FDC9YKQ07",
+   "name": "Bausparkasse Wüstenrot Aktiengesellschaft"
+  },
+  "WUIBATWWXXX": {
+   "address": "The Icon Vienna (Turm 24)",
+   "city": "Vienna",
+   "country": "AT",
+   "lei": "549300POR1VXCUOJ3V54",
+   "name": "WESTERN UNION INTERNATIONAL BANK GMBH"
+  },
+  "WUSNATWWXXX": {
+   "address": "Stubenbastei 2",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900YU8L8AH5QFI983",
+   "name": "Wüstenrot Bank AG"
+  },
+  "WUVEAT21XXX": {
+   "address": "Alpenstraße 70",
+   "city": "Salzburg",
+   "country": "AT",
+   "lei": "529900BBRLPZRA981722",
+   "name": "Wüstenrot Versicherungs-Aktiengesellschaft"
+  },
+  "XWBOATW1XXX": {
+   "address": "Wallnerstraße 8",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "315700ENWH1A81RCVZ91",
+   "name": "Wiener Börse AG"
+  },
+  "ZKWGAT2WXXX": {
+   "address": "Rottenhauser Straße 8",
+   "city": "Wieselburg an der Erlauf",
+   "country": "AT",
+   "lei": "529900P6BQJU5T6MV357",
+   "name": "ZKW Group GmbH"
+  }
+ },
+ "country": "AT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

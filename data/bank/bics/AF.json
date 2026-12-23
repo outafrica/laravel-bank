@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "AFGBAFKAXXX": {
+   "address": "IBNE SINA WATT",
+   "city": "KABUL",
+   "country": "AF",
+   "lei": "254900CXHOOX57T4KP49",
+   "name": "د افغانستان بانک"
+  },
+  "AFGUAFKAXXX": {
+   "address": "Turbazkhan Square Share-e- Now",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "9845008C8F0FE80Q2B21",
+   "name": "Afghan United Bank"
+  },
+  "AFIBAFKAXXX": {
+   "address": "Airport Road",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "254900EVG96LS9VH5329",
+   "name": "بانک بین المللی افغانستان"
+  },
+  "ALFHAFKAXXX": {
+   "address": "House No. 410 Chahrahi-e-Sadarat, Shara-e-Nou",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "25490030MB3LJ3S8TQ65",
+   "name": "Bank Alfalah Limited"
+  },
+  "AZBAAFKAXXX": {
+   "address": "ZANBAQ SQUARE",
+   "city": "KABUL",
+   "country": "AF",
+   "lei": "549300MDIZUYGHP7D340",
+   "name": "AZIZI BANK"
+  },
+  "GHBKAFKAXXX": {
+   "address": "866",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "254900Y3EY4IX3ZVRH77",
+   "name": "Ghazanfar Bank"
+  },
+  "IBAFAFKAXXX": {
+   "address": "Malalai Zezhantoon",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "984500FFFE69A7776E73",
+   "name": "د افغانستان اسلامي بانک"
+  },
+  "MWBKAFKAXXX": {
+   "address": "Charrahi Torbaz Khan",
+   "city": "Kabul",
+   "country": "AF",
+   "lei": "9845008A984B8ADF9691",
+   "name": "Maiwand Bank"
+  },
+  "NBPAAFKAXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  }
+ },
+ "country": "AF",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

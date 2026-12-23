@@ -1,0 +1,140 @@
+{
+ "bics": {
+  "ARNIISR1XXX": {
+   "address": "Katrínartúni 2",
+   "city": "Reykavík",
+   "country": "IS",
+   "lei": "967600F5SHVSJ9H5F594",
+   "name": "Arctica Finance hf."
+  },
+  "BORGISREXXX": {
+   "address": "Katrínartúni 4",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "549300ERM73G2I641507",
+   "name": "Teya Iceland hf."
+  },
+  "EIMIISREXXX": {
+   "address": "Sundabakka 2",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "549300IUR8Q7Y44KBL02",
+   "name": "Eimskipafélag Íslands hf."
+  },
+  "ESJAISREXXX": {
+   "address": "Borgartúni 19",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "RIL4VBPDB0M7Z3KXSF19",
+   "name": "Arion banki hf."
+  },
+  "FOMRISR1XXX": {
+   "address": "Ármúla 3",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "529900T0SDZCXSN5QS72",
+   "name": "Fossar fjárfestingarbanki hf."
+  },
+  "GLITISREXXX": {
+   "address": "Hagasmára 3",
+   "city": "Kópavogi",
+   "country": "IS",
+   "lei": "549300PZMFIQR79Q0T97",
+   "name": "Íslandsbanki hf."
+  },
+  "ISFJISR1XXX": {
+   "address": "Garðastræti 37",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "5493001N50AD7VN22814",
+   "name": "ACRO verðbréf hf."
+  },
+  "JOKLISR1XXX": {
+   "address": "Skipholti 31",
+   "city": "Reykjavik",
+   "country": "IS",
+   "lei": "254900UJN53SXXDTDW26",
+   "name": "Jöklar-Verðbréf hf."
+  },
+  "MPBAISREXXX": {
+   "address": "Katrinartun 2",
+   "city": "Reykjavik",
+   "country": "IS",
+   "lei": "254900WR3I1Z9NPC7D84",
+   "name": "Kvika banki hf."
+  },
+  "NBIIISREXXX": {
+   "address": "Reykjastræti 6",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "549300TLZPT6JELDWM92",
+   "name": "Landsbankinn hf."
+  },
+  "OSSRISRRXXX": {
+   "address": "5 GRJOTHALS",
+   "city": "REYKJAVIK",
+   "country": "IS",
+   "lei": "213800K2AVTAFWJ4DP64",
+   "name": "EMBLA MEDICAL HF."
+  },
+  "SISLISREXXX": {
+   "address": "Kalkofnsvegi 1",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "549300K5GD3JPA2LLG98",
+   "name": "Seðlabanki Íslands"
+  },
+  "SPUAISR2XXX": {
+   "address": "Egilsbraut 25",
+   "city": "Neskaupstaður",
+   "country": "IS",
+   "lei": "967600ZISRIPDC9ERJ93",
+   "name": "Sparisjóður Austurlands hf."
+  },
+  "SPYEISR2XXX": {
+   "address": "Kjarna",
+   "city": "Laugar",
+   "country": "IS",
+   "lei": "967600OER0PGHRKQTB65",
+   "name": "Sparisjóður Suður-Þingeyi. ses."
+  },
+  "SSRSISR2XXX": {
+   "address": "Hafnarbraut 19",
+   "city": "Hólmavík",
+   "country": "IS",
+   "lei": "9676003QL0SA69DLD253",
+   "name": "Sparisjóður Strandamanna ses."
+  },
+  "TPLSISR1XXX": {
+   "address": "Skipagötu 9",
+   "city": "Akureyri",
+   "country": "IS",
+   "lei": "549300QMHS5VUBL4LM05",
+   "name": "T Plús hf."
+  },
+  "VATOISREXXX": {
+   "address": "Dalshrauni 3",
+   "city": "Hafnarfjörður",
+   "country": "IS",
+   "lei": "54930082MGSGPZGYYI39",
+   "name": "Rapyd Europe hf."
+  },
+  "VEIAISR2XXX": {
+   "address": "Suðurlandsbraut 10",
+   "city": "Reykjavík",
+   "country": "IS",
+   "lei": "4851002100CUG5TXHL55",
+   "name": "Verðbréfamiðstöð Íslands hf."
+  },
+  "XICEISR1XXX": {
+   "address": "Laugavegi 182",
+   "city": "Reykjavik",
+   "country": "IS",
+   "lei": "5493000SYSCC8J8U5638",
+   "name": "Kauphöll Íslands hf."
+  }
+ },
+ "country": "IS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

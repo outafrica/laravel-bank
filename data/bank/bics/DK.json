@@ -1,0 +1,1351 @@
+{
+ "bics": {
+  "AAKRDK22XXX": {
+   "address": "H. P. Hanssens Gade 17",
+   "city": "Aabenraa",
+   "country": "DK",
+   "lei": "529900AVGYYBVL1VNQ03",
+   "name": "KREDITBANKEN A/S"
+  },
+  "ABAKDK21XXX": {
+   "address": "Tuborg Havnevej 15",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "549300GO7SF5HVVJOX58",
+   "name": "Absalon Capital Fondsmæglerselskab A/S"
+  },
+  "ACFDDKK1XXX": {
+   "address": "Store Regnegade 5",
+   "city": "København K",
+   "country": "DK",
+   "lei": "213800Z156GT4VXSGZ89",
+   "name": "ACCUNIA FONDSMÆGLERSELSKAB A/S"
+  },
+  "ACOSDKKKXXX": {
+   "address": "Grundtvigsvej 29",
+   "city": "Frederiksberg C",
+   "country": "DK",
+   "lei": "549300TPCXOMCT7Q8W05",
+   "name": "AMC-CONSULT A/S"
+  },
+  "AGESDK21XXX": {
+   "address": "Grønfeld Bygade 16 C",
+   "city": "Ebeltoft",
+   "country": "DK",
+   "lei": "2549007L4GTN729MG213",
+   "name": "AGRI-EGENS SPAREKASSES FOND"
+  },
+  "APMMDKKKXXX": {
+   "address": "Esplanaden 50",
+   "city": "Kobenhavn K",
+   "country": "DK",
+   "lei": "549300D2K6PKKKXVNN73",
+   "name": "A.P. MØLLER - MÆRSK A/S"
+  },
+  "ARDADK21XXX": {
+   "address": "Sønderhøj 14",
+   "city": "Viby",
+   "country": "DK",
+   "lei": "529900IJ6T4P1O10R377",
+   "name": "ARLA FOODS AMBA"
+  },
+  "ATPDDK22XXX": {
+   "address": "C/O Økonomisektionen",
+   "city": "Hillerød",
+   "country": "DK",
+   "lei": "549300Y1IIQ0WYJR9F68",
+   "name": "Arbejdsmarkedets Tillægspension"
+  },
+  "BALLDK21XXX": {
+   "address": "SØNDERGADE 12A",
+   "city": "SPØTTRUP",
+   "country": "DK",
+   "lei": "213800KOJ5JSZ6ID2R91",
+   "name": "BALLING SPAREKASSE"
+  },
+  "BBRODK21XXX": {
+   "address": "STOREGADE 25",
+   "city": "BREDEBRO",
+   "country": "DK",
+   "lei": "213800C78WI8VFJCYR09",
+   "name": "SPAREKASSEN BREDEBRO"
+  },
+  "BESTDK22XXX": {
+   "address": "FREDSKOVVEJ 5",
+   "city": "BRANDE",
+   "country": "DK",
+   "lei": "213800VIH5AL9VOSRF63",
+   "name": "BESTSELLER A/S"
+  },
+  "BIAMDKK2XXX": {
+   "address": "Bredgade 40",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300RT3HUPVHDUZ811",
+   "name": "BI ASSET MANAGEMENT FONDSMÆGLERSELSKAB A/S"
+  },
+  "BLCFDK22XXX": {
+   "address": "Strandvejen 724",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "254900VGW6POFMVTTU76",
+   "name": "BLS CAPITAL FONDSMÆGLERSELSKAB A/S"
+  },
+  "BNPADKKKXXX": {
+   "address": "Oldenburg Alle 3",
+   "city": "Taastrup",
+   "country": "DK",
+   "lei": "529900PTQQGGAZ61PQ39",
+   "name": "EKSPRES BANK A/S"
+  },
+  "BOBJDK21XXX": {
+   "address": "Bukdalvej 5",
+   "city": "Holstebro",
+   "country": "DK",
+   "lei": "213800UK7516IBWZO445",
+   "name": "BORBJERG SPAREKASSE"
+  },
+  "BRFKDK21XXX": {
+   "address": "Kalvebod Brygge 3",
+   "city": "København V",
+   "country": "DK",
+   "lei": "529900R9HQNZRT2OXB26",
+   "name": "Jyske Realkredit A/S"
+  },
+  "BUHODK22XXX": {
+   "address": "Strandvejen 5",
+   "city": "Middelfart",
+   "country": "DK",
+   "lei": "5493006USH29AB2B7A63",
+   "name": "BUNKER HOLDING A/S"
+  },
+  "CARNDK22XXX": {
+   "address": "Dampfærgevej 26",
+   "city": "København Ø",
+   "country": "DK",
+   "lei": "967600QIGO353E50TF04",
+   "name": "C WorldWide Asset Management Fondsmæglerselskab A/S"
+  },
+  "CARNDKKKXXX": {
+   "address": "C/O Carnegie Investment Bank AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "529900BR5NZNQZEVQ417",
+   "name": "DNB Carnegie Investment Bank AB"
+  },
+  "CARWDKK1XXX": {
+   "address": "J.C. Jacobsens Gade 1",
+   "city": "København V",
+   "country": "DK",
+   "lei": "5493008YL42784DMWN61",
+   "name": "CARLSBERG BREWERIES A/S"
+  },
+  "CARWDKK2XXX": {
+   "address": "J.C. Jacobsens Gade 1",
+   "city": "København V",
+   "country": "DK",
+   "lei": "5299001O0WJQYB5GYZ19",
+   "name": "CARLSBERG A/S"
+  },
+  "CFAIDKK1XXX": {
+   "address": "C/O CAPITAL FOUR MANAGEMENT A/S",
+   "city": "KØBENHAVN",
+   "country": "DK",
+   "lei": "213800BAVAE4RB7YMN93",
+   "name": "CAPITAL FOUR AIFM A/S"
+  },
+  "CFMFDKK1XXX": {
+   "address": "PER HENRIK LINGS ALLÉ 2, 8",
+   "city": "COPENHAGEN",
+   "country": "DK",
+   "lei": "213800DYNHX13O9RJR56",
+   "name": "CAPITAL FOUR MANAGEMENT FONDSMÆGLERSELSKAB A/S"
+  },
+  "CITIDKKXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CLEHDK21XXX": {
+   "address": "P.O. Pedersens Vej 14",
+   "city": "Aarhus N",
+   "country": "DK",
+   "lei": "391200CH2W5CXKIZT832",
+   "name": "CLEARHAUS A/S"
+  },
+  "DABADKKKXXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "MAES062Z21O4RZ2U7M96",
+   "name": "DANSKE BANK A/S"
+  },
+  "DACWDK22XXX": {
+   "address": "Danish Crown Vej 1",
+   "city": "Randers",
+   "country": "DK",
+   "lei": "21380063C9WS18D6WJ21",
+   "name": "DANISH CROWN A/S"
+  },
+  "DANBDK22XXX": {
+   "address": "Dusager 18",
+   "city": "Aarhus",
+   "country": "DK",
+   "lei": "549300JECLPX13NZLU57",
+   "name": "DANSKE ANDELSKASSERS BANK A/S"
+  },
+  "DFIIDK21XXX": {
+   "address": "Tjærebyvej 9D",
+   "city": "Roskilde",
+   "country": "DK",
+   "lei": "549300LQ0ICT0TCPEZ41",
+   "name": "FORMUE- & INVESTERINGSPLEJE A/S, FONDSMÆGLERSELSKAB"
+  },
+  "DJURDK22XXX": {
+   "address": "Torvet 5",
+   "city": "Grenaa",
+   "country": "DK",
+   "lei": "5299005QIT19WQ32N972",
+   "name": "DJURSLANDS BANK A/S"
+  },
+  "DKNBDKKKXXX": {
+   "address": "C/O Lon og Kreditorbogholderiet",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "549300AHYJ0OMBLIL335",
+   "name": "DANMARKS NATIONALBANK"
+  },
+  "DLGADKKKXXX": {
+   "address": "BALLESVEJ 2",
+   "city": "FREDERICIA",
+   "country": "DK",
+   "lei": "2138007QUZXQLFGCSV45",
+   "name": "DANSK LANDBRUGS GROVVARESELSKAB A.M.B.A."
+  },
+  "DLKRDKK1XXX": {
+   "address": "Nyropsgade 17",
+   "city": "København V",
+   "country": "DK",
+   "lei": "529900PR2ELW8QI1B775",
+   "name": "DLR KREDIT A/S"
+  },
+  "DNBADKKXXXX": {
+   "address": "Dronning Eufemias gate 30",
+   "city": "Oslo",
+   "country": "NO",
+   "lei": "549300GKFG0RYRRQ1414",
+   "name": "DNB BANK ASA"
+  },
+  "DRAGDK21XXX": {
+   "address": "Asnæs Centret 23",
+   "city": "Asnæs",
+   "country": "DK",
+   "lei": "5299005743YY767PR386",
+   "name": "DRAGSHOLM SPAREKASSE"
+  },
+  "DSVADKKKXXX": {
+   "address": "Hovedgaden 630",
+   "city": "Høje-Taastrup",
+   "country": "DK",
+   "lei": "529900X41C0BSLK67H70",
+   "name": "DSV A/S"
+  },
+  "ECSKDK22XXX": {
+   "address": "Industrivej 5",
+   "city": "Bredebro",
+   "country": "DK",
+   "lei": "529900C0U279ORGJC950",
+   "name": "ECCO SKO A/S"
+  },
+  "EGNSDK21XXX": {
+   "address": "VITUS BERINGS PLADS 5",
+   "city": "HORSENS",
+   "country": "DK",
+   "lei": "213800IH7OQC8S26P314",
+   "name": "EGNSINVEST HOLDING A/S"
+  },
+  "ESSEDKKKXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "FAANDK21XXX": {
+   "address": "Højevej 18",
+   "city": "Skjern",
+   "country": "DK",
+   "lei": "549300D6B6F82KM21774",
+   "name": "FASTER ANDELSKASSE"
+  },
+  "FAELDKK1XXX": {
+   "address": "Bernhard Bangs Alle 27",
+   "city": "Frederiksberg",
+   "country": "DK",
+   "lei": "549300VP8A03AE5XPR39",
+   "name": "ANDELSKASSEN FÆLLESKASSEN"
+  },
+  "FATIDK22XXX": {
+   "address": "Østre Stationsvej 1",
+   "city": "Odense C",
+   "country": "DK",
+   "lei": "8945000GGOWDIMA4XE72",
+   "name": "Facit Bank A/S"
+  },
+  "FDDDDK21XXX": {
+   "address": "Roskildevej 65",
+   "city": "Albertslund",
+   "country": "DK",
+   "lei": "5493000KDERX4DPFVT15",
+   "name": "COOP BANK A/S"
+  },
+  "FIRKDKK2XXX": {
+   "address": "Amaliegade 7",
+   "city": "København",
+   "country": "DK",
+   "lei": "984500312DA6961FB225",
+   "name": "Finans Danmark"
+  },
+  "FLSMDK2FXXX": {
+   "address": "HAVNEHOLMEN 2",
+   "city": "COPENHAGEN",
+   "country": "DK",
+   "lei": "213800MXXDGQ3ITPXI41",
+   "name": "FLSMIDTH & CO. A/S"
+  },
+  "FOCCDK21XXX": {
+   "address": "Tuborg Boulevard 3",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "894500XTBAVGXLAJK988",
+   "name": "FORCA A/S"
+  },
+  "FOLPDKK2XXX": {
+   "address": "Toldbodgade 33 3.",
+   "city": "København",
+   "country": "DK",
+   "lei": "549300WD62JUY9FGRX69",
+   "name": "Forvaltningsinstituttet for Lokale Pengeinstitutter"
+  },
+  "FOMEDK22XXX": {
+   "address": "Fredericiagade 23, 1.",
+   "city": "Aarhus",
+   "country": "DK",
+   "lei": "5299000RWD2J46DMCW33",
+   "name": "Fondsmæglerselskabet Marselis A/S"
+  },
+  "FONKDKKKXXX": {
+   "address": "Gammeltorv 18",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300M1VQ0K5Z838B91",
+   "name": "FONDSMÆGLERSELSKABET MAJ INVEST A/S"
+  },
+  "FONMDKK1XXX": {
+   "address": "Kronprinsessegade 18, 1.",
+   "city": "København K",
+   "country": "DK",
+   "lei": "529900K51GPUHVD7PF72",
+   "name": "HP FONDSMÆGLERSELSKAB A/S"
+  },
+  "FORJDK21XXX": {
+   "address": "Værkmestergade 25",
+   "city": "Aarhus C",
+   "country": "DK",
+   "lei": "549300EPLIBR3F7WZ476",
+   "name": "FORMUEPLEJE A/S"
+  },
+  "FRMODK21XXX": {
+   "address": "Vestergade 7",
+   "city": "Nykøbing M",
+   "country": "DK",
+   "lei": "549300DGZH8X7JHYXQ58",
+   "name": "FRØSLEV-MOLLERUP SPAREKASSE"
+  },
+  "FROPDK21XXX": {
+   "address": "Sportsvænget 2",
+   "city": "Frørup",
+   "country": "DK",
+   "lei": "549300UN6U9Q1BBRSS43",
+   "name": "FRØRUP ANDELSKASSE"
+  },
+  "FROSDK21XXX": {
+   "address": "Frøsvej 1",
+   "city": "Rødding",
+   "country": "DK",
+   "lei": "2138007JGI1M5YF7FJ53",
+   "name": "Sydjysk Sparekasse"
+  },
+  "FTSBDKKKXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "GEVODK22XXX": {
+   "address": "Buen 11, 2.",
+   "city": "Kolding",
+   "country": "DK",
+   "lei": "529900TWA1FCOZ9ZOM88",
+   "name": "Global Evolution Asset Management A/S"
+  },
+  "GFOSDK22XXX": {
+   "address": "Poul Due Jensens Vej 7",
+   "city": "Bjerringbro",
+   "country": "DK",
+   "lei": "52990007PTGDTY54X103",
+   "name": "GRUNDFOS HOLDING A/S"
+  },
+  "GNSNDK22XXX": {
+   "address": "Lautrupbjerg 7",
+   "city": "Ballerup",
+   "country": "DK",
+   "lei": "5493008U3H3W0NKPFL10",
+   "name": "GN STORE NORD A/S"
+  },
+  "GRHEDKK1XXX": {
+   "address": "Badstuestræde 20",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493004PP1J1P7743N95",
+   "name": "European High Yield"
+  },
+  "GRHYDKK1XXX": {
+   "address": "Badstuestræde 20",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300ZIJGMQJ5DRVC43",
+   "name": "US High Yield"
+  },
+  "HEARDK22XXX": {
+   "address": "STORE TORV 1, 3",
+   "city": "AARHUS C",
+   "country": "DK",
+   "lei": "213800YZFZSL5YVJ5P04",
+   "name": "HEARTLAND A/S"
+  },
+  "HEMPDK22XXX": {
+   "address": "LUNDTOFTEGÅRDSVEJ 91",
+   "city": "KONGENS LYNGBY",
+   "country": "DK",
+   "lei": "213800IH11IDUT6WSM06",
+   "name": "HEMPEL A/S"
+  },
+  "HVBADK21XXX": {
+   "address": "Østergade 2",
+   "city": "Thyholm",
+   "country": "DK",
+   "lei": "549300XYJTDGWLM77720",
+   "name": "HVIDBJERG BANK A/S"
+  },
+  "INNHDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300KKI18U36EHXZ86",
+   "name": "Virksomhedsobligationer KL"
+  },
+  "INNJDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300EJ6OU5HEXU0W19",
+   "name": "Klima Og Miljø KL"
+  },
+  "IOEGDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493001VQYR148ZGGG32",
+   "name": "Korte Obligationer"
+  },
+  "IOEKDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493007RPEVTRZUNX566",
+   "name": "Portefølje Korte obligationer"
+  },
+  "IOELDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300TX1C2P8T12JN89",
+   "name": "Global Enhanced KL"
+  },
+  "IOEMDKK2XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300VAFJV006WSLV36",
+   "name": "Emerging Markets Enhanced KL"
+  },
+  "IOENDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300Q2UFK55M7CZC75",
+   "name": "Portefølje Lange Obligationer"
+  },
+  "IOERDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493005M2LJ58QI4PJ15",
+   "name": "Mellemlange obligationer"
+  },
+  "IOEVDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300B4U1F2ZG7LH576",
+   "name": "Basis 4 KL"
+  },
+  "IOIDDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006PNG4U6BIQVX35",
+   "name": "Danmark KL"
+  },
+  "IOIEDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006YKD0NO25QHH65",
+   "name": "European Stars KL"
+  },
+  "IOIFDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300ATGIBI6ISR3N04",
+   "name": "Fonde KL"
+  },
+  "IOIIDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300FP38S4QKHMX982",
+   "name": "Stabil Balanceret KL"
+  },
+  "IOILDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300CYUB4LLPADXI60",
+   "name": "Globale obligationer KL"
+  },
+  "IOIODKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300ZM18R1K0LH5420",
+   "name": "Nordic Small Cap KL"
+  },
+  "IOISDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493008PVPDMYXQJYJ87",
+   "name": "European High Yield Bonds KL"
+  },
+  "IOITDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493004CTIJXEGP9YQ45",
+   "name": "Aktier II KL"
+  },
+  "IONBDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300I5GBQ9DPI6AQ86",
+   "name": "Obligationer"
+  },
+  "IONDDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300CJFWU9XCX2Y628",
+   "name": "Verdens Obligationsmarkeder KL"
+  },
+  "IONGDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300GWSBQN4JDTDV40",
+   "name": "Global Small Cap KL"
+  },
+  "IONJDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006FE3VBJQ8KW293",
+   "name": "Japan Enhanced KL"
+  },
+  "IONKDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "54930090E6G3V7ZWIP76",
+   "name": "Korte obligationer KL"
+  },
+  "IONLDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300EKI132J6VYXS73",
+   "name": "Globale Aktier Indeks KL"
+  },
+  "IONMDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300A4EP7OWFN86F78",
+   "name": "Emerging Markets KL"
+  },
+  "IONUDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493004NVPJYJ1FNED68",
+   "name": "North American Stars KL"
+  },
+  "IONVDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493009OAL2A0ISJZK27",
+   "name": "Basis 2 KL"
+  },
+  "IOONDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300EFKI7DMDQFI675",
+   "name": "Basis 3 KL"
+  },
+  "IOPFDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300SW608HANLVVZ22",
+   "name": "Portefølje Fleksibel"
+  },
+  "IOVIDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006M00CBFT5DNU75",
+   "name": "Internationale aktier"
+  },
+  "IOVKDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300YEEPFT3PTIXZ81",
+   "name": "Portefølje Aktier"
+  },
+  "IOVLDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300EEMGCU9EBMY972",
+   "name": "Lange obligationer KL"
+  },
+  "IOVNDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493008WV2CB627PXL97",
+   "name": "Basis 1 KL"
+  },
+  "IOVODKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "54930025KXKGRC0TF214",
+   "name": "Globale Stabile Aktier - Etisk Tilvalg"
+  },
+  "IOVPDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493002T8ZWI3PF4HT95",
+   "name": "Europe Enhanced KL"
+  },
+  "IOVTDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493005C4R1PZFG5BK22",
+   "name": "Internationale aktier Etisk tilvalg"
+  },
+  "IOVVDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493001ON3EKKGZQCU74",
+   "name": "Portefølje Verdens Obligationsmarkeder"
+  },
+  "ISNKDKK1XXX": {
+   "address": "Reventlowsgade 18 st. tv.",
+   "city": "København V",
+   "country": "DK",
+   "lei": "2138002D8485FW4F4A02",
+   "name": "BASISFINANS A/S"
+  },
+  "IVNIDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300EPB8RQZ05XVH58",
+   "name": "Aktier KL"
+  },
+  "JANPDKK2XXX": {
+   "address": "Gothersgade 14, 4.",
+   "city": "København K",
+   "country": "DK",
+   "lei": "984500A43E7FFC73CR76",
+   "name": "Januar ApS"
+  },
+  "JUOPDKK1XXX": {
+   "address": "Dirch Passers Allé 76",
+   "city": "Frederiksberg",
+   "country": "DK",
+   "lei": "5299000NAW3RQAVXMI33",
+   "name": "P+, Pensionskassen for Akademikere"
+  },
+  "JYBADKKKXXX": {
+   "address": "Vestergade 8-16",
+   "city": "Silkeborg",
+   "country": "DK",
+   "lei": "3M5E1GQGKL17HI6CPN30",
+   "name": "JYSKE BANK A/S"
+  },
+  "KAAIDK21XXX": {
+   "address": "Værkmestergade 25",
+   "city": "Aarhus C",
+   "country": "DK",
+   "lei": "5493001FNSV2PI0GR971",
+   "name": "Kapitalforeningen FP"
+  },
+  "KAIFDK21XXX": {
+   "address": "Værkmestergade 25",
+   "city": "Aarhus",
+   "country": "DK",
+   "lei": "549300M77KOOX4N4ST65",
+   "name": "Kapitalforeningen Absalon Invest - Verdensaktieindeks KL"
+  },
+  "KFPFDK21XXX": {
+   "address": "Værkmestergade 25",
+   "city": "Aarhus C",
+   "country": "DK",
+   "lei": "549300F2R7MYRHTLU306",
+   "name": "Formuepleje Penta KL"
+  },
+  "KLIMDK21XXX": {
+   "address": "Oddevej 25",
+   "city": "Fjerritslev",
+   "country": "DK",
+   "lei": "5493006H271VXJ44NU66",
+   "name": "KLIM SPAREKASSE"
+  },
+  "KOMMDKK1XXX": {
+   "address": "Store Kongensgade 72",
+   "city": "København K",
+   "country": "DK",
+   "lei": "529900D8QLTZ6PRLJL76",
+   "name": "KommuneKredit"
+  },
+  "KOMSDK22XXX": {
+   "address": "Frydenlundsvej 30",
+   "city": "Vedbæk",
+   "country": "DK",
+   "lei": "984500ADEE3DE4F14F51",
+   "name": "kompasbank a/s"
+  },
+  "KRONDK22XXX": {
+   "address": "Tronholmen 1",
+   "city": "Randers SØ",
+   "country": "DK",
+   "lei": "529900J35NSHS856UA68",
+   "name": "SPAREKASSEN KRONJYLLAND"
+  },
+  "LAFIDKK1XXX": {
+   "address": "NYROPSGADE 21",
+   "city": "KØBENHAVN V",
+   "country": "DK",
+   "lei": "213800CWNXMPW5BZ9M90",
+   "name": "LANDBRUGETS FINANSIERINGSINSTITUT A/S"
+  },
+  "LAPFDK21XXX": {
+   "address": "Tuborg Boulevard 3",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "21380067QLVQ3Z8RVT47",
+   "name": "LÆRERNES PENSION, FORSIKRINGSAKTIESELSKAB"
+  },
+  "LAPNDKK1XXX": {
+   "address": "Dirch Passers Allé 76",
+   "city": "Frederiksberg",
+   "country": "DK",
+   "lei": "529900SEFOTJH1MLGZ92",
+   "name": "LÆGERNES BANK A/S"
+  },
+  "LCAIDK21XXX": {
+   "address": "Mariane Thomsens Gade 2F, 9. 2",
+   "city": "Aarhus",
+   "country": "DK",
+   "lei": "529900R968OH190LY158",
+   "name": "LIND CAPITAL A/S"
+  },
+  "LEGODK22XXX": {
+   "address": "Åstvej 1",
+   "city": "Billund",
+   "country": "DK",
+   "lei": "UGKYQUOFW6QSIS3P4P93",
+   "name": "LEGO SYSTEM A/S"
+  },
+  "LEPHDK22XXX": {
+   "address": "Industriparken 55",
+   "city": "Ballerup",
+   "country": "DK",
+   "lei": "52990077KVK7QCK2NG31",
+   "name": "LEO Pharma A/S"
+  },
+  "LINMDKK1XXX": {
+   "address": "C/O NYKREDIT PORTEFØLJE ADMINISTRATION A/S",
+   "city": "Nordhavn",
+   "country": "DK",
+   "lei": "549300C66EHJ6EWN7T05",
+   "name": "LI Indeksobligationer Globale"
+  },
+  "LINPDKK1XXX": {
+   "address": "Esplanaden 8A",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "549300WVF6G6L7A03379",
+   "name": "LPI Indeksobligationer II"
+  },
+  "LIVEDKKKXXX": {
+   "address": "Lautrupvang 10",
+   "city": "BALLERUP",
+   "country": "DK",
+   "lei": "529900CTPO9HC9D2CH74",
+   "name": "Velliv, Pension & Livsforsikring A/S"
+  },
+  "LOBADK21XXX": {
+   "address": "Nybrogade 3",
+   "city": "Nakskov",
+   "country": "DK",
+   "lei": "213800RENLNKMWZV8767",
+   "name": "LOLLANDS BANK A/S"
+  },
+  "LOSADKKKXXX": {
+   "address": "HØJBRO PLADS 9 - 11",
+   "city": "KØBENHAVN K",
+   "country": "DK",
+   "lei": "213800UYAHIRLZ4NSN67",
+   "name": "LÅN & SPAR BANK A/S"
+  },
+  "LUNADK22XXX": {
+   "address": "Hack Kampmanns Plads 10",
+   "city": "Aarhus C",
+   "country": "DK",
+   "lei": "98450084D5AL4091AA36",
+   "name": "Lunar Bank A/S"
+  },
+  "MAAJDKL1XXX": {
+   "address": "Gammeltorv 18",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006MHPAV2BNIGO24",
+   "name": "MAJ BANK A/S"
+  },
+  "MAGGDKK1XXX": {
+   "address": "Bredgade 40",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300RV6VOPHGTMQZ52",
+   "name": "BI MANAGEMENT A/S"
+  },
+  "MDFMDK21XXX": {
+   "address": "LANGBRYGGEN 9",
+   "city": "ARENDAL",
+   "country": "NO",
+   "lei": "213800MZ412TC3WMLB35",
+   "name": "VOLUE MARKET SERVICES AS"
+  },
+  "MEKUDK21XXX": {
+   "address": "Vesterbrogade 40 1.",
+   "city": "København V",
+   "country": "DK",
+   "lei": "549300YV6LXRPJO3U576",
+   "name": "MERKUR ANDELSKASSE"
+  },
+  "MISPDK21XXX": {
+   "address": "Havnegade 21",
+   "city": "Middelfart",
+   "country": "DK",
+   "lei": "213800GO21RWIB6O9Q29",
+   "name": "MIDDELFART SPAREKASSE"
+  },
+  "MONSDK21XXX": {
+   "address": "Storegade 29",
+   "city": "Stege",
+   "country": "DK",
+   "lei": "213800BGF1TQB5M6PH65",
+   "name": "MØNS BANK A/S"
+  },
+  "MRSKDKKKXXX": {
+   "address": "Holmbladsgade 133",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "549300K5KP6M0E54QI49",
+   "name": "MAERSK TANKERS A/S"
+  },
+  "NDEADKK2XXX": {
+   "address": "M 540",
+   "city": "STOCKHOLM",
+   "country": "SE",
+   "lei": "549300PHQH3Q74O5YT52",
+   "name": "Nordea Investment Management AB"
+  },
+  "NDEADKKKXXX": {
+   "address": "Hamnbanegatan 5",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "529900ODI3047E2LIV03",
+   "name": "Nordea Bank Abp"
+  },
+  "NIEADKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300XEL7NJ5QOTRR67",
+   "name": "Emerging Stars KL"
+  },
+  "NISTDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300CMSI2E3L60JI77",
+   "name": "Stabile Aktier Akkumulerende KL"
+  },
+  "NIVHDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300OKLGNR14RENI09",
+   "name": "Virksomhedsobligationer Højrente KL"
+  },
+  "NOIHDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493000DW0102YUU7L52",
+   "name": "HøjrenteLande KL"
+  },
+  "NOVODK22XXX": {
+   "address": "Novo Alle 1",
+   "city": "Bagsværd",
+   "country": "DK",
+   "lei": "549300DAQ1CVT6CXN342",
+   "name": "NOVO NORDISK A/S"
+  },
+  "NOVZDK21XXX": {
+   "address": "Krogshøjvej 36",
+   "city": "Bagsvaerd",
+   "country": "DK",
+   "lei": "529900T6WNZXD2R3JW38",
+   "name": "NOVOZYMES A/S"
+  },
+  "NPAYDKKKXXX": {
+   "address": "Toldbodgade 55 B 6.",
+   "city": "København K",
+   "country": "DK",
+   "lei": "636700HU9OI570TUSG69",
+   "name": "INPAY A/S"
+  },
+  "NRNEDK21XXX": {
+   "address": "Bredgade 46",
+   "city": "Nørre Nebel",
+   "country": "DK",
+   "lei": "213800984CWACNBY8F31",
+   "name": "SPAREKASSEN FOR NR. NEBEL OG OMEGN"
+  },
+  "NYKBDKKKXXX": {
+   "address": "Sundkrogsgade 25",
+   "city": "Nordhavn",
+   "country": "DK",
+   "lei": "52965FONQ5NZKP0WZL45",
+   "name": "NYKREDIT BANK A/S"
+  },
+  "ORSTDK22XXX": {
+   "address": "KRAFTVÆRKSVEJ 53",
+   "city": "FREDERICIA",
+   "country": "DK",
+   "lei": "W9NG6WMZIYEU8VEDOG48",
+   "name": "ØRSTED A/S"
+  },
+  "PAMQDKKKXXX": {
+   "address": "Sundkrogsgade 4",
+   "city": "København Ø",
+   "country": "DK",
+   "lei": "DK2F1ZT37U6QR8FQCO46",
+   "name": "PFA PENSION, FORSIKRINGSAKTIESELSKAB."
+  },
+  "PANXDK22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PBPMDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300B8H612HAP5DJ84",
+   "name": "Portefølje PM Balance KL"
+  },
+  "PENFDK22XXX": {
+   "address": "Jørgen Knudsens Vej 2",
+   "city": "Farum",
+   "country": "DK",
+   "lei": "KH5WLG8F7WO34IHOSP67",
+   "name": "PenSam Pension forsikringsaktieselskab"
+  },
+  "PENNDK21XXX": {
+   "address": "Smakkedalen 8",
+   "city": "Gentofte",
+   "country": "DK",
+   "lei": "549300XV3812QGUFUZ14",
+   "name": "AkademikerPension - Akademikernes Pensionskasse"
+  },
+  "PGASDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "5493006PNKUQ8D5PDH47",
+   "name": "Portefølje PM Globale Aktier Strategi KL"
+  },
+  "PLHFDKKLXXX": {
+   "address": "C/O ZIEGLERS GAARD OFFICE CLUB",
+   "city": "KØBENHAVN K",
+   "country": "DK",
+   "lei": "5493000HTJDGNS98A081",
+   "name": "PEEL HUNT EUROPE FONDSMÆGLERSELSKAB A/S"
+  },
+  "PLPIDKK1XXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København",
+   "country": "DK",
+   "lei": "549300KWRS8Y610HFO62",
+   "name": "Investeringsforeningen Profil Invest"
+  },
+  "PNDKDKKKXXX": {
+   "address": "LANGELINIE ALLÉ 43",
+   "city": "KØBENHAVN Ø",
+   "country": "DK",
+   "lei": "213800FUOGGLQ4FL3R57",
+   "name": "PENSIONDANMARK PENSIONSFORSIKRINGSAKTIESELSKAB"
+  },
+  "PPDODKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300OVB176OMK4Y420",
+   "name": "Portefølje PM Stats- og realkreditobligationer KL"
+  },
+  "PPGADKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300W34LL57Z8HVU44",
+   "name": "Portefølje PM Globale Aktier Fokus KL"
+  },
+  "PPOLDKK1XXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København K",
+   "country": "DK",
+   "lei": "549300UQ40KIFBTZQV27",
+   "name": "Portefølje PM Kreditobligationer KL"
+  },
+  "RDDKDKKKXXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "549300NLOMBOWE943Y30",
+   "name": "REALKREDIT DANMARK A/S"
+  },
+  "REAKDKK1XXX": {
+   "address": "Sundkrogsgade 25",
+   "city": "Nordhavn",
+   "country": "DK",
+   "lei": "LIU16F6VZJSD6UKHD557",
+   "name": "NYKREDIT REALKREDIT A/S"
+  },
+  "REKDDKK1XXX": {
+   "address": "Jarmers Plads 2",
+   "city": "København",
+   "country": "DK",
+   "lei": "549300SKD8BVIU3J1O95",
+   "name": "REALDANIA"
+  },
+  "RINGDK22XXX": {
+   "address": "Torvet 1",
+   "city": "Ringkøbing",
+   "country": "DK",
+   "lei": "2138002M5U5K4OUMVV62",
+   "name": "RINGKJØBING LANDBOBANK. AKTIESELSKAB"
+  },
+  "RISEDK21XXX": {
+   "address": "ST. RISE LANDEVEJ 10",
+   "city": "ÆRØSKØBING",
+   "country": "DK",
+   "lei": "213800MLL4APN9UP1J53",
+   "name": "RISE SPAREKASSE"
+  },
+  "ROITDK22XXX": {
+   "address": "HOVEDGADEN 501",
+   "city": "HEDEHUSENE",
+   "country": "DK",
+   "lei": "213800YET2PHWGWXTS98",
+   "name": "ROCKWOOL A/S"
+  },
+  "RSPKDK21XXX": {
+   "address": "HOVEDGADEN 33",
+   "city": "RØNDE",
+   "country": "DK",
+   "lei": "2138005MGIT3X9ZTMP37",
+   "name": "RØNDE SPAREKASSE"
+  },
+  "SADMDK21XXX": {
+   "address": "PEBERLYK 4",
+   "city": "AABENRAA",
+   "country": "DK",
+   "lei": "213800UW4Q5SEGFJLJ86",
+   "name": "SYD FUND MANAGEMENT A/S"
+  },
+  "SAEYDKKKXXX": {
+   "address": "Vesterbrogade 74",
+   "city": "København V",
+   "country": "DK",
+   "lei": "9845005962D52C9EF546",
+   "name": "Safenetpay ApS"
+  },
+  "SAODDK21XXX": {
+   "address": "Strandveien 18",
+   "city": "Lysaker",
+   "country": "NO",
+   "lei": "549300A08LH2961IPN13",
+   "name": "SANTANDER CONSUMER BANK AS"
+  },
+  "SAXODKKKXXX": {
+   "address": "Philip Heymans Alle 15",
+   "city": "Hellerup",
+   "country": "DK",
+   "lei": "549300TL5406IC1XKD09",
+   "name": "SAXO BANK A/S"
+  },
+  "SINVDK22XXX": {
+   "address": "Østervold 47",
+   "city": "Randers C",
+   "country": "DK",
+   "lei": "549300SF8F7EYDTFTZ34",
+   "name": "ID-SPARINVEST, FILIAL AF SPARINVEST S.A., LUXEMBOURG"
+  },
+  "SKIBDKK1XXX": {
+   "address": "Langebrogade 5",
+   "city": "København",
+   "country": "DK",
+   "lei": "549300T70JXFWEXCK295",
+   "name": "DANMARKS SKIBSKREDIT A/S"
+  },
+  "SKJBDK22XXX": {
+   "address": "Banktorvet 3",
+   "city": "Skjern",
+   "country": "DK",
+   "lei": "549300I3ZBJQDXA7AS20",
+   "name": "SKJERN BANK A/S"
+  },
+  "SMMCDKKKXXX": {
+   "address": "Weidekampsgade 16",
+   "city": "København S",
+   "country": "DK",
+   "lei": "5299000WVEJNSG42AK88",
+   "name": "SIMCORP A/S"
+  },
+  "SOHODK21XXX": {
+   "address": "Legindvej 86",
+   "city": "Snedsted",
+   "country": "DK",
+   "lei": "549300IT7UNQ8N8BKN45",
+   "name": "SØNDERHÅ-HØRSTED SPAREKASSE"
+  },
+  "SSPKDK21XXX": {
+   "address": "Bjerregårdvej 12",
+   "city": "Tim",
+   "country": "DK",
+   "lei": "549300RB1KP8DQS0MO13",
+   "name": "STADIL SPAREKASSE"
+  },
+  "STGRDKKKXXX": {
+   "address": "C.F. RICHS VEJ 115, 3",
+   "city": "FREDERIKSBERG",
+   "country": "DK",
+   "lei": "213800TVFZLS2UKKDC72",
+   "name": "STARK GROUP A/S"
+  },
+  "STHYDK21XXX": {
+   "address": "Store Torv 1",
+   "city": "Thisted",
+   "country": "DK",
+   "lei": "529900FZWXWNKF3O8394",
+   "name": "SPAREKASSEN THY"
+  },
+  "SVZEDKKKXXX": {
+   "address": "Sundkrogsgade 17",
+   "city": "Copenhagen K",
+   "country": "DK",
+   "lei": "549300DT6IQS8LPRUT04",
+   "name": "SVITZER A/S"
+  },
+  "SWESDK22XXX": {
+   "address": "Isefjords Alle 5",
+   "city": "Holbæk",
+   "country": "DK",
+   "lei": "5493002DPKDEC2JN1Y86",
+   "name": "SJF Bank A/S"
+  },
+  "SXPYDKKKXXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "SYBKDK22XXX": {
+   "address": "Peberlyk 4",
+   "city": "Aabenraa",
+   "country": "DK",
+   "lei": "GP5DT10VX1QRQUKVBK64",
+   "name": "AL Sydbank A/S"
+  },
+  "TDCPDKK1XXX": {
+   "address": "Palægade 6",
+   "city": "København K",
+   "country": "DK",
+   "lei": "CP88MHYI8OS3NLQSLS47",
+   "name": "TDC PENSIONSKASSE"
+  },
+  "TDCTDKK1XXX": {
+   "address": "Teglholmsgade 1",
+   "city": "København SV",
+   "country": "DK",
+   "lei": "529900N96EOVRB114D28",
+   "name": "TDC Holding A/S"
+  },
+  "TYYGDK21XXX": {
+   "address": "KLAUSDALSBROVEJ 601",
+   "city": "BALLERUP",
+   "country": "DK",
+   "lei": "213800ZRS8AC4LSTCE39",
+   "name": "TRYG A/S"
+  },
+  "UNFODK21XXX": {
+   "address": "Smakkedalen 8",
+   "city": "Gentofte",
+   "country": "DK",
+   "lei": "5493006OH0ZHAJTHR414",
+   "name": "MP Investment Management A/S"
+  },
+  "UNOPDKKKXXX": {
+   "address": "MARMORVEJ 51",
+   "city": "COPENHAGEN",
+   "country": "DK",
+   "lei": "213800OZSDOA9UEAFP83",
+   "name": "UNITED NATIONS OFFICE FOR PROJECT SERVICES"
+  },
+  "VESBDK22XXX": {
+   "address": "Cortex Park Vest 4, 1. 1",
+   "city": "Odense M",
+   "country": "DK",
+   "lei": "213800JF3JFF6MMR2P36",
+   "name": "FYNSKE BANK A/S"
+  },
+  "VKHODK21XXX": {
+   "address": "Breeltevej 18",
+   "city": "Hørsholm",
+   "country": "DK",
+   "lei": "5299004T3M08D1IB2F28",
+   "name": "VKR HOLDING A/S"
+  },
+  "VPAYDKK2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "VPDKDKKKXXX": {
+   "address": "Nicolai Eigtveds Gade 8",
+   "city": "København",
+   "country": "DK",
+   "lei": "529900HDNBQ2DD0QHJ07",
+   "name": "VP SECURITIES A/S"
+  },
+  "VRSPDK22XXX": {
+   "address": "Østergade 15",
+   "city": "Vrå",
+   "country": "DK",
+   "lei": "549300L1IEXJYJ2NUV45",
+   "name": "Sparekassen Danmark"
+  },
+  "WEFPDKKKXXX": {
+   "address": "Bernstorffsgade 50",
+   "city": "København V",
+   "country": "DK",
+   "lei": "549300W51EFFDJX7LT83",
+   "name": "Wealth Fund Partners A/S"
+  },
+  "WEMFDK21XXX": {
+   "address": "Lyngebæksgårdalle 10",
+   "city": "Nivå",
+   "country": "DK",
+   "lei": "529900UQ3LFCK7YJ3247",
+   "name": "Wealth Management Fondsmælgerselskab A/S"
+  },
+  "WINDDK22XXX": {
+   "address": "Hedeager 42",
+   "city": "Aarhus",
+   "country": "DK",
+   "lei": "549300DYMC8BGZZC8844",
+   "name": "VESTAS WIND SYSTEMS A/S"
+  },
+  "YOAPDKK2XXX": {
+   "address": "Vestergade 29",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "254900Q8T4OKRKB2VU75",
+   "name": "YouLend ApS"
+  },
+  "ZIGEDKK2XXX": {
+   "address": "C/O Matrikel1",
+   "city": "Copenhagen",
+   "country": "DK",
+   "lei": "549300BJNJQG8YAMRR58",
+   "name": "Ziglu Europe ApS"
+  }
+ },
+ "country": "DK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,154 @@
+{
+ "bics": {
+  "AAAARSBGXXX": {
+   "address": "Omladinskih brigada 88",
+   "city": "BEOGRAD",
+   "country": "RS",
+   "lei": "485100OPHRYKVS35S666",
+   "name": "Yettel Bank a.d. Belgrade"
+  },
+  "AIKBRS22XXX": {
+   "address": "Bulevar Arsenija Čarnojevića 59a",
+   "city": "BEOGRAD",
+   "country": "RS",
+   "lei": "747800E024LGFACHF951",
+   "name": "AikBank akcionarsko društvo Beograd"
+  },
+  "APIBRSBGXXX": {
+   "address": "BALKANSKA 2",
+   "city": "Belgrade",
+   "country": "RS",
+   "lei": "747800G0W5Y7UOUULO40",
+   "name": "API Bank akcionarsko društvo Beograd"
+  },
+  "BACXRSBGXXX": {
+   "address": "Rajiceva 27-29",
+   "city": "Belgrade",
+   "country": "RS",
+   "lei": "52990001O0THU00TYK59",
+   "name": "UNICREDIT BANK SRBIJA A.D., BEOGRAD (STARI GRAD)"
+  },
+  "CABARS22XXX": {
+   "address": "MILUTINA MILANKOVIĆA 9E",
+   "city": "BEOGRAD",
+   "country": "RS",
+   "lei": "4851007BQY231SDLMO94",
+   "name": "HALKBANK AKCIONARSKO DRUŠTVO BEOGRAD"
+  },
+  "CPTORSB1XXX": {
+   "address": "KNEZA MIHAILA 30",
+   "city": "Stari Grad",
+   "country": "RS",
+   "lei": "549300K52B4WORY4WR96",
+   "name": "CapitalOne a.d. Beograd"
+  },
+  "DBDBRSBGXXX": {
+   "address": "MILENTIJA POPOVICA 7B",
+   "city": "BELGRADE",
+   "country": "RS",
+   "lei": "5493001XF6EC2NJXK304",
+   "name": "BANCA INTESA AKCIONARSKO DRUSTVO BEOGRAD"
+  },
+  "GIBARS22XXX": {
+   "address": "БУЛЕВАР ОСЛОБОЂЕЊА 5",
+   "city": "НОВИ САД",
+   "country": "RS",
+   "lei": "529900MF2S6O7SB8OJ26",
+   "name": "ERSTE BANK AKCIONARSKO DRUŠTVO, NOVI SAD"
+  },
+  "HAABRSBGXXX": {
+   "address": "OMLADINSKIH BRIGADA 90G",
+   "city": "Belgrade",
+   "country": "RS",
+   "lei": "529900QS0BIOVETVUC55",
+   "name": "Addiko Bank ad Beograd"
+  },
+  "ILIBRSB1XXX": {
+   "address": "KNEZA MIHAILA 11-15/V",
+   "city": "BEOGRAD",
+   "country": "RS",
+   "lei": "4851000006NNJWVNNR24",
+   "name": "BROKERSKO-DILERSKO DRUŠTVO ILIRIKA INVESTMENTS AD BEOGRAD"
+  },
+  "JMBNRSBGXXX": {
+   "address": "Bulevar Zorana Đinđića 121",
+   "city": "BEOGRAD",
+   "country": "RS",
+   "lei": "747800J0QBFECJQFEM71",
+   "name": "ALTA BANKA AD BEOGRAD"
+  },
+  "KOBBRSBGXXX": {
+   "address": "MIHAJLA PUPINA BOULEVARD 165V",
+   "city": "BELGRADE (NEW BELGRADE)",
+   "country": "RS",
+   "lei": "549300WZI2AGR4NZU538",
+   "name": "NLB BANKA AD BEOGRAD"
+  },
+  "MRBNRSBGXXX": {
+   "address": "ШПАНСКИХ БОРАЦА 1",
+   "city": "БЕОГРАД (НОВИ БЕОГРАД)",
+   "country": "RS",
+   "lei": "984500E72ATEB70EAF53",
+   "name": "Mirabank akcionarsko društvo Beograd-Novi Beograd"
+  },
+  "MSNSRS21XXX": {
+   "address": "Futoška 1A",
+   "city": "NOVI SAD",
+   "country": "RS",
+   "lei": "747800V0X3N9TEEB9Y44",
+   "name": "BROKERSKO-DILERSKO DRUŠTVO MOMENTUM SECURITIES AD NOVI SAD"
+  },
+  "NBSRRSBGXXX": {
+   "address": "KRALJA PETRA STR. 12",
+   "city": "BELGRADE",
+   "country": "RS",
+   "lei": "254900WJU5CCU5P7N911",
+   "name": "NARODNA BANKA SRBIJE"
+  },
+  "OPPBRS22XXX": {
+   "address": "Bulevar oslobodjenja 2A",
+   "city": "Novi Sad",
+   "country": "RS",
+   "lei": "529900IKYVQQEM6R6K81",
+   "name": "3 Banka"
+  },
+  "OTPVRS22XXX": {
+   "address": "Trg Slobode 5",
+   "city": "Novi Sad",
+   "country": "RS",
+   "lei": "529900LEI9VUL63ICX29",
+   "name": "OTP banka Srbija akcionarsko društvo Novi Sad"
+  },
+  "PRCBRSBGXXX": {
+   "address": "17 Milutina Milankovića Street",
+   "city": "Novi Beograd",
+   "country": "RS",
+   "lei": "529900AXI13GYCMF1X52",
+   "name": "PROCREDIT BANK AD, BEOGRAD (NOVI BEOGRAD)"
+  },
+  "RZBSRSBGXXX": {
+   "address": "Djordja Stanojevića 16",
+   "city": "Beograd-Novi Beograd",
+   "country": "RS",
+   "lei": "5299009JBOOJN1CD4M89",
+   "name": "RAIFFEISEN BANKA AD BEOGRAD"
+  },
+  "SBPORSBGXXX": {
+   "address": "Kraljice Marije 3",
+   "city": "Belgrade",
+   "country": "RS",
+   "lei": "254900KA5FP9E2GGKK71",
+   "name": "BANKA POŠTANSKA ŠTEDIONICA"
+  },
+  "SRBNRSBGXXX": {
+   "address": "БУЛЕВАР КРАЉА АЛЕКСАНДРА I КАРАЂОРЂЕВИЋА 25",
+   "city": "САВСКИ ВЕНАЦ",
+   "country": "RS",
+   "lei": "549300RMH3LEAM6PZA55",
+   "name": "SRPSKA BANKA AD BEOGRAD"
+  }
+ },
+ "country": "RS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

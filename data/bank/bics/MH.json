@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "PAGGMH22XXX": {
+   "address": "C/O The Trust Company of The Marshall Islands, Inc.",
+   "city": "Majuro",
+   "country": "MH",
+   "lei": "2549001ST8PTG2IRBN95",
+   "name": "PAMEROY MANAGEMENT LTD"
+  }
+ },
+ "country": "MH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

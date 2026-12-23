@@ -1,0 +1,315 @@
+{
+ "bics": {
+  "AAACKWKWXXX": {
+   "address": "QIBLA, BLOCK 10, BUILDING A, FLOOR 12 OF THE GENERAL AUTHORITY FOR INVESTMENT",
+   "city": "AL KUWAIT",
+   "country": "KW",
+   "lei": "21380076R9CRDLUI6F41",
+   "name": "شركة المزيني للصيرفة ش م ك م"
+  },
+  "ABKKKWKWXXX": {
+   "address": "Ahmad Al Jaber Street",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900PGVVLJTOEWLL80",
+   "name": "Al Ahli Bank of Kuwait (Kuwait Shareholding Co.)"
+  },
+  "AFBOKWK2XXX": {
+   "address": "East Building No. 28",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900XRCOI4CQN8KE47",
+   "name": "شركة الوسيط للاعمال المالية"
+  },
+  "AFEDKWKWXXX": {
+   "address": "P.O. BOX 21923",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300O4QHK2ENLCGV47",
+   "name": "ARAB FUND FOR ECONOMIC & SOCIAL DEVELOPMENT"
+  },
+  "AFGPKWKWXXX": {
+   "address": "Arzan Tower",
+   "city": "Kuwait",
+   "country": "KW",
+   "lei": "2549000A07AM4AQ9NP46",
+   "name": "Arzan Financial Group for Financing and Investment K.P.S.C."
+  },
+  "APWAKWKWXXX": {
+   "address": "PO BOX 25418",
+   "city": "AL JAHRA",
+   "country": "KW",
+   "lei": "549300C16Q6C2NMAI063",
+   "name": "AGILITY PUBLIC WAREHOUSING COMPANY KPSC"
+  },
+  "BBKUKWKWXXX": {
+   "address": "PO BOX 597",
+   "city": "MANAMAH",
+   "country": "BH",
+   "lei": "549300MCPF5HTBF8ZR90",
+   "name": "BANK OF BAHRAIN AND KUWAIT"
+  },
+  "BBYNKWKWXXX": {
+   "address": "Qibla Area",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900D1UAYOAUPGL280",
+   "name": "Boubyan Bank - K.S.C.P"
+  },
+  "BECXKWKWXXX": {
+   "address": "PO BOX 29149 , SAFAT",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "894500RKNTESM9WUWI29",
+   "name": "BAHRAIN EXCHANGE COMPANY , W.L.L"
+  },
+  "BNPAKWKWXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BRGNKWKWXXX": {
+   "address": "Burgan Tower",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "558600NC81HKXMFSTY52",
+   "name": "Burgan Bank K.P.S.C."
+  },
+  "CBKUKWKWXXX": {
+   "address": "P.O. Box: 526",
+   "city": "Safat",
+   "country": "KW",
+   "lei": "2549005G75NMAK8TM233",
+   "name": "Central Bank Of Kuwait"
+  },
+  "CITIKWKWXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COMBKWKWXXX": {
+   "address": "PO BOX 2861, SAFAT",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300AZY1VDTDW4PX04",
+   "name": "البنك التجاري الكويتي / مساهمة العامة"
+  },
+  "DOHBKWKWXXX": {
+   "address": "ALDAFNA STREET 61 - STREET 875",
+   "city": "DOHA",
+   "country": "QA",
+   "lei": "549300O5KAG21BMZ8N83",
+   "name": "DOHA BANK Q.P.S.C"
+  },
+  "EHIFKWKWXXX": {
+   "address": "Sharq, Kuwait City - Block 1",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "558600TYHGJJXQXKKX03",
+   "name": "EFG Hermes IFA Financial Brokerage Company"
+  },
+  "EQPCKWKWXXX": {
+   "address": "Block 12",
+   "city": "Central Ahmadi",
+   "country": "KW",
+   "lei": "635400J73BDO4TTGXD45",
+   "name": "EQUATE Petrochemical Company K.S.C.C."
+  },
+  "GCCOKWKWXXX": {
+   "address": "Sharq, Block 1-Building No. 18",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900GJU3DGE8IQOV52",
+   "name": "Gulf Custody Co. K.S.C.C."
+  },
+  "GCORKWKWXXX": {
+   "address": "PO BOX 3402",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300U0WBRM3DAWOC94",
+   "name": "شركة مؤسسة الخليج للاستثمار ش م خ"
+  },
+  "GULBKWKWXXX": {
+   "address": "Gulf Bank Building",
+   "city": "Al Sharq",
+   "country": "KW",
+   "lei": "254900600P224MZQZD69",
+   "name": "Gulf Bank KSCP"
+  },
+  "HBMEKWKWXXX": {
+   "address": "UNIT 401, LEVEL 4",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "549300F99IL9YJDWH369",
+   "name": "HSBC BANK MIDDLE EAST LIMITED"
+  },
+  "IBKUKWKWXXX": {
+   "address": "p.o. box 3146 safat",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "55860081C7FV0A4JGD52",
+   "name": "The industrial bank of Kuwait"
+  },
+  "ICBKKWKWXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "IPGHKWKWXXX": {
+   "address": "P.O. Box N-4875",
+   "city": "Nassau",
+   "country": "BS",
+   "lei": "5493006YUYQHTULL5V52",
+   "name": "INDEPENDENT PETROLEUM GROUP LIMITED"
+  },
+  "KACCKWKWXXX": {
+   "address": "PO BOX 394",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300JWXZAV7QL16W86",
+   "name": "شركة الخطوط الجوية الكويتية"
+  },
+  "KCCKKWKWXXX": {
+   "address": "P.O. BOX NO. 22077",
+   "city": "SAFAT",
+   "country": "KW",
+   "lei": "2138002PT1Z3N88ITP70",
+   "name": "الشركة الكويتية للمقاصة / مساهمة المقفلة"
+  },
+  "KFAEKWKWXXX": {
+   "address": "Mirqab",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "549300XHELKAF4R4S554",
+   "name": "Kuwait Fund For Arab Economic Development"
+  },
+  "KFCEKWKWXXX": {
+   "address": "Al Mirqab, Al Soor Street",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900SB8A6UBTR73D96",
+   "name": "Kuwait Financial Centre (MARKAZ) Company"
+  },
+  "KFHOKWKWXXX": {
+   "address": "Abdullah Al-Mubarak St",
+   "city": "Kuwait",
+   "country": "KW",
+   "lei": "2549007KX0N057S9BC98",
+   "name": "Kuwait Finance House (K.S.C.P.)"
+  },
+  "KIAKKWKWXXX": {
+   "address": "MINISTRIES COMPLEX, ALMURQAB,",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300SRN3UJUIF3IN02",
+   "name": "KUWAIT INVESTMENT AUTHORITY"
+  },
+  "KICOKWKWXXX": {
+   "address": "PO BOX 1005",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300EPLCO1K4KZXO57",
+   "name": "KUWAIT INVESTMENT COMPANY"
+  },
+  "KMCOKWKWXXX": {
+   "address": "Twenty-Two Management Co.",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900T5X05AWREG5A91",
+   "name": "KAMCO Investment Company"
+  },
+  "KWIBKWKWXXX": {
+   "address": "PO Box 22822 Safat",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900OP0ZRLYKKXET16",
+   "name": "Kuwait International Bank KSC"
+  },
+  "MNANKWKWXXX": {
+   "address": "P.O Box 485",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900TDOYBJZXPJAC49",
+   "name": "Mohamed Naser Al Sayer & Sons Est. Co. W.L.L"
+  },
+  "MSHQKWKWXXX": {
+   "address": "MALAK AL MASHREQ INTERNATIONAL BANK BUILDING",
+   "city": "DUBAI",
+   "country": "AE",
+   "lei": "5493000SA3K24EQKA103",
+   "name": "MASHREQBANK PSC"
+  },
+  "NBADKWKWXXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBOKKWKWXXX": {
+   "address": "P.O. BOX NO. 95",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "549300NB7FE83IH6BW96",
+   "name": "بنك الكويت الوطني / مساهمة العامة"
+  },
+  "NFICKWKWXXX": {
+   "address": "PO BOX 3311",
+   "city": "KUWAIT",
+   "country": "KW",
+   "lei": "549300US0VXHVXG6RD34",
+   "name": "NOOR FINANCIAL INVESTMENT COMPANY K.P.S.C"
+  },
+  "NICKKWKWXXX": {
+   "address": "Al Mutanabi St.",
+   "city": "Kuwait",
+   "country": "KW",
+   "lei": "2549000LH3SWRWU99Y13",
+   "name": "NATIONAL INVESTMENTS COMPANY K.S.C."
+  },
+  "OMANKWKWXXX": {
+   "address": "AL-MIRQAB BLOCK 001, PLOT 000002 ISSA ABDULLAH AL OTHMAN BUILDING",
+   "city": "SAFAT",
+   "country": "KW",
+   "lei": "213800KJYTIIZXGNU554",
+   "name": "شركة عمان للصرافة ذ م م"
+  },
+  "PISUKWKWXXX": {
+   "address": "ALMURQAB ALSOOR STREET",
+   "city": "KUWAIT CITY",
+   "country": "KW",
+   "lei": "7HQZ2DNLO1WJOPIMY993",
+   "name": "THE PUBLIC INSTITUTION FOR SOCIAL SECURITY"
+  },
+  "QNBAKWKWXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "RJHIKWKWXXX": {
+   "address": "Al Rajhi Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600BQZS4Y1DTU8589",
+   "name": "Al Rajhi Bank"
+  },
+  "WRBAKWKWXXX": {
+   "address": "Sharq Omar Ibn Al Khattab Street",
+   "city": "Kuwait City",
+   "country": "KW",
+   "lei": "254900HX6OLMFSO34H53",
+   "name": "Warba Bank (K.S.C.P)"
+  }
+ },
+ "country": "KW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

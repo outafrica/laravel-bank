@@ -1,0 +1,875 @@
+{
+ "bics": {
+  "ACTVPTPLXXX": {
+   "address": "Rua Augusta, nº 84",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900GYIFZ0EH50GF42",
+   "name": "BANCO ACTIVOBANK, S.A."
+  },
+  "AGPPPTPPXXX": {
+   "address": "Edificio Litografia Lusitana, Pc Mouzinho de Albuquerque 197",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "549300N7GWZRI1MEWL81",
+   "name": "ASCENDI, SGPS, S.A."
+  },
+  "AIFCPTP1XXX": {
+   "address": "AVENIDA DA REPÚBLICA, Nº 35, 2º",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300XLHV5OCI7BXT94",
+   "name": "ATRIUM PORTFOLIO MANAGERS - EMPRESA DE INVESTIMENTO S.A."
+  },
+  "ALPOPTP1XXX": {
+   "address": "Rua Andrade Corvo, 32",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900LP62SEK9MXDB79",
+   "name": "COMPANHIA DE SEGUROS ALLIANZ PORTUGAL, S.A."
+  },
+  "APSVPTP1XXX": {
+   "address": "Praca Principe Perfeito, 2",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "213800RG14PKT8BC8K42",
+   "name": "AGEAS PORTUGAL - COMPANHIA DE SEGUROS DE VIDA S.A."
+  },
+  "BAPAPTPLXXX": {
+   "address": "AVENIDA DA LIBERDADE, N.º 259",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "21380061NK7EDRA9BS34",
+   "name": "BANCO ATLÂNTICO EUROPA, S.A."
+  },
+  "BARCPTPCXXX": {
+   "address": "ONE MOLESWORTH STREET",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "2G5BKIC2CB69PRJH1W31",
+   "name": "BARCLAYS EUROPE SE"
+  },
+  "BBPIPTPLXXX": {
+   "address": "Avenida da Boavista, 1117",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "3DM5DPGI3W6OU6GJ4N92",
+   "name": "BANCO BPI S.A."
+  },
+  "BBRUPTPLXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "BBVAPTPLXXX": {
+   "address": "PLAZA DE SAN NICOLÁS, 4",
+   "city": "BILBAO",
+   "country": "ES",
+   "lei": "K8MS7FD7N5Z2WQ51AZ71",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA"
+  },
+  "BCOMPTPLXXX": {
+   "address": "Praça D. João I, nº 28",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "JU1U6S0DG9YLT7N8ZV32",
+   "name": "BANCO COMERCIAL PORTUGUÊS S.A."
+  },
+  "BDIGPTPLXXX": {
+   "address": "AV. 24 DE JULHO, 74-76",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800KYUPNOQPAQL758",
+   "name": "BANCO DE INVESTIMENTO GLOBAL S.A."
+  },
+  "BESAPTPAXXX": {
+   "address": "R HINTZE RIBEIRO 2 A 8",
+   "city": "PONTA DELGADA",
+   "country": "PT",
+   "lei": "549300EP6JOM2CY64233",
+   "name": "NOVO BANCO DOS AÇORES, S.A."
+  },
+  "BESCPTPLXXX": {
+   "address": "Campus Do Novobanco",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "5493009W2E2YDCXY6S81",
+   "name": "NOVO BANCO, S.A."
+  },
+  "BESZPTPLXXX": {
+   "address": "Campus do novobanco - Av. Dr. Mário Soares, Tagus Park, Edifício 2, Piso 1",
+   "city": "Oeiras",
+   "country": "PT",
+   "lei": "549300TW29K5QURDVU59",
+   "name": "BEST - BANCO ELECTRÓNICO DE SERVIÇO TOTAL, S.A."
+  },
+  "BFIAPTPLXXX": {
+   "address": "RUA GENERAL FIRMINO MIGUEL, Nº 5, 1º",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "2138003Z5ZVN16GFYV70",
+   "name": "BANCO FINANTIA S.A."
+  },
+  "BGALPTPLXXX": {
+   "address": "RUA DO COMÉRCIO, 148",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "54930037NWG1CCVQHF93",
+   "name": "BANCO DE PORTUGAL"
+  },
+  "BIFDPTP1XXX": {
+   "address": "Edifício Infante, Av. D. João II, nº 35 F/G/H, 2º",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "95980020140005997493",
+   "name": "BBVA, INSTITUIÇÃO FINANCEIRA DE CRÉDITO S.A."
+  },
+  "BKBKPTPLXXX": {
+   "address": "Praça Marquês de Pombal, nº 13, 2º",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900H11LEUBMTAMY36",
+   "name": "Bankinter, S.A. - Sucursal em Portugal"
+  },
+  "BKCHPTPLXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BLJCPTPTXXX": {
+   "address": "AVENIDA DA BOAVISTA, N.º 1083",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "213800UFLAA5SS55IZ10",
+   "name": "BANCO L. J. CARREGOSA, S.A."
+  },
+  "BMPBPTPPXXX": {
+   "address": "Travessa Fala-Só, 13B",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "9845007ADDECDBF8EE40",
+   "name": "UNICREDIT NV/SA - SUCURSAL EM PORTUGAL"
+  },
+  "BNFIPTPLXXX": {
+   "address": "RUA BARATA SALGUEIRO, N 33, PISO 0",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300V4H4USWZUCE073",
+   "name": "BISON BANK, S.A."
+  },
+  "BNICPTPLXXX": {
+   "address": "AVENIDA ENGENHEIRO DUARTE PACHECO",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800AQ53KT5ACALQ54",
+   "name": "BNI - BANCO DE NEGOCIOS INTERNACIONAL (EUROPA), S.A."
+  },
+  "BNPAPTPLXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNPAPTPPXXX": {
+   "address": "RUA GALILEU GALILEI, Nº2, 8º PISO, TORRE OCIDENTE, CENTRO COLOMBO",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800H2UOPJDGKRTY19",
+   "name": "BANCO BNP PARIBAS PERSONAL FINANCE, S.A."
+  },
+  "BOTKPTP1XXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPGPPTPLXXX": {
+   "address": "Rua Barata Salgueiro, nº 37, 4º",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "213800FVJ6R9N8797493",
+   "name": "BANCO PORTUGUÊS DE GESTÃO S.A."
+  },
+  "BRASPTPLXXX": {
+   "address": "Stallburggasse 4",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900WSSQ6JIRC66D02",
+   "name": "Banco do Brasil Aktiengesellschaft"
+  },
+  "BSABPTPLXXX": {
+   "address": "Av. da Liberdade nº 225, 5º andar",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "984500AA4EE04CAD9E38",
+   "name": "BANCO DE SABADELL - S.A - SUCURSAL EM PORTUGAL"
+  },
+  "CAEPPTP1XXX": {
+   "address": "RUA FORMOSA Nº325 1º",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "2138001KQ9WPRIO68E47",
+   "name": "CAIXA ECONÓMICA DO PORTO ANEXA À A BENEFICÊNCIA FAMILIAR - ASSOCIAÇÃO DE SOCORROS MÚTUOS"
+  },
+  "CCCHPTP1XXX": {
+   "address": "Rua Direita São Pedro 216",
+   "city": "CHAMUSCA",
+   "country": "PT",
+   "lei": "959800M0CWNLUYGGTD17",
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MUTUO DA CHAMUSCA, C.R.L."
+  },
+  "CCCMPTPLXXX": {
+   "address": "Rua Castilho, 233-233 A",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "529900H2MBEC07BLTB26",
+   "name": "CAIXA CENTRAL-CAIXA CENTRAL DE CRÉDITO AGRÍCOLA MÚTUO CRL"
+  },
+  "CCDNPTPPXXX": {
+   "address": "Av. Dom Mendo 831",
+   "city": "Maia",
+   "country": "PT",
+   "lei": "5493005NQTRAPR3I5W76",
+   "name": "CIN-CORPORAÇÃO INDUSTRIAL DO NORTE, S.A."
+  },
+  "CCIEPTP1XXX": {
+   "address": "St. Leonhard-Strasse 25",
+   "city": "St. Gallen",
+   "country": "CH",
+   "lei": "549300GFRG6OK00RG957",
+   "name": "St.Galler Kantonalbank AG"
+  },
+  "CDCTPTP2XXX": {
+   "address": "LARGO CÂNDIDO DOS REIS, NºS 19 A 25",
+   "city": "LEIRIA",
+   "country": "PT",
+   "lei": "5493003UL33RMW6J3449",
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE LEIRIA CRL"
+  },
+  "CDOTPTPPXXX": {
+   "address": "TERREIRO D.JOÃO V",
+   "city": "MAFRA",
+   "country": "PT",
+   "lei": "549300B18L885HC51A38",
+   "name": "CAIXA DE CREDITO AGRICOLA MUTUO DE MAFRA CRL"
+  },
+  "CEMAPTP2XXX": {
+   "address": "RUA DIREITA 118",
+   "city": "ANGRA DO HEROISMO",
+   "country": "PT",
+   "lei": "549300GR6DZ97DTA7913",
+   "name": "CAIXA ECONÓMICA DA MISERICÓRDIA DE ANGRA DO HEROÍSMO, CAIXA ECONÓMICA BANCÁRIA, S.A."
+  },
+  "CERTPTP1XXX": {
+   "address": "RUA DO COMERCIO , N 58",
+   "city": "BOMBARRAL",
+   "country": "PT",
+   "lei": "549300K42HUHZN128246",
+   "name": "CAIXA DE CREDITO AGRICOLA MUTUO DE BOMBARRAL CRL"
+  },
+  "CETMPTP1XXX": {
+   "address": "RUA GALILEU GALILEI, Nº2, 8º PISO, TORRE OCIDENTE, CENTRO COLOMBO",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800H2UOPJDGKRTY19",
+   "name": "BANCO BNP PARIBAS PERSONAL FINANCE, S.A."
+  },
+  "CFFIPTP1XXX": {
+   "address": "Edifício \" Natura Towers \", Rua Frederico George, nº37",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "984500ECA704DEB08695",
+   "name": "COFIDIS"
+  },
+  "CGDIPTPLMRS": {
+   "address": "AVENIDA JOÃO XXI, Nº 63",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "TO822O0VT80V06K0FH57",
+   "name": "CAIXA GERAL DE DEPÓSITOS S.A."
+  },
+  "CGDIPTPLXXX": {
+   "address": "AVENIDA JOÃO XXI, Nº 63",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "TO822O0VT80V06K0FH57",
+   "name": "CAIXA GERAL DE DEPÓSITOS S.A."
+  },
+  "CIEDPTP1XXX": {
+   "address": "AVENIDA DA BOAVISTA, Nº 772, 1º, EDIFÍCIO BOAVISTA PRIME",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "213800IDTFN19XBEAA74",
+   "name": "321CRÉDITO, INSTITUIÇÃO FINANCEIRA DE CRÉDITO S.A."
+  },
+  "CITIPTPXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CMACPTP1XXX": {
+   "address": "AVENIDA DA PRAIA GRANDE, NO. 572",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "549300PP8OITZIFVRG78",
+   "name": "澳門商業銀行股份有限公司"
+  },
+  "COOGPTP1XXX": {
+   "address": "RUA DE SÃO JOSÉ, Nº 35, 1º B",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800OZNJQMV6UA7D79",
+   "name": "ARC RATINGS, S.A."
+  },
+  "CRBBPTP1XXX": {
+   "address": "LAGOAS PARK, EDIFÍCIO 14, PISO 2",
+   "city": "PORTO SALVO",
+   "country": "PT",
+   "lei": "213800JCFD358CCSSK44",
+   "name": "BANCO CREDIBOM S.A."
+  },
+  "CTGFPTP1XXX": {
+   "address": "AVENIDA JOÃO XXI, Nº 63",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300J4W2S4CAFJ0X57",
+   "name": "CAIXA GESTÃO DE ATIVOS, SGOIC, S.A"
+  },
+  "CTIUPTPPXXX": {
+   "address": "Rua Santos Bernardes, nº 16-A",
+   "city": "Torres Vedras",
+   "country": "PT",
+   "lei": "5299001SP39ZRG7YF519",
+   "name": "Caixa de Crédito Agrícola Mútuo de Torres Vedras, C.R.L."
+  },
+  "CTLOPTP1XXX": {
+   "address": "LARGO DA MATRIZ, Nº 35",
+   "city": "PONTA DELGADA (ACORES)",
+   "country": "PT",
+   "lei": "529900JU1K99OFBC8F57",
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DOS AÇORES, C.R.L."
+  },
+  "CTLUPTP1XXX": {
+   "address": "Rua Alexandre Herculano, nº 111",
+   "city": "Viseu",
+   "country": "PT",
+   "lei": "529900L4HFEPY9SF3Y07",
+   "name": "CAIXA DE CRÉDITO AGRÍCOLA MÚTUO DE TERRAS DE VIRIATO, CRL"
+  },
+  "CTTPPTP1XXX": {
+   "address": "Avenida dos Combatentes, nº 43, 14º piso",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900G4A1IKOKC22K56",
+   "name": "CTT - CORREIOS DE PORTUGAL S.A."
+  },
+  "CTTVPTPLXXX": {
+   "address": "Praça Duque de Saldanha, nº 1, Edifício Atrium Saldanha, Piso 3",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "5299008FEH4GQXGZNP50",
+   "name": "BANCO CTT, S.A."
+  },
+  "CUDSPTP2XXX": {
+   "address": "Urb.Sra da Glória,R.Francisco Xavier Ataíde de Oliveira,Lj D",
+   "city": "Lagos",
+   "country": "PT",
+   "lei": "98450087EEB1B6A5YI25",
+   "name": "CURRENCIES DIRECT SPAIN, EDE, S.L., SUCURSAL EM PORTUGAL"
+  },
+  "CXBIPTPLXXX": {
+   "address": "Avenida Joao XXI, 63",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "549300KAXHDD341NRL28",
+   "name": "CAIXA - BANCO DE INVESTIMENTO S.A."
+  },
+  "DEUTPTPLXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "EBPBPTP2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EBPNPTP1XXX": {
+   "address": "THIRD FLOOR 80-100 VICTORIA STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800URRQ4HTSWKXZ41",
+   "name": "EBURY PARTNERS UK LIMITED"
+  },
+  "EDEPPTPPXXX": {
+   "address": "Avenida 24 de Julho, n.º 12",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900CLC3WDMGI9VH80",
+   "name": "EDP, S.A."
+  },
+  "EPIUPTP2XXX": {
+   "address": "Rua Soares de Passos, nº. 14-B",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "984500BBF9WC71D0SC15",
+   "name": "EASYPAY - Instituição de Pagamento, Lda."
+  },
+  "EPOSPTPPXXX": {
+   "address": "Lugar da Arroteia",
+   "city": "Matosinhos",
+   "country": "PT",
+   "lei": "549300CXEW4WALC4V197",
+   "name": "EFACEC POWER SOLUTIONS, SGPS S.A."
+  },
+  "ESFPPTP1XXX": {
+   "address": "CAMPUS DO NOVOBANCO, AV. DOUTOR MÁRIO SOARES, TAGUSPARK",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300OMT8LAUY15DW84",
+   "name": "GNB - SOCIEDADE GESTORA DE FUNDOS DE PENSÕES S.A."
+  },
+  "ESSIPTPLXXX": {
+   "address": "EDIFICIO QUARTZO",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "GDI8P8WHFH4PS5YTU851",
+   "name": "HAITONG BANK, S.A."
+  },
+  "FADIPTPPXXX": {
+   "address": "Via Norte Espido",
+   "city": "Maia",
+   "country": "PT",
+   "lei": "254900DXLC6RUQLASW38",
+   "name": "Fashion Division S.A."
+  },
+  "FCEFPTP1XXX": {
+   "address": "Arterial Road",
+   "city": "Basildon",
+   "country": "GB",
+   "lei": "TU5V87TL5Q0UV1EW4H93",
+   "name": "FCE BANK PLC"
+  },
+  "FENAPTPPXXX": {
+   "address": "Rua Tomas da Fonseca, Torre C 1",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "213800A9FKHWR4AHQG70",
+   "name": "FLOENE ENERGIAS S.A."
+  },
+  "FGCAPTP1XXX": {
+   "address": "PRAÇA DA LIBERDADE Nº92",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "549300H6HORS73ZGX051",
+   "name": "FUNDO DE GARANTIA DE CREDITO AGRÍCOLA MUTUO"
+  },
+  "FICCPTP1XXX": {
+   "address": "RUA DUQUE DE PALMELA, Nº 37, 3º",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "54930058XBVQVPRNDS96",
+   "name": "PATRIS SERVIÇOS, S.A."
+  },
+  "FIDEPTP2XXX": {
+   "address": "Largo do Calhariz, nº 30",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900FNLE8ZOPUOT704",
+   "name": "Fidelidade - Companhia de Seguros, S.A."
+  },
+  "FIVRPTP1XXX": {
+   "address": "AVENIDA DE BERNA, N.º 10 - 1.º",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "2138006NO5KSOIHM7H18",
+   "name": "MONTEPIO VALOR - SOCIEDADE GESTORA DE FUNDOS DE INVESTIMENTO, S.A."
+  },
+  "FNLDPTP2XXX": {
+   "address": "Rua do Arranjinho, n.º 321-D",
+   "city": "Barcelos",
+   "country": "PT",
+   "lei": "984500411DB76J14CE58",
+   "name": "Seven Apex Capital, Lda"
+  },
+  "FPEAPTP2XXX": {
+   "address": "Rua Galileu Galilei, n 2",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "254900R0MSHNXJGTY760",
+   "name": "FINANCIERE DES PAIEMENTS ELECTRONIQUES SAS - SUCURSAL EM PORTUGAL"
+  },
+  "FUGDPTP1XXX": {
+   "address": "AVENIDA DA REPÚBLICA Nº 57-2º",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "5493007LK73P1CZNT457",
+   "name": "FUNDO DE GARANTIA DE DEPÓSITOS"
+  },
+  "FURSPTP1XXX": {
+   "address": "AVENIDA DA REPÚBLICA Nº 57-2",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300Y7B4P61P71C647",
+   "name": "FUNDO DE RESOLUÇÃO"
+  },
+  "GAEGPTPPXXX": {
+   "address": "Avenida da Índia, 8",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "2138003319Y7NM75FG53",
+   "name": "Galp Energia, SGPS, S.A."
+  },
+  "GAFSPTP1XXX": {
+   "address": "Rua do Carmo, nº 42, 7º andar, sala D",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "21380092WROQH9AFU851",
+   "name": "MONTEPIO GESTÃO DE ACTIVOS - SOCIEDADE GESTORA DE ORGANISMOS DE INVESTIMENTO COLETIVO, S.A."
+  },
+  "GASGPTP1XXX": {
+   "address": "Avenida da República, nº 25, 5º A",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "549300WCO4FJRJZ1HJ81",
+   "name": "IM GESTÃO DE ATIVOS, SOCIEDADE GESTORA DE ORGANISMOS DE INVESTIMENTO COLETIVO, S.A."
+  },
+  "GBSCPTP1XXX": {
+   "address": "PORTO AV. DA BOAVISTA 2427/2429",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "259400UJST0CK9Z0KA73",
+   "name": "GOLDEN BROKER - EMPRESA DE INVESTIMENTO S.A."
+  },
+  "GRPGPTPPXXX": {
+   "address": "LARGO ANTÓNIO NOBRE",
+   "city": "FUNCHAL",
+   "country": "PT",
+   "lei": "213800Y3V72PI6W8KG10",
+   "name": "GRUPO PESTANA - S.G.P.S. S.A."
+  },
+  "HOVFPTPTXXX": {
+   "address": "Quinta São Pedro - Sete casas",
+   "city": "Loures",
+   "country": "PT",
+   "lei": "2138004IJP5F97ODIH29",
+   "name": "HOVIONE FARMACIÊNCIA S.A."
+  },
+  "IBLSPTPPXXX": {
+   "address": "Rua Aníbal Cunha, nº 218",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "529900LG70TCAGWCXT47",
+   "name": "Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S.A."
+  },
+  "IBNBPTP1XXX": {
+   "address": "R CASTILHO 2 E 4",
+   "city": "SANTO ANTÓNIO",
+   "country": "PT",
+   "lei": "549300Z5VU00GHU3B005",
+   "name": "BANCO SANTANDER CONSUMER PORTUGAL S.A."
+  },
+  "IFLDPTP2XXX": {
+   "address": "Rua São José , nº 771",
+   "city": "Santa Maria da Feira",
+   "country": "PT",
+   "lei": "9845001E48WI813CF323",
+   "name": "IFTHENPAY, LDA"
+  },
+  "IGCPPTPLXXX": {
+   "address": "AV. DA REPÚBLICA, 57, 1º",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300FLKF3NX2O0U724",
+   "name": "AGÊNCIA DE GESTÃO DA TESOURARIA E DA DÍVIDA PÚBLICA - IGCP, E.P.E."
+  },
+  "ISGAPTP1XXX": {
+   "address": "RUA CASTILHO, Nº 75, 6º DTº",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300JUTRXBBFGCJB34",
+   "name": "INVESTQUEST - SOCIEDADE GESTORA DE PATRIMÓNIOS, S.A."
+  },
+  "ISPRPTPLXXX": {
+   "address": "Avenida das Indústrias Nº 511",
+   "city": "Ribeirão",
+   "country": "PT",
+   "lei": "529900CLHI749EQWCG95",
+   "name": "IVN - SERVIÇOS PARTILHADOS, S.A."
+  },
+  "IVVSPTPLXXX": {
+   "address": "Avenida Engenheiro Duarte Pacheco, Torre 1, 11º",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900GZL0HS66P9SW37",
+   "name": "Banco Invest, S.A."
+  },
+  "JERGPTPLXXX": {
+   "address": "LISBOA RUA ACTOR ANTÓNIO SILVA 7",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "259400A8SZP10GB5IB19",
+   "name": "JERÓNIMO MARTINS SGPS SA"
+  },
+  "LIPDPTP2XXX": {
+   "address": "Estrada de Brito, 536",
+   "city": "São Félix da Marinha",
+   "country": "PT",
+   "lei": "213800ALAYXML9EXV983",
+   "name": "LUSOPAY INSTITUIÇÃO DE PAGAMENTO, LDA"
+  },
+  "LLIUPTP2XXX": {
+   "address": "Vestdijk 51",
+   "city": "Eindhoven",
+   "country": "NL",
+   "lei": "635400JLGKETPVVGPW53",
+   "name": "De Lage Landen International B.V."
+  },
+  "MAPGPTP1XXX": {
+   "address": "Avenida Marques de Tomar, nº 2",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "635400TDFKL4ZSPVXC31",
+   "name": "Caravela - Companhia de Seguros, S.A."
+  },
+  "MASNPTP1XXX": {
+   "address": "AV ARRIAGA 73-2.º, SALA 211",
+   "city": "FUNCHAL",
+   "country": "PT",
+   "lei": "5493000SSDWVPM6FTJ67",
+   "name": "BANCO MADESANT - SOCIEDADE UNIPESSOAL S.A. (ZONA FRANCA DA MADEIRA)"
+  },
+  "MPIOPTPLXXX": {
+   "address": "RUA CASTILHO, Nº 5",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "2138004FIUXU3B2MR537",
+   "name": "CAIXA ECONÓMICA MONTEPIO GERAL, CAIXA ECONÓMICA BANCÁRIA, S.A."
+  },
+  "NRRSPTPPXXX": {
+   "address": "RUA MANUEL PINTO DE AZEVEDO, Nº 711, 1º",
+   "city": "PORTO",
+   "country": "PT",
+   "lei": "54930011KNBNPPKW7528",
+   "name": "NORS GROUP, SA"
+  },
+  "OMICPTPLXXX": {
+   "address": "Avenida da República, n.º 23 - 4.º piso",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "5299001PSXO7X2JX4W10",
+   "name": "OMICLEAR, C.C., S.A."
+  },
+  "ONIFPTP1XXX": {
+   "address": "AV. JOSE GOMES FERREIRA, N. 9, SALA 1",
+   "city": "OEIRAS",
+   "country": "PT",
+   "lei": "54930012HDO5E4RB7R38",
+   "name": "ONEY - INSTITUIÇÃO FINANCEIRA DE CRÉDITO, S.A."
+  },
+  "OVSCPTP1XXX": {
+   "address": "RUA MARIA LUISA HOLSTEIN, Nº20",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "213800QCJ2O32AX1JY44",
+   "name": "OREY FINANCIAL - INSTITUIÇÃO FINANCEIRA DE CRÉDITO, S.A."
+  },
+  "PANXPTP2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "POTCPTPTXXX": {
+   "address": "Peninsula da Mitrena",
+   "city": "Setubal",
+   "country": "PT",
+   "lei": "549300UNIB7M2AXUXS35",
+   "name": "THE NAVIGATOR COMPANY, S.A."
+  },
+  "PRIBPTPXXXX": {
+   "address": "C/O SANTANDER TOTTA SEGUROS - COMPANHIA DE SEGUROS DE VIDA, S.A, RUA DA MESQUITA, N. 6, TORRE A, 5 A",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "213800I5WY9A7GV1PD83",
+   "name": "EDMOND DE ROTHSCHILD (EUROPE), SUCURSAL EM PORTUGAL"
+  },
+  "PRUUPTP1XXX": {
+   "address": "Rua da Quinta do Quintã, Nº 1",
+   "city": "Lisbon",
+   "country": "PT",
+   "lei": "635400VIYABUSTRYT791",
+   "name": "Banco Primus, S.A."
+  },
+  "PSABPTP1XXX": {
+   "address": "43 RUE JEAN PIERRE TIMBAUD",
+   "city": "POISSY",
+   "country": "FR",
+   "lei": "9695004ON2K947Z21B87",
+   "name": "STELLANTIS FINANCIAL SERVICES EUROPE"
+  },
+  "PSTIPTPMXXX": {
+   "address": "NUCLEO INDUSTRIAL DE MURTEDE, LOTE 5",
+   "city": "MURTEDE",
+   "country": "PT",
+   "lei": "213800Q3WACMSCQ5YX36",
+   "name": "Paul Stricker, SA"
+  },
+  "RAUVPTP2XXX": {
+   "address": "Rua Castilho, 5",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "213800GRWA67I8Q8O524",
+   "name": "MONTEPIO INVESTIMENTO S.A."
+  },
+  "RBOSPTP1XXX": {
+   "address": "36 ST. ANDREW SQUARE",
+   "city": "EDINBURGH",
+   "country": "GB",
+   "lei": "549300WHU4EIHRP28H10",
+   "name": "THE ROYAL BANK OF SCOTLAND PUBLIC LIMITED COMPANY"
+  },
+  "RENCPTPLXXX": {
+   "address": "AVENIDA DOS ESTADOS UNIDOS DA AMÉRICA, Nº 55",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300I8YO3YP10K4M03",
+   "name": "REN - REDE ELÉCTRICA NACIONAL, S.A."
+  },
+  "REVOPTP2XXX": {
+   "address": "Rua Heróis de França, 415 and 417",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "4851003U7SXV98QIDI08",
+   "name": "Revolut Bank UAB - Sucursal em Portugal"
+  },
+  "SAGCPTP1XXX": {
+   "address": "RUA DA MESQUITA, Nº 6",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300VC136NI5Z05Q45",
+   "name": "SANTANDER ASSET MANAGEMENT - SGOIC, S.A."
+  },
+  "SECTPTP1XXX": {
+   "address": "LAGOAS PARK - EDIFÍCIO 5 B, PISO 4",
+   "city": "OEIRAS",
+   "country": "PT",
+   "lei": "549300LKSXTJD9P0YZ08",
+   "name": "SAMSUNG - ELECTRONIC PORTUGUESE, UNIPESSOAL LDA"
+  },
+  "SGFPPTPLXXX": {
+   "address": "AVENIDA DA REPÚBLICA, 57, 7º ANDAR",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300KWL65KWWO7FY68",
+   "name": "SOCIEDADE GESTORA DOS FUNDOS DE PENSÕES DO BANCO DE PORTUGAL S.A."
+  },
+  "SIAOPTP1XXX": {
+   "address": "ALFRAPARK, EDIFÍCIO E, ESTRADA DE ALFRAGIDE, Nº67",
+   "city": "AMADORA",
+   "country": "PT",
+   "lei": "213800EFKXASBIQ5IR69",
+   "name": "SIBS PAGAMENTOS, S.A."
+  },
+  "SISRPTP1XXX": {
+   "address": "ALFRAPARQUE, EDIFÍCIO E, ESTRADA DE ALFRAGIDE, Nº67",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "21380018Q5GTQD6REI36",
+   "name": "SIBS FORWARD PAYMENT SOLUTIONS, S.A."
+  },
+  "SONVPTP1XXX": {
+   "address": "Lugar do Espido",
+   "city": "Maia",
+   "country": "PT",
+   "lei": "254900KMO91R36EF7R69",
+   "name": "Universo, IME, S.A."
+  },
+  "SORPPTPLXXX": {
+   "address": "RUA DR. ANTÓNIO LOUREIRO BORGES, Nº 2, 3º - EDIFÍCIO ARQUIPARQUE 2 - MIRAFLORES",
+   "city": "LISBOA",
+   "country": "PT",
+   "lei": "5493004JRMCV6OX2JV78",
+   "name": "SOVENA GROUP - SGPS S.A."
+  },
+  "TBPTPTP1XXX": {
+   "address": "WARSZAWA PROSTA 67",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400AVUPSABLEXNT19",
+   "name": "XTB SPÓŁKA AKCYJNA"
+  },
+  "TOTAPTPLXXX": {
+   "address": "RUA DO OURO, 88",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300URJH9VSI58CS32",
+   "name": "BANCO SANTANDER TOTTA, S.A."
+  },
+  "TRBKPTP2XXX": {
+   "address": "Av. da Republica 50",
+   "city": "Lissabon",
+   "country": "PT",
+   "lei": "3912001UZFT8FWUSI866",
+   "name": "Trade Republic Bank GmbH, Sucursal em Portugal"
+  },
+  "UIFCPTPTXXX": {
+   "address": "RUA GENERAL FIRMINO MIGUEL, Nº6-B, PISO -1",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "549300HZOV3ENYNPCW61",
+   "name": "UNICRE - INSTITUIÇÃO FINANCEIRA DE CRÉDITO, S.A."
+  },
+  "UNNGPTP2XXX": {
+   "address": "Aeroporto de Lisboa, Rua C, Edifício 124, 5º Piso",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "9845004C7CA1M4E5NF42",
+   "name": "UNICÂMBIO - INSTITUIÇÃO DE PAGAMENTO, S.A."
+  },
+  "VFXXPTP1XXX": {
+   "address": "Dukes House, 32 - 38 Dukes Place",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800UEM5AN3L8GX195",
+   "name": "VFX FINANCIAL PLC"
+  },
+  "VPAYPTP2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WZNKPTPLXXX": {
+   "address": "Av. Colégio Militar, n.º 37 F, 6º Piso, D",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "894500V5JC0DXP3TKM86",
+   "name": "WiZink Bank S.A.U. - Sucursal em Portugal"
+  },
+  "XLISPTP1XXX": {
+   "address": "Avenida da Liberdade, nº 196, 7º andar",
+   "city": "Lisboa",
+   "country": "PT",
+   "lei": "529900K0OK4J5I7A5V66",
+   "name": "Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados S.A."
+  }
+ },
+ "country": "PT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

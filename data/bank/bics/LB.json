@@ -1,0 +1,371 @@
+{
+ "bics": {
+  "AFCOLBBEXXX": {
+   "address": "4TH FLOOR",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300XMLXFXUTPNYY04",
+   "name": "ARAB FINANCE CORPORATION S.A.L."
+  },
+  "ALCVLBBEXXX": {
+   "address": "Sanayeh",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "558600V2UPALWRZJ1D15",
+   "name": "AlBaraka Bank s.a.l."
+  },
+  "ARABLBBXXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ARAILBBEXXX": {
+   "address": "5 Al-Saray Al Koubra Square",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "254900KNEQNIQTV1JP37",
+   "name": "Arab African International Bank"
+  },
+  "AUDBLBBXXXX": {
+   "address": "BANK AUDI PLAZA OMAR DAOUK STREET BAB IDRISS",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300EC11JZQNA37K65",
+   "name": "BANK AUDI S.A.L."
+  },
+  "BABELBBEXXX": {
+   "address": "PO BOX 11-7354",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300IOQIYE6OVIZL48",
+   "name": "BANK OF BEIRUT S.A.L"
+  },
+  "BABILBBEXXX": {
+   "address": "17 STREET",
+   "city": "BAGHDAD",
+   "country": "IQ",
+   "lei": "549300OEJUJZFNLTKO69",
+   "name": "شركة مصرف بغداد- مساهمة خاصة"
+  },
+  "BBACLBBXXXX": {
+   "address": "250 Clemenceau Street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "254900FZS47RFFBGHN44",
+   "name": "BBAC S.A.L"
+  },
+  "BCNBLBBEXXX": {
+   "address": "Patriarche Howayek Street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "254900YAUAIZ0ANWZ025",
+   "name": "Banque De Credit National SAL"
+  },
+  "BDBLLBBEXXX": {
+   "address": "PO BOX 11-1912",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "5493006RVNNQ4VVP1V75",
+   "name": "BLOM DEVELOPMENT BANK S.A.L"
+  },
+  "BDLCLBBXXXX": {
+   "address": "MASRAF LUBNAN STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300CRG6KNLZMYZH16",
+   "name": "BANQUE DU LIBAN"
+  },
+  "BEMSLBB1XXX": {
+   "address": "3RD FLOOR, BLOCK A, TWO PARK AVENUE BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300RCECTD3BXPZF21",
+   "name": "BEMO SECURITIZATION SAL"
+  },
+  "BLFSLBBXXXX": {
+   "address": "GROUND FLOOR, LIBERTY TOWER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "54930023ZACDBKCDPL89",
+   "name": "ك اللبناني الفرنسي ش.م.ل."
+  },
+  "BLINLBBEXXX": {
+   "address": "MENA EL HOSN, ZEITOUNA, FACING SAINT GEORGES, BLOM BANK BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "5493009OYFGGCKNUED05",
+   "name": "BLOMINVEST BANK S.A.L."
+  },
+  "BLOMLBBXXXX": {
+   "address": "C/O BLOM BANK BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300ERAZEQ2KEJ8L86",
+   "name": "BLOM BANK S.A.L."
+  },
+  "BOBPLBBEXXX": {
+   "address": "RIYAD EL SOLH STREET, BEIRUT",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "2138006YJELM5CY8ZX15",
+   "name": "BANK OF BEIRUT INVEST S.A.L"
+  },
+  "BTLVLBBEXXX": {
+   "address": "CHARLES MALEK AVENUE - SARADAR BLDG.",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300CM85U35F4NQ736",
+   "name": "SARADAR BANK SAL"
+  },
+  "BYBALBBXXXX": {
+   "address": "BYBLOS BANK TOWER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300K8PLPY0Y3RE011",
+   "name": "بنك بيبلوس ش.م.ل"
+  },
+  "CBCBLBBEXXX": {
+   "address": "FREEWAY BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300O7HJXM3826N706",
+   "name": "CREDITBANK SAL"
+  },
+  "CCSCLBBEXXX": {
+   "address": "PO BOX 1103 2120",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300RB9YLW2W4ZRS49",
+   "name": "CSCBANK SAL"
+  },
+  "CEDXLBBEXXX": {
+   "address": "Cedrus Bank Building, Bourj Hamoud, Metn-Main street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "529900XH3V8MDL3X1E53",
+   "name": "CEDRUS BANK SAL"
+  },
+  "CEFVLBB1XXX": {
+   "address": "ELLIPSE CENTER, 3RD FLOOR",
+   "city": "ACHRAFIEH",
+   "country": "LB",
+   "lei": "213800XZNSUBELB27Q82",
+   "name": "الاعتماد المالي انفست ش.م.ل"
+  },
+  "CIBXLBBEXXX": {
+   "address": "Cedrus Bank Building, 6th Floor, Dora Highway",
+   "city": "Achrafieh",
+   "country": "LB",
+   "lei": "529900MZ2088TM8YYP06",
+   "name": "سيدروس انفسف بنك ش.م.ل"
+  },
+  "CITILBBEXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLIBLBBXXXX": {
+   "address": "ACHRAFIEH, CORNICHE EL NAHR",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300KX5KSYGK8YMN81",
+   "name": "CREDIT LIBANAIS S.A.L."
+  },
+  "ELBKLBBXXXX": {
+   "address": "BURJ EL GHAZAL BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300UVLQZOOPOK3U06",
+   "name": "EMIRATES LEBANON BANK S.A.L."
+  },
+  "EUMOLBBEXXX": {
+   "address": "ELIAS SARKIS AVENUE BEMO BLDG",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800P518N21FOKDU50",
+   "name": "BANQUE BEMO SAL"
+  },
+  "FBLBLBBXXXX": {
+   "address": "Hamra- Omar Bin Abdul Aziz Street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "894500GESI90GUNX4I61",
+   "name": "Finance Bank SAL"
+  },
+  "FFAILBBEXXX": {
+   "address": "Al Marfaa 128 Bldg",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "635400XRREGNPFSLW398",
+   "name": "Investment & Capital Bank (I&C) SAL"
+  },
+  "FIDRLBBXXXX": {
+   "address": "SEHNAOUI BUILDING, 2ND FLOOR",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "2138008B5JPVTW2TCO70",
+   "name": "FIDUS S.A.L"
+  },
+  "FINKLBBEXXX": {
+   "address": "FIRST NATIONAL BANK BUILDING NUMBER 147",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800IWW1ISDO3LDY86",
+   "name": "FIRST NATIONAL BANK S.A.L."
+  },
+  "FSABLBBXXXX": {
+   "address": "FRANSABANK CENTER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800QT1MN517VCZK32",
+   "name": "FRANSABANK S.A.L."
+  },
+  "HABBLBBEXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "IBTFLBBEXXX": {
+   "address": "Investbank Tower",
+   "city": "Sharjah",
+   "country": "AE",
+   "lei": "2549008NWGMA5O07OF79",
+   "name": "INVEST BANK P.S.C."
+  },
+  "INLELBBEXXX": {
+   "address": "02ND FLOOR, AL ITIHADIYA BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300YLYJU4NBM06C11",
+   "name": "بنك أنتركونتيننتال لبنان ش.م.ل"
+  },
+  "LGBALBBEXXX": {
+   "address": "LGB Headquarters, Allenby Street",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "635400NAZ949N7TQY381",
+   "name": "LGB BANK SAL"
+  },
+  "LIBKLBBEXXX": {
+   "address": "4th Floor, Sofil Center",
+   "city": "Beirut",
+   "country": "LB",
+   "lei": "254900VG0W6TZPX4HV34",
+   "name": "لي بنك ش م ل ليفنت إنفستمنت بنك"
+  },
+  "LICOLBBXXXX": {
+   "address": "ADLIEH ROUNDDABOUT, BLC BANK BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300D71YXF9YLC8J12",
+   "name": "البنك اللبناني للتجارة ش.م.ل."
+  },
+  "LUCILBBXXXX": {
+   "address": "109 ALLENBY STREET, 1ST FLOOR MARFAA",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800BBJLB2YOGX9N56",
+   "name": "LUCID INVESTMENT BANK SAL"
+  },
+  "MEABLBBEXXX": {
+   "address": "MEAB BUILDING, ADNAN EL-HAKIM STREET, JNAH",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "21380097KEMGO7TV4I35",
+   "name": "مياب ش.م.ل"
+  },
+  "MEALLBBEXXX": {
+   "address": "6 Rue Scribe",
+   "city": "Paris",
+   "country": "FR",
+   "lei": "894500VSY2SMWC7A1953",
+   "name": "Middle East Airlines Airliban S.A.L."
+  },
+  "MEDLLBBXXXX": {
+   "address": "BANKMED CENTER",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "21380033UO9CD6G1C848",
+   "name": "بنك البحر المتوسط ش.م.ل"
+  },
+  "MENVLBB1XXX": {
+   "address": "BANKMED CENTER, 482 CLEMENCEAU STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800HG41IGD58YD316",
+   "name": "MEDSECURITIES INVESTMENT SAL (MEDSEC)"
+  },
+  "MIBLLBBXXXX": {
+   "address": "BANKMED CENTER, 482, CLEMENCEAU STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "2138001M7RUSIXTABC71",
+   "name": "MEDINVESTMENT BANK SAL"
+  },
+  "MIDDLBB1XXX": {
+   "address": "DOWNTOWN BEIRUT - ALLENBY STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "2138005GGSUB8VHSZL36",
+   "name": "FNB CAPITAL SAL"
+  },
+  "MIDRLBBEXXX": {
+   "address": "PO BOX 11-7971",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300OMI3WHG0X9PA58",
+   "name": "مركز حفظ و مقاصة الادوات المالية للبنان و الشرق الاوسط (ميدكلير) ش.م.ل."
+  },
+  "NBADLBB1XXX": {
+   "address": "FAB BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "2138002Y3WMK6RZS8H90",
+   "name": "FIRST ABU DHABI BANK P.J.S.C."
+  },
+  "NBOKLBBEXXX": {
+   "address": "BAC BUILDING",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "54930062GS7S4EPIU556",
+   "name": "NATIONAL BANK OF KUWAIT (LEBANON) SAL"
+  },
+  "OPTILBBEXXX": {
+   "address": "SECTION 70 BLOCK B RMEIL ESTATE REGION",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "213800XIMGX2GKJ8IV34",
+   "name": "أوبتيموم إنفست ش.م.ل"
+  },
+  "QNBALBBEXXX": {
+   "address": "Building No. 2, Zone No. 7",
+   "city": "Doha",
+   "country": "QA",
+   "lei": "549300FFSRVBS0SQXY75",
+   "name": "QATAR NATIONAL BANK (Q.P.S.C.)"
+  },
+  "SGLILBBXXXX": {
+   "address": "RIAD EL SOLH STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "54930005YI2KEYKV5523",
+   "name": "SOCIETE GENERALE DE BANQUE AU LIBAN SAL"
+  },
+  "SONBLBBEXXX": {
+   "address": "BSL BANK BUILDING, RIAD EL SOLH STREET",
+   "city": "BEIRUT",
+   "country": "LB",
+   "lei": "549300NNRKTYIWRL5U23",
+   "name": "BSL BANK SAL"
+  }
+ },
+ "country": "LB",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

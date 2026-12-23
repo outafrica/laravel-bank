@@ -1,0 +1,126 @@
+{
+ "bics": {
+  "AARMYESAXXX": {
+   "address": "Dar Saad",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900E5NE3QS1ODGP77",
+   "name": "بنك الامل للتمويل الاصغر"
+  },
+  "ADEMYESAXXX": {
+   "address": "90 Street",
+   "city": "Almansoura",
+   "country": "YE",
+   "lei": "254900STU795QPQD6789",
+   "name": "Aden Islamic Bank for Microfinance"
+  },
+  "AIIMYESAXXX": {
+   "address": "90th Street",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900FIXIEJB7P6IS91",
+   "name": "Alinma Bank For Islamic Microfinance"
+  },
+  "AIRLYESAXXX": {
+   "address": "Al-Shawkani Street",
+   "city": "Al Shihr",
+   "country": "YE",
+   "lei": "254900ISNGXQS77W6259",
+   "name": "Amjaad Islamic Microfinance Bank"
+  },
+  "ARABYESAXXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "BDIEYESAXXX": {
+   "address": "Jawl Masiha",
+   "city": "Mukalla",
+   "country": "YE",
+   "lei": "254900XBD1UUAR7IY493",
+   "name": "Bin Dowal Islamic Microfinance Bank"
+  },
+  "CACBYESAXXX": {
+   "address": "Front Bay Street",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900VBRDRJQFP13308",
+   "name": "Cooperative & Agricultural Credit Bank"
+  },
+  "EMIRYESAXXX": {
+   "address": "90th Street - Al Kathiri Roundabout",
+   "city": "Adan",
+   "country": "YE",
+   "lei": "2549005TB4S3CP5Y3K96",
+   "name": "بنك الاتحاد لتمويل الاصغر"
+  },
+  "KBMFYESAXXX": {
+   "address": "Al-Mudhaffar District",
+   "city": "Taiz",
+   "country": "YE",
+   "lei": "254900R1O44TA64PVL45",
+   "name": "AL-Kuraimi Islamic Microfinance Bank"
+  },
+  "NBOYYESAXXX": {
+   "address": "Queen Arwa Street",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900IHB1ABX1F39H64",
+   "name": "National Bank of Yemen"
+  },
+  "QIMRYESAXXX": {
+   "address": "Bir Fadhl",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "2549006P7DWV48CF7I29",
+   "name": "AL-QASEMI ISLAMIC MICROFINANCE BANK"
+  },
+  "SAAIYESAXXX": {
+   "address": "Khormaksar",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900GWEJ0UNQTE2B98",
+   "name": "Saba Islamic Bank"
+  },
+  "SBYBYESAXXX": {
+   "address": "Queen Arwa Street",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900YSY09MVJ3UPH59",
+   "name": "Shamil Bank of Yemen & Bahrain"
+  },
+  "SHLMYESAXXX": {
+   "address": "50th Street Bir Fadl",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "254900ZUTTSO3S2FMX09",
+   "name": "بنك الشمول للتمويل الأصغر الإسلامي"
+  },
+  "SISFYESAXXX": {
+   "address": "Banks Street",
+   "city": "Mareb",
+   "country": "YE",
+   "lei": "254900KL2L2CCN5GCU64",
+   "name": "Al-Salam Capital Islamic Microfinance Bank"
+  },
+  "TMIYYESAXXX": {
+   "address": "Building No. (2), Plot No. (16)",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "2549002F9L418AO6GX55",
+   "name": "Tamkeen Microfinance Bank"
+  },
+  "YECOYESAXXX": {
+   "address": "Building No. 8",
+   "city": "Aden",
+   "country": "YE",
+   "lei": "2549009H65QT4NV26C49",
+   "name": "Yemen Commercial Bank"
+  }
+ },
+ "country": "YE",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

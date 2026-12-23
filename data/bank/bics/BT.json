@@ -1,0 +1,35 @@
+{
+ "bics": {
+  "BHUBBTBTXXX": {
+   "address": "Norzin Lam",
+   "city": "Thimphu",
+   "country": "BT",
+   "lei": "254900PIJ954Z37WWK34",
+   "name": "Bank of Bhutan Limited"
+  },
+  "DIKIBTBBXXX": {
+   "address": "Building No.43",
+   "city": "Thimphu",
+   "country": "BT",
+   "lei": "2549001XH9Q08SKAAG03",
+   "name": "DK Limited"
+  },
+  "PUNBBTBTXXX": {
+   "address": "Norzin Lam",
+   "city": "Thimphu",
+   "country": "BT",
+   "lei": "254900UZWM7GJ6K19341",
+   "name": "Druk Pnb Bank Limited"
+  },
+  "RMABBTBTXXX": {
+   "address": "Chhophel Lam",
+   "city": "Thimphu",
+   "country": "BT",
+   "lei": "2549005KPF9L8IKKB306",
+   "name": "Royal Monetary Authority of Bhutan"
+  }
+ },
+ "country": "BT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

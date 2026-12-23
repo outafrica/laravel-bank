@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "SCBLFKFKXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  }
+ },
+ "country": "FK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

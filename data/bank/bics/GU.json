@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "ABCMGUG1XXX": {
+   "address": "PNB Financial Center",
+   "city": "Pasay City",
+   "country": "PH",
+   "lei": "549300AFS0UU6SDK2K95",
+   "name": "Philippine National Bank"
+  }
+ },
+ "country": "GU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

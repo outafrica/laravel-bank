@@ -1,0 +1,49 @@
+{
+ "bics": {
+  "AAMAADADXXX": {
+   "address": "C. MANUEL CERQUEDA I ESCALER, 3-5, ED.",
+   "city": "ESCALDES-ENGORDANY",
+   "country": "AD",
+   "lei": "549300367A85XBGZE372",
+   "name": "ANDORRA GESTIÓ AGRÍCOL REIG, SAU, SGOIC"
+  },
+  "AFADADADXXX": {
+   "address": "C. Bonaventura Armengol, 10",
+   "city": "Andorra la Vella",
+   "country": "AD",
+   "lei": "254900B2E2MOSDJKZG83",
+   "name": "Autoritat Financera Andorrana"
+  },
+  "BACAADADXXX": {
+   "address": "C/ MANEL CERQUEDA ESCALER",
+   "city": "LES ESCALDES",
+   "country": "AD",
+   "lei": "549300UHUTTOEC14D714",
+   "name": "ANDORRA BANC AGRÍCOL REIG, SA"
+  },
+  "BINAADADXXX": {
+   "address": "96, AVENUE MERITXELL",
+   "city": "ANDORRA LA VELLA",
+   "country": "AD",
+   "lei": "54930045NV2KF7U3GI68",
+   "name": "MORA BANC GRUP, SA"
+  },
+  "CRDAADADXXX": {
+   "address": "AV. MERITXELL, 80",
+   "city": "ANDORRA LA VELLA",
+   "country": "AD",
+   "lei": "EE21I29HG6U2CDOO8372",
+   "name": "CRÈDIT ANDORRÀ, SA"
+  },
+  "RPATADADXXX": {
+   "address": "Plaça de la Germandat 9",
+   "city": "Sant Julià de Lòria",
+   "country": "AD",
+   "lei": "959800UJLNKYJL3Y3X80",
+   "name": "REIG PATRIMONIA S.A."
+  }
+ },
+ "country": "AD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,266 @@
+{
+ "bics": {
+  "ABOMILI2XXX": {
+   "address": "Ben Yehuda str 1",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "lei": "529900BAYT1RMHY50Y12",
+   "name": "אלברקום בע\"מ"
+  },
+  "ALTHILI2XXX": {
+   "address": "Habarzel 19a",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "lei": "254900ZSMCNPCTEENA05",
+   "name": "אלטשולר שחם פיננשייל סרביסס בע\"מ"
+  },
+  "BARDILITXXX": {
+   "address": "1 Discount",
+   "city": "Rishon Lezion",
+   "country": "IL",
+   "lei": "529900MN5J2PSCI8K160",
+   "name": "בנק מרכנתיל דיסקונט בעמ"
+  },
+  "BNPAILI1XXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BRHRILI1XXX": {
+   "address": "C/O BEIT GIBOR SPORT",
+   "city": "RAMAT GAN",
+   "country": "IL",
+   "lei": "549300APETHCFVBSH009",
+   "name": "BREVAN HOWARD (ISRAEL) LTD"
+  },
+  "BRTPILI1XXX": {
+   "address": "C/O EYAL BAKSHI",
+   "city": "KFAR SHMARYAHU",
+   "country": "IL",
+   "lei": "549300KJDAUOUEZMPC33",
+   "name": "BARAK CAPITAL G.T. LTD"
+  },
+  "BYAHILI1XXX": {
+   "address": "80 Yirmiyahu Str.",
+   "city": "Jerusalem",
+   "country": "IL",
+   "lei": "2549007CZED68TY7PX52",
+   "name": "בנק יהב לעובדי המדינה בע\"מ"
+  },
+  "CFPSILI1XXX": {
+   "address": "PLATINUM BUILDING",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "549300NGKPO863OCDX74",
+   "name": "CITIGROUP FINANCIAL PRODUCTS ISRAEL LTD"
+  },
+  "CITIILITXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLREILI2XXX": {
+   "address": "10, Chicken coop complex",
+   "city": "Kfar Etzion",
+   "country": "IL",
+   "lei": "254900FR9E17V2RG4683",
+   "name": "קלירשיפט (ישראל) בע\"מ"
+  },
+  "CONHILI1XXX": {
+   "address": "C/O INTERTRUST CAYMAN",
+   "city": "GEORGE TOWN",
+   "country": "KY",
+   "lei": "213800N8NK41P3YXTJ89",
+   "name": "CONTECH L.P."
+  },
+  "DIGIILITXXX": {
+   "address": "Beit Oved 5",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "lei": "254900BOCOV4RAAXLY17",
+   "name": "וואן זירו הבנק הדיגיטלי בע\"מ"
+  },
+  "FIPKILI1XXX": {
+   "address": "PO BOX 15035",
+   "city": "HAIFA",
+   "country": "IL",
+   "lei": "549300QHH84JU3L3SJ43",
+   "name": "FIVE CAPITAL MARKETS LTD"
+  },
+  "FIRBILITXXX": {
+   "address": "42 ROTHSCHILD BLVD",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "2138002RV6AUUX19F397",
+   "name": "הבנק הבינלאומי הראשון לישראל בעמ"
+  },
+  "GLRUILIRXXX": {
+   "address": "3 הטחנה",
+   "city": "כפר סבא",
+   "country": "IL",
+   "lei": "9845002KE744CBABA566",
+   "name": "גלובל רמיט - שירותי מטבע בע\"מ"
+  },
+  "HAEHILI2XXX": {
+   "address": "אלון יגאל 1",
+   "city": "בית שמש",
+   "country": "IL",
+   "lei": "9845005D0E2TF0451E22",
+   "name": "העברות מהירות בע\"מ"
+  },
+  "HSBCILITXXX": {
+   "address": "8 CANADA SQUARE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "MP6I5ZYZBEU3UXPYFY54",
+   "name": "HSBC BANK PLC"
+  },
+  "IDBLILITXXX": {
+   "address": "1 DISCOUNT STREET",
+   "city": "RISHON LEZIYON",
+   "country": "IL",
+   "lei": "549300XWZ7BG5G23OF51",
+   "name": "בנק דיסקונט לישראל בעמ"
+  },
+  "ILTAILI1XXX": {
+   "address": "CORPORATION TRUST CENTER",
+   "city": "WILMINGTON",
+   "country": "US",
+   "lei": "549300LCITTTQIP3QB34",
+   "name": "GOLDMAN SACHS ISRAEL LLC"
+  },
+  "ISBNILI1XXX": {
+   "address": "21ST FLOOR",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "549300WMD1RYUSGEUG82",
+   "name": "שרותי בורסה והשקעות בישראל - אי.בי.אי. - בע\"מ"
+  },
+  "ISRAILIJXXX": {
+   "address": "P.O. BOX 780",
+   "city": "JERUSALEM",
+   "country": "IL",
+   "lei": "M8LYVLF5DOB9X0LZOW72",
+   "name": "BANK OF ISRAEL"
+  },
+  "IVSOILI1XXX": {
+   "address": "PO BOX 15035",
+   "city": "HAIFA",
+   "country": "IL",
+   "lei": "549300X8NGW9C5OJZU13",
+   "name": "PLUS500 LTD"
+  },
+  "JERSILITXXX": {
+   "address": "Ha-Negev St 2",
+   "city": "Lod",
+   "country": "IL",
+   "lei": "549300FMB5FGSDWKK368",
+   "name": "בנק ירושלים בע\"מ"
+  },
+  "LEINILI1XXX": {
+   "address": "21 Haarbaa St.",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "lei": "254900H3Q06EOLM6MH59",
+   "name": "לידר ושות' בית השקעות בע\"מ"
+  },
+  "LUMIILITXXX": {
+   "address": "3 ABA HILLEL SILVER ST",
+   "city": "LOD",
+   "country": "IL",
+   "lei": "7JDSZWRGUQY2DSTWCR57",
+   "name": "BANK LEUMI LE-ISRAEL LTD."
+  },
+  "MGATILI1XXX": {
+   "address": "דרך בן גוריון דוד 2",
+   "city": "רמת גן",
+   "country": "IL",
+   "lei": "213800NF9TPLSYQQJZ80",
+   "name": "מור מגנה איי. אם בע\"מ"
+  },
+  "MIZBILITXXX": {
+   "address": "13 ABA HILLEL SILVER",
+   "city": "LOD",
+   "country": "IL",
+   "lei": "YZO9YEGEO4VYDZMDWF93",
+   "name": "בנק מזרחי טפחות בעמ"
+  },
+  "POALILITXXX": {
+   "address": "50 ROTHSCHILD BOULEVARD",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "B6ARUI4946ST4S7WOU88",
+   "name": "בנק הפועלים בע\"מ"
+  },
+  "POSHILI1XXX": {
+   "address": "23 Menahem Begin Rd",
+   "city": "Tel Aviv",
+   "country": "IL",
+   "lei": "25490026YLGBRVFNTV42",
+   "name": "פועלים סהר בע\"מ"
+  },
+  "REVOILIRXXX": {
+   "address": "17 HA'ARBA'A STREET",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "213800H5ZCQNK8KXGG32",
+   "name": "רבולוט תשלומים ישראל בע\"מ"
+  },
+  "SBINILITXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SECTILI2XXX": {
+   "address": "22 ברט אהרון",
+   "city": "פתח תקווה",
+   "country": "IL",
+   "lei": "984500F1D7AB06C45480",
+   "name": "סמסונג אלקטרוניקס ישראל בע\"מ"
+  },
+  "STUNILI2XXX": {
+   "address": "1 אלטלנה",
+   "city": "ראשון לציון",
+   "country": "IL",
+   "lei": "984500COB81DYBD38402",
+   "name": "ש.ט.ב. יוניון בע\"מ"
+  },
+  "TEVPILITXXX": {
+   "address": "124 DVORA HANEVIA",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "549300BAFGM4RC74ZJ94",
+   "name": "טבע תעשיות פרמצבטיות בע\"מ"
+  },
+  "WWOFILI2XXX": {
+   "address": "94 אלון יגאל",
+   "city": "תל אביב - יפו",
+   "country": "IL",
+   "lei": "894500E36BW50AXF8Y61",
+   "name": "ויק וורלדקום פיננסיים בע\"מ"
+  },
+  "XTAEILITXXX": {
+   "address": "2 AHUZAT BAYIT ST",
+   "city": "TEL AVIV",
+   "country": "IL",
+   "lei": "213800WG3A9RJ78EGT48",
+   "name": "מסלקת הבורסה לניירות ערך בתל – אביב בע\"מ"
+  },
+  "ZNNXILI1XXX": {
+   "address": "3, MASADA",
+   "city": "BNEI BRAK",
+   "country": "IL",
+   "lei": "21380017T2YZN2UGRB97",
+   "name": "EXCELLENCE INVESTMENTS MANAGEMENT AND SECURITIES LTD"
+  }
+ },
+ "country": "IL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

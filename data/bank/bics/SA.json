@@ -1,0 +1,532 @@
+{
+ "bics": {
+  "ACWASARIXXX": {
+   "address": "مبنى بوابة الأعمال، موجود 8",
+   "city": "الرياض",
+   "country": "SA",
+   "lei": "558600Y0TFKRV2QZ1A74",
+   "name": "شركة أكوا باور شركة مساهمة سعودية"
+  },
+  "ADCBSARIXXX": {
+   "address": "ABU DHABI COMMERCIAL BANK BUILDING",
+   "city": "ABU DHABI",
+   "country": "AE",
+   "lei": "213800RWVKKIRX1AUH58",
+   "name": "ABU DHABI COMMERCIAL BANK"
+  },
+  "AEDCSARIXXX": {
+   "address": "Abdel Rahman El Mahdi Street",
+   "city": "Khartoum",
+   "country": "SD",
+   "lei": "549300BZGC73FHYP9S05",
+   "name": "ARAB BANK FOR ECONOMIC DEVELOPMENT IN AFRICA"
+  },
+  "AIASSARIXXX": {
+   "address": "3429 Makkah Al Mukarramah Branch Road, Mutamarat District Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "984500010D74EAC7FC88",
+   "name": "شركة ابناء عبدالله ابراهيم الخريف مساهمة مقفله"
+  },
+  "ALBISARIXXX": {
+   "address": "8229 Riyadh Al mutamarat District",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600YCBMF3KW9QH647",
+   "name": "Albilad Bank"
+  },
+  "ALMRSARIXXX": {
+   "address": "PO Box 8524",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "549300B4EDUXYD2G6098",
+   "name": "السجلات التجارية"
+  },
+  "ALRDSARIXXX": {
+   "address": "8476 KING FAHD ROAD",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "549300YZLMDN2Z5BIE40",
+   "name": "AL RA'IDAH INVESTMENT COMPANY"
+  },
+  "ARAMSADHXXX": {
+   "address": "Saudi Aramco",
+   "city": "Adh Dhahran",
+   "country": "SA",
+   "lei": "5586006WD91QHB7J4X50",
+   "name": "Saudi Arabian Oil Company"
+  },
+  "ARNBSARIXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "213800CYWGYQVT1ZBQ57",
+   "name": "Arab national bank"
+  },
+  "BARISARIXXX": {
+   "address": "3074",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586000NXMEV1C9ALP71",
+   "name": "The National Shipping Company Saudi arabia"
+  },
+  "BJAZSAJEXXX": {
+   "address": "Jeddah- AL Nahda district",
+   "city": "Jeddah",
+   "country": "SA",
+   "lei": "558600FGNP3JML7WY215",
+   "name": "AlJazira Bank"
+  },
+  "BJORSARIXXX": {
+   "address": "Riyadh Kingdom Tower, 13th Floor",
+   "city": "Riyad",
+   "country": "SA",
+   "lei": "254900WZRAHQ2RNSXJ94",
+   "name": "Bank of Jordan Branch"
+  },
+  "BKCHSARIXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BMISSARIXXX": {
+   "address": "151 Mohamed Farid st",
+   "city": "Cairo",
+   "country": "EG",
+   "lei": "549300ZW0H9ORV7CWL52",
+   "name": "بنك مصر ش.م.م."
+  },
+  "BMUSSARIXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600FG4CZB5EAVK341",
+   "name": "Bank Muscat"
+  },
+  "BNPASARBXXX": {
+   "address": "28TH, KINGDOM TOWER, KING FAHAD ROAD",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "529900MKJ079BHHCC765",
+   "name": "شركة بي ان بي باريبا للاستشارات المالية للاستثمار مساهمة سعودية مقفلة"
+  },
+  "BNPASARIXXX": {
+   "address": "7277 king Fahad Road al ulaya",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600S9AW0TZ65EGN51",
+   "name": "BNP PARIBAS INTERNATIONAL BRANCH"
+  },
+  "BOTKSARIXXX": {
+   "address": "13th floor, East Wing Al Nakhlah Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586005PSTVGZDRW2U31",
+   "name": "MUFG Bank Ltd - Riyadh Branch"
+  },
+  "BSFRSARIXXX": {
+   "address": "Riyadh - Al Mather road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600N07EDF4ATYR106",
+   "name": "Banque Saudi Fransi"
+  },
+  "BSHRSARIXXX": {
+   "address": "PO Box 44",
+   "city": "Muscat",
+   "country": "OM",
+   "lei": "YZ5LCPJYQSK6OCUD1D21",
+   "name": "بنك صحار الدولي"
+  },
+  "BSMDSAJEXXX": {
+   "address": "Gedung The Tower, Jalan Gatot Subroto No.27",
+   "city": "Jakarta Selatan",
+   "country": "ID",
+   "lei": "9845009CD3B814E04066",
+   "name": "PT Bank Syariah Indonesia"
+  },
+  "CHASSARIXXX": {
+   "address": "-Faisaliah Tower Level 25, King Fahd Roa,",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "549300TJOKZ7LABRIN26",
+   "name": "فرع جي يب مورجان تشيز بنك ان ايه"
+  },
+  "CITISARIXXX": {
+   "address": "Kingdom Tower, 2239 طريق العروبة",
+   "city": "الرياض",
+   "country": "SA",
+   "lei": "5493008T716SDP1XZQ16",
+   "name": "شركة سيتي جروب العربية السعودية شركة شخص واحد مساهمة أجنبية مقفلة"
+  },
+  "CNORSARIXXX": {
+   "address": "Kingdom Tower - 2239 - Al Urubah Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600XVHQCKYKAQDK55",
+   "name": "The Northern Trust Company of Saudi Arabia"
+  },
+  "CRESSARAXXX": {
+   "address": "Al Jumaiah Center, office# 1",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "89450059OSYMM5G51R83",
+   "name": "Credit Suisse Saudi Arabia"
+  },
+  "DBAKSARIXXX": {
+   "address": "riyadh olaya Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600DYDNRDJNLVKX82",
+   "name": "d360 Bank"
+  },
+  "DERFSARIXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600C5E6NWD3R7QJ90",
+   "name": "Derayah Financial"
+  },
+  "DEUTSARBXXX": {
+   "address": "King Fahad Road, Al Faisaliah Office Tower, Floor 17 (AlOlaya District)",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "529900CKC4TXHVRKX638",
+   "name": "شركة دويتشة العربية السعودية للاوراق الماليةشركة مساهمة مقفلة"
+  },
+  "DEUTSARIXXX": {
+   "address": "King Fahad Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600SY4RZNJTDP3H57",
+   "name": "Deutsche Bank AG Riyadh Branch"
+  },
+  "EBILSARIXXX": {
+   "address": "P O BOX 8166",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586007MB4NJS6KADR64",
+   "name": "Branch of Emirates NBD"
+  },
+  "EFKSSAR1XXX": {
+   "address": "EFG Hermes KSA",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600PL8MQNKHD7S478",
+   "name": "EFG Hermes KSA"
+  },
+  "ELECSARIXXX": {
+   "address": "العريض",
+   "city": "الرياض",
+   "country": "SA",
+   "lei": "549300FXO4ZXUIAXGP41",
+   "name": "الشركة السعودية للطاقة"
+  },
+  "FABMSARIXXX": {
+   "address": "Cayan Group Building",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600SNRB0ZGHPF4L72",
+   "name": "First Abu Dhabi Bank Saudi Arabia Branch"
+  },
+  "GSSRSAR1XXX": {
+   "address": "2239 Al Urubah Road, 9597 Al Olaya District",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "549300OD9B3Z017FKI66",
+   "name": "شركة جولدمان ساكس العربية السعودية"
+  },
+  "GULFSARIXXX": {
+   "address": "5515 Cooperative Council Road",
+   "city": "Al Khobar",
+   "country": "SA",
+   "lei": "558600BYC3HXL0JSVU63",
+   "name": "Gulf International Bank-Saudi Arabia"
+  },
+  "HINCSARIXXX": {
+   "address": "6550 DIGITAL CITY, AL-NAKHEEL DISTRICT 3711, POBOX 90472",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "549300RBOGHF6XWXMY24",
+   "name": "شركة حصانة الاستثمارية حصانة مساهمة مقفلة"
+  },
+  "ICBKSARIXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600JXHMU834ADGL59",
+   "name": "Industrial and Commercial Bank of China Limited branch"
+  },
+  "ICDKSAJEXXX": {
+   "address": "P.O. Box 54069",
+   "city": "Jeddah",
+   "country": "SA",
+   "lei": "254900RAI2CQ1FOUKF20",
+   "name": "The Islamic Corporation for the Development of the Private Sector"
+  },
+  "INMASARIXXX": {
+   "address": "Riyadh - King Fahad Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600HPAUTN6XSVBK93",
+   "name": "Alinma Bank"
+  },
+  "ISLDSAJEXXX": {
+   "address": "8111 King Khalid St.",
+   "city": "Jeddah",
+   "country": "SA",
+   "lei": "254900TNNQC073KOJ554",
+   "name": "Islamic Development Bank"
+  },
+  "JICSSARIXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586001LY5MB7XPJTH49",
+   "name": "Jadwa Investment Company"
+  },
+  "JPMGSARYXXX": {
+   "address": "برج الفيصلية الدور 25",
+   "city": "الرياض",
+   "country": "SA",
+   "lei": "549300HST49806XTCK29",
+   "name": "شركة جي بي مورقان العربيةالسعودية شركة"
+  },
+  "MLSASARIXXX": {
+   "address": "PO Box 90534",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "549300BNY5WIXXEEZ634",
+   "name": "Merrill Lynch, Kingdom of Saudi Arabia Company"
+  },
+  "MSSRSAR1XXX": {
+   "address": "Al Rashid Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "549300JYPS6Z0I1BVB86",
+   "name": "MORGAN STANLEY SAUDI ARABIA"
+  },
+  "NBEGSARIXXX": {
+   "address": "riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600NAAJTMCQGJST02",
+   "name": "national bank of egypt"
+  },
+  "NBIQSARIXXX": {
+   "address": "KAFD Ring Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "98450097DACEFA36DD24",
+   "name": "National Bank of Iraq Branch"
+  },
+  "NBOBSARIXXX": {
+   "address": "Amr Al Damri Street",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600T5WQYDK8HU1019",
+   "name": "National Bank of Bahrain B.S.C. Branch"
+  },
+  "NBOKSAJEXXX": {
+   "address": "Pr. Saud Al-Faisal St.",
+   "city": "Jeddah",
+   "country": "SA",
+   "lei": "558600YR7LJ35QCXGM88",
+   "name": "National Bank of Kuwait"
+  },
+  "NBPASARIXXX": {
+   "address": "NATIONAL BANK OF PAKISTAN",
+   "city": "Al Ulayya",
+   "country": "SA",
+   "lei": "558600ZCXHMK0GWNY556",
+   "name": "NATIONAL BANK OF PAKISTAN"
+  },
+  "NCBKSAJEXXX": {
+   "address": "Head Office – Saudi National Bank Tower, King Abdullah Financial District",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586006ZEFQ542K7CY16",
+   "name": "The Saudi National Bank"
+  },
+  "NCCOSAJEXXX": {
+   "address": "Riyadh",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600L0CP2FVJW7XT75",
+   "name": "SNB Capital"
+  },
+  "OLFCSARIXXX": {
+   "address": "PO BOX 8772",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "549300P4L8QUVFG4EB93",
+   "name": "شركة العليان الماليه"
+  },
+  "PIFNSARIXXX": {
+   "address": "Al-Nakheel",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600EF1LZ82YHRMV66",
+   "name": "Public Investment Fund"
+  },
+  "QNBASARIXXX": {
+   "address": "King Fahad Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600YCBDW7JVZM6028",
+   "name": "Qatar National Bank"
+  },
+  "RIBLSARIXXX": {
+   "address": "PO Box 22622",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "54930037RJ782ISGGM71",
+   "name": "Riyad Bank"
+  },
+  "RJHISARIXXX": {
+   "address": "Al Rajhi Tower",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600BQZS4Y1DTU8589",
+   "name": "Al Rajhi Bank"
+  },
+  "RRBRSAR2XXX": {
+   "address": "6999 King Abdulaziz Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600PUYRPTVLGQEM92",
+   "name": "ReTech Reinsurance Brokers Co."
+  },
+  "SABBSARIXXX": {
+   "address": "King Fahad Branch Rd",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600TQS0WENZUC5190",
+   "name": "Saudi Awwal Bank"
+  },
+  "SAHCSARIXXX": {
+   "address": "Olaya General Street",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "25490058VIPF86Y5SN62",
+   "name": "شركة الأول للاستثمار شركة شخص واحد مساهمه مقفله"
+  },
+  "SAMASARIXXX": {
+   "address": "PO BOX 2992",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "54930044PULMORCKB765",
+   "name": "البنك المركزي السعودي"
+  },
+  "SAPCSADHXXX": {
+   "address": "3RD FLOOR EAST",
+   "city": "DHAHRAN",
+   "country": "SA",
+   "lei": "213800JDGK6R55U59G76",
+   "name": "شركة ارامكـــو للتجارة"
+  },
+  "SBHQSARRXXX": {
+   "address": "RIYADH MINISTERIES DISTRICT HITTEEN STREET",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "213800ZCTFZZZJSK8645",
+   "name": "شركة السعودية للصناعات الأساسيه سابك"
+  },
+  "SCBLSAR2XXX": {
+   "address": "92224",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "55860023GK0CURBPNV64",
+   "name": "STANDARD CHARTERED BANK BRANCH"
+  },
+  "SCBLSARIXXX": {
+   "address": "PO BOX 295522",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "5493004G3UO5RBHKGG90",
+   "name": "شركة ستاندرد تشارترد كابيتال العربية السعودية"
+  },
+  "SCCYSARIXXX": {
+   "address": "King Fahd Road - Al Olaya",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "5586005NT0UMAR4D1K66",
+   "name": "Securities Clearing Center Company - Muqassa"
+  },
+  "SDCCSADAXXX": {
+   "address": "PO BOX 11811",
+   "city": "JUBAIL",
+   "country": "SA",
+   "lei": "549300I6ZHZC8YMWH735",
+   "name": "شركة صدارة للكيميائيات"
+  },
+  "SFCPSARIXXX": {
+   "address": "Building No 8092",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600VAH1G0MFW3N697",
+   "name": "Saudi Fransi Capital"
+  },
+  "SHUASAR1XXX": {
+   "address": "H Hotel",
+   "city": "Dubai",
+   "country": "AE",
+   "lei": "254900D60M5I1CGMIA09",
+   "name": "شعاع كابيتال ) ش.م.ع)"
+  },
+  "SIBCSARIXXX": {
+   "address": "Riyadh Al Mather road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600V3J4M5TUY9HR70",
+   "name": "The Saudi Investment Bank"
+  },
+  "STCJSARIXXX": {
+   "address": "Riyadh",
+   "city": "Ad Diriyah",
+   "country": "SA",
+   "lei": "558600GZJT4F73VQYC39",
+   "name": "STC Bank"
+  },
+  "STCOSARIXXX": {
+   "address": "RIYADH, ALMURSALAT DISTRICT",
+   "city": "RIYADH",
+   "country": "SA",
+   "lei": "21380028ATJ79OTA9W17",
+   "name": "SAUDI TELECOM COMPANY"
+  },
+  "TCZBSAJEXXX": {
+   "address": "Prince Saud Al Faisal",
+   "city": "Jeddah",
+   "country": "SA",
+   "lei": "558600WS5P2AY37NQM77",
+   "name": "T.C. ZIRAAT BANKASI A.S. JEDDAH BRANCH"
+  },
+  "TRIQSARIXXX": {
+   "address": "Al-Rasheed street",
+   "city": "Baghdad",
+   "country": "IQ",
+   "lei": "549300VKTRXFIL5RTO92",
+   "name": "المصرف العراقي للتجارة"
+  },
+  "VIIOSARIXXX": {
+   "address": "6537 king Abdulaziz Road",
+   "city": "Riyadh",
+   "country": "SA",
+   "lei": "558600PBCNPTAIOTVW98",
+   "name": "Vision Bank"
+  },
+  "WGICSADKXXX": {
+   "address": "8142, KING SAUD STREET",
+   "city": "DHAHRAN",
+   "country": "SA",
+   "lei": "213800MD7J71D11UAH72",
+   "name": "شركة وصاية العالمية للاستثما"
+  }
+ },
+ "country": "SA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

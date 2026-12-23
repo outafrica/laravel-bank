@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "EXTNKMKMXXX": {
+   "address": "Place De France",
+   "city": "Moroni",
+   "country": "KM",
+   "lei": "254900C4DS5234TLPS79",
+   "name": "Exim Bank Comores S.A."
+  }
+ },
+ "country": "KM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

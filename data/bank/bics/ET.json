@@ -1,0 +1,28 @@
+{
+ "bics": {
+  "AFUNETAAXXX": {
+   "address": "Roosvelt Street",
+   "city": "ADDIS ABABA",
+   "country": "ET",
+   "lei": "254900Q0J01340FOTP78",
+   "name": "AFRICAN UNION"
+  },
+  "CBETETAAXXX": {
+   "address": "KIKORS KEBELE SUBCITY",
+   "city": "ADDIS ABABA",
+   "country": "ET",
+   "lei": "254900J7HJSTWB7JFW86",
+   "name": "COMMERCIAL BANK OF ETHIOPIA"
+  },
+  "NBETETAAXXX": {
+   "address": "Sudan Street",
+   "city": "Addis Ababa",
+   "country": "ET",
+   "lei": "254900QP2UIBC0DQ2B76",
+   "name": "National Bank of Ethiopia"
+  }
+ },
+ "country": "ET",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

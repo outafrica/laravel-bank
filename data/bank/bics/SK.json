@@ -1,0 +1,406 @@
+{
+ "bics": {
+  "AKCTSK21XXX": {
+   "address": "Gočárova třída 312/52",
+   "city": "Hradec Králové",
+   "country": "CZ",
+   "lei": "31570010000000005042",
+   "name": "Československé úvěrní družstvo"
+  },
+  "APRDSKB1XXX": {
+   "address": "Karadžičova 7773/2",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BHK00000087656",
+   "name": "Agentúra pre riadenie dlhu a likvidity"
+  },
+  "AWMOSKB1XXX": {
+   "address": "Zochova 3",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "315700XY3IG5ZUUBD590",
+   "name": "Across Private Investments, o.c.p., a.s."
+  },
+  "BFKKSKBBXXX": {
+   "address": "St. Veiter Ring 43",
+   "city": "Klagenfurt",
+   "country": "AT",
+   "lei": "529900B9P29R8W03IX88",
+   "name": "BKS Bank AG"
+  },
+  "BPKOSKBBXXX": {
+   "address": "WARSZAWA Świętokrzyska 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "P4GTT6GF1W40CVIMFR43",
+   "name": "POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA"
+  },
+  "BPPCSKB1XXX": {
+   "address": "1 BOULEVARD HAUSSMANN",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "969500VHT1ZNPVWOYF63",
+   "name": "BNP PARIBAS PERSONAL FINANCE"
+  },
+  "BREXSKBXXXX": {
+   "address": "WARSZAWA PROSTA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400DZXF7UJKK2AY35",
+   "name": "mBank Spółka Akcyjna"
+  },
+  "BSLOSK22XXX": {
+   "address": "Einsteinova 25",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "31570020000000004154",
+   "name": "Penta Bank, a. s."
+  },
+  "CEKOSKBXXXX": {
+   "address": "Žižkova 11",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "52990096Q5LMCH1WU462",
+   "name": "Československá obchodná banka, a.s."
+  },
+  "CENBSKB1XXX": {
+   "address": "Am Stadtpark 9",
+   "city": "Wien",
+   "country": "AT",
+   "lei": "529900M2F7D5795H1A49",
+   "name": "Raiffeisen Digital Bank AG"
+  },
+  "CITISKBAXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "CMRCSKB1XXX": {
+   "address": "Slávičie údolie 106",
+   "city": "Bratislava - mestská časť Staré mesto",
+   "country": "SK",
+   "lei": "097900BHI50000081698",
+   "name": "CAPITAL MARKETS, o.c.p., a.s."
+  },
+  "CSDSSKBAXXX": {
+   "address": "ul. 29. augusta 1/A",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BEFH0000000217",
+   "name": "Centrálny depozitár cenných papierov SR, a.s."
+  },
+  "DSSOSKBBXXX": {
+   "address": "Jesenského 4/C",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "3157007FMSO22KKV9Z88",
+   "name": "NN dôchodková správcovská spoločnosť, a.s."
+  },
+  "EUICSKB1XXX": {
+   "address": "Vajnorská 100/B",
+   "city": "Bratislava - mestská časť Nové Mesto",
+   "country": "SK",
+   "lei": "097900BHLO0000087297",
+   "name": "European Investment Centre, o.c.p., a. s."
+  },
+  "EXSKSKBXXXX": {
+   "address": "Grösslingová 1",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "31570020000000002893",
+   "name": "Exportno-importná banka Slovenskej republiky, skrátene EXIMBANKA SR"
+  },
+  "FIOZSKBAXXX": {
+   "address": "Na Florenci 2139/2",
+   "city": "Praha",
+   "country": "CZ",
+   "lei": "31570010000000050244",
+   "name": "Fio banka, a.s."
+  },
+  "FOOCSKB1XXX": {
+   "address": "Gajova 2513/4",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "31570020000000002505",
+   "name": "SAB o.c.p., a.s."
+  },
+  "GIBASKBXXXX": {
+   "address": "Tomášikova 48",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "549300S2T3FWVVXWJI89",
+   "name": "Slovenská sporiteľňa, a.s."
+  },
+  "HYMOSK21XXX": {
+   "address": "Mobis ulica 1",
+   "city": "Gbelany",
+   "country": "SK",
+   "lei": "254900USP7N509Y86B85",
+   "name": "Mobis Slovakia s.r.o."
+  },
+  "IDSSSKB1XXX": {
+   "address": "Malý trh 2/A",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "315700PVRM5D3U301460",
+   "name": "IAD Investments, správ. spol., a. s."
+  },
+  "IFCCSKB1XXX": {
+   "address": "Štúrova 11",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BHHK0000079157",
+   "name": "Infinity ELITE, o.c.p., a.s."
+  },
+  "INGBSKBXXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "JTBPSKBAXXX": {
+   "address": "Dvořákovo nábrežie 8",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BHFR0000075034",
+   "name": "J&T BANKA, a.s., pobočka zahraničnej banky"
+  },
+  "KOMASK2XXXX": {
+   "address": "Hodžova 11",
+   "city": "Žilina",
+   "country": "SK",
+   "lei": "315700K45LRKNGMUIW27",
+   "name": "Prima banka Slovensko, a.s."
+  },
+  "KOMBSKBAXXX": {
+   "address": "Na Příkopě 33 čp. 969",
+   "city": "Praha 1",
+   "country": "CZ",
+   "lei": "IYKCAVNFR8QGF00HV840",
+   "name": "Komerční banka, a.s."
+  },
+  "KPAYSK22XXX": {
+   "address": "Tomašikova 64",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900CAKA0000029657",
+   "name": "K-PAY a.s."
+  },
+  "MFSRSKB1XXX": {
+   "address": "Štefanovičova 5",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BHFM0000074794",
+   "name": "Ministerstvo financií Slovenskej republiky"
+  },
+  "NBSBSKBXXXX": {
+   "address": "Ulica Imricha Karvaša 6851/1",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "549300OY1IT4IB353V97",
+   "name": "NÁRODNÁ BANKA SLOVENSKA"
+  },
+  "NNTSSKB2XXX": {
+   "address": "Jesenského 4/C",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "315700AXFV87538HCZ30",
+   "name": "NN Tatry - Sympatia, d.d.s., a.s."
+  },
+  "OBKLSKBAXXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "RRUN0TCQ1K2JDV7MXO75",
+   "name": "Oberbank AG"
+  },
+  "PAMVSKB2XXX": {
+   "address": "Einsteinova 24",
+   "city": "Bratislava - mestská časť Petržalka",
+   "country": "SK",
+   "lei": "097900CAKA0000052355",
+   "name": "PARTNERS Fond realitných investícií, o.p.f., PARTNERS ASSET MANAGEMENT, správ. spol., a. s."
+  },
+  "PANXSK22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PAVOSKB2XXX": {
+   "address": "Einsteinova 24",
+   "city": "Bratislava - mestská časť Petržalka",
+   "country": "SK",
+   "lei": "097900BJFP0000196858",
+   "name": "PARTNERS INVESTMENTS, o.c.p., a.s."
+  },
+  "POOCSKB1XXX": {
+   "address": "Kutlíkova 17",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "315700GPZOJCFKW2B647",
+   "name": "SLOVINTEGRA, a.s."
+  },
+  "PRFOSKB1XXX": {
+   "address": "Mýtna 50",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BHIY0000081525",
+   "name": "PROXENTA Finance, o.c.p., a. s."
+  },
+  "PRVASKBAXXX": {
+   "address": "Bajkalská 30",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BEF50000000569",
+   "name": "Prvá stavebná sporiteľňa, a. s."
+  },
+  "PYYUSK22XXX": {
+   "address": "Juraja Závodského 97/106",
+   "city": "Žilina",
+   "country": "SK",
+   "lei": "097900CAKA0000230253",
+   "name": "Payout a.s."
+  },
+  "QSOLSKB1XXX": {
+   "address": "Rajská 7",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BHMG0000096078",
+   "name": "QuantOn Solutions, o.c.p., a.s."
+  },
+  "RMMOSKB1XXX": {
+   "address": "Nám. SNP 14",
+   "city": "Bratislava - mestská časť Staré mesto",
+   "country": "SK",
+   "lei": "097900BFH50000030808",
+   "name": "RM - S Market o.c.p., a.s."
+  },
+  "SAIPSKB1XXX": {
+   "address": "Štúrova 4",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BHH60000080393",
+   "name": "AB House a.s."
+  },
+  "SEFOSK21XXX": {
+   "address": "Kuzmányho 8",
+   "city": "Žilina",
+   "country": "SK",
+   "lei": "097900BHMP0000101457",
+   "name": "SBF a.s."
+  },
+  "SFGOSKB1XXX": {
+   "address": "Einsteinova 24",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BHKR0000084775",
+   "name": "International Investment Platform, o.c.p., a.s."
+  },
+  "SKSOSK2XXXX": {
+   "address": "VSTUPNY AREAL NIPPON STEEL 1",
+   "city": "KOSICE - SACA",
+   "country": "SK",
+   "lei": "DLW6DM0GV5KUNK1CX084",
+   "name": "NIPPON STEEL SLOVAKIA s. r. o."
+  },
+  "SLCCSKB1XXX": {
+   "address": "Ružová dolina 25",
+   "city": "Bratislava - mestská časť Ružinov",
+   "country": "SK",
+   "lei": "097900BHJN0000082014",
+   "name": "PRIVESTO CAPITAL, a.s., obchodník s cennými papiermi"
+  },
+  "SLZBSKBAXXX": {
+   "address": "Štefánikova 27",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BFEJ0000024657",
+   "name": "Slovenská záručná a rozvojová banka, a. s."
+  },
+  "SUBASKBXXXX": {
+   "address": "Mlynské nivy 1",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "549300JB1P61FUTPEZ75",
+   "name": "Všeobecná úverová banka, a.s."
+  },
+  "SYFOSKB1XXX": {
+   "address": "Vajnorská 21 A",
+   "city": "Bratislava - mestská časť Nové Mesto",
+   "country": "SK",
+   "lei": "315700ALQMS9PZOIQ774",
+   "name": "Sympatia Financie, o.c.p., a.s."
+  },
+  "TAMPSKB1XXX": {
+   "address": "Hodžovo námestie 3",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "31570020000000005803",
+   "name": "Tatra Asset Management, správ. spol., a. s."
+  },
+  "TATRSKBXXXX": {
+   "address": "Hodžovo námestie 3",
+   "city": "Bratislava 1",
+   "country": "SK",
+   "lei": "3157002JBFAI478MD587",
+   "name": "Tatra banka, a.s."
+  },
+  "TBRDSKB1XXX": {
+   "address": "WARSZAWA PROSTA 67",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400AVUPSABLEXNT19",
+   "name": "XTB SPÓŁKA AKCYJNA"
+  },
+  "TPAYSKBXXXX": {
+   "address": "Za kasarnou 315/1",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "8945006ENCWABDU9O641",
+   "name": "Trust Pay, a. s."
+  },
+  "UNCRSKBXXXX": {
+   "address": "Želetavská 1525/1",
+   "city": "Praha 4",
+   "country": "CZ",
+   "lei": "KR6LSKV3BTSJRD41IF75",
+   "name": "UniCredit Bank Czech Republic and Slovakia, a.s."
+  },
+  "VOCPSKB1XXX": {
+   "address": "Hviezdoslavovo nám. 25",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "315700V2SFEY22JTH557",
+   "name": "VALOR o.c.p., a. s."
+  },
+  "WEMPSKB1XXX": {
+   "address": "Bottova 2A",
+   "city": "Bratislava - mestská časť Staré Mesto",
+   "country": "SK",
+   "lei": "097900BHLC0000087788",
+   "name": "Wealth Effect Management o.c.p., a.s."
+  },
+  "XBRASKB1XXX": {
+   "address": "Vysoká 17",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "097900BIIX0000168239",
+   "name": "Burza cenných papierov v Bratislave, a.s."
+  },
+  "ZIPOSKB2XXX": {
+   "address": "Jesenského 4/C",
+   "city": "Bratislava",
+   "country": "SK",
+   "lei": "3157008IZ14ZP307A433",
+   "name": "NN Životná poisťovňa, a.s."
+  }
+ },
+ "country": "SK",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

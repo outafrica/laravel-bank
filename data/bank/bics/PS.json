@@ -1,0 +1,182 @@
+{
+ "bics": {
+  "AISBPS22XXX": {
+   "address": "501 AL BURJ BUILDING",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "549300LE3G5S51QJXW60",
+   "name": "ARAB ISLAMIC BANK"
+  },
+  "ALDNPS22XXX": {
+   "address": "Quds Bld",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "2549003981JHPJAS3H82",
+   "name": "Quds Bank"
+  },
+  "ARABPS22XXX": {
+   "address": "PO BOX 950545",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "5493001JH4LYPQTBQP79",
+   "name": "البنك العربي"
+  },
+  "ARLBPS22XXX": {
+   "address": "5TH FLOOR",
+   "city": "AL-BIREH",
+   "country": "PS",
+   "lei": "549300MH0X01MRWXPL31",
+   "name": "EGYPTIAN ARAB LAND BANK"
+  },
+  "BJORPS22XXX": {
+   "address": "Al-Shmeisani",
+   "city": "Amman",
+   "country": "JO",
+   "lei": "254900XI5ZZJOK7NC049",
+   "name": "Bank of Jordan"
+  },
+  "CAABPS22XXX": {
+   "address": "17 KHALEEL AL-WAZEER STREET",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "5493000YVQWZZKNJ5785",
+   "name": "CAIRO AMMAN BANK"
+  },
+  "GLSUPS21XXX": {
+   "address": "Gallery Center Build",
+   "city": "Nablus",
+   "country": "PS",
+   "lei": "254900HLRYC695PUJ596",
+   "name": "الشركة العالمية للاوراق المالية"
+  },
+  "HBHOPS22XXX": {
+   "address": "Almasyoon",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900W1L0OY9FNPEA02",
+   "name": "بنك الاسكان للتجارة والتمويل"
+  },
+  "JGBAPS21XXX": {
+   "address": "SHMEISANI - BURJ AREA, OMAN, 5203005",
+   "city": "AMMAN",
+   "country": "JO",
+   "lei": "549300P475H9B1VU3K77",
+   "name": "البنك التجاري الأردني"
+  },
+  "JONBPS22XXX": {
+   "address": "AL MASYOON",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "2549009NFZU04JBKYQ70",
+   "name": "JORDAN AHLI BANK"
+  },
+  "LOFNPS21XXX": {
+   "address": "Jerusalem Road, Ashrafeh P.O Box 79",
+   "city": "Al-Bireh",
+   "country": "PS",
+   "lei": "894500DYVFPMYH8UID38",
+   "name": "Lotus Financial Investment Co"
+  },
+  "PALSPS22XXX": {
+   "address": "Court Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900UPX0J6W0CTQR84",
+   "name": "Bank of Palestine P.L.C"
+  },
+  "PIBCPS22XXX": {
+   "address": "Al-Masyoun",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "2549000NGTVLJ7D06R96",
+   "name": "Palestine Islamic Bank"
+  },
+  "PINVPS22XXX": {
+   "address": "PIBC Headquarters Building",
+   "city": "Al-Bireh",
+   "country": "PS",
+   "lei": "254900KM1NQQDV7LY263",
+   "name": "بنك الاستثمار الفلسطيني"
+  },
+  "PMAPPS22ACH": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS22ASA": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS22ECC": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS22PEX": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS22TIA": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS22XXX": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "PMAPPS2PXXX": {
+   "address": "Al-Irsal Street",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900JQ7LG9P2LXI816",
+   "name": "PALESTINE MONETARY AUTHORITY"
+  },
+  "SAFKPS22XXX": {
+   "address": "RAMALLAH & ALBIREH",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "549300X5EXC8VF5EY364",
+   "name": "SAFA BANK"
+  },
+  "TNBCPS22XXX": {
+   "address": "Al Masyoun",
+   "city": "Ramallah",
+   "country": "PS",
+   "lei": "254900X9W6ZM5892IR41",
+   "name": "The National Bank"
+  },
+  "UNTEPS21XXX": {
+   "address": "Q CENTER - RAWABI 666 WEST BANK",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "2138003XB6XELS2WCJ37",
+   "name": "UNITED SECURITIES CO."
+  },
+  "WASUPS21XXX": {
+   "address": "SUITE 202, CCC BUILDING",
+   "city": "RAMALLAH",
+   "country": "PS",
+   "lei": "549300ULQG05MBH1GH90",
+   "name": "AL WASATA SECURITIES CO."
+  }
+ },
+ "country": "PS",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

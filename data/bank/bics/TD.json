@@ -1,0 +1,21 @@
+{
+ "bics": {
+  "CORITDNDXXX": {
+   "address": "PO BOX 461",
+   "city": "N'DJAMENA",
+   "country": "TD",
+   "lei": "549300ND75H8476SLO73",
+   "name": "SOCIÉTÉ GÉNÉRALE TCHAD"
+  },
+  "ECOCTDNDXXX": {
+   "address": "Avenue Charles De GAULLE",
+   "city": "Ndjamena",
+   "country": "TD",
+   "lei": "25490047EII6XV0TTY26",
+   "name": "ECOBANK TCHAD SA"
+  }
+ },
+ "country": "TD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

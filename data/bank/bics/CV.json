@@ -1,0 +1,63 @@
+{
+ "bics": {
+  "BAIPCVCVXXX": {
+   "address": "EDIFÍCIO BAICENTER",
+   "city": "PRAIA",
+   "country": "CV",
+   "lei": "213800S4ZNRQLEHSD331",
+   "name": "BANCO BAI CABO VERDE S.A."
+  },
+  "BCATCVCVXXX": {
+   "address": "PO BOX 474",
+   "city": "PRAIA",
+   "country": "CV",
+   "lei": "549300OMFZIUL3HNFC34",
+   "name": "BANCO COMERCIAL DO ATLÂNTICO, S.A."
+  },
+  "BCAVCVCVXXX": {
+   "address": "AVENIDA OUA, 02",
+   "city": "PRAIA",
+   "country": "CV",
+   "lei": "5493004W80ORHB8V1X33",
+   "name": "BANCO DE CABO VERDE"
+  },
+  "BESCCVCPXXX": {
+   "address": "Caixa Postal 35",
+   "city": "Praia",
+   "country": "CV",
+   "lei": "549300MZXX1MYLR8K747",
+   "name": "Intercontinental Investment Bank"
+  },
+  "BFIICVCVXXX": {
+   "address": "Avenida São Vicente, Nº 3, Palmarejo",
+   "city": "Praia",
+   "country": "CV",
+   "lei": "529900PCXF20HXBMCW39",
+   "name": "BANCO DE FOMENTO INTERNACIONAL, S.A."
+  },
+  "CANBCVCVXXX": {
+   "address": "Avenida Amilcar Cabral",
+   "city": "Praia",
+   "country": "CV",
+   "lei": "894500ZQLNYY77S80E91",
+   "name": "BCN - BANCO CABOVERDIANO DE NEGÓCIOS, SA"
+  },
+  "CGDICVCPXXX": {
+   "address": "Rotunda Homem de Pedra, Chã de Areia, Cidade Da Praia",
+   "city": "Santiago",
+   "country": "CV",
+   "lei": "894500K8QR1WMIRPTI48",
+   "name": "Banco Interatlântico, SA"
+  },
+  "ECOCCVCVXXX": {
+   "address": "AVENIDA CIDADE DE LISBOA, VARZEA",
+   "city": "PRAIA",
+   "country": "CV",
+   "lei": "529900ZPQ4KR0V7CTZ16",
+   "name": "ECOBANK CABO VERDE, SA"
+  }
+ },
+ "country": "CV",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

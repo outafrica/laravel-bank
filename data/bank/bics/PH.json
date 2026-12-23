@@ -1,0 +1,952 @@
+{
+ "bics": {
+  "AIACPHMMXXX": {
+   "address": "23RD FLOOR AIA TOWER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "54930002LN93NOB84W02",
+   "name": "AIA PHILIPPINES LIFE AND GENERAL INSURANCE COMPANY INC."
+  },
+  "AIIPPHM1XXX": {
+   "address": "A. Veterans Avenue",
+   "city": "Zamboanga",
+   "country": "PH",
+   "lei": "984500D6XE87C07U8332",
+   "name": "Al Amanah Islamic Investment Bank of the Philippines"
+  },
+  "ANSCPHM1XXX": {
+   "address": "U1210-1212 AND U1911-1912 PSE TOWER, 5TH VAE COR 28TH ST",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "9845000EI61DD48S5U16",
+   "name": "AB CAPITAL SECURITIES INC."
+  },
+  "ANZBPHMXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "APHIPHM2XXX": {
+   "address": "Unit 1, 12th Floor",
+   "city": "Taguig",
+   "country": "PH",
+   "lei": "2549006O24D4ZUP2X838",
+   "name": "AIPH Merchant Services, Inc."
+  },
+  "ASDBPHMMXXX": {
+   "address": "6 ADB AVENUE",
+   "city": "MANDALUYONG CITY",
+   "country": "PH",
+   "lei": "549300X0MVH42CY8Q105",
+   "name": "ASIAN DEVELOPMENT BANK"
+  },
+  "ATSCPHM1XXX": {
+   "address": "17TH FLOOR TOWER ONE AND EXCHANGE PLAZA",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "254900G2P8DQYLCF8Y95",
+   "name": "Maybank Securities, Inc."
+  },
+  "AUBKPHMMXXX": {
+   "address": "JOY NOSTALG CENTER",
+   "city": "PASIG",
+   "country": "PH",
+   "lei": "54930025V41YSY0QJS74",
+   "name": "ASIA UNITED BANK CORP."
+  },
+  "AYCOPHMMXXX": {
+   "address": "37F TO 39F , AYALA TRIANGLE TOWER 2",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "254900QJ68UH8GKNGI69",
+   "name": "AYALA CORPORATION"
+  },
+  "BDSCPHM1XXX": {
+   "address": "BDO Towers Valero",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "2549004GMVCHRYS8LW05",
+   "name": "BDO SECURITIES CORPORATION"
+  },
+  "BFSRPHM2XXX": {
+   "address": "6TH FLR. EAST OFFICES BLDG",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300LF0ECT0YGJTB41",
+   "name": "BANANA FINTECH SERVICES CORPORATION"
+  },
+  "BIURPHM2XXX": {
+   "address": "Aleyna Vergel Commercial Bulding",
+   "city": "Binan",
+   "country": "PH",
+   "lei": "254900EW0WUZXJVMF012",
+   "name": "Biñan Rural Bank, Inc."
+  },
+  "BKCHPHMMXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKKBPHMMXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BNORPHMMXXX": {
+   "address": "7899, BDO CORPORATE CENTER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "3FGIIBS1PEI1FYQBGN97",
+   "name": "BDO UNIBANK, INC."
+  },
+  "BOFAPH2XXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOPBPHMMXXX": {
+   "address": "BDO Equitable Tower",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "549300EKTBDWRBXSB835",
+   "name": "BDO Private Bank, Inc."
+  },
+  "BOPIPHMMTRY": {
+   "address": "BPI Bldg., 6768 Ayala Ave. , cor. Paseo de Roxas",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "549300UW4UH6XT2X8C50",
+   "name": "BANK OF THE PHIL. ISLANDS"
+  },
+  "BOPIPHMMXXX": {
+   "address": "BPI Bldg., 6768 Ayala Ave. , cor. Paseo de Roxas",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "549300UW4UH6XT2X8C50",
+   "name": "BANK OF THE PHIL. ISLANDS"
+  },
+  "BOTKPHMMXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPRFPHM1XXX": {
+   "address": "ROOM 416 FIVE-STOREY BUILDING",
+   "city": "MANILA",
+   "country": "PH",
+   "lei": "549300500PE4IG2M2V98",
+   "name": "BSP PROVIDENT FUND"
+  },
+  "CCBCPHMMXXX": {
+   "address": "NO.38, SEC 2, ZIYOU RD, CENTRAL DIST",
+   "city": "TAICHUNG",
+   "country": "TW",
+   "lei": "549300FHFNGCSKDTHT42",
+   "name": "CHANG HWA COMMERCIAL BANK, LTD."
+  },
+  "CHASPHMMXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHBKPHMMXXX": {
+   "address": "CHINA BANK BUILDING",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300UF0WW28Z71DM64",
+   "name": "CHINA BANKING CORP."
+  },
+  "CHSVPHM1XXX": {
+   "address": "CBS BUILDING , 314 SEN. GIL PUYAT",
+   "city": "FOURTH DISTRICT",
+   "country": "PH",
+   "lei": "984500E9FAAMVCCF7D55",
+   "name": "CHINA BANK SAVINGS, INC."
+  },
+  "CITIPHMXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITSPHM1XXX": {
+   "address": "27/F , EAST TOWER",
+   "city": "PASIG",
+   "country": "PH",
+   "lei": "549300M0NN29T4F38J57",
+   "name": "CTS GLOBAL EQUITY GROUP, INC."
+  },
+  "CIYCPHM2XXX": {
+   "address": "BUSINESS SOLUTIONS CENTER BUILDING",
+   "city": "PASIG CITY",
+   "country": "PH",
+   "lei": "549300FDYYIWV81VD442",
+   "name": "CIS BAYAD CENTER, INC."
+  },
+  "CLSAPHM1XXX": {
+   "address": "19/F, TOWER 2",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "2138009SZ4USUGP1IM38",
+   "name": "CITIC SECURITIES PHILIPPINES, INC."
+  },
+  "CNRLPHM1XXX": {
+   "address": "Orozco St., Magosilom, Cantilan, Surigao del Sur",
+   "city": "Cantilan",
+   "country": "PH",
+   "lei": "894500YSQ761RB6S2689",
+   "name": "Cantilan Bank, Inc. (A Rural Bank)"
+  },
+  "COYAPHM2XXX": {
+   "address": "CoopBank Building, Diversion Road, San Gabriel Village",
+   "city": "Tuguegarao City, Cagayan",
+   "country": "PH",
+   "lei": "8945004771OP0SYBGU80",
+   "name": "Cooperative Bank of Cagayan"
+  },
+  "CPHIPHMMXXX": {
+   "address": "PBCOM TOWER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300W86N4HT5SZO450",
+   "name": "PHILIPPINE BANK OF COMMUNICATIONS"
+  },
+  "CRESPHM1XXX": {
+   "address": "19 FLOOR",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "5493007GZNKB0EW24K85",
+   "name": "CREDIT SUISSE SECURITIES (PHILIPPINES) INC."
+  },
+  "CTCBPHMMXXX": {
+   "address": "19TH FLOOR",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "5493006PIE84IBN3EQ03",
+   "name": "CTBC BANK (PHILIPPINES) CORPORATION"
+  },
+  "CUOBPHM2XXX": {
+   "address": "CORNER GOVERNOR PEREZ STREET",
+   "city": "ROMBLON",
+   "country": "PH",
+   "lei": "2549008QQU0CJLWUXL04",
+   "name": "Netbank (A Rural Bank), Inc."
+  },
+  "DBPHPHMMXXX": {
+   "address": "PUYAT AVENUE CORNER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300FQFLY6N6DXP164",
+   "name": "DEV. BANK OF THE PHILS."
+  },
+  "DEUTPHMMXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "EAGMPHM2XXX": {
+   "address": "E-3503 Penthouse, Eco Tower Bldg, 32nd St cor 9th Ave",
+   "city": "Taguig",
+   "country": "PH",
+   "lei": "894500G861RK4GUVF094",
+   "name": "EASYPAY GLOBAL EMI CORP."
+  },
+  "ECASPHM2XXX": {
+   "address": "UNIT 202 PACIFIC CENTURY TOWER BUILDING",
+   "city": "QUEZON CITY",
+   "country": "PH",
+   "lei": "254900J3O6QNVQOZRB26",
+   "name": "Ecashpay Asia Inc."
+  },
+  "EQICPHM1XXX": {
+   "address": "SECURITY BANK CENTRE, 6776 AYALA AVENUE",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "254900FVS439T7QUL346",
+   "name": "SB EQUITIES, INC."
+  },
+  "EWBCPHMMXXX": {
+   "address": "EASTWEST CORPORATE CENTER",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "54930057S6HLIYF5LS94",
+   "name": "EAST WEST BANKING CORPORATION"
+  },
+  "FCBKPHMMXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "GLTEPHMTXXX": {
+   "address": "32ND ST COR 7TH AVENUE",
+   "city": "TAGUIG",
+   "country": "PH",
+   "lei": "254900GPWI1816YIM923",
+   "name": "Globe Telecom Inc."
+  },
+  "GOTYPHM2XXX": {
+   "address": "80 , 21ST FLOOR UNITS 3 AND 4",
+   "city": "QUEZON CITY",
+   "country": "PH",
+   "lei": "254900CG8L5H405C9063",
+   "name": "GOTYME BANK CORPORATION"
+  },
+  "GPNEPHM2XXX": {
+   "address": "Level 27 Exquadra Tower",
+   "city": "Pasig",
+   "country": "PH",
+   "lei": "254900DFNVPKG3WZ7O76",
+   "name": "GPay Network PH, Inc."
+  },
+  "HNBKPHMMXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HSBCPHMMXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "IBKOPHMMXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "ICBCPHMMXXX": {
+   "address": "3rd Floor Pacific Star Building",
+   "city": "Makati",
+   "country": "PH",
+   "lei": "2549009ME4AK3ADZE687",
+   "name": "MEGA INTERNATIONAL COMMERCIAL BANK CO. LTD."
+  },
+  "ICBKPHMMXXX": {
+   "address": "24th Of The Curve",
+   "city": "Taguig City",
+   "country": "PH",
+   "lei": "254900BHW0XWR18ITJ45",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA LIMITED - MANILA BRANCH"
+  },
+  "IFIPPHM2XXX": {
+   "address": "1B VERNIDA 1 CONDOMINIUM",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "549300XIY2M2AQ6B1K02",
+   "name": "INFOSERVE INCORPORATED"
+  },
+  "INGBPHMMXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "IREMPHM2XXX": {
+   "address": "26/F Discovery Center",
+   "city": "Pasig City",
+   "country": "PH",
+   "lei": "254900QLMW32I9UC0U43",
+   "name": "I-Remit, Inc."
+  },
+  "KACUPHM2XXX": {
+   "address": "3F , Aguilar Street",
+   "city": "Dipolog City",
+   "country": "PH",
+   "lei": "254900X4ZMKI345ZS168",
+   "name": "Katipunan Banking Corporation \"A Rural Bank\""
+  },
+  "KOEXPHMMXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "LAUIPHM2XXX": {
+   "address": "32, RIZAL STREET",
+   "city": "SANTA CRUZ",
+   "country": "PH",
+   "lei": "5493007GUMSN1M6VM945",
+   "name": "MariBank Philippines, Inc."
+  },
+  "LFSHPHM2XXX": {
+   "address": "Unit 1006, One World Place 32nd Street",
+   "city": "TAGUIG",
+   "country": "PH",
+   "lei": "2549005BZL5S92UQEF42",
+   "name": "Lulu Financial Services (Phils.), Inc."
+  },
+  "LIRAPHM2XXX": {
+   "address": "Bypass Road, Brgy. Duyanduyan, Sta. Barbara",
+   "city": "Iloilo",
+   "country": "PH",
+   "lei": "89450002GSG26FQYZ239",
+   "name": "LifeBank, A Rural Bank"
+  },
+  "LOLPPHM2XXX": {
+   "address": "Lot 17 Block 4 J. P. Laurel Highway, Poblacion 4",
+   "city": "Tanauan",
+   "country": "PH",
+   "lei": "894500PYG8NLHNMFZN37",
+   "name": "LOLC Bank Philippines Inc."
+  },
+  "LURRPHM2XXX": {
+   "address": "MAHARLIKA HIGHWAY",
+   "city": "NUEVA ECIJA",
+   "country": "PH",
+   "lei": "8945007PRF1RRI73BI14",
+   "name": "GM BANK OF LUZON, INC. ( A RURAL BANK)"
+  },
+  "MAYCPHM2XXX": {
+   "address": "TDG inHub Building, AFPRSBS Industrial Park, Km. 12",
+   "city": "Manila",
+   "country": "PH",
+   "lei": "894500EPIDPGE9BYPF63",
+   "name": "MARCOPAY Inc."
+  },
+  "MBBEPHMMXXX": {
+   "address": "7TH AVENUE CORNER",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "5493005KVQB0Q5B5EP81",
+   "name": "Maybank Philippines, Incorporated"
+  },
+  "MBTCPHMMXXX": {
+   "address": "GT TOWER INTERNATIONAL, 6813 AYALA AVE.",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "549300SQYI82RVWFN715",
+   "name": "METROPOLITAN BANK & TRUST COMPANY"
+  },
+  "MCCTPHMMXXX": {
+   "address": "20 N. Domingo St., Brgy. Valencia",
+   "city": "QUEZON CITY",
+   "country": "PH",
+   "lei": "254900TH9XAHNZA9N034",
+   "name": "MEGAWIDE CONSTRUCTION CORPORATION"
+  },
+  "MEOPPHM2XXX": {
+   "address": "IDC Centre, Kalayaan Ave. corner Zapote St.",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "894500TCKDLYH0SKGE49",
+   "name": "Metro South Cooperative Bank"
+  },
+  "MFCTPHMMXXX": {
+   "address": "10TH FLOOR",
+   "city": "MAKATI",
+   "country": "PH",
+   "lei": "5493003F2R03I6R05M35",
+   "name": "MANUFACTURERS LIFE INSURANCE CO. PHILS. INC."
+  },
+  "MHCBPHMMXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MKDCPHM2XXX": {
+   "address": "YTMI REALTY SEZ, MAKILING",
+   "city": "CALAMBA",
+   "country": "PH",
+   "lei": "894500RO1YT8LC40B281",
+   "name": "MAKILING DEVELOPMENT BANK CORPORATION"
+  },
+  "MLRUPHM2XXX": {
+   "address": "G.A. Solis St.",
+   "city": "Lipa City",
+   "country": "PH",
+   "lei": "254900LD9GMYM59G8571",
+   "name": "MALARAYAT RBANK. INC."
+  },
+  "MOMLPHM2XXX": {
+   "address": "National Highway, Poblacion",
+   "city": "Mabini, Compostela Valley Province",
+   "country": "PH",
+   "lei": "894500S0ZKXQ7RTV9Q62",
+   "name": "MONEY MALL RURAL BANK, INC."
+  },
+  "MOUAPHM2XXX": {
+   "address": "PUROK 4, BULANAO",
+   "city": "TABUK CITY",
+   "country": "PH",
+   "lei": "549300CJFG5WEXKMGJ76",
+   "name": "BANGKO MONTANOSA, INC. (A RURAL BANK)"
+  },
+  "MRALPHMMXXX": {
+   "address": "Lopez Building",
+   "city": "Pasig City",
+   "country": "PH",
+   "lei": "254900RDFLCM12O8SK69",
+   "name": "Manila Electric Company"
+  },
+  "MVRSPHM2XXX": {
+   "address": "389 J. P. Rizal St. Sto. Nino, Marikina City",
+   "city": "Manila",
+   "country": "PH",
+   "lei": "894500UT2JUR5OBEKU28",
+   "name": "MVSM BANK (A RURAL BANK SINCE 1953) INC."
+  },
+  "MYYAPHM2XXX": {
+   "address": "9 , 6TH FLOOR , LAUNCHPAD BUILDING",
+   "city": "MANDALUYONG",
+   "country": "PH",
+   "lei": "8945001X4M0HRQ2NPP42",
+   "name": "MAYA BANK, INC."
+  },
+  "NESNPHMNXXX": {
+   "address": "SUPIMA E CIRCLE, MALHACAN ROAD, MALHACAN",
+   "city": "MEYCAUAYAN",
+   "country": "PH",
+   "lei": "984500E544064C38D056",
+   "name": "NESTLE BUSINESS SERVICES AOA, INC."
+  },
+  "OWNOPHM2XXX": {
+   "address": "505 P. Burgos Ave, Caridad",
+   "city": "Cavity City",
+   "country": "PH",
+   "lei": "894500X6D6QIVW6Q2C69",
+   "name": "Own Bank, The Rural Bank of Cavite City, Inc"
+  },
+  "PABIPHMMXXX": {
+   "address": "SAN MIGUEL PROPERTIES CENTRE",
+   "city": "MANDALUYONG CITY",
+   "country": "PH",
+   "lei": "549300DJX4SP2B5GJN45",
+   "name": "BANK OF COMMERCE"
+  },
+  "PAEYPHM2XXX": {
+   "address": "UNIT 3308 High Street South Corporate Plaza",
+   "city": "Taguig City",
+   "country": "PH",
+   "lei": "254900KNBED09ESQ5932",
+   "name": "Paymongo Payments, Inc."
+  },
+  "PAHCPHM2XXX": {
+   "address": "UNIT 1108 11/F CITYLAND CONDOMINIUM 10 TOWER II",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "254900OSW4JXCFQLA626",
+   "name": "Paynamics Technologies Inc."
+  },
+  "PDAXPHM2XXX": {
+   "address": "12F PICADILLY STAR TOWER 27TH COR 4TH AVENUE",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "5493007ANY4H2MBWT639",
+   "name": "PHILIPPINE DIGITAL ASSET EXCHANGE (PDAX) INC"
+  },
+  "PEBZPHM2XXX": {
+   "address": "5F , PHINMA PLAZA",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "254900SSV4MEOPDH7322",
+   "name": "PEPPERMINT BIZMOTO INC."
+  },
+  "PEQPPHM1XXX": {
+   "address": "10/F , PSE TOWER",
+   "city": "TAGUIG CITY",
+   "country": "PH",
+   "lei": "254900RAZ9PYPWCDIW56",
+   "name": "PHILIPPINE EQUITY PARTNERS, INC."
+  },
+  "PHCBPHMMXXX": {
+   "address": "A. MABINI ST. COR. P. OCAMPO ST.,",
+   "city": "MANILA",
+   "country": "PH",
+   "lei": "4IDQTQC5NXVM3WSFHR30",
+   "name": "BANGKO SENTRAL NG PILIPINAS"
+  },
+  "PHCDPHM1XXX": {
+   "address": "29/F BDO EQUITABLE TOWER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300UJRT4KE08RIS90",
+   "name": "PHILIPPINE DEPOSITORY & TRUST CORP."
+  },
+  "PHSBPHMMXXX": {
+   "address": "PSBANK CENTER",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "5493008NB1ZIY4SKHN46",
+   "name": "PHILIPPINE SAVINGS BANK"
+  },
+  "PHTBPHMMXXX": {
+   "address": "PHILTRUST BANK BLDG., 1000 UNITED NATIONS AVENUE",
+   "city": "MANILA",
+   "country": "PH",
+   "lei": "549300B14PK448EZ1Q88",
+   "name": "PHILIPPINE TRUST COMPANY"
+  },
+  "PHVBPHMMXXX": {
+   "address": "101 V.A. RUFINO CORNER DELA ROSA STREETS",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300WJRIVY626H7D76",
+   "name": "PHIL. VETERANS BANK"
+  },
+  "PNBMPHMMXXX": {
+   "address": "PNB Financial Center",
+   "city": "Pasay City",
+   "country": "PH",
+   "lei": "549300AFS0UU6SDK2K95",
+   "name": "Philippine National Bank"
+  },
+  "PPBUPHMMXXX": {
+   "address": "350 Rizal Ave.",
+   "city": "Caloocan City",
+   "country": "PH",
+   "lei": "254900FO9VFC2G82TD67",
+   "name": "Philippine Business Bank, Inc. A Savings Bank"
+  },
+  "PPSFPHM2XXX": {
+   "address": "Palawan Pawnshop Buiding",
+   "city": "Puerto Princesa City",
+   "country": "PH",
+   "lei": "894500F5OAHMJ4D1U580",
+   "name": "PPS-PEPP FINANCIAL SERVICES CORPORATION"
+  },
+  "QWBSPHM2XXX": {
+   "address": "106 Perea Street, 501 Greenbelt Mansion",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "984500F14BB61A86EJ25",
+   "name": "Qwikwire Billing Systems Inc."
+  },
+  "RCBCPHMMXXX": {
+   "address": "YUCHNGCO TOWER RCBC PLAZA",
+   "city": "CITY OF MAKATI",
+   "country": "PH",
+   "lei": "CIKZWI6KV077KV2E2J69",
+   "name": "Rizal Commercial Banking Corporation"
+  },
+  "RLSUPHM2XXX": {
+   "address": "Urbiztondo cor. Arreza St., Magosilom",
+   "city": "Cantilan, Surigao del Sur",
+   "country": "PH",
+   "lei": "894500OV1QLLTJN72M46",
+   "name": "RURAL BANK OF LANUZA (Surigao del Sur), INC."
+  },
+  "RSMCPHM2XXX": {
+   "address": "Lagasca St. cor. Marzan St.",
+   "city": "SANCHEZ-MIRA",
+   "country": "PH",
+   "lei": "254900WA056EEAGGLT29",
+   "name": "Rural Bank of Sanchez Mira, Cagayan Inc."
+  },
+  "RSMSPHM2XXX": {
+   "address": "NATIONAL HIGHWAY, BARANGAY 3",
+   "city": "SAN MATEO, ISABELA",
+   "country": "PH",
+   "lei": "8945004HCVXD5KQCNI06",
+   "name": "RURAL BANK OF SAN MATEO (ISABELA), INC."
+  },
+  "RSNAPHM2XXX": {
+   "address": "Fontimayor St., Brgy. Libertad",
+   "city": "San Narciso",
+   "country": "PH",
+   "lei": "98450019BB9CED264C19",
+   "name": "RURAL BANK OF SAN NARCISO, INC."
+  },
+  "RUANPH22XXX": {
+   "address": "19/F , AYALA AVENUE",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "2549009B2H0UBFM61V58",
+   "name": "Rural Bank of Angeles, Inc."
+  },
+  "RUBCPHM2XXX": {
+   "address": "74 76 NARRA AVENUE CSC",
+   "city": "BACOLOD",
+   "country": "PH",
+   "lei": "8945005H8IQOSF8GOJ66",
+   "name": "Rural Bank of Bacolod City, Inc."
+  },
+  "RUBTPHM2XXX": {
+   "address": "Acop",
+   "city": "Tublay",
+   "country": "PH",
+   "lei": "984500B6C79R6C705C41",
+   "name": "SUMMIT BANK (RURAL BANK OF TUBLAY, INC.)"
+  },
+  "RUBUPHM2XXX": {
+   "address": "Cor. Florendo St",
+   "city": "Bauang",
+   "country": "PH",
+   "lei": "8945005KRWHWKT7G5Q36",
+   "name": "NORTH STAR BANK (A RURAL BANK) INC."
+  },
+  "RUBYPHM2XXX": {
+   "address": "Rizal Avenue, Cor. A. Bonifacio Street San Nicolas",
+   "city": "Bay",
+   "country": "PH",
+   "lei": "894500VHPFPLAP439Q03",
+   "name": "Rural Bank of Bay, Inc."
+  },
+  "RUMTPHM2XXX": {
+   "address": "261 FR J.P. Rizal Avenue",
+   "city": "Rodriguez",
+   "country": "PH",
+   "lei": "894500TUQGEJSTQBNY10",
+   "name": "RURAL BANK OF MONTALBAN, INC."
+  },
+  "RUPPPHM2XXX": {
+   "address": "PRISER Building Corner Flora Avenue, Santo Rosario Street",
+   "city": "Angeles City",
+   "country": "PH",
+   "lei": "894500WONXWSEI6ETQ23",
+   "name": "Rural Bank of Porac (Pamp), Inc."
+  },
+  "RUPZPHM2XXX": {
+   "address": "CORNER J. CATALAN & BURGOS STS",
+   "city": "LA PAZ",
+   "country": "PH",
+   "lei": "549300V9K708TICWWC92",
+   "name": "RURAL BANK OF LA PAZ, INC."
+  },
+  "RURUPHM2XXX": {
+   "address": "RBR Building, Mc Arthur Highway, Poblacion East, Rosario",
+   "city": "La Union",
+   "country": "PH",
+   "lei": "8945004AQJBCPDJJIM66",
+   "name": "RBANK. OF ROSARIO (LA UNION) INC."
+  },
+  "RUSNPHM2XXX": {
+   "address": "Maharlika Highway",
+   "city": "Solano",
+   "country": "PH",
+   "lei": "254900YK7QJM2ZYL7Q15",
+   "name": "Rural Bank of Solano (N.V.), Inc."
+  },
+  "RUSTPHM2XXX": {
+   "address": "Corner Eusebio and Generoso Gamboa Streets",
+   "city": "Silay City",
+   "country": "PH",
+   "lei": "2549004EIIEQY4GXG575",
+   "name": "RURAL BANK OF SILAY CITY, INC."
+  },
+  "RUSYPHM2XXX": {
+   "address": "National Highway, Pob. II",
+   "city": "Sagay City",
+   "country": "PH",
+   "lei": "894500598A6RLE2QNN11",
+   "name": "Rural Bank of Sagay, Inc."
+  },
+  "SAVRPHM1XXX": {
+   "address": "34 Vinzons Avenue",
+   "city": "Daet",
+   "country": "PH",
+   "lei": "254900VA32LYZZNXQF50",
+   "name": "Banco San Vicente, Inc. (A Rural Bank)"
+  },
+  "SCBLPHMMXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCUAPHM2XXX": {
+   "address": "004 Sto. Domingo,",
+   "city": "Camaligan",
+   "country": "PH",
+   "lei": "894500EKFNWO9CDR4B68",
+   "name": "Southeast Country Bank, Inc. (A Rural Bank)"
+  },
+  "SECTPHM1XXX": {
+   "address": "7th -10th Floors, Science Hub Tower 4",
+   "city": "Taguig",
+   "country": "PH",
+   "lei": "254900PDDLNNMSYV1217",
+   "name": "SAMSUNG ELECTRONICS PHILIPPINES CORPORATION"
+  },
+  "SETCPHMMXXX": {
+   "address": "6776 AYALA AVENUE",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300JSVDZIR2CPTP95",
+   "name": "SECURITY BANK CORPORATION"
+  },
+  "SHBKPHMMXXX": {
+   "address": "서울특별시 중구 세종대로9길 20 (태평로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "5493003P813VL21KG928",
+   "name": "(주)신한은행"
+  },
+  "SMBCPHMMXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "STLAPH22XXX": {
+   "address": "STERLING BANK CORPORATE CENTER",
+   "city": "CITY OF MANILA",
+   "country": "PH",
+   "lei": "5493007XEQFIM5QCIU42",
+   "name": "STERLING BANK OF ASIA INC. (A SAVINGS BANK)"
+  },
+  "SWDEPHM1XXX": {
+   "address": "19F TOWER ONE AND EXCHANGE PLAZA",
+   "city": "CITY OF MAKATI",
+   "country": "PH",
+   "lei": "5493005YMRKJOY211K77",
+   "name": "UBS Securities Philippines Inc."
+  },
+  "TACBPHMMXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TAGCPHM2XXX": {
+   "address": "Unit 2108, 88 Corporate Center, 141 Valero St., Salcedo Village",
+   "city": "Makati",
+   "country": "PH",
+   "lei": "894500IFRWIX212P9V66",
+   "name": "TAGCASH LTD. INC."
+  },
+  "TAYOPHM2XXX": {
+   "address": "UNIT 2603 26TH FLOOR ANTEL GLOBAL CORPORATE CENTER",
+   "city": "PASIG CITY",
+   "country": "PH",
+   "lei": "5493003GSP8B01W71W62",
+   "name": "TAYOCASH INC."
+  },
+  "TFSHPHM1XXX": {
+   "address": "32nd Floor, G.T. Tower, International Ayala Ave",
+   "city": "Makati",
+   "country": "PH",
+   "lei": "254900XT9AC8T3VD5P25",
+   "name": "Toyota Financial Services Philippines Corporation"
+  },
+  "TLBPPHMMXXX": {
+   "address": "Land Bank Plaza",
+   "city": "Manila",
+   "country": "PH",
+   "lei": "549300PKBTWAJOSBG383",
+   "name": "Land Bank of the Philippines"
+  },
+  "TODGPHM2XXX": {
+   "address": "Unit 605B",
+   "city": "Pasig City",
+   "country": "PH",
+   "lei": "8945009OA4JE4ZBSZY50",
+   "name": "Tonik Digital Bank, Inc."
+  },
+  "TOKTPHM2XXX": {
+   "address": "2021 EDISON ST. SAN ISIDRO",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300F6F75L86ROSC61",
+   "name": "TOKTOKWALLET INC."
+  },
+  "TOPJPHM2XXX": {
+   "address": "UNIT 411 FIRST INTRAMUROS BF CONDOMINIUM SOLANA STREET",
+   "city": "MANILA",
+   "country": "PH",
+   "lei": "549300BTNWR3X658Z105",
+   "name": "TOPJUAN TECH CORPORATION"
+  },
+  "TRWIPHM2XXX": {
+   "address": "Wework 30th Floor Yuchengco Tower, RCBC Plaza, 6819 Ayala Ave",
+   "city": "Makati City",
+   "country": "PH",
+   "lei": "984500AAF41A59DX3758",
+   "name": "WISE PILIPINAS INC."
+  },
+  "TRXPPHM2XXX": {
+   "address": "1001 Taipan Place, Emerald Avenue, Ortigas Center",
+   "city": "Pasig City",
+   "country": "PH",
+   "lei": "894500XRGKYPCCE6PF12",
+   "name": "TRAXION PAY INC."
+  },
+  "UBPHPHMMXXX": {
+   "address": "23F, UNIONBANK PLAZA, MERALCO AVENUE COR",
+   "city": "PASIG CITY",
+   "country": "PH",
+   "lei": "549300J97JXR3URQK322",
+   "name": "UNION BANK OF THE PHILIPPINES"
+  },
+  "UNOBPHM2XXX": {
+   "address": "2F BAIC Building,",
+   "city": "Makati",
+   "country": "PH",
+   "lei": "254900C58OELBKYY7C82",
+   "name": "UNObank Inc."
+  },
+  "UNODPHM2XXX": {
+   "address": "41ST FLOOR UNIONBANK PLAZA",
+   "city": "PASIG",
+   "country": "PH",
+   "lei": "549300O67ZSVJAT55O77",
+   "name": "UNIONDIGITAL BANK INC."
+  },
+  "UOVBPHMMXXX": {
+   "address": "17TH FLOOR PACIFIC STAR BUILDING., GIL PUYAT COR",
+   "city": "MAKATI CITY",
+   "country": "PH",
+   "lei": "549300LDE6CIQJ9C5F75",
+   "name": "UNITED OVERSEAS BANK PHILIPPINES"
+  },
+  "USMEPHM2XXX": {
+   "address": "8TH FLOOR RCPI BLDG. 711 EDSA COR NEW YORK STREET",
+   "city": "QUEZON CITY",
+   "country": "PH",
+   "lei": "549300E31HOXGFRB1623",
+   "name": "USSC MONEY SERVICES INC."
+  },
+  "UWCBPHMMXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  },
+  "WERAPHM2XXX": {
+   "address": "GO2, I Square Building",
+   "city": "Pasig City",
+   "country": "PH",
+   "lei": "254900MZ524GKRDF5V85",
+   "name": "Welcome Bank, Rural Bank Inc."
+  },
+  "ZBTEPHM2XXX": {
+   "address": "8TH FLOOR IMET BPO TOWER",
+   "city": "PASAY CITY",
+   "country": "PH",
+   "lei": "549300MW9E8PLD2DIN09",
+   "name": "ZYBI TECH INC."
+  }
+ },
+ "country": "PH",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

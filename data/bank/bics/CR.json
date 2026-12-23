@@ -1,0 +1,112 @@
+{
+ "bics": {
+  "BCCECRSJXXX": {
+   "address": "50 mts. Este de la Fuente de la Hispanidad, San Pedro de Montes de Oca",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "98450050D7A08D379894",
+   "name": "BANCO LAFISE SOCIEDAD ANONIMA"
+  },
+  "BCCRCRSJXXX": {
+   "address": "Avenida Central Y Primera",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "549300DYYS8QPMR8OP36",
+   "name": "BANCO CENTRAL DE COSTA RICA"
+  },
+  "BCRICRSJXXX": {
+   "address": "FOURTH & SIXTH STREET",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "5493007MCBLQ05S44531",
+   "name": "BANCO DE COSTA RICA"
+  },
+  "BIMPCRSJXXX": {
+   "address": "Barrio Tournon",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "549300PNY73XR92RF524",
+   "name": "Banco Improsa Sociedad Anonima"
+  },
+  "BLSOCRSJXXX": {
+   "address": "GOICOECHEA",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "254900S0HHDZ9D25TA33",
+   "name": "BAC Latam SSC Sociedad Anonima"
+  },
+  "BNCRCRSJXXX": {
+   "address": "Avenidas Uno Y Tres",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "549300BH267R4KQVKV59",
+   "name": "BANCO NACIONAL DE COSTA RICA"
+  },
+  "BSNJCRSJXXX": {
+   "address": "Edificio Terrazas B",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "2549005EC6BBRXUKMF75",
+   "name": "BANCO BAC SAN JOSE, S.A."
+  },
+  "BVPBCRS1XXX": {
+   "address": "SAN JOSE-SAN JOSE PAVAS, ENTRE EL BOULEVARD ERNESTO ROHRMOSER Y CALLE 86",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "54930001YTPQM4TVOD26",
+   "name": "BCT VALORES PUESTO DE BOLSA SOCIEDAD ANONIMA"
+  },
+  "BXBACRSJXXX": {
+   "address": "OFICINA ADVICE LEGAL STUDIO",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "5493007B0Q1C4X5XBN75",
+   "name": "Banco Davivienda (Costa Rica) S.A."
+  },
+  "CCIOCRSJXXX": {
+   "address": "Numero 55 De La Calle Central",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "25490061PVFNGN0YMO97",
+   "name": "BANCO BCT SOCIEDAD ANONIMA"
+  },
+  "ICELCRSJXXX": {
+   "address": "Distrito Mata Redonda",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "5493009VA6AFUB2Q0289",
+   "name": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD"
+  },
+  "ICVSCRSJXXX": {
+   "address": "SANTA ANA",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "254900HZ9BJINSMVX288",
+   "name": "INTERCLEAR CENTRAL DE VALORES, SOCIEDAD ANONIMA"
+  },
+  "JSSRCRS2XXX": {
+   "address": "SAN JOSE-SAN JOSE PASEO COLON, CALLE 38",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "9845007U1C2ADE63C480",
+   "name": "JPC SOLUTIONS SOCIEDAD DE RESPONSABILIDAD LIMITADA"
+  },
+  "NOSCCRSJXXX": {
+   "address": "Sabana Norte Avenida De Las Americas",
+   "city": "San Jose",
+   "country": "CR",
+   "lei": "2549000IQCP3EZPSVN26",
+   "name": "DAVIBANK (COSTA RICA) SOCIEDAD ANÓNIMA"
+  },
+  "PRMKCRSJXXX": {
+   "address": "TREJOS MONTEALEGRE CENTRO CORPORATIVO EL CEDRAL EDIFICIO N2",
+   "city": "SAN JOSE",
+   "country": "CR",
+   "lei": "549300A6YPOKDQA8QN81",
+   "name": "BANCO PROMERICA DE COSTA RICA SOCIEDAD ANONIMA"
+  }
+ },
+ "country": "CR",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

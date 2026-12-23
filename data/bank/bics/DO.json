@@ -1,0 +1,252 @@
+{
+ "bics": {
+  "ACNCDOS1XXX": {
+   "address": "TERCERA PLANTA, DEL EDIFICIO PLAZA CARIBE (CARIBE TOURS)",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "254900XD1JIOR6EQ8E33",
+   "name": "AGENTE DE CAMBIO LA NACIONAL, S.A."
+  },
+  "ACXADOS2XXX": {
+   "address": "AVE. ABRAHAM LINCOLN 609",
+   "city": "SANTO DOMINGO, D. N.",
+   "country": "DO",
+   "lei": "894500J6EUIQHT5TGZ79",
+   "name": "AGENTE DE CAMBIO EXTRANJERO, S. A."
+  },
+  "AHCMDOSDXXX": {
+   "address": "Av. Pedro Henriquez Urena No. 50",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "254900BWSY81YU3L6H12",
+   "name": "Banco Multiple Ademi, S.A."
+  },
+  "ALHFDOS2XXX": {
+   "address": "C/ ANGEL SEVERO CABRAL, NO. 7, 7 ENS",
+   "city": "LA JULIA",
+   "country": "DO",
+   "lei": "984500CE9BD415219S08",
+   "name": "ALPHA FINANZAS, S.A."
+  },
+  "BANSDOSDXXX": {
+   "address": "AV Abraham Lincoln No. 1021",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "254900OBC07RO6LTPR53",
+   "name": "Banesco Banco Multiple, S.A"
+  },
+  "BCBHDOSDXXX": {
+   "address": "Av. 27 De Febrero",
+   "city": "Santo Domingo De Guzman",
+   "country": "DO",
+   "lei": "549300SJ1N0QRN4COV34",
+   "name": "BANCO MULTIPLE BHD, S.A."
+  },
+  "BCCEDOSDXXX": {
+   "address": "AV. ABRAHAM LINCOLN NO. 414",
+   "city": "SANTO DOMINGO DISTRITO NACIONAL",
+   "country": "DO",
+   "lei": "98450092J6A7EFCZ0E06",
+   "name": "Banco Múltiple Lafise, S. A."
+  },
+  "BCRDDOSXXXX": {
+   "address": "Calle Pedro Henriquez Urena Esquina Leopoldo Navarro",
+   "city": "Santo Domingo de Guzman",
+   "country": "DO",
+   "lei": "549300DTVR57NON7XL66",
+   "name": "BANCO CENTRAL DE LA REPUBLICA DOMINICANA"
+  },
+  "BLDHDOSDXXX": {
+   "address": "Avenida Sarasota 20",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "95980052J1V2J06ST826",
+   "name": "BANCO MULTIPLE LOPEZ DE HARO SA"
+  },
+  "BPDODOSXXXX": {
+   "address": "Ave John F. Kennedy # 20",
+   "city": "Santo Domingo De Guzman",
+   "country": "DO",
+   "lei": "549300B0H4ME330W2K64",
+   "name": "BANCO POPULAR DOMINICANO S A BANCO MULTIPLE"
+  },
+  "BRRDDOSDXXX": {
+   "address": "Esquina Porfirio Herrera",
+   "city": "Oaxaca de Juárez",
+   "country": "DO",
+   "lei": "549300CKQT0JZ2EGNC56",
+   "name": "BANCO DE RESERVAS DE LA REPUBLICA DOMINICANA BANCO DE SERVICIOS MULTIPLES, S.A."
+  },
+  "BVPODOS1XXX": {
+   "address": "AV. ROBERTO PASTORIZA 420",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "2549006HFGS7YTXN2Z15",
+   "name": "BITACORA VALORES PUESTO DE BOLSA, S.A."
+  },
+  "CCPSDOS1XXX": {
+   "address": "CALLE FILOMENA DE COVA",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "9845001E9A2ABE06DA83",
+   "name": "CCI PUESTO DE BOLSA, S.A"
+  },
+  "CITIDOSDXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CITIDOT1XXX": {
+   "address": "AV. WINSTON CHURCHILL, 1099",
+   "city": "Santo Domingo de Guzmán",
+   "country": "DO",
+   "lei": "549300L770PQT649FP60",
+   "name": "CITINVERSIONES DE TITULOS Y VALORES, S.A. PUESTO DE BOLSA AFILIADO A LA BOLSA DE VALORES DE LA REPUBLICA DOMINICANA"
+  },
+  "COTDDOS2XXX": {
+   "address": "MAX HENRIQUEZ URENA NO. 6",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "2549006BBYDSFD7LMR61",
+   "name": "CONSORCIO DE TARJETAS DOMINICANAS, S.A."
+  },
+  "CSHADOS2XXX": {
+   "address": "Luis F. Thomen corner with Winston Churchill, 11th floor",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "549300UN5PB6KO59XK55",
+   "name": "CASHAM, S.A."
+  },
+  "CVDPDOSDXXX": {
+   "address": "Rafael Augusto Sanchez 86 3",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "959800BCG62RCSR5H360",
+   "name": "CEVALDOM, S. A."
+  },
+  "EXPLDOD1XXX": {
+   "address": "AV. TIRADENTES NO. 32, ESQUINA AV.",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "254900CMHU4WNJ9ACC51",
+   "name": "Excel Puesto de Bolsa, S.A."
+  },
+  "FJPODOS2XXX": {
+   "address": "CALLE 2DA., NO. 25",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "254900FWRKMZ8QBA5J33",
+   "name": "FONDO DE JUBILACIONES Y PENSIONES DEL PERSONAL DEL BANCO CENTRAL INC"
+  },
+  "FSCODOS1XXX": {
+   "address": "AV. PEDRO HENRIQUEZ UREÑA, NUM. 150",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "5493001UPYQ1VSHCU228",
+   "name": "ALPHA SOCIEDAD DE VALORES S.A PUESTO DE BOLSA"
+  },
+  "IPPBDOS1XXX": {
+   "address": "NOVENO PISO DEL CONDOMINIO CENTRO DE USOS MULTIPLES",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "254900DWBYHIR0ZGO992",
+   "name": "INVERSIONES POPULAR, S.A - PUESTO DE BOLSA"
+  },
+  "ISCZDOS1XXX": {
+   "address": "Piso 3",
+   "city": "Santo Domingo de Guzman",
+   "country": "DO",
+   "lei": "5493008H7M5V1B1QUL10",
+   "name": "Inversiones Santa Cruz, S.A."
+  },
+  "JBAPDOS1XXX": {
+   "address": "AVE.GUSTAVO MEJIA RICART,NO 102,ESQ.",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "549300KNWERW7QG9HM70",
+   "name": "JMMB PUESTO DE BOLSA, S.A"
+  },
+  "MIOVDOS2XXX": {
+   "address": "CALLE ÁNGEL SEVERO CABRAL NO. 7",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "9845007777E03DN45A12",
+   "name": "MIO MÓVIL"
+  },
+  "NOSCDOSDXXX": {
+   "address": "Av. 27 De Febrero",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "2549000L42F1L349F697",
+   "name": "Scotiabank República Dominicana, S.A. Banco Múltiple"
+  },
+  "PRHRDOSDXXX": {
+   "address": "AV. ROBERTO PASTORIZA NÚM.420",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "894500F1U0YFE8O42602",
+   "name": "BANCO MULTIPLE PROMERICA DE LA REPUBLICA DOMINICANA, S.A."
+  },
+  "PVPODOSDXXX": {
+   "address": "AVENIDA WINSTON CHURCHILL 1099",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "894500HAZ7C0TFKHVY08",
+   "name": "PRIMMA VALORES, S.A. - PUESTO DE BOLSA"
+  },
+  "QDDMDOSDXXX": {
+   "address": "Avenida 27 de Febrero #256",
+   "city": "Santo Domingo de Guzman",
+   "country": "DO",
+   "lei": "549300HTKXGML0SZVN92",
+   "name": "QIK BANCO DIGITAL DOMINICANO, S.A. -BANCO MULTIPLE"
+  },
+  "SCRZDOSDXXX": {
+   "address": "Ave. Lope de Vega",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "2549008SOJUNLZ5Z5D59",
+   "name": "Banco Multiple Santa Cruz, S.A."
+  },
+  "SEAUDOS2XXX": {
+   "address": "AVENIDA 27 DE FEBRERO NO. 256",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "254900ITYTOL9ONRSA96",
+   "name": "SERVICIOS DIGITALES POPULAR, S.A."
+  },
+  "STGODOSDXXX": {
+   "address": "Ave 27 de febrero 28",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "254900AWC4EKFU9OSL80",
+   "name": "BANCO MULTIPLE CARIBE INTERNACIONAL"
+  },
+  "TIVADOS1XXX": {
+   "address": "AV. ABRAHAM LINCOLN",
+   "city": "SANTO DOMINGO",
+   "country": "DO",
+   "lei": "8945006IYRLC4C0OZY04",
+   "name": "INTERVAL PUESTO DE BOLSA, S.A."
+  },
+  "UCPODOS1XXX": {
+   "address": "Calle Rafael Augusto Sanchez",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "254900SWFFXVRGD9WR61",
+   "name": "UC-United Capital Puesto de Bolsa, S.A."
+  },
+  "UNONDOSDXXX": {
+   "address": "Avenida Sarasota 20",
+   "city": "Santo Domingo",
+   "country": "DO",
+   "lei": "549300033WLDI1LSN475",
+   "name": "Banco Union De Ahorro Y Credito S.A."
+  }
+ },
+ "country": "DO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

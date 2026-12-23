@@ -1,0 +1,133 @@
+{
+ "bics": {
+  "ANZBMMMYXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "BIDVMMMYXXX": {
+   "address": "Tháp BIDV",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "254900FSO240QVE6NR86",
+   "name": "Ngân hàng thương mại cổ phần Đầu tư và Phát triển Việt Nam"
+  },
+  "BKCHMMMYXXX": {
+   "address": "14/F BANK OF CHINA TOWER, NO 1 GARDEN RD",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "KNPC1X7GHDZW8U2ZSF89",
+   "name": "BANK OF CHINA (HONG KONG) LIMITED"
+  },
+  "BKKBMMMYXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BOTKMMMYXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "CBMYMMMYXXX": {
+   "address": "No (55), Yarzathingaha Road",
+   "city": "Nay Pyi Taw",
+   "country": "MM",
+   "lei": "254900XXOWNQQB90Q164",
+   "name": "Central Bank of Myanmar"
+  },
+  "CPOBMMMYXXX": {
+   "address": "No. (46), Union Financial Center",
+   "city": "Yangon",
+   "country": "MM",
+   "lei": "254900WY1CZERTJGUB56",
+   "name": "CB Bank PCL"
+  },
+  "ESUNMMMYXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "ICBKMMMYXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "KODBMMMYXXX": {
+   "address": "서울특별시 영등포구 은행로 14 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300ML2LNRZUCS7149",
+   "name": "한국산업은행"
+  },
+  "MBBEMMMYXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "MHCBMMMYXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "OCBCMMMYXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "SBINMMMYXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SMBCMMMYXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "UABMMMMYXXX": {
+   "address": "Corner of Kyaing Tone Road and Mawlamyine Road, No (3), Bank Development Zone",
+   "city": "Nay Pyi Taw",
+   "country": "MM",
+   "lei": "254900VT8WEMF93LUA88",
+   "name": "UAB BANK LIMITED"
+  },
+  "UOVBMMMYXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UWCBMMMYXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  }
+ },
+ "country": "MM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

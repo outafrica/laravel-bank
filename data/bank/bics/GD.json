@@ -1,0 +1,14 @@
+{
+ "bics": {
+  "ACGDGDGDXXX": {
+   "address": "Grand Anse",
+   "city": "St George",
+   "country": "GD",
+   "lei": "549300PK6LFJ2F3E0519",
+   "name": "RBTT Bank Grenada Limited"
+  }
+ },
+ "country": "GD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

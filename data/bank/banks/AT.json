@@ -1,0 +1,1870 @@
+{
+ "banks": {
+  "00100": {
+   "bic": "NABAATWWXXX",
+   "city": "Wien",
+   "name": "Oesterreichische Nationalbank"
+  },
+  "10000": {
+   "bic": "OEKOATWWXXX",
+   "city": "Wien",
+   "name": "Oesterreichische Kontrollbank Aktiengesellschaft"
+  },
+  "12000": {
+   "bic": "BKAUATWWXXX",
+   "city": "Wien",
+   "name": "UniCredit Bank Austria AG"
+  },
+  "14000": {
+   "bic": "BAWAATWWXXX",
+   "city": "Wien",
+   "name": "BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft"
+  },
+  "15000": {
+   "bic": "OBKLAT2LXXX",
+   "city": "Linz",
+   "name": "Oberbank AG"
+  },
+  "16000": {
+   "bic": "BTVAAT22XXX",
+   "city": "Innsbruck",
+   "name": "BTV Vier Länder Bank AG"
+  },
+  "17000": {
+   "bic": "BFKKAT2KXXX",
+   "city": "Klagenfurt",
+   "name": "BKS Bank AG"
+  },
+  "18120": {
+   "bic": "PABXATW1XXX",
+   "city": "Wien",
+   "name": "A1 Bank AG"
+  },
+  "18130": {
+   "bic": "BWFBATW1XXX",
+   "city": "Wien",
+   "name": "Österreichische Ärzte- und Apothekerbank AG"
+  },
+  "18170": {
+   "city": "Wien",
+   "name": "KA Finanz AG i.A."
+  },
+  "18400": {
+   "bic": "BGENATWWXXX",
+   "city": "Wien",
+   "name": "Generali Bank AG"
+  },
+  "18600": {
+   "bic": "VKBLAT2LXXX",
+   "city": "Linz",
+   "name": "Volkskreditbank AG"
+  },
+  "19120": {
+   "bic": "SPBAATWWXXX",
+   "city": "Wien",
+   "name": "bank99 AG"
+  },
+  "19140": {
+   "bic": "GUTBATWWXXX",
+   "city": "Wien",
+   "name": "Bank Gutmann Aktiengesellschaft"
+  },
+  "19150": {
+   "bic": "KTBKATWWXXX",
+   "city": "Wien",
+   "name": "Kathrein Privatbank Aktiengesellschaft"
+  },
+  "19170": {
+   "bic": "PABAAT2LXXX",
+   "city": "Linz",
+   "name": "PARTNER BANK AKTIENGESELLSCHAFT"
+  },
+  "19190": {
+   "bic": "BSSWATWWXXX",
+   "city": "Wien",
+   "name": "Schelhammer Capital Bank AG"
+  },
+  "19200": {
+   "bic": "SCHOATWWXXX",
+   "city": "Wien",
+   "name": "Schoellerbank Aktiengesellschaft"
+  },
+  "19220": {
+   "bic": "WISMATWWXXX",
+   "city": "Wien",
+   "name": "Bank Winter & Co. AG"
+  },
+  "19380": {
+   "bic": "DENEATW1XXX",
+   "city": "Wien",
+   "name": "Bankhaus Denzel Aktiengesellschaft"
+  },
+  "19390": {
+   "bic": "BMASAT21XXX",
+   "city": "Salzburg",
+   "name": "BMW Austria Bank GmbH"
+  },
+  "19440": {
+   "bic": "WIPBATWWXXX",
+   "city": "Wien",
+   "name": "Wiener Privatbank SE"
+  },
+  "19530": {
+   "bic": "SPAEAT2SXXX",
+   "city": "Salzburg",
+   "name": "Bankhaus Carl Spängler & Co. Aktiengesellschaft"
+  },
+  "19650": {
+   "bic": "ESBKATWWXXX",
+   "city": "Wien",
+   "name": "DenizBank AG"
+  },
+  "19660": {
+   "bic": "INVOATWWXXX",
+   "city": "Wien",
+   "name": "Kommunalkredit Austria AG"
+  },
+  "19690": {
+   "bic": "TVBAATWWXXX",
+   "city": "Wien",
+   "name": "VakifBank International AG"
+  },
+  "19810": {
+   "bic": "SANTATWWXXX",
+   "city": "Wien",
+   "name": "Santander Consumer Bank GmbH"
+  },
+  "19825": {
+   "bic": "WUSNATWWXXX",
+   "city": "Wien",
+   "name": "Wüstenrot Bank AG"
+  },
+  "19880": {
+   "bic": "WUIBATWWXXX",
+   "city": "Wien",
+   "name": "Western Union International Bank GmbH"
+  },
+  "19888": {
+   "bic": "ICBKATWWXXX",
+   "city": "Wien",
+   "name": "ICBC Austria Bank GmbH"
+  },
+  "19930": {
+   "bic": "CENBATWWXXX",
+   "city": "Wien",
+   "name": "Raiffeisen Digital Bank AG"
+  },
+  "19950": {
+   "bic": "WUBUAT2SXXX",
+   "city": "Salzburg",
+   "name": "Bausparkasse Wüstenrot Aktiengesellschaft"
+  },
+  "19970": {
+   "bic": "BRASATWWXXX",
+   "city": "Wien",
+   "name": "Banco do Brasil Aktiengesellschaft"
+  },
+  "20100": {
+   "bic": "GIBAATWGXXX",
+   "city": "Wien",
+   "name": "Erste Group Bank AG"
+  },
+  "20111": {
+   "bic": "GIBAATWWXXX",
+   "city": "Wien",
+   "name": "Erste Bank der oesterreichischen Sparkassen AG"
+  },
+  "20112": {
+   "bic": "GIBAAT21XXX",
+   "city": "Wien",
+   "name": "Die Zweite Wiener Vereins-Sparcasse"
+  },
+  "20202": {
+   "bic": "SPAMAT21XXX",
+   "city": "Amstetten (NÖ)",
+   "name": "Sparkasse Amstetten Scheibbs AG"
+  },
+  "20205": {
+   "bic": "SPBDAT21XXX",
+   "city": "Baden bei Wien",
+   "name": "Sparkasse Baden"
+  },
+  "20216": {
+   "bic": "SPHBAT21XXX",
+   "city": "Hainburg an der Donau",
+   "name": "Sparkasse Hainburg-Bruck-Neusiedl Aktiengesellschaft"
+  },
+  "20218": {
+   "bic": "SPHAAT21XXX",
+   "city": "Haugsdorf",
+   "name": "Sparkasse Haugsdorf AG"
+  },
+  "20219": {
+   "bic": "SPHEAT21XXX",
+   "city": "Herzogenburg",
+   "name": "Sparkasse Herzogenburg-Neulengbach Bank Aktiengesellschaft"
+  },
+  "20221": {
+   "bic": "SPHNAT21XXX",
+   "city": "Horn",
+   "name": "Sparkasse Horn-Ravelsbach-Kirchberg Aktiengesellschaft"
+  },
+  "20227": {
+   "bic": "SSKOAT21XXX",
+   "city": "Korneuburg",
+   "name": "Sparkasse Korneuburg AG"
+  },
+  "20228": {
+   "bic": "SPKDAT21XXX",
+   "city": "Krems an der Donau",
+   "name": "KREMSER BANK UND SPARKASSEN AKTIENGESELLSCHAFT"
+  },
+  "20230": {
+   "bic": "SPLSAT21XXX",
+   "city": "Langenlois",
+   "name": "Sparkasse Langenlois"
+  },
+  "20241": {
+   "bic": "SPNGAT21XXX",
+   "city": "Neunkirchen/ NÖ",
+   "name": "Sparkasse Neunkirchen"
+  },
+  "20246": {
+   "bic": "SPPDAT21XXX",
+   "city": "Poysdorf",
+   "name": "Sparkasse Poysdorf AG"
+  },
+  "20256": {
+   "bic": "SPSPAT21XXX",
+   "city": "St.Pölten",
+   "name": "SPARKASSE NIEDERÖSTERREICH MITTE WEST AKTIENGESELLSCHAFT"
+  },
+  "20267": {
+   "bic": "WINSATWNXXX",
+   "city": "Wiener Neustadt",
+   "name": "Wiener Neustädter Sparkasse"
+  },
+  "20272": {
+   "bic": "SPZWAT21XXX",
+   "city": "Zwettl",
+   "name": "Waldviertler Sparkasse Bank AG"
+  },
+  "20306": {
+   "bic": "SPFRAT21XXX",
+   "city": "Frankenmarkt",
+   "name": "SPARKASSE FRANKENMARKT AKTIENGESELLSCHAFT"
+  },
+  "20314": {
+   "bic": "SKBIAT21XXX",
+   "city": "Bad Ischl",
+   "name": "Sparkasse Salzkammergut AG"
+  },
+  "20317": {
+   "bic": "SPLAAT21XXX",
+   "city": "Lambach",
+   "name": "Sparkasse Lambach Bank Aktiengesellschaft"
+  },
+  "20320": {
+   "bic": "ASPKAT2LXXX",
+   "city": "Linz",
+   "name": "Sparkasse Oberösterreich Bank AG"
+  },
+  "20326": {
+   "bic": "SPNKAT21XXX",
+   "city": "Neuhofen an der Krems",
+   "name": "Sparkasse Neuhofen Bank Aktiengesellschaft"
+  },
+  "20330": {
+   "bic": "SPPBAT21XXX",
+   "city": "Eferding",
+   "name": "Sparkasse Eferding-Peuerbach-Waizenkirchen"
+  },
+  "20331": {
+   "bic": "SPPRAT21XXX",
+   "city": "Pregarten",
+   "name": "Sparkasse Pregarten - Unterweißenbach AG"
+  },
+  "20333": {
+   "bic": "SPRHAT21XXX",
+   "city": "Ried im Innkreis",
+   "name": "Sparkasse Ried im Innkreis-Haag am Hausruck"
+  },
+  "20334": {
+   "bic": "SMWRAT21XXX",
+   "city": "Rohrbach-Berg",
+   "name": "Sparkasse Mühlviertel-West Bank Aktiengesellschaft"
+  },
+  "20402": {
+   "bic": "SPMIAT21XXX",
+   "city": "Mittersill",
+   "name": "Sparkasse Mittersill Bank AG"
+  },
+  "20502": {
+   "bic": "SPIMAT21XXX",
+   "city": "Imst",
+   "name": "Sparkasse Imst AG"
+  },
+  "20503": {
+   "bic": "SPIHAT22XXX",
+   "city": "Innsbruck",
+   "name": "Tiroler Sparkasse Bankaktiengesellschaft Innsbruck"
+  },
+  "20505": {
+   "bic": "SPKIAT2KXXX",
+   "city": "Kitzbühel",
+   "name": "Sparkasse der Stadt Kitzbühel"
+  },
+  "20506": {
+   "bic": "SPKUAT22XXX",
+   "city": "Kufstein",
+   "name": "Sparkasse Kufstein Tiroler Sparkasse von 1877"
+  },
+  "20507": {
+   "bic": "LISPAT21XXX",
+   "city": "Lienz",
+   "name": "Lienzer Sparkasse AG"
+  },
+  "20508": {
+   "bic": "SPRTAT21XXX",
+   "city": "Rattenberg",
+   "name": "Sparkasse Rattenberg Bank AG"
+  },
+  "20509": {
+   "bic": "SPREAT21XXX",
+   "city": "Reutte",
+   "name": "Sparkasse Reutte AG"
+  },
+  "20510": {
+   "bic": "SPSCAT22XXX",
+   "city": "Schwaz",
+   "name": "Sparkasse Schwaz AG"
+  },
+  "20601": {
+   "bic": "SPBRAT2BXXX",
+   "city": "Bregenz",
+   "name": "Sparkasse Bregenz Bank Aktiengesellschaft"
+  },
+  "20602": {
+   "bic": "DOSPAT2DXXX",
+   "city": "Dornbirn",
+   "name": "Dornbirner Sparkasse Bank AG"
+  },
+  "20603": {
+   "bic": "SPEGAT21XXX",
+   "city": "Egg (Vbg.)",
+   "name": "Sparkasse der Gemeinde Egg"
+  },
+  "20604": {
+   "bic": "SPFKAT2BXXX",
+   "city": "Feldkirch",
+   "name": "Sparkasse der Stadt Feldkirch"
+  },
+  "20607": {
+   "bic": "SSBLAT21XXX",
+   "city": "Bludenz",
+   "name": "Sparkasse Bludenz Bank AG"
+  },
+  "20702": {
+   "bic": "SPFNAT21XXX",
+   "city": "Feldkirchen (Ktn.)",
+   "name": "Sparkasse Feldkirchen/Kärnten"
+  },
+  "20706": {
+   "bic": "KSPKAT2KXXX",
+   "city": "Klagenfurt",
+   "name": "Kärntner Sparkasse Aktiengesellschaft"
+  },
+  "20815": {
+   "bic": "STSPAT2GXXX",
+   "city": "Graz",
+   "name": "Steiermärkische Bank und Sparkassen Aktiengesellschaft"
+  },
+  "20828": {
+   "bic": "SPMZAT21XXX",
+   "city": "Mürzzuschlag",
+   "name": "Sparkasse Mürzzuschlag Aktiengesellschaft"
+  },
+  "20833": {
+   "bic": "SPPLAT21XXX",
+   "city": "Pöllau",
+   "name": "Sparkasse Pöllau AG"
+  },
+  "20839": {
+   "bic": "SPVOAT21XXX",
+   "city": "Voitsberg",
+   "name": "Sparkasse Voitsberg-Köflach Bankaktiengesellschaft"
+  },
+  "24012": {
+   "bic": "BAOSATWWXXX",
+   "city": "Wien",
+   "name": "Bausparkasse der österreichischen Sparkassen Aktiengesellschaft"
+  },
+  "31000": {
+   "bic": "RZBAATWWXXX",
+   "city": "Wien",
+   "name": "Raiffeisen Bank International AG"
+  },
+  "31303": {
+   "bic": "RBSKATW1XXX",
+   "city": "Wien",
+   "name": "Raiffeisen Bausparkasse Gesellschaft m.b.H."
+  },
+  "31500": {
+   "bic": "NTBAATWWXXX",
+   "city": "Wien",
+   "name": "NOTARTREUHANDBANK AG"
+  },
+  "32000": {
+   "bic": "RLNWATWWXXX",
+   "city": "Wien",
+   "name": "RAIFFEISENLANDESBANK NIEDERÖSTERREICH-WIEN AG"
+  },
+  "32002": {
+   "bic": "RLNWATW1002",
+   "city": "Absdorf",
+   "name": "Raiffeisenbank Wagram-Schmidatal eGen"
+  },
+  "32025": {
+   "bic": "RLNWATWWAMS",
+   "city": "Amstetten",
+   "name": "Raiffeisenbank Region Amstetten eGen"
+  },
+  "32045": {
+   "bic": "RLNWATWWBAD",
+   "city": "Baden bei Wien",
+   "name": "Raiffeisenbank Region Baden eGen"
+  },
+  "32059": {
+   "bic": "RLNWATW1059",
+   "city": "Blindenmarkt",
+   "name": "Raiffeisenkasse Blindenmarkt eGen"
+  },
+  "32073": {
+   "bic": "RLNWATWWBRL",
+   "city": "Bruck an der Leitha",
+   "name": "Raiffeisenbank Bruck-Carnuntum eGen"
+  },
+  "32092": {
+   "bic": "RLNWATWWGAE",
+   "city": "Gänserndorf",
+   "name": "Raiffeisen-Regionalbank Gänserndorf eGen"
+  },
+  "32123": {
+   "bic": "RLNWATWW123",
+   "city": "Eggenburg",
+   "name": "Raiffeisenbank Eggenburg eGen"
+  },
+  "32195": {
+   "bic": "RLNWATWWASP",
+   "city": "Aspang",
+   "name": "Raiffeisenbank Region Wiener Alpen eGen"
+  },
+  "32250": {
+   "bic": "RLNWATWWGTD",
+   "city": "Mödling",
+   "name": "Raiffeisen Regionalbank Mödling eGen"
+  },
+  "32275": {
+   "bic": "RLNWATW1275",
+   "city": "Hadres",
+   "name": "Raiffeisenbank Seefeld-Hadres eGen"
+  },
+  "32278": {
+   "bic": "RLNWATWW278",
+   "city": "Haidershofen",
+   "name": "Raiffeisenkasse Haidershofen eGen"
+  },
+  "32286": {
+   "bic": "RLNWATW1286",
+   "city": "Heiligeneich",
+   "name": "Raiffeisenkasse Heiligeneich eGen"
+  },
+  "32395": {
+   "bic": "RLNWATWWKOR",
+   "city": "Korneuburg",
+   "name": "Raiffeisenbank Korneuburg-Kreuzenstein eGen"
+  },
+  "32397": {
+   "bic": "RLNWATWWKRE",
+   "city": "Krems an der Donau",
+   "name": "Raiffeisenbank Krems eGen"
+  },
+  "32413": {
+   "bic": "RLNWATWWLAA",
+   "city": "Laa a.d. Thaya",
+   "name": "Raiffeisenbank Laa - Ernstbrunn eGen"
+  },
+  "32415": {
+   "bic": "RLNWATWWOWS",
+   "city": "Schrems",
+   "name": "Raiffeisenbank Oberes Waldviertel eGen"
+  },
+  "32426": {
+   "bic": "RLNWATWW426",
+   "city": "Langenlois",
+   "name": "Raiffeisenbank Langenlois eGen"
+  },
+  "32447": {
+   "bic": "RLNWATWWLFD",
+   "city": "Lilienfeld",
+   "name": "Raiffeisenbank Traisen-Gölsental eGen"
+  },
+  "32477": {
+   "bic": "RLNWATW1477",
+   "city": "Loosdorf/ Bez. Melk",
+   "name": "Raiffeisenbank Region Schallaburg eGen"
+  },
+  "32501": {
+   "bic": "RLNWATWWMIB",
+   "city": "Mistelbach",
+   "name": "Raiffeisenbank im Weinviertel eGen"
+  },
+  "32551": {
+   "bic": "RLNWATWWNSD",
+   "city": "Neusiedl an der Zaya",
+   "name": "Raiffeisenkasse Neusiedl a.d.Zaya eGen"
+  },
+  "32585": {
+   "bic": "RLNWATWWOBG",
+   "city": "St. Pölten",
+   "name": "Raiffeisenbank Region St. Pölten eGen"
+  },
+  "32589": {
+   "bic": "RLNWATW1589",
+   "city": "Groß Gerungs",
+   "name": "Raiffeisenbank Gross Gerungs eGen"
+  },
+  "32614": {
+   "bic": "RLNWATWWODO",
+   "city": "Orth/Donau",
+   "name": "Raiffeisenkasse Orth a.d. Donau eGen"
+  },
+  "32667": {
+   "bic": "RLNWATWWPRB",
+   "city": "Pressbaum",
+   "name": "Raiffeisenbank Wienerwald eGen"
+  },
+  "32715": {
+   "bic": "RLNWATW1715",
+   "city": "Retz",
+   "name": "Raiffeisenkasse Retz-Pulkautal eGen"
+  },
+  "32823": {
+   "bic": "RLNWATWW823",
+   "city": "Schwechat",
+   "name": "Raiffeisenbank Region Schwechat eGen"
+  },
+  "32842": {
+   "bic": "RLNWATWWSTO",
+   "city": "Hollabrunn",
+   "name": "Raiffeisenbank Stockerau-Hollabrunn eGen"
+  },
+  "32880": {
+   "bic": "RLNWATW1880",
+   "city": "Tulln",
+   "name": "Raiffeisenbank Tulln-Klosterneuburg eGen"
+  },
+  "32901": {
+   "bic": "RLNWATW1901",
+   "city": "Vitis",
+   "name": "Raiffeisenbank Vitis eGen"
+  },
+  "32904": {
+   "bic": "RLNWATWWWTH",
+   "city": "Waidhofen an der Thaya",
+   "name": "Raiffeisenbank im Thayatal eGen"
+  },
+  "32906": {
+   "bic": "RLNWATWWWHY",
+   "city": "Waidhofen an der Ybbs",
+   "name": "Raiffeisenbank Ybbstal eGen"
+  },
+  "32937": {
+   "bic": "RLNWATWWWRN",
+   "city": "Wiener Neustadt",
+   "name": "Raiffeisenbank Wr. Neustadt-Schneebergland eGen"
+  },
+  "32939": {
+   "bic": "RLNWATWW939",
+   "city": "Wieselburg",
+   "name": "Raiffeisenbank Mittleres Mostviertel eGen"
+  },
+  "32951": {
+   "bic": "RLNWATWWWDF",
+   "city": "Wolkersdorf",
+   "name": "Raiffeisenbank Wolkersdorf - Auersthal eGen"
+  },
+  "32985": {
+   "bic": "RLNWATWWZDF",
+   "city": "Zistersdorf",
+   "name": "Raiffeisenbank Weinviertel Nordost eGen"
+  },
+  "32990": {
+   "bic": "RLNWATWWZWE",
+   "city": "Zwettl",
+   "name": "Raiffeisenbank Region Waldviertel Mitte eGen"
+  },
+  "33000": {
+   "bic": "RLBBAT2EXXX",
+   "city": "Eisenstadt",
+   "name": "Raiffeisenlandesbank Burgenland und Revisionsverband eGen"
+  },
+  "33012": {
+   "bic": "RLBBAT2E012",
+   "city": "Donnerskirchen",
+   "name": "Raiffeisenbank Neusiedlersee-Hügelland eGen"
+  },
+  "33014": {
+   "bic": "RLBBAT2E014",
+   "city": "Draßmarkt",
+   "name": "Raiffeisenbank Draßmarkt-Kobersdorf-St. Martin eGen"
+  },
+  "33027": {
+   "bic": "RLBBAT2E027",
+   "city": "Güssing",
+   "name": "Raiffeisen Regionalbank Güssing-Jennersdorf eGen"
+  },
+  "33038": {
+   "bic": "RLBBAT2E038",
+   "city": "Nickelsdorf an der Leitha",
+   "name": "Raiffeisen Bezirksbank Neusiedl Ost eGen"
+  },
+  "33065": {
+   "bic": "RLBBAT2E065",
+   "city": "Oberpullendorf",
+   "name": "Raiffeisenbank Burgenland Mitte eGen"
+  },
+  "33072": {
+   "bic": "RLBBAT2E072",
+   "city": "Parndorf",
+   "name": "Raiffeisenbank Region Parndorf - Weiden am See eGen"
+  },
+  "33078": {
+   "bic": "RLBBAT2E078",
+   "city": "Purbach am Neusiedlersee",
+   "name": "Raiffeisenbank Purbach eGen"
+  },
+  "33116": {
+   "bic": "RLBBAT2E116",
+   "city": "Frauenkirchen",
+   "name": "Raiffeisenbank Frauenkirchen-Mönchhof-Podersdorf am See eGen"
+  },
+  "33125": {
+   "bic": "RLBBAT2E125",
+   "city": "Oberwart",
+   "name": "Raiffeisenbezirksbank Oberwart eGen"
+  },
+  "34000": {
+   "bic": "RZOOAT2LXXX",
+   "city": "Linz",
+   "name": "Raiffeisenlandesbank Oberösterreich Aktiengesellschaft"
+  },
+  "34016": {
+   "bic": "RZOOAT2L016",
+   "city": "Aspach im Innkreis",
+   "name": "Raiffeisenbank Aspach-Wildenau eGen"
+  },
+  "34030": {
+   "bic": "RZOOAT2L030",
+   "city": "Altheim",
+   "name": "Raiffeisenbank Region Altheim eGen"
+  },
+  "34060": {
+   "bic": "RZOOAT2L060",
+   "city": "Braunau am Inn",
+   "name": "Raiffeisenbank Region Braunau eGen"
+  },
+  "34068": {
+   "bic": "RZOOAT2L068",
+   "city": "Grein",
+   "name": "Raiffeisenbank Grein eGen"
+  },
+  "34075": {
+   "bic": "RZOOAT2L075",
+   "city": "Sarleinsbach",
+   "name": "Raiffeisenbank Donau-Ameisberg eGen"
+  },
+  "34080": {
+   "bic": "RZOOAT2L080",
+   "city": "Ternberg",
+   "name": "Raiffeisenbank Ennstal eGen"
+  },
+  "34081": {
+   "bic": "RZOOAT2L081",
+   "city": "Eberschwang",
+   "name": "Raiffeisenbank Eberschwang-Pramet eGen"
+  },
+  "34083": {
+   "bic": "RZOOAT2L083",
+   "city": "Lambach",
+   "name": "Raiffeisenbank Region Traun-Alm eGen"
+  },
+  "34100": {
+   "bic": "RZOOAT2L100",
+   "city": "Feldkirchen an der Donau",
+   "name": "Raiffeisenbank Feldkirchen-Goldwörth eGen"
+  },
+  "34110": {
+   "bic": "RZOOAT2L110",
+   "city": "Freistadt (OÖ)",
+   "name": "Raiffeisenbank Region Freistadt eGen"
+  },
+  "34111": {
+   "bic": "RZOOAT2L111",
+   "city": "Gallneukirchen",
+   "name": "Raiffeisenbank Region Gallneukirchen eGen"
+  },
+  "34113": {
+   "bic": "RZOOAT2L113",
+   "city": "Gampern",
+   "name": "Raiffeisenbank Gampern eGen"
+  },
+  "34114": {
+   "bic": "RZOOAT2L114",
+   "city": "Steyr",
+   "name": "Raiffeisenbank Steyr eGen"
+  },
+  "34118": {
+   "bic": "RZOOAT2L118",
+   "city": "Geretsberg",
+   "name": "Raiffeisenbank Geretsberg eGen"
+  },
+  "34127": {
+   "bic": "RZOOAT2L127",
+   "city": "Grünau im Almtal",
+   "name": "Raiffeisenbank Almtal eGen"
+  },
+  "34135": {
+   "bic": "RZOOAT2L135",
+   "city": "Gramastetten",
+   "name": "Raiffeisenbank Gramastetten Rodltal eGen"
+  },
+  "34155": {
+   "bic": "RZOOAT2L155",
+   "city": "Handenberg",
+   "name": "Raiffeisenbank Handenberg - St. Georgen a. F. eGen"
+  },
+  "34180": {
+   "bic": "RZOOAT2L180",
+   "city": "Eferding",
+   "name": "Raiffeisenbank Region Eferding eGen"
+  },
+  "34200": {
+   "bic": "RZOOAT2L200",
+   "city": "Ort im Innkreis",
+   "name": "Raiffeisenbank Innkreis Mitte eGen"
+  },
+  "34214": {
+   "bic": "RZOOAT2L214",
+   "city": "Neuhofen an der Krems",
+   "name": "Raiffeisenbank Kematen-Neuhofen eGen"
+  },
+  "34226": {
+   "bic": "RZOOAT2L226",
+   "city": "Linz",
+   "name": "Raiffeisenbank Kleinmünchen/Linz eGen"
+  },
+  "34231": {
+   "bic": "RZOOAT2L231",
+   "city": "Kollerschlag",
+   "name": "Raiffeisenbank Kollerschlag eGen"
+  },
+  "34250": {
+   "bic": "RZOOAT2L250",
+   "city": "Haag am Hausruck",
+   "name": "Raiffeisenbank Region Hausruck eGen"
+  },
+  "34276": {
+   "bic": "RZOOAT2L276",
+   "city": "Leonding",
+   "name": "Raiffeisenbank Linz-Land West eGen"
+  },
+  "34277": {
+   "bic": "RZOOAT2L277",
+   "city": "Bad Leonfelden",
+   "name": "Raiffeisenbank Region Bad Leonfelden eGen"
+  },
+  "34290": {
+   "bic": "RZOOAT2L290",
+   "city": "Lochen am See",
+   "name": "Raiffeisenbank Lochen am See eGen"
+  },
+  "34300": {
+   "bic": "RZOOAT2L300",
+   "city": "St. Martin im Mühlkreis",
+   "name": "Raiffeisenbank Region Neufelden eGen"
+  },
+  "34303": {
+   "bic": "RZOOAT2L303",
+   "city": "Schalchen",
+   "name": "Raiffeisenbank Mattigtal eGen"
+  },
+  "34312": {
+   "bic": "RZOOAT2L312",
+   "city": "Maria Schmolln",
+   "name": "Raiffeisenbank Maria Schmolln-St. Johann eGen"
+  },
+  "34322": {
+   "bic": "RZOOAT2L322",
+   "city": "Mondsee",
+   "name": "Raiffeisenbank Mondseeland eGen"
+  },
+  "34330": {
+   "bic": "RZOOAT2L330",
+   "city": "Königswiesen",
+   "name": "Raiffeisenbank Mühlviertler Alm eGen"
+  },
+  "34363": {
+   "bic": "RZOOAT2L363",
+   "city": "Nussdorf am Attersee",
+   "name": "Raiffeisenbank Attersee-Süd eGen"
+  },
+  "34370": {
+   "bic": "RZOOAT2L370",
+   "city": "Eggelsberg",
+   "name": "Raiffeisenbank Oberes Innviertel eGen"
+  },
+  "34380": {
+   "bic": "RZOOAT2L380",
+   "city": "Kirchdorf an der Krems",
+   "name": "Raiffeisenbank Region Kirchdorf eGen"
+  },
+  "34390": {
+   "bic": "RZOOAT2L390",
+   "city": "Ohlsdorf",
+   "name": "Raiffeisenbank Ohlsdorf eGen"
+  },
+  "34410": {
+   "bic": "RZOOAT2L410",
+   "city": "Rohrbach-Berg(OÖ)",
+   "name": "Raiffeisenbank Region Rohrbach eGen"
+  },
+  "34434": {
+   "bic": "RZOOAT2L434",
+   "city": "Pöndorf",
+   "name": "Raiffeisenbank Pöndorf - Frankenmarkt eGen"
+  },
+  "34437": {
+   "bic": "RZOOAT2L437",
+   "city": "Prambachkirchen",
+   "name": "Raiffeisenbank Prambachkirchen eGen"
+  },
+  "34442": {
+   "bic": "RZOOAT2L442",
+   "city": "Peuerbach",
+   "name": "Raiffeisenbank Region Peuerbach eGen"
+  },
+  "34450": {
+   "bic": "RZOOAT2L450",
+   "city": "Ried im Innkreis",
+   "name": "Raiffeisenbank Region Ried i.I. eGen"
+  },
+  "34455": {
+   "bic": "RZOOAT2L455",
+   "city": "Schärding",
+   "name": "Raiffeisenbank Region Schärding eGen"
+  },
+  "34460": {
+   "bic": "RZOOAT2L460",
+   "city": "Wartberg ob der Aist",
+   "name": "Raiffeisenbank Aist eGen"
+  },
+  "34491": {
+   "bic": "RZOOAT2L491",
+   "city": "Windischgarsten",
+   "name": "Raiffeisenbank Pyhrn-Priel eGen"
+  },
+  "34510": {
+   "bic": "RZOOAT2L510",
+   "city": "Gmunden",
+   "name": "Raiffeisenbank Salzkammergut eGen"
+  },
+  "34522": {
+   "bic": "RZOOAT2L522",
+   "city": "St. Florian am Inn",
+   "name": "Raiffeisenbank St.Florian am Inn eGen"
+  },
+  "34523": {
+   "bic": "RZOOAT2L523",
+   "city": "St. Georgen im Attergau",
+   "name": "Raiffeisenbank Attergau eGen"
+  },
+  "34530": {
+   "bic": "RZOOAT2L530",
+   "city": "St. Marien bei Neuhofen",
+   "name": "Raiffeisenbank St. Marien eGen"
+  },
+  "34540": {
+   "bic": "RZOOAT2L540",
+   "city": "St. Roman bei Schärding",
+   "name": "Raiffeisenbank St. Roman eGen"
+  },
+  "34545": {
+   "bic": "RZOOAT2L545",
+   "city": "Bad Ischl",
+   "name": "Raiffeisenbank Inneres Salzkammergut eGen"
+  },
+  "34560": {
+   "bic": "RZOOAT2L560",
+   "city": "Sierning",
+   "name": "Raiffeisenbank Region Sierning-Enns eGen"
+  },
+  "34608": {
+   "bic": "RZOOAT2L608",
+   "city": "Seewalchen am Attersee",
+   "name": "Raiffeisenbank Attersee-Nord eGen"
+  },
+  "34630": {
+   "bic": "RZOOAT2L630",
+   "city": "Schwanenstadt",
+   "name": "Raiffeisenbank Region Schwanenstadt eGen"
+  },
+  "34633": {
+   "bic": "RZOOAT2L633",
+   "city": "Grünburg",
+   "name": "Raiffeisenbank Steinbach-Grünburg eGen"
+  },
+  "34669": {
+   "bic": "RZOOAT2L669",
+   "city": "Timelkam",
+   "name": "Raiffeisenbank Timelkam-Lenzing-Puchkirchen eGen"
+  },
+  "34680": {
+   "bic": "RZOOAT2L680",
+   "city": "Wels",
+   "name": "Raiffeisenbank Wels eGen"
+  },
+  "34710": {
+   "bic": "RZOOAT2L710",
+   "city": "Vöcklabruck",
+   "name": "Raiffeisenbank Region Vöcklabruck eGen"
+  },
+  "34732": {
+   "bic": "RZOOAT2L732",
+   "city": "Walding",
+   "name": "Raiffeisenbank Walding-Ottensheim eGen"
+  },
+  "34736": {
+   "bic": "RZOOAT2L736",
+   "city": "Grieskirchen",
+   "name": "Raiffeisenbank Region Grieskirchen eGen"
+  },
+  "34738": {
+   "bic": "RZOOAT2L738",
+   "city": "Wartberg an der Krems",
+   "name": "Raiffeisenbank Wartberg an der Krems eGen"
+  },
+  "34741": {
+   "bic": "RZOOAT2L741",
+   "city": "Weißkirchen an der Traun",
+   "name": "Raiffeisenbank Weißkirchen a.d. Traun eGen"
+  },
+  "34747": {
+   "bic": "RZOOAT2L747",
+   "city": "Weyer (OÖ)",
+   "name": "Raiffeisenbank Weyer eGen"
+  },
+  "34770": {
+   "bic": "RZOOAT2L770",
+   "city": "Thalheim bei Wels",
+   "name": "Raiffeisenbank Wels Süd eGen"
+  },
+  "34777": {
+   "bic": "RZOOAT2L777",
+   "city": "Perg",
+   "name": "Raiffeisenbank Perg eGen"
+  },
+  "35000": {
+   "bic": "RVSAAT2SXXX",
+   "city": "Salzburg",
+   "name": "Raiffeisenverband Salzburg eGen"
+  },
+  "35001": {
+   "bic": "RVSAAT2S001",
+   "city": "Abtenau",
+   "name": "Raiffeisenbank Lammertal eGen"
+  },
+  "35004": {
+   "bic": "RVSAAT2S004",
+   "city": "Altenmarkt im Pongau",
+   "name": "Raiffeisenbank Altenmarkt-Flachau-Eben eGen"
+  },
+  "35007": {
+   "bic": "RVSAAT2S007",
+   "city": "Anthering",
+   "name": "Raiffeisenbank Anthering - Elixhausen eGen"
+  },
+  "35012": {
+   "bic": "RVSAAT2S012",
+   "city": "Kaprun",
+   "name": "Raiffeisenbank Hohe Tauern eGen"
+  },
+  "35015": {
+   "bic": "RVSAAT2S015",
+   "city": "Eugendorf",
+   "name": "Raiffeisenbank Flachgau Mitte eGen"
+  },
+  "35016": {
+   "bic": "RVSAAT2S016",
+   "city": "Faistenau",
+   "name": "Raiffeisenbank Faistenau-Hintersee eGen"
+  },
+  "35017": {
+   "bic": "RVSAAT2S017",
+   "city": "Golling an der Salzach",
+   "name": "Raiffeisenbank Golling-Scheffau-Kellau eGen"
+  },
+  "35018": {
+   "bic": "RVSAAT2S018",
+   "city": "Grödig",
+   "name": "Raiffeisenbank Untersberg eGen"
+  },
+  "35019": {
+   "bic": "RVSAAT2S019",
+   "city": "Großarl",
+   "name": "Raiffeisenbank Großarl-Hüttschlag eGen"
+  },
+  "35020": {
+   "bic": "RVSAAT2S020",
+   "city": "Großgmain",
+   "name": "Raiffeisenbank Großgmain eGen"
+  },
+  "35021": {
+   "bic": "RVSAAT2S021",
+   "city": "Neumarkt am Wallersee",
+   "name": "Raiffeisenbank Wallersee eGen"
+  },
+  "35022": {
+   "bic": "RVSAAT2S022",
+   "city": "Hallein",
+   "name": "Raiffeisenbank Hallein-Oberalm eGen"
+  },
+  "35026": {
+   "bic": "RVSAAT2S026",
+   "city": "Bad Hofgastein",
+   "name": "Raiffeisenbank Gastein eGen"
+  },
+  "35027": {
+   "bic": "RVSAAT2S027",
+   "city": "Hüttau",
+   "name": "Raiffeisenbank Hüttau-St. Martin eGen"
+  },
+  "35029": {
+   "bic": "RVSAAT2S029",
+   "city": "Kuchl",
+   "name": "Raiffeisenbank Kuchl-St. Koloman eGen"
+  },
+  "35030": {
+   "bic": "RVSAAT2S030",
+   "city": "Lamprechtshausen",
+   "name": "Raiffeisenbank Flachgau Nord eGen"
+  },
+  "35034": {
+   "bic": "RVSAAT2S034",
+   "city": "Salzburg",
+   "name": "Raiffeisenbank Salzburg Liefering-Maxglan-Siezenheim eGen"
+  },
+  "35039": {
+   "bic": "RVSAAT2S039",
+   "city": "Mittersill",
+   "name": "Raiffeisenbank Oberpinzgau eGen"
+  },
+  "35047": {
+   "bic": "RVSAAT2S047",
+   "city": "Seekirchen am Wallersee",
+   "name": "Raiffeisenbank Salzburger Seenland eGen"
+  },
+  "35049": {
+   "bic": "RVSAAT2S049",
+   "city": "Radstadt",
+   "name": "Raiffeisenbank Radstadt-Untertauern-Filzmoos-Forstau registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "35051": {
+   "bic": "RVSAAT2S051",
+   "city": "Rauris",
+   "name": "Raiffeisenbank Rauris-Bucheben eGen"
+  },
+  "35052": {
+   "bic": "RVSAAT2S052",
+   "city": "Saalbach-Hinterglemm",
+   "name": "Raiffeisenbank Saalbach-Hinterglemm-Viehhofen eGen"
+  },
+  "35053": {
+   "bic": "RVSAAT2S053",
+   "city": "Saalfelden am Stein. Meer",
+   "name": "Raiffeisenbank Pinzgau Mitte eGen"
+  },
+  "35055": {
+   "bic": "RVSAAT2S055",
+   "city": "Schwarzach",
+   "name": "Raiffeisenbank Pongau Mitte eGen"
+  },
+  "35056": {
+   "bic": "RVSAAT2S056",
+   "city": "St. Gilgen",
+   "name": "Raiffeisenbank St.Gilgen-Fuschl-Strobl eGen"
+  },
+  "35060": {
+   "bic": "RVSAAT2S060",
+   "city": "St. Martin bei Lofer",
+   "name": "Raiffeisenbank St. Martin-Lofer-Weißbach eGen"
+  },
+  "35062": {
+   "bic": "RVSAAT2S062",
+   "city": "Straßwalchen",
+   "name": "Raiffeisenbank Straßwalchen eGen"
+  },
+  "35063": {
+   "bic": "RVSAAT2S063",
+   "city": "Tamsweg",
+   "name": "Raiffeisenbank Lungau eGen"
+  },
+  "35064": {
+   "bic": "RVSAAT2S064",
+   "city": "Taxenbach",
+   "name": "Raiffeisenbank Taxenbach eGen"
+  },
+  "35065": {
+   "bic": "RVSAAT2S065",
+   "city": "Hof bei Salzburg",
+   "name": "Raiffeisenbank Fuschlsee West eGen"
+  },
+  "35066": {
+   "bic": "RVSAAT2S066",
+   "city": "Unken",
+   "name": "Raiffeisenbank Unken eGen"
+  },
+  "35069": {
+   "bic": "RVSAAT2S069",
+   "city": "St. Johann im Pongau",
+   "name": "Raiffeisenbank St. Johann-Wagrain-Kleinarl eGen"
+  },
+  "35071": {
+   "bic": "RVSAAT2S071",
+   "city": "Wals bei Salzburg",
+   "name": "Raiffeisenbank Wals-Himmelreich eGen"
+  },
+  "36000": {
+   "bic": "RZTIAT22XXX",
+   "city": "Innsbruck",
+   "name": "Raiffeisen-Landesbank Tirol AG"
+  },
+  "36200": {
+   "bic": "RZTIAT22200",
+   "city": "Thaur",
+   "name": "Raiffeisenbank Absam-Thaur-Volders eGen"
+  },
+  "36203": {
+   "bic": "RZTIAT22203",
+   "city": "Alpbach",
+   "name": "Raiffeisenbank Alpbachtal eGen"
+  },
+  "36215": {
+   "bic": "RZTIAT22215",
+   "city": "Brixen im Thale",
+   "name": "Raiffeisenbank Brixen im Thale eGen"
+  },
+  "36218": {
+   "bic": "RZTIAT22218",
+   "city": "Maurach",
+   "name": "Raiffeisen Regionalbank Achensee eGen"
+  },
+  "36229": {
+   "bic": "RZTIAT22229",
+   "city": "Fügen",
+   "name": "Raiffeisen Regionalbank Fügen-Kaltenbach-Zell eGen"
+  },
+  "36232": {
+   "bic": "RZTIAT22232",
+   "city": "Going am W.K.",
+   "name": "RaiffeisenBank Going eGen"
+  },
+  "36241": {
+   "bic": "RZTIAT22241",
+   "city": "Ramsau im Zillertal",
+   "name": "Raiffeisenbank Hippach-Hart eGen"
+  },
+  "36245": {
+   "bic": "RZTIAT22245",
+   "city": "Hopfgarten",
+   "name": "Raiffeisenbank Wilder Kaiser - Brixental West eGen"
+  },
+  "36248": {
+   "bic": "RZTIAT22248",
+   "city": "St. Anton am Arlberg",
+   "name": "Raiffeisenbank Arlberg Silvretta eGen"
+  },
+  "36263": {
+   "bic": "RZTIAT22263",
+   "city": "Kitzbühel",
+   "name": "Raiffeisenbank Kitzbühel - St. Johann eGen"
+  },
+  "36264": {
+   "bic": "RZTIAT22264",
+   "city": "Kössen",
+   "name": "Raiffeisenbank Kössen-Kirchdorf eGen"
+  },
+  "36267": {
+   "bic": "RZTIAT22267",
+   "city": "Kundl",
+   "name": "Raiffeisenbank Kundl-Münster eGen"
+  },
+  "36268": {
+   "bic": "RZTIAT22268",
+   "city": "Ötztal Bahnhof",
+   "name": "Raiffeisenbank im Ötztal und Umgebung eGen"
+  },
+  "36273": {
+   "bic": "RZTIAT22273",
+   "city": "Matrei am Brenner",
+   "name": "Raiffeisenbank Matrei am Brenner und Umgebung eGen"
+  },
+  "36274": {
+   "bic": "RZTIAT22274",
+   "city": "Mayrhofen",
+   "name": "Raiffeisenbank Mayrhofen und Umgebung eGen"
+  },
+  "36281": {
+   "bic": "RZTIAT22281",
+   "city": "Mutters",
+   "name": "Raiffeisenkasse für Mutters, Natters und Kreith registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "36285": {
+   "bic": "RZTIAT22285",
+   "city": "Neustift im Stubaital",
+   "name": "Raiffeisenbank Neustift-Mieders-Schönberg im Stubaital eGen"
+  },
+  "36310": {
+   "bic": "RZTIAT22310",
+   "city": "Rum",
+   "name": "Raiffeisenkasse Rum-Innsbruck/Arzl eGen"
+  },
+  "36314": {
+   "bic": "RZTIAT22314",
+   "city": "Seefeld",
+   "name": "Raiffeisenbank Seefeld-Leutasch-Reith-Scharnitz registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "36315": {
+   "bic": "RZTIAT22315",
+   "city": "Serfaus",
+   "name": "Raiffeisenbank Serfaus-Fiss-Ried-Nauders eGen"
+  },
+  "36320": {
+   "bic": "RZTIAT22320",
+   "city": "Schlitters",
+   "name": "Raiffeisenkasse Schlitters, Bruck und Strass registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "36322": {
+   "bic": "RZTIAT22322",
+   "city": "Schwaz",
+   "name": "Raiffeisen Regionalbank Schwaz-Wattens eGen"
+  },
+  "36324": {
+   "bic": "RZTIAT22324",
+   "city": "Sölden",
+   "name": "Raiffeisenbank Sölden eGen"
+  },
+  "36329": {
+   "bic": "RZTIAT22329",
+   "city": "Steinach a.Br.",
+   "name": "Raiffeisenbank Wipptal - Stubaital Mitte eGen"
+  },
+  "36332": {
+   "bic": "RZTIAT22332",
+   "city": "Stumm",
+   "name": "Raiffeisenkasse Stumm, Stummerberg und Umgebung registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "36333": {
+   "bic": "RZTIAT22333",
+   "city": "Tannheim",
+   "name": "Raiffeisenbank Tannheimertal eGen"
+  },
+  "36336": {
+   "bic": "RZTIAT22336",
+   "city": "Telfs",
+   "name": "Raiffeisenbank Tirol Mitte West eGen"
+  },
+  "36339": {
+   "bic": "RZTIAT22339",
+   "city": "Thiersee",
+   "name": "Raiffeisenbank Langkampfen-Thiersee eGen"
+  },
+  "36342": {
+   "bic": "RZTIAT22342",
+   "city": "Tux",
+   "name": "Raiffeisenbank Tux eGen"
+  },
+  "36349": {
+   "bic": "RZTIAT22349",
+   "city": "Waidring",
+   "name": "RaiffeisenBank St. Ulrich - Waidring eGen"
+  },
+  "36353": {
+   "bic": "RZTIAT22353",
+   "city": "Wenns",
+   "name": "Raiffeisenbank Pitztal eGen"
+  },
+  "36357": {
+   "bic": "RZTIAT22357",
+   "city": "Wildschönau",
+   "name": "Raiffeisenbank Wildschönau eGen"
+  },
+  "36358": {
+   "bic": "RZTIAT22358",
+   "city": "Kufstein",
+   "name": "Raiffeisen Bezirksbank Kufstein eGen"
+  },
+  "36362": {
+   "bic": "RZTIAT22362",
+   "city": "Hall in Tirol",
+   "name": "Raiffeisen Regionalbank Hall in Tirol eGen"
+  },
+  "36368": {
+   "bic": "RZTIAT22368",
+   "city": "Sillian",
+   "name": "Raiffeisenbank Sillian - Lienzer Talboden eGen"
+  },
+  "36378": {
+   "bic": "RZTIAT22378",
+   "city": "Matrei in Osttirol",
+   "name": "Raiffeisen Regionalbank Matrei i.O. eGen"
+  },
+  "36386": {
+   "bic": "RZTIAT22386",
+   "city": "Innervillgraten",
+   "name": "Raiffeisenkasse Villgratental eGen"
+  },
+  "36791": {
+   "bic": "ALPEAT22XXX",
+   "city": "Riezlern",
+   "name": "Alpen Privatbank Aktiengesellschaft"
+  },
+  "36990": {
+   "bic": "RBRTAT22XXX",
+   "city": "Reutte",
+   "name": "Raiffeisenbank Oberland-Reutte eGen"
+  },
+  "37000": {
+   "bic": "RVVGAT2BXXX",
+   "city": "Bregenz",
+   "name": "Raiffeisen Landesbank Vorarlberg mit Revisionsverband eGen"
+  },
+  "37401": {
+   "bic": "RVVGAT2B401",
+   "city": "Alberschwende",
+   "name": "Raiffeisenbank Alberschwende eGen"
+  },
+  "37406": {
+   "bic": "RVVGAT2B406",
+   "city": "Bezau",
+   "name": "Raiffeisenbank Bezau-Mellau-Bizau eGen"
+  },
+  "37420": {
+   "bic": "RVVGAT2B420",
+   "city": "Dornbirn",
+   "name": "Raiffeisenbank Im Rheintal eGen"
+  },
+  "37422": {
+   "bic": "RVVGAT2B422",
+   "city": "Rankweil",
+   "name": "Raiffeisenbank Montfort eGen"
+  },
+  "37423": {
+   "bic": "RVVGAT2B423",
+   "city": "Egg (Vbg.)",
+   "name": "Raiffeisenbank Mittel- und Hinterbregenzerwald eGen"
+  },
+  "37431": {
+   "bic": "RVVGAT2B431",
+   "city": "Hard (Vbg.)",
+   "name": "Raiffeisenbank Bodensee-Leiblachtal eGen"
+  },
+  "37434": {
+   "bic": "RANJAT2BXXX",
+   "city": "Hirschegg",
+   "name": "Walser Raiffeisen Bank Aktiengesellschaft"
+  },
+  "37435": {
+   "bic": "RVVGAT2B435",
+   "city": "Hittisau",
+   "name": "Raiffeisenbank Vorderbregenzerwald eGen"
+  },
+  "37438": {
+   "bic": "RANMAT21XXX",
+   "city": "Hohenems",
+   "name": "RAIFFEISENBANK HOHENEMS eGen"
+  },
+  "37449": {
+   "bic": "RVVGAT2B449",
+   "city": "Lech",
+   "name": "Raiffeisenbank Lech am Arlberg eGen"
+  },
+  "37458": {
+   "bic": "RVVGAT2B458",
+   "city": "Nenzing",
+   "name": "RAIFFEISENBANK im Walgau eGen"
+  },
+  "37468": {
+   "bic": "RVVGAT2B468",
+   "city": "Bludenz",
+   "name": "Raiffeisenbank Bludenz-Montafon eGen"
+  },
+  "37475": {
+   "bic": "RVVGAT2B475",
+   "city": "Sulz",
+   "name": "Raiffeisenbank Vorderland eGen"
+  },
+  "37482": {
+   "bic": "RVVGAT2B482",
+   "city": "Wolfurt",
+   "name": "Raiffeisenbank am Hofsteig eGen"
+  },
+  "38000": {
+   "bic": "RZSTAT2GXXX",
+   "city": "Graz",
+   "name": "Raiffeisen-Landesbank Steiermark AG"
+  },
+  "38023": {
+   "bic": "RZSTAT2G023",
+   "city": "Pöllau bei Hartberg",
+   "name": "Raiffeisenbank Oststeiermark Nord eGen"
+  },
+  "38056": {
+   "bic": "RZSTAT2G056",
+   "city": "Wies (Stmk.)",
+   "name": "Raiffeisenbank Süd-Weststeiermark eGen"
+  },
+  "38071": {
+   "bic": "RZSTAT2G071",
+   "city": "Fehring",
+   "name": "Raiffeisenbank Region Fehring eGen"
+  },
+  "38075": {
+   "bic": "RZSTAT2G075",
+   "city": "Paldau",
+   "name": "Raiffeisenbank Mittlere Südoststeiermark eGen"
+  },
+  "38077": {
+   "bic": "RZSTAT2G077",
+   "city": "Fürstenfeld",
+   "name": "Raiffeisenbank Region Fürstenfeld eGen"
+  },
+  "38094": {
+   "bic": "RZSTAT2G094",
+   "city": "Gamlitz",
+   "name": "Raiffeisenbank Gamlitz eGen"
+  },
+  "38102": {
+   "bic": "RZSTAT2G102",
+   "city": "Gleinstätten",
+   "name": "Raiffeisenbank Gleinstätten-Leutschach-Wildon eGen"
+  },
+  "38103": {
+   "bic": "RZSTAT2G103",
+   "city": "Gleisdorf",
+   "name": "Raiffeisenbank Region Gleisdorf-Pischelsdorf eGen"
+  },
+  "38111": {
+   "bic": "RZSTAT2G111",
+   "city": "Gratkorn",
+   "name": "Raiffeisenbank Gratkorn eGen"
+  },
+  "38113": {
+   "bic": "RZSTAT2G113",
+   "city": "Gröbming",
+   "name": "Raiffeisenbank Schladming-Gröbming eGen"
+  },
+  "38129": {
+   "bic": "RZSTAT2G129",
+   "city": "Mariazell",
+   "name": "Raiffeisenbank Mariazellerland eGen"
+  },
+  "38133": {
+   "bic": "RZSTAT2G133",
+   "city": "Hausmannstätten",
+   "name": "Raiffeisenbank Hausmannstätten eGen"
+  },
+  "38138": {
+   "bic": "RZSTAT2G138",
+   "city": "Gratwein-Straßengel",
+   "name": "Raiffeisenbank Gratwein-Hitzendorf eGen"
+  },
+  "38151": {
+   "bic": "RZSTAT2G151",
+   "city": "Ilz",
+   "name": "Raiffeisenbank Ilz-Großsteinbach-Riegersburg eGen"
+  },
+  "38170": {
+   "bic": "RZSTAT2G170",
+   "city": "Kirchbach-Zerlach",
+   "name": "Raiffeisenbank Heiligenkreuz-Kirchbach -St. Georgen eGen"
+  },
+  "38186": {
+   "bic": "RZSTAT2G186",
+   "city": "Mürzzuschlag",
+   "name": "Raiffeisenbank Mürztal eGen"
+  },
+  "38187": {
+   "bic": "RZSTAT2G187",
+   "city": "Weiz",
+   "name": "Raiffeisenbank Weiz-Anger eGen"
+  },
+  "38206": {
+   "bic": "RZSTAT2G206",
+   "city": "Leibnitz",
+   "name": "Raiffeisenbank Leibnitz eGen"
+  },
+  "38210": {
+   "bic": "RZSTAT2G210",
+   "city": "Lieboch",
+   "name": "Raiffeisenbank Kalsdorf-Lieboch-Stainz eGen"
+  },
+  "38215": {
+   "bic": "RZSTAT2G215",
+   "city": "Liezen",
+   "name": "Raiffeisenbank Region Liezen eGen"
+  },
+  "38227": {
+   "bic": "RZSTAT2G227",
+   "city": "Sankt Michael in Obersteiermark",
+   "name": "Raiffeisenbank Liesingtal-St. Stefan eGen"
+  },
+  "38249": {
+   "bic": "RZSTAT2G249",
+   "city": "Bad Mitterndorf",
+   "name": "Raiffeisenbank Steirisches Salzkammergut-Öblarn eGen"
+  },
+  "38252": {
+   "bic": "RZSTAT2G252",
+   "city": "Nestelbach bei Graz",
+   "name": "Raiffeisenbank Nestelbach-Eggersdorf eGen"
+  },
+  "38282": {
+   "bic": "RZSTAT2G282",
+   "city": "Passail",
+   "name": "Raiffeisenbank Passail eGen"
+  },
+  "38312": {
+   "bic": "RZSTAT2G312",
+   "city": "Bad Radkersburg",
+   "name": "Raiffeisenbank Region Radkersburg eGen"
+  },
+  "38346": {
+   "bic": "RZSTAT2G346",
+   "city": "Knittelfeld",
+   "name": "Raiffeisenbank Aichfeld eGen"
+  },
+  "38347": {
+   "bic": "RZSTAT2G347",
+   "city": "St. Marein im Mürztal",
+   "name": "Raiffeisenbank Turnau-St. Lorenzen eGen"
+  },
+  "38367": {
+   "bic": "RZSTAT2G367",
+   "city": "Graz-St. Peter",
+   "name": "Raiffeisenbank Graz-St. Peter eGen"
+  },
+  "38368": {
+   "bic": "RZSTAT2G368",
+   "city": "Judenburg",
+   "name": "Raiffeisenbank Zirbenland eGen"
+  },
+  "38370": {
+   "bic": "RZSTAT2G370",
+   "city": "Mureck",
+   "name": "Raiffeisenbank Mureck eGen"
+  },
+  "38377": {
+   "bic": "RZSTAT2G377",
+   "city": "Graz",
+   "name": "Raiffeisenbank Region Graz Nord eGen"
+  },
+  "38402": {
+   "bic": "RZSTAT2G402",
+   "city": "Murau",
+   "name": "Raiffeisenbank Murau eGen"
+  },
+  "38403": {
+   "bic": "RZSTAT2G403",
+   "city": "Hartberg",
+   "name": "Raiffeisenbank Region Hartberg eGen"
+  },
+  "38420": {
+   "bic": "RZSTAT2G420",
+   "city": "Straß",
+   "name": "Raiffeisenbank Straß-Spielfeld eGen"
+  },
+  "38433": {
+   "bic": "RZSTAT2G433",
+   "city": "Stallhofen",
+   "name": "Raiffeisenbank Stallhofen eGen"
+  },
+  "38439": {
+   "bic": "RZSTAT2G439",
+   "city": "Graz",
+   "name": "Raiffeisenbank Graz-Straßgang eGen"
+  },
+  "38460": {
+   "bic": "RZSTAT2G460",
+   "city": "Kapfenberg",
+   "name": "Raiffeisenbank Leoben-Bruck eGen"
+  },
+  "38487": {
+   "bic": "RZSTAT2G487",
+   "city": "Voitsberg",
+   "name": "Raiffeisenbank Weststeiermark eGen"
+  },
+  "38497": {
+   "bic": "RZSTAT2G497",
+   "city": "Feldbach",
+   "name": "Raiffeisenbank Region Feldbach eGen"
+  },
+  "39000": {
+   "bic": "RZKTAT2KXXX",
+   "city": "Klagenfurt am Wörthersee",
+   "name": "Raiffeisen Landesbank Kärnten und Revisionsverband eGen"
+  },
+  "39100": {
+   "bic": "VSGKAT2KXXX",
+   "city": "Klagenfurt am Wörthersee",
+   "name": "Poso Bank AG"
+  },
+  "39267": {
+   "bic": "RZKTAT2K267",
+   "city": "Spittal an der Drau",
+   "name": "Raiffeisen-Bezirksbank Spittal/Drau, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39320": {
+   "bic": "RZKTAT2K320",
+   "city": "Grafenstein",
+   "name": "Raiffeisenbank Grafenstein-Magdalensberg und Umgebung, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39364": {
+   "bic": "RZKTAT2K364",
+   "city": "Hermagor",
+   "name": "Raiffeisenbank Karnische Region eG"
+  },
+  "39390": {
+   "bic": "RZKTAT2K390",
+   "city": "Velden am Wörther See",
+   "name": "Raiffeisenbank Wörthersee-Landskron-Gegendtal eG"
+  },
+  "39411": {
+   "bic": "RZKTAT2K411",
+   "city": "Moosburg (Ktn.)",
+   "name": "Raiffeisenbank Moosburg-Tigring, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39412": {
+   "bic": "RZKTAT2K412",
+   "city": "Möllbrücke",
+   "name": "Raiffeisen Bank Lurnfeld-Mölltal eGen"
+  },
+  "39442": {
+   "bic": "RZKTAT2K442",
+   "city": "Feistritz an der Drau",
+   "name": "Raiffeisenbank Drautal registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39457": {
+   "bic": "RZKTAT2K457",
+   "city": "Radenthein",
+   "name": "Raiffeisenbank Nockberge eGen"
+  },
+  "39464": {
+   "bic": "RZKTAT2K464",
+   "city": "Rennweg",
+   "name": "Raiffeisenbank Lieser-Maltatal eG"
+  },
+  "39475": {
+   "bic": "RZKTAT2K475",
+   "city": "St. Veit an der Glan",
+   "name": "Raiffeisenbank Mittelkärnten eG"
+  },
+  "39479": {
+   "bic": "RZKTAT2K479",
+   "city": "Seeboden",
+   "name": "Raiffeisenbank Millstättersee eG"
+  },
+  "39481": {
+   "bic": "RZKTAT2K481",
+   "city": "St. Andrä im Lavanttal",
+   "name": "Raiffeisenbank Koralpe-Klopeiner See eG"
+  },
+  "39487": {
+   "bic": "RZKTAT2K487",
+   "city": "Feistritz im Rosental",
+   "name": "Raiffeisenbank Rosental, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39491": {
+   "bic": "RZKTAT2K491",
+   "city": "St. Paul im Lavanttal",
+   "name": "Raiffeisenbank Oberes Lavanttal - St. Paul eG"
+  },
+  "39496": {
+   "bic": "RZKTAT2K496",
+   "city": "Villach",
+   "name": "Raiffeisenbank Region Villach eG"
+  },
+  "39501": {
+   "bic": "RZKTAT2K501",
+   "city": "Friesach (Ktn.)",
+   "name": "Raiffeisenbank Friesach-Metnitztal, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39510": {
+   "bic": "RZKTAT2K510",
+   "city": "Bodensdorf am Ossiacher See",
+   "name": "Raiffeisenbank Ossiacher See eG"
+  },
+  "39546": {
+   "bic": "RZKTAT2K546",
+   "city": "Völkermarkt",
+   "name": "Raiffeisenbank Völkermarkt-Bleiburg-Brückl eGen"
+  },
+  "39559": {
+   "bic": "RZKTAT2K559",
+   "city": "Wernberg",
+   "name": "Raiffeisenbank Wernberg, registrierte Genossenschaft mit beschränkter Haftung"
+  },
+  "39561": {
+   "bic": "RZKTAT2K561",
+   "city": "Winklern im Mölltal",
+   "name": "Raiffeisenbank Großglockner-Weissensee eG"
+  },
+  "40074": {
+   "city": "Wien",
+   "name": "immigon portfolioabbau ag i.A."
+  },
+  "40730": {
+   "bic": "OVLIAT21XXX",
+   "city": "Lienz",
+   "name": "DolomitenBank Osttirol-Westkärnten eG"
+  },
+  "42110": {
+   "bic": "MVOGAT22XXX",
+   "city": "Gänserndorf",
+   "name": "Marchfelder Bank eG"
+  },
+  "42130": {
+   "bic": "VBOEATWWKLA",
+   "city": "Klagenfurt am Wörthersee",
+   "name": "Volksbank Kärnten eG"
+  },
+  "42390": {
+   "bic": "VBOEATWWINN",
+   "city": "Innsbruck",
+   "name": "Volksbank Tirol AG"
+  },
+  "43000": {
+   "bic": "VBOEATWWXXX",
+   "city": "Wien",
+   "name": "VOLKSBANK WIEN AG"
+  },
+  "43510": {
+   "bic": "ABVRATW1XXX",
+   "city": "Wien",
+   "name": "start:bausparkasse AG"
+  },
+  "44770": {
+   "bic": "VBOEATWWGRA",
+   "city": "Graz",
+   "name": "Volksbank Steiermark AG"
+  },
+  "44800": {
+   "bic": "VBOEATWWOOE",
+   "city": "Wels",
+   "name": "Volksbank Oberösterreich AG"
+  },
+  "44960": {
+   "bic": "WSPKATW1XXX",
+   "city": "Wien",
+   "name": "WSK Bank AG"
+  },
+  "45010": {
+   "bic": "VBOEATWWSAL",
+   "city": "Salzburg",
+   "name": "Volksbank Salzburg eG"
+  },
+  "45710": {
+   "bic": "VBOEATWWVBG",
+   "city": "Rankweil",
+   "name": "VOLKSBANK VORARLBERG e. Gen."
+  },
+  "47150": {
+   "bic": "VBOEATWWNOM",
+   "city": "St. Pölten",
+   "name": "Volksbank Niederösterreich AG"
+  },
+  "51000": {
+   "bic": "EHBBAT2EXXX",
+   "city": "Eisenstadt",
+   "name": "HYPO-BANK BURGENLAND Aktiengesellschaft"
+  },
+  "52000": {
+   "bic": "HAABAT2KXXX",
+   "city": "Klagenfurt am Wörthersee",
+   "name": "Austrian Anadi Bank AG"
+  },
+  "52300": {
+   "bic": "HSEEAT2KXXX",
+   "city": "Wien",
+   "name": "Addiko Bank AG"
+  },
+  "53000": {
+   "bic": "HYPNATWWXXX",
+   "city": "St.Pölten",
+   "name": "HYPO NOE Landesbank für Niederösterreich und Wien AG"
+  },
+  "54000": {
+   "bic": "OBLAAT2LXXX",
+   "city": "Linz",
+   "name": "Oberösterreichische Landesbank Aktiengesellschaft"
+  },
+  "57000": {
+   "bic": "HYPTAT22XXX",
+   "city": "Innsbruck",
+   "name": "HYPO TIROL BANK AG"
+  },
+  "58000": {
+   "bic": "HYPVAT2BXXX",
+   "city": "Bregenz",
+   "name": "Hypo Vorarlberg Bank AG"
+  },
+  "73700": {
+   "city": "Wien",
+   "name": "Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H."
+  },
+  "74200": {
+   "bic": "SFIVATW1XXX",
+   "city": "Salzburg",
+   "name": "SPAR-FINANZ BANK AG"
+  },
+  "76000": {
+   "bic": "PORCAT21XXX",
+   "city": "Salzburg",
+   "name": "Porsche Bank Aktiengesellschaft"
+  },
+  "76040": {
+   "bic": "VIAUATW1XXX",
+   "city": "Wien",
+   "name": "card complete Service Bank AG"
+  },
+  "76520": {
+   "bic": "COPRATWWXXX",
+   "city": "Wien",
+   "name": "Liechtensteinische Landesbank (Österreich) AG"
+  },
+  "94646": {
+   "bic": "BIPGATW3XXX",
+   "city": "Wien",
+   "name": "Bitpanda Payments GmbH"
+  }
+ },
+ "code_at": {
+  "iban": [
+   4,
+   5
+  ]
+ },
+ "country": "AT",
+ "date": "2026-12-18",
+ "source": "oenb"
+}

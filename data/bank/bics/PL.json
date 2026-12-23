@@ -1,0 +1,1134 @@
+{
+ "bics": {
+  "AGRIPLPRXXX": {
+   "address": "WROCŁAW LEGNICKA 48/BUD C-D",
+   "city": "WROCŁAW",
+   "country": "PL",
+   "lei": "259400HDEOLMZRULAI41",
+   "name": "CREDIT AGRICOLE BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "AICCPLPPXXX": {
+   "address": "WRONKI MICKIEWICZA 52",
+   "city": "WRONKI",
+   "country": "PL",
+   "lei": "259400IUQZHB2GOLIV25",
+   "name": "\"AMICA SPÓŁKA AKCYJNA\""
+  },
+  "ALBPPLPWXXX": {
+   "address": "WARSZAWA Chmielna 69",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400QHDOZWMJ103294",
+   "name": "ALIOR BANK SPÓŁKA AKCYJNA"
+  },
+  "BCITPLPWXXX": {
+   "address": "WARSZAWA KSIĄŻĘCA 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594000OF157EFPD6732",
+   "name": "INTESA SANPAOLO S.P.A. SPÓŁKA AKCYJNA ODDZIAŁ W POLSCE"
+  },
+  "BEDMPLP1XXX": {
+   "address": "Bielsko-Biała Stojałowskiego 27",
+   "city": "Bielsko-Biała",
+   "country": "PL",
+   "lei": "259400I8YOW5HPO1QY82",
+   "name": "DOM MAKLERSKI BDM SPÓŁKA AKCYJNA"
+  },
+  "BELDPLP1XXX": {
+   "address": "Belsk Duży Nocznickiego 3",
+   "city": "Belsk Duży",
+   "country": "PL",
+   "lei": "259400FHBHPI1FCNFR58",
+   "name": "BANK SPÓŁDZIELCZY IM.STEFCZYKA W BELSKU DUŻYM"
+  },
+  "BIGBPLPWXXX": {
+   "address": "WARSZAWA STANISŁAWA ŻARYNA 2A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400OFDZ9KPZEO8K78",
+   "name": "BANK MILLENNIUM SPÓŁKA AKCYJNA"
+  },
+  "BKCHPLPXXXX": {
+   "address": "Boulevard Royal 55",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900LKIMB57HKF3545",
+   "name": "BANK OF CHINA (EUROPE) S.A."
+  },
+  "BMPBPLPPXXX": {
+   "address": "Warszawa Dobra 40",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400J7MDXZDMLENY97",
+   "name": "UNICREDIT S.A. SPÓŁKA AKCYJNA ODDZIAŁ W POLSCE"
+  },
+  "BNPAPLPXXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BONPPLP9XXX": {
+   "address": "WARSZAWA Książęca 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400N28EKSTIFFCL55",
+   "name": "BONDSPOT SPÓŁKA AKCYJNA"
+  },
+  "BPHKPLPKXXX": {
+   "address": "GDAŃSK CYPRIANA KAMILA NORWIDA 1",
+   "city": "GDAŃSK",
+   "country": "PL",
+   "lei": "H8MIG1MMPR6JXUQVBM04",
+   "name": "BANK BPH SPÓŁKA AKCYJNA"
+  },
+  "BPKHPLPGXXX": {
+   "address": "WARSZAWA Świętokrzyska 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400ALN6AM4REPEA16",
+   "name": "PKO BANK HIPOTECZNY SPÓŁKA AKCYJNA"
+  },
+  "BPKOPLPWXXX": {
+   "address": "WARSZAWA Świętokrzyska 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "P4GTT6GF1W40CVIMFR43",
+   "name": "POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA"
+  },
+  "BREXPLPWXXX": {
+   "address": "WARSZAWA PROSTA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400DZXF7UJKK2AY35",
+   "name": "mBank Spółka Akcyjna"
+  },
+  "BSBAPLP1XXX": {
+   "address": "BIAŁYSTOK LUDWIKA ZAMENHOFA 4",
+   "city": "BIAŁYSTOK",
+   "country": "PL",
+   "lei": "259400G31J7HX5OS9Z94",
+   "name": "BANK SPÓŁDZIELCZY W BIAŁYMSTOKU"
+  },
+  "BSBIPLP1XXX": {
+   "address": "Białobrzegi Szkolna 6",
+   "city": "Białobrzegi",
+   "country": "PL",
+   "lei": "25940022N53M9NJ1VB35",
+   "name": "Bank Spółdzielczy w Białobrzegach"
+  },
+  "BSGJPLP1XXX": {
+   "address": "GRÓJEC JATKOWA 3",
+   "city": "GRÓJEC",
+   "country": "PL",
+   "lei": "259400V0TBWTQZXEF407",
+   "name": "BANK SPÓŁDZIELCZY W GRÓJCU"
+  },
+  "BSGLPLP1XXX": {
+   "address": "Głowno Młynarska 5/13",
+   "city": "Głowno",
+   "country": "PL",
+   "lei": "259400191XWI5N03J972",
+   "name": "Bank Spółdzielczy w Głownie"
+  },
+  "BSGOPLP1XXX": {
+   "address": "Goworowo Kościelna 1",
+   "city": "Goworowo",
+   "country": "PL",
+   "lei": "259400I8NWT7IMGSJ321",
+   "name": "Bank Spółdzielczy w Goworowie"
+  },
+  "BSGRPLP1XXX": {
+   "address": "GRUDUSK PL.GRUNWALDU 4A",
+   "city": "GRUDUSK",
+   "country": "PL",
+   "lei": "259400T2RE7M1W3EPP16",
+   "name": "BANK SPÓŁDZIELCZY W GRUDUSKU"
+  },
+  "BSLPPLP1XXX": {
+   "address": "Łapy Sikorskiego 80",
+   "city": "Łapy",
+   "country": "PL",
+   "lei": "2594009ODYQDRTPJZX06",
+   "name": "BANK SPÓŁDZIELCZY W ŁAPACH"
+  },
+  "BSMLPLP1XXX": {
+   "address": "Mława Sądowa 3",
+   "city": "Mława",
+   "country": "PL",
+   "lei": "259400K5R6KOEGFSQJ45",
+   "name": "BANK SPÓŁDZIELCZY W MŁAWIE"
+  },
+  "BSPIPLP1XXX": {
+   "address": "PIONKI PLAC KONSTYTUCJI 3 MAJA 4",
+   "city": "PIONKI",
+   "country": "PL",
+   "lei": "259400VVEV6FO552T362",
+   "name": "BANK SPÓŁDZIELCZY W PIONKACH"
+  },
+  "BSRAPLP1XXX": {
+   "address": "Raciąż Mławska 20A",
+   "city": "Raciąż",
+   "country": "PL",
+   "lei": "259400NPBG6ZAWRHTU11",
+   "name": "Bank Spółdzielczy w Raciążu"
+  },
+  "BSRLPLP1XXX": {
+   "address": "Łódź Stefana Żeromskiego 68",
+   "city": "Łódź",
+   "country": "PL",
+   "lei": "259400DY5ILV4W6XH571",
+   "name": "Łódzki Bank Spółdzielczy"
+  },
+  "BSSOPLP1XXX": {
+   "address": "SOKOŁY SIKORSKIEGO 12",
+   "city": "SOKOŁY",
+   "country": "PL",
+   "lei": "2594002TBI8IM9JEBT50",
+   "name": "BANK SPÓŁDZIELCZY W SOKOŁACH"
+  },
+  "BSWPPLP1XXX": {
+   "address": "Kutno Barlickiego 33",
+   "city": "Kutno",
+   "country": "PL",
+   "lei": "259400RXE3PY1ICKHL88",
+   "name": "Bank Spółdzielczy \"Wspólna Praca\" w Kutnie"
+  },
+  "BSWRPLP1XXX": {
+   "address": "WARKA WARSZAWSKA 5",
+   "city": "WARKA",
+   "country": "PL",
+   "lei": "259400MFNSTPA9SDTH70",
+   "name": "BANK SPÓŁDZIELCZY W WARCE"
+  },
+  "BSZLPLP1XXX": {
+   "address": "ŁOWICZ STARY RYNEK 18",
+   "city": "ŁOWICZ",
+   "country": "PL",
+   "lei": "2594007D3XAYS31S4D59",
+   "name": "BANK SPÓŁDZIELCZY ZIEMI ŁOWICKIEJ W ŁOWICZU"
+  },
+  "CAIXPLPWXXX": {
+   "address": "Warszawa Prosta 51",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400UBX1B296UK8125",
+   "name": "CAIXABANK, S.A. (SPÓŁKA AKCYJNA) ODDZIAŁ W POLSCE"
+  },
+  "CARDPLPPXXX": {
+   "address": "Γεωργίου Γρίβα Διγενή, 125",
+   "city": "Λεμεσός",
+   "country": "CY",
+   "lei": "213800BBR4OZKCP8GC80",
+   "name": "UNLIMIT EU LTD"
+  },
+  "CITIPLPXXXX": {
+   "address": "ul. SENATORSKA 16",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "XLEZHWWOI4HFQDGL4793",
+   "name": "BANK HANDLOWY W WARSZAWIE SPÓŁKA AKCYJNA"
+  },
+  "CNENPLP1XXX": {
+   "address": "Poznań Szyperska 14",
+   "city": "Poznań",
+   "country": "PL",
+   "lei": "2594008XSRT2M3U9SE13",
+   "name": "CURRENCY ONE SPÓŁKA AKCYJNA"
+  },
+  "CSSNPLP1XXX": {
+   "address": "Poznań Półwiejska 32",
+   "city": "Poznań",
+   "country": "PL",
+   "lei": "259400FVEQRI4DIICU28",
+   "name": "Caspar Asset Management Spółka Akcyjna"
+  },
+  "CULMPLP1XXX": {
+   "address": "CHEŁM LUBELSKA 11",
+   "city": "CHEŁM",
+   "country": "PL",
+   "lei": "2594009RV746A68X4G95",
+   "name": "WSCHODNI BANK SPÓŁDZIELCZY W CHEŁMIE"
+  },
+  "DABAPLPWXXX": {
+   "address": "Bernstorffsgade 40",
+   "city": "København V",
+   "country": "DK",
+   "lei": "MAES062Z21O4RZ2U7M96",
+   "name": "DANSKE BANK A/S"
+  },
+  "DEUTPLPXXXX": {
+   "address": "WARSZAWA ALEJA ARMII LUDOWEJ 26",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "529900CFOWM2V62I4634",
+   "name": "DEUTSCHE BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "DMOSPLP1XXX": {
+   "address": "WARSZAWA MARSZAŁKOWSKA 78/80",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594003MRRL1L5OVRZ44",
+   "name": "DOM MAKLERSKI BANKU OCHRONY ŚRODOWISKA SPÓŁKA AKCYJNA"
+  },
+  "DMTBPLP1XXX": {
+   "address": "WARSZAWA RONDO DASZYŃSKIEGO 1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400RAOM21WEVKS140",
+   "name": "OANDA TMS BROKERS SPÓŁKA AKCYJNA"
+  },
+  "DOIXPLP1XXX": {
+   "address": "WARSZAWA PUŁAWSKA 107",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594004T9A1XU3MELU71",
+   "name": "DOM INWESTYCYJNY XELION SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "DOMDPLP1XXX": {
+   "address": "KRAKÓW JÓZEFITÓW 7/2",
+   "city": "KRAKÓW",
+   "country": "PL",
+   "lei": "259400WNWSDRYM87YQ43",
+   "name": "IDM SPÓŁKA AKCYJNA"
+  },
+  "DOMHPLP1XXX": {
+   "address": "ul. SENATORSKA 16",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "18B0XXQZGRUMTWTLAN28",
+   "name": "\"HANDLOWY FINANCIAL SERVICES\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "DOMNPLP1XXX": {
+   "address": "WARSZAWA TWARDA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400OURO5AU298XT65",
+   "name": "DOM MAKLERSKI NAVIGATOR SPÓŁKA AKCYJNA"
+  },
+  "DOMSPLP1XXX": {
+   "address": "WARSZAWA GRZYBOWSKA 81",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400Z7GR9BGSPPE298",
+   "name": "\"DOM MAKLERSKI BANKU BPS\" SPÓŁKA AKCYJNA W LIKWIDACJI"
+  },
+  "DZLKPLP1XXX": {
+   "address": "LIDZBARK NOWY RYNEK 18",
+   "city": "LIDZBARK",
+   "country": "PL",
+   "lei": "2594005YG8I5B4I13B17",
+   "name": "BANK SPÓŁDZIELCZY W DZIAŁDOWIE Z SIEDZIBĄ W LIDZBARKU"
+  },
+  "EBOSPLPWXXX": {
+   "address": "Warszawa Żelazna 32",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "MKP1B7E76TN04CD85Z79",
+   "name": "BANK OCHRONY ŚRODOWISKA SPÓŁKA AKCYJNA"
+  },
+  "EBPAPLP1XXX": {
+   "address": "THIRD FLOOR 80-100 VICTORIA STREET",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "213800URRQ4HTSWKXZ41",
+   "name": "EBURY PARTNERS UK LIMITED"
+  },
+  "EBPBPLP2XXX": {
+   "address": "AVENUE MARNIX 23",
+   "city": "BRUXELLES",
+   "country": "BE",
+   "lei": "213800HDDT5HP32QRN02",
+   "name": "EBURY PARTNERS BELGIUM"
+  },
+  "EKIRPLPDXXX": {
+   "address": "RTM. W. PILECKIEGO 65",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "9845000AA41CA36FD337",
+   "name": "KRAJOWA IZBA ROZLICZENIOWA SPÓŁKA AKCYJNA"
+  },
+  "ERSPPLP1XXX": {
+   "address": "Warszawa Królewska 16",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400O67Y8R0XUKE191",
+   "name": "\"ERSTE SECURITIES POLSKA\" SPÓŁKA AKCYJNA"
+  },
+  "ESSEPLPWXXX": {
+   "address": "C/O Skandinaviska Enskilda Banken AB",
+   "city": "Stockholm",
+   "country": "SE",
+   "lei": "F3JS33DEI6XQ4ZBPTN86",
+   "name": "Skandinaviska Enskilda Banken AB"
+  },
+  "ESSIPLPXXXX": {
+   "address": "EDIFICIO QUARTZO",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "GDI8P8WHFH4PS5YTU851",
+   "name": "HAITONG BANK, S.A."
+  },
+  "EUOTPLP1XXX": {
+   "address": "WARSZAWA MARSZAŁKOWSKA 58",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "25940027QWS5GMO74O03",
+   "name": "EURORATING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "EXSRPLP1XXX": {
+   "address": "Rzeszów AL. TADEUSZA REJTANA 49/11B",
+   "city": "Rzeszów",
+   "country": "PL",
+   "lei": "259400PF71F1PEA67C70",
+   "name": "Express Bank Spółdzielczy"
+  },
+  "FESKPLP2XXX": {
+   "address": "WARSZAWA PROMIENNA 38/1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400EZFNJHQ6GIGB75",
+   "name": "FENIGE SPÓŁKA AKCYJNA"
+  },
+  "FNTMPLP2XXX": {
+   "address": "KOSZALIN MARSZAŁKA JÓZEFA PIŁSUDSKIEGO 45",
+   "city": "KOSZALIN",
+   "country": "PL",
+   "lei": "9845009BCDE740B5E726",
+   "name": "FINTECOM SPÓŁKA AKCYJNA"
+  },
+  "GBGCPLPKXXX": {
+   "address": "WARSZAWA RONDO IGNACEGO DASZYŃSKIEGO 2C",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594000ZNGGQZXZKXH36",
+   "name": "VELOBANK SPÓŁKA AKCYJNA"
+  },
+  "GBWCPLPPXXX": {
+   "address": "POZNAŃ SZARYCH SZEREGÓW 23a",
+   "city": "POZNAŃ",
+   "country": "PL",
+   "lei": "259400P9KF07OP2K5P83",
+   "name": "SGB-BANK SPÓŁKA AKCYJNA"
+  },
+  "GITSPLPPXXX": {
+   "address": "WARSZAWA SENATORSKA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400IPZDQL7IN17L41",
+   "name": "GENERALI INVESTMENTS TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH SPÓŁKA AKCYJNA"
+  },
+  "GOSKPLPWXXX": {
+   "address": "WARSZAWA ALEJE JEROZOLIMSKIE 7",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400BCOV9JJIGLYF05",
+   "name": "BANK GOSPODARSTWA KRAJOWEGO"
+  },
+  "GPTEPLPPXXX": {
+   "address": "WARSZAWA SENATORSKA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400FZ4E3ZTTYW1X74",
+   "name": "GENERALI POWSZECHNE TOWARZYSTWO EMERYTALNE SPÓŁKA AKCYJNA"
+  },
+  "GSIWPLP1XXX": {
+   "address": "Plumtree Court",
+   "city": "London",
+   "country": "GB",
+   "lei": "W22LROWP2IHZNBB6K528",
+   "name": "GOLDMAN SACHS INTERNATIONAL"
+  },
+  "GSPSPLP1XXX": {
+   "address": "ul. PLAC EUROPEJSKI 1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "549300UIFWFOMSTSJK45",
+   "name": "GOLDMAN SACHS POLAND SERVICES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "HAJNPLP1XXX": {
+   "address": "Hajnówka Piłsudskiego 12",
+   "city": "Hajnówka",
+   "country": "PL",
+   "lei": "259400K0QCLG8UXWB162",
+   "name": "Bank Spółdzielczy w Hajnówce"
+  },
+  "HSBCPLPWXXX": {
+   "address": "38 AVENUE KLÉBER",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "F0HUI1NY1AZMJMD8LP67",
+   "name": "HSBC CONTINENTAL EUROPE"
+  },
+  "HVBKPLPWXXX": {
+   "address": "Friedrich-Ebert-Anlage 49",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "254900HHHY2E8HR3GH21",
+   "name": "Woori Bank Europe GmbH"
+  },
+  "HYVEPLP2XXX": {
+   "address": "WARSZAWA SKIERNIEWICKA 10A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400XMADFBWNS6OM54",
+   "name": "PEKAO BANK HIPOTECZNY SPÓŁKA AKCYJNA"
+  },
+  "IBKOPLPWXXX": {
+   "address": "Warszawa Emilii Plater 53",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400VHAKZC5O7ZP732",
+   "name": "IBK BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "ICBKPLPWXXX": {
+   "address": "32, Boulevard Royal",
+   "city": "Luxembourg",
+   "country": "LU",
+   "lei": "529900Q5Z3L25N2MD382",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (EUROPE) S.A."
+  },
+  "ICPLPLP1XXX": {
+   "address": "WARSZAWA WRONIA 45/14",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2138003IEBBQGQOFSP42",
+   "name": "INTERBANK FINANCIAL SERVICES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W LIKWIDACJI"
+  },
+  "IDMAPLP1XXX": {
+   "address": "Warszawa Jana Pawła II 22",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400LDHCIRO9T72M22",
+   "name": "Vestor Dom Maklerski S.A."
+  },
+  "IGTRPLPWXXX": {
+   "address": "Warszawa Puławska 111A/109",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400YBU9I4GGIGZ712",
+   "name": "IGORIA TRADE SPÓŁKA AKCYJNA"
+  },
+  "INGBPLPHXXX": {
+   "address": "Katowice Chorzowska 50",
+   "city": "Katowice",
+   "country": "PL",
+   "lei": "2594006G5AW3PX0GET92",
+   "name": "ING BANK HIPOTECZNY SPÓŁKA AKCYJNA"
+  },
+  "INGBPLPWXXX": {
+   "address": "Katowice Sokolska 34",
+   "city": "Katowice",
+   "country": "PL",
+   "lei": "259400YLRTOBISHBVX41",
+   "name": "ING BANK ŚLĄSKI SPÓŁKA AKCYJNA"
+  },
+  "IOTBPLP2XXX": {
+   "address": "ul. ZŁOTA nr. 59 lok. PIĘTRO 14 miejsc.",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400PDGP8C4GDDOS81",
+   "name": "XONO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "IPSEPLP1XXX": {
+   "address": "Warszawa Próżna 9",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400QHG4C6452WLF35",
+   "name": "IPOPEMA SECURITIES SPÓŁKA AKCYJNA"
+  },
+  "ITFIPLP1XXX": {
+   "address": "WARSZAWA PUŁAWSKA 2",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400EYIH7IBJJ8YF42",
+   "name": "ING TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH SPÓŁKA AKCYJNA"
+  },
+  "IVSEPLPPXXX": {
+   "address": "WARSZAWA ALEJA STANÓW ZJEDNOCZONYCH 61A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400NVS1KN82U4J717",
+   "name": "PLUS BANK SPÓŁKA AKCYJNA"
+  },
+  "KCCPPLPWXXX": {
+   "address": "WARSZAWA KSIĄŻĘCA 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594000K576D5CQXI987",
+   "name": "KDPW_CCP SPÓŁKA AKCYJNA"
+  },
+  "KDPWPLPWXXX": {
+   "address": "Warszawa Książęca 4",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400L3KBYEVNHEJF55",
+   "name": "Krajowy Depozyt Papierów Wartościowych S.A."
+  },
+  "KOEXPLPPXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KOPWPLP1XXX": {
+   "address": "SZWAJCARSKA 11",
+   "city": "POZNAN",
+   "country": "PL",
+   "lei": "213800U1CRWB98839672",
+   "name": "KOMPANIA PIWOWARSKA SPÓŁKA AKCYJNA"
+  },
+  "KRSPPLPKXXX": {
+   "address": "Kraków Rynek Kleparski 8",
+   "city": "Kraków",
+   "country": "PL",
+   "lei": "259400GZKACLCASLRW25",
+   "name": "Krakowski Bank Spółdzielczy"
+  },
+  "MDMZPLP1XXX": {
+   "address": "Warszawa Śmiała 26",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400CWQ1D4C4Q73J14",
+   "name": "Mercurius Dom Maklerski sp. z o.o."
+  },
+  "MDOMPLP1XXX": {
+   "address": "WARSZAWA STANISŁAWA ŻARYNA 2A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400P3FVPVVDYIEK18",
+   "name": "MILLENNIUM CONSULTING SPÓŁKA AKCYJNA"
+  },
+  "MGRZPLP1XXX": {
+   "address": "PRZYSUCHA GRODZKA 3",
+   "city": "PRZYSUCHA",
+   "country": "PL",
+   "lei": "259400MJ48S72N0EMG33",
+   "name": "BANK SPÓŁDZIELCZY W PRZYSUSZE"
+  },
+  "MHBFPLPWXXX": {
+   "address": "WARSZAWA PRZYOKOPOWA 31",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400CNE07XXF17VJ03",
+   "name": "DNB BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "MNAAPLP2XXX": {
+   "address": "WARSZAWA STANISŁAWA MONIUSZKI 1A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400JC0ITDQTZJ3Y65",
+   "name": "ACE EUROPE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "MOPZPLP2XXX": {
+   "address": "ul. GRZYBOWSKA 80/82/700",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "9845000C95690B5EE354",
+   "name": "MONEZIUM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "MSZCPLP1XXX": {
+   "address": "ul. WARSZAWSKA 5",
+   "city": "MSZCZONÓW",
+   "country": "PL",
+   "lei": "9845009014D73A693D86",
+   "name": "BANK SPÓŁDZIELCZY W MSZCZONOWIE"
+  },
+  "NBPLPLPWXXX": {
+   "address": "WARSZAWA ŚWIĘTOKRZYSKA 11/21",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "549300K7Z2KT76WQJD18",
+   "name": "NARODOWY BANK POLSKI"
+  },
+  "NESBPLPWXXX": {
+   "address": "Warszawa Wołoska 24",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400WNAOMT2E4OIS38",
+   "name": "Nest Bank Spółka Akcyjna"
+  },
+  "NOSJPLPPXXX": {
+   "address": "POZNAŃ MAŁE GARBARY 8",
+   "city": "POZNAŃ",
+   "country": "PL",
+   "lei": "259400VTKLYLT4ZU6I57",
+   "name": "BANK NOWY SPÓŁKA AKCYJNA"
+  },
+  "NWDMPLP2XXX": {
+   "address": "Warszawa Nowy Świat 64",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400JGZ4O6KXCGO285",
+   "name": "NWAI DOM MAKLERSKI SPÓŁKA AKCYJNA"
+  },
+  "ODMSPLP1XXX": {
+   "address": "WARSZAWA KAPITULNA 2/6",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400PR69S1534F5L77",
+   "name": "OPERA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "PANXPLP2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PBSTPLP1XXX": {
+   "address": "Tomaszów Mazowiecki Handlowa 35/37",
+   "city": "Tomaszów Mazowiecki",
+   "country": "PL",
+   "lei": "259400MNY7R96RDF7F87",
+   "name": "Powiatowy Bank Spółdzielczy w Tomaszowie Mazowieckim"
+  },
+  "PCBCPLPWXXX": {
+   "address": "WARSZAWA EMILII PLATER 53",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400PNKWRI9TUFD518",
+   "name": "CHINA CONSTRUCTION BANK (EUROPE) S.A. (SPÓŁKA AKCYJNA) ODDZIAŁ W POLSCE"
+  },
+  "PKOPPLPWXXX": {
+   "address": "WARSZAWA ŻUBRA 1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "5493000LKS7B3UTF7H35",
+   "name": "BANK POLSKA KASA OPIEKI - SPÓŁKA AKCYJNA"
+  },
+  "POCZPLP4XXX": {
+   "address": "Bydgoszcz Jagiellońska 17",
+   "city": "Bydgoszcz",
+   "country": "PL",
+   "lei": "259400DAAAR5M4A6SI23",
+   "name": "BANK POCZTOWY SPÓŁKA AKCYJNA"
+  },
+  "PODSPLA1XXX": {
+   "address": "SANOK MICKIEWICZA 29",
+   "city": "SANOK",
+   "country": "PL",
+   "lei": "259400DA361ILAP57Y45",
+   "name": "PODKARPACKI BANK SPÓŁDZIELCZY W UPADŁOŚCI"
+  },
+  "POLUPLPRXXX": {
+   "address": "Warszawa Grzybowska 81",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "BB3BGO3LCED63R8R9R41",
+   "name": "BANK POLSKIEJ SPÓŁDZIELCZOŚCI SPÓŁKA AKCYJNA"
+  },
+  "POPOPLP1XXX": {
+   "address": "Warszawa Rodziny Hiszpańskich 8",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400F669WGVYGLHT55",
+   "name": "\"POCZTA POLSKA SPÓŁKA AKCYJNA\""
+  },
+  "POSDPLP1XXX": {
+   "address": "KĘDZIERZYN-KOŹLE RYNEK 6A",
+   "city": "KĘDZIERZYN-KOŹLE",
+   "country": "PL",
+   "lei": "2594005N4LFC0QUA3H49",
+   "name": "POWIATOWY BANK SPÓŁDZIELCZY W KĘDZIERZYNIE-KOŹLU"
+  },
+  "POZNPLP1XXX": {
+   "address": "WARSZAWSKA 349",
+   "city": "Poznan",
+   "country": "PL",
+   "lei": "5299005CK2AG0JENX496",
+   "name": "VOLKSWAGEN POZNAŃ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "PPABPLPKXXX": {
+   "address": "WARSZAWA MARCINA KASPRZAKA 2",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "NMH2KF074RKAGTH4CM63",
+   "name": "BNP PARIBAS BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "PSATPLPWXXX": {
+   "address": "WARSZAWA KONSTRUKTORSKA 12A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400TWXJACJJUE7494",
+   "name": "PROSERVICE FINTECO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "PTFIPLPWXXX": {
+   "address": "WARSZAWA ŚWIĘTOKRZYSKA 36",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594000FTEG0GNQL1X84",
+   "name": "PKO TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH SPÓŁKA AKCYJNA"
+  },
+  "PZUAPLP1XXX": {
+   "address": "ALEJA JANA PAWŁA II 24",
+   "city": "WARSAW",
+   "country": "PL",
+   "lei": "49NZZL8TFT85WS6HC217",
+   "name": "PZU ASSET MANAGEMENT SPÓŁKA AKCYJNA"
+  },
+  "PZUSPLPPXXX": {
+   "address": "WARSZAWA RONDO IGNACEGO DASZYŃSKIEGO 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "QLPCKOOKVX32FUELX240",
+   "name": "POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA"
+  },
+  "PZUZPLPPXXX": {
+   "address": "WARSZAWA RONDO IGNACEGO DASZYŃSKIEGO 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "549300TNSHGVU2UXO005",
+   "name": "POWSZECHNY ZAKŁAD UBEZPIECZEŃ NA ŻYCIE SPÓŁKA AKCYJNA"
+  },
+  "RATIPLP1XXX": {
+   "address": "Poznań Krasińskiego 16",
+   "city": "Poznań",
+   "country": "PL",
+   "lei": "259400SUBF5EPOGK0983",
+   "name": "INC RATING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "REVOPLPKXXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100NUOK3CEDCUTW40",
+   "name": "Revolut Bank UAB"
+  },
+  "RHBHPLPWXXX": {
+   "address": "WARSZAWA PROSTA 18",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400BX0JB4WFBARF57",
+   "name": "MBANK HIPOTECZNY SPÓŁKA AKCYJNA"
+  },
+  "SBLEPLP1XXX": {
+   "address": "Pasłęk WESTERPLATTE 17",
+   "city": "Pasłęk",
+   "country": "PL",
+   "lei": "259400XGRS61EXX6OY06",
+   "name": "BRANIEWSKO-PASŁĘCKI BANK SPÓŁDZIELCZY Z SIEDZIBĄ W PASŁĘKU"
+  },
+  "SCFBPLPWXXX": {
+   "address": "UL. LEGNICKA 48 B",
+   "city": "WROCLAW",
+   "country": "PL",
+   "lei": "549300PXHEWNAGPV0398",
+   "name": "SANTANDER CONSUMER BANK SPÓŁKA AKCYJNA"
+  },
+  "SECTPLP1XXX": {
+   "address": "UL. POSTEPU 14",
+   "city": "WARSAW",
+   "country": "PL",
+   "lei": "549300QRHQ2JFP7YS408",
+   "name": "\"SAMSUNG ELECTRONICS POLSKA\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "SKARPLP1XXX": {
+   "address": "SKARYSZEW ŻEROMSKIEGO 7A",
+   "city": "SKARYSZEW",
+   "country": "PL",
+   "lei": "259400JRGT6UQSI02J80",
+   "name": "BANK SPÓŁDZIELCZY W SKARYSZEWIE"
+  },
+  "SKOKPLPWXXX": {
+   "address": "SOPOT WŁADYSŁAWA IV 22",
+   "city": "SOPOT",
+   "country": "PL",
+   "lei": "259400XDIGGTAOYWLH74",
+   "name": "KRAJOWA SPÓŁDZIELCZA KASA OSZCZĘDNOŚCIOWO-KREDYTOWA"
+  },
+  "SLIPPLP1XXX": {
+   "address": "Lipsko 1 Maja 23",
+   "city": "Lipsko",
+   "country": "PL",
+   "lei": "259400MU7TB4OGIXN894",
+   "name": "BANK SPÓŁDZIELCZY W LIPSKU"
+  },
+  "SOOZPLPPXXX": {
+   "address": "LUBLIN SPÓŁDZIELCZA 6",
+   "city": "LUBLIN",
+   "country": "PL",
+   "lei": "259400I31U5TVXF4UQ73",
+   "name": "\"STOCK POLSKA\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  },
+  "SPBCPLPPXXX": {
+   "address": "BYDGOSZCZ KOŁŁĄTAJA 8/-",
+   "city": "BYDGOSZCZ",
+   "country": "PL",
+   "lei": "259400IETGMVXW6L0G89",
+   "name": "BANK SPÓŁDZIELCZY W BYDGOSZCZY"
+  },
+  "SPBNPLP1XXX": {
+   "address": "BRAŃSK KOŚCIUSZKI 2A",
+   "city": "BRAŃSK",
+   "country": "PL",
+   "lei": "259400P1CLYFAE7CCZ78",
+   "name": "BANK SPÓŁDZIELCZY W BRAŃSKU"
+  },
+  "SPBOPLPWXXX": {
+   "address": "BRODNICA KAMIONKA 27",
+   "city": "BRODNICA",
+   "country": "PL",
+   "lei": "259400L03ZTD1W99FZ91",
+   "name": "BANK SPÓŁDZIELCZY W BRODNICY"
+  },
+  "SPCEPLP1XXX": {
+   "address": "Czersk Dr Zielińskiego 4",
+   "city": "Czersk",
+   "country": "PL",
+   "lei": "259400L1MWE7P8LR2418",
+   "name": "Bank Spółdzielczy w Czersku"
+  },
+  "SPCYPLP1XXX": {
+   "address": "CHYNÓW GŁÓWNA 62",
+   "city": "CHYNÓW",
+   "country": "PL",
+   "lei": "259400AC7KVMM4JB2376",
+   "name": "BANK SPÓŁDZIELCZY W CHYNOWIE"
+  },
+  "SPDDPLP1XXX": {
+   "address": "KADZIDŁO KURPIOWSKA 10",
+   "city": "KADZIDŁO",
+   "country": "PL",
+   "lei": "259400AJMALVL0VN8E66",
+   "name": "BANK SPÓŁDZIELCZY W KADZIDLE"
+  },
+  "SPERPLP1XXX": {
+   "address": "PRZEDBÓRZ MOSTOWA 31",
+   "city": "PRZEDBÓRZ",
+   "country": "PL",
+   "lei": "259400KHEEBGKEJCP506",
+   "name": "BANK SPÓŁDZIELCZY W PRZEDBORZU"
+  },
+  "SPGBPLP1XXX": {
+   "address": "Gąbin Dobrzykowska 1",
+   "city": "Gąbin",
+   "country": "PL",
+   "lei": "2594005XWI4JASCBR023",
+   "name": "BANK SPÓŁDZIELCZY W GĄBINIE"
+  },
+  "SPGIPLP1XXX": {
+   "address": "Glinojeck Płocka 14/1",
+   "city": "Glinojeck",
+   "country": "PL",
+   "lei": "2594002335NTCVY5OF33",
+   "name": "BANK SPÓŁDZIELCZY W GLINOJECKU"
+  },
+  "SPHLPLP1XXX": {
+   "address": "HALINÓW PIŁSUDSKIEGO 36",
+   "city": "HALINÓW",
+   "country": "PL",
+   "lei": "259400J29BSMFJW9RP24",
+   "name": "BANK SPÓŁDZIELCZY W HALINOWIE"
+  },
+  "SPILPLP1XXX": {
+   "address": "Iłów Płocka 4",
+   "city": "Iłów",
+   "country": "PL",
+   "lei": "2594001BTZCM0OHOY910",
+   "name": "BANK SPÓŁDZIELCZY W IŁOWIE"
+  },
+  "SPJEPLP1XXX": {
+   "address": "Jedlińsk Warecka 7",
+   "city": "Jedlińsk",
+   "country": "PL",
+   "lei": "259400USUZO9XGJ4FN37",
+   "name": "Południowo-Mazowiecki Bank Spółdzielczy w Jedlińsku"
+  },
+  "SPMLPLP1XXX": {
+   "address": "Malbork 17 Marca 32",
+   "city": "Malbork",
+   "country": "PL",
+   "lei": "259400BW9ECLZDX3Y321",
+   "name": "Bank Spółdzielczy w Malborku"
+  },
+  "SPMPPLP1XXX": {
+   "address": "ul. WARMIŃSKA 12",
+   "city": "PŁOCK",
+   "country": "PL",
+   "lei": "9845001F6BD37AM37238",
+   "name": "BANK SPÓŁDZIELCZY \"MAZOWSZE\" W PŁOCKU"
+  },
+  "SPNIPLP1XXX": {
+   "address": "Nasielsk TADEUSZA KOŚCIUSZKI 17",
+   "city": "Nasielsk",
+   "country": "PL",
+   "lei": "259400X37OH677DIWO81",
+   "name": "Bank Spółdzielczy w Nasielsku"
+  },
+  "SPOPPLP1XXX": {
+   "address": "Opoczno Plac Kościuszki 3",
+   "city": "Opoczno",
+   "country": "PL",
+   "lei": "259400AW6TT2D0U70166",
+   "name": "Bank Spółdzielczy w Opocznie"
+  },
+  "SPPUPLP1XXX": {
+   "address": "PUŁTUSK KOŚCIUSZKI /1",
+   "city": "PUŁTUSK",
+   "country": "PL",
+   "lei": "259400ZWXXPPHAVL7T97",
+   "name": "BANK SPÓŁDZIELCZY W PUŁTUSKU"
+  },
+  "SPTOPLP1XXX": {
+   "address": "TARNOBRZEG SOKOLA 12",
+   "city": "TARNOBRZEG",
+   "country": "PL",
+   "lei": "259400JOOBZ4GCU6V342",
+   "name": "BANK SPÓŁDZIELCZY W TARNOBRZEGU"
+  },
+  "SPYYPLP1XXX": {
+   "address": "Myszyniec Plac Wolności 56",
+   "city": "Myszyniec",
+   "country": "PL",
+   "lei": "259400FRIRYJM5ZYQZ74",
+   "name": "Kurpiowski Bank Spółdzielczy w Myszyńcu"
+  },
+  "SPZOPLP1XXX": {
+   "address": "ZWOLEŃ ALEJA JANA PAWŁA II 25",
+   "city": "ZWOLEŃ",
+   "country": "PL",
+   "lei": "259400UHWHKXI8GCHA43",
+   "name": "BANK SPÓŁDZIELCZY W ZWOLENIU"
+  },
+  "SPZUPLP1XXX": {
+   "address": "ŻUROMIN PLAC WOLNOŚCI 3",
+   "city": "ŻUROMIN",
+   "country": "PL",
+   "lei": "259400E0JVBC6MI4WQ48",
+   "name": "BANK SPÓŁDZIELCZY W ŻUROMINIE"
+  },
+  "SRZKPLPKXXX": {
+   "address": "Kraków Dunajewskiego 7",
+   "city": "Kraków",
+   "country": "PL",
+   "lei": "259400V3BXDA15ACJ896",
+   "name": "BANK SPÓŁDZIELCZY RZEMIOSŁA W KRAKOWIE"
+  },
+  "STIIPLP1XXX": {
+   "address": "Płock 1 Maja 7D/1",
+   "city": "Płock",
+   "country": "PL",
+   "lei": "259400WNOCLO8GVX7H78",
+   "name": "Bank Spółdzielczy w Starej Białej"
+  },
+  "SZLLPLP1XXX": {
+   "address": "ŁĘCZYCA MARII KONOPNICKIEJ 12",
+   "city": "ŁĘCZYCA",
+   "country": "PL",
+   "lei": "259400SNZIJ9K27LB257",
+   "name": "BANK SPÓŁDZIELCZY ZIEMI ŁĘCZYCKIEJ W ŁĘCZYCY"
+  },
+  "SZTUPLP1XXX": {
+   "address": "WARSZAWA ALEJE JEROZOLIMSKIE 162A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400JP02FIWJVBWH48",
+   "name": "\"VIENNA LIFE TOWARZYSTWO UBEZPIECZEŃ NA ŻYCIE SPÓŁKA AKCYJNA VIENNA INSURANCE GROUP\""
+  },
+  "TBDMPLP1XXX": {
+   "address": "WARSZAWA PROSTA 67",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400AVUPSABLEXNT19",
+   "name": "XTB SPÓŁKA AKCYJNA"
+  },
+  "TOBAPLPWXXX": {
+   "address": "Warszawa Wołoska 22",
+   "city": "Warszawa",
+   "country": "PL",
+   "lei": "259400ZPC21X22UK2J44",
+   "name": "TOYOTA BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "TOFNPLPPXXX": {
+   "address": "WARSZAWA RONDO IGNACEGO DASZYŃSKIEGO 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "549300I4B1CR8KDREL11",
+   "name": "TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH PZU SPÓŁKA AKCYJNA"
+  },
+  "TPEOPLPWXXX": {
+   "address": "WARSZAWA ŻUBRA 1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594007WGSVGD1L30E70",
+   "name": "PEKAO TOWARZYSTWO FUNDUSZY INWESTYCYJNYCH SPÓŁKA AKCYJNA"
+  },
+  "TRBKPLPPXXX": {
+   "address": "c/o Regus, ul. Solec 18/20",
+   "city": "Warsaw",
+   "country": "PL",
+   "lei": "391200K85JWZKGCMFK10",
+   "name": "Trade Republic Bank GmbH sp. z o.o. Oddział w Polsce"
+  },
+  "TROMPLP1XXX": {
+   "address": "KRAKÓW MOGILSKA 65",
+   "city": "KRAKÓW",
+   "country": "PL",
+   "lei": "259400USO5OGU7UO2U17",
+   "name": "TRIGON DOM MAKLERSKI SPÓŁKA AKCYJNA"
+  },
+  "UPSAPLP1XXX": {
+   "address": "WARSZAWA ŻUBRA 1",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "2594007U1UD2WFTX3635",
+   "name": "PEKAO INVESTMENT BANKING SPÓŁKA AKCYJNA"
+  },
+  "VOWAPLP9XXX": {
+   "address": "Gifhorner Straße 57",
+   "city": "Braunschweig",
+   "country": "DE",
+   "lei": "529900GJD3OQLRZCKW37",
+   "name": "Volkswagen Bank Gesellschaft mit beschränkter Haftung"
+  },
+  "VPAYPLP2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WASWPLP1XXX": {
+   "address": "WĄSEWO ZASTAWSKA 8",
+   "city": "WĄSEWO",
+   "country": "PL",
+   "lei": "2594009SGPZ06DDI7G51",
+   "name": "BANK SPÓŁDZIELCZY W WĄSEWIE"
+  },
+  "WBKPPLPPXXX": {
+   "address": "WARSZAWA PLAC EUROPEJSKI 3A",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "259400LGXW3K0GDAG361",
+   "name": "ERSTE BANK POLSKA SPÓŁKA AKCYJNA"
+  },
+  "WSPDPLPPXXX": {
+   "address": "PISZ GIZEWIUSZA 2A",
+   "city": "PISZ",
+   "country": "PL",
+   "lei": "259400BILZFH923Q1N56",
+   "name": "WARMIŃSKO-MAZURSKI BANK SPÓŁDZIELCZY"
+  },
+  "XWARPLP1XXX": {
+   "address": "WARSZAWA KSIĄŻĘCA 4",
+   "city": "WARSZAWA",
+   "country": "PL",
+   "lei": "25940039ZHD3Z37GKR71",
+   "name": "GIEŁDA PAPIERÓW WARTOŚCIOWYCH W WARSZAWIE SPÓŁKA AKCYJNA"
+  },
+  "ZUSPPLP1XXX": {
+   "address": "Nowy Dwór Gdański Sikorskiego 52",
+   "city": "Nowy Dwór Gdański",
+   "country": "PL",
+   "lei": "259400ZN1AYG1PHGZF80",
+   "name": "Żuławski Bank Spółdzielczy"
+  }
+ },
+ "country": "PL",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

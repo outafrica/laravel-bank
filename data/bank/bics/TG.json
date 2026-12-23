@@ -1,0 +1,49 @@
+{
+ "bics": {
+  "AFRITGTGXXX": {
+   "address": "63, BD DE LA REPUBLIQUE",
+   "city": "LOME",
+   "country": "TG",
+   "lei": "254900OILIG0WH5DZV51",
+   "name": "BANK OF AFRICA - TOGO"
+  },
+  "BOADTGTGXXX": {
+   "address": "68 Avenue De La Liberation",
+   "city": "Lome",
+   "country": "TG",
+   "lei": "529900LIZJABE4JJS826",
+   "name": "Banque Ouest Africaine de Développement"
+  },
+  "CORITGTGXXX": {
+   "address": "Tokoin Doumassesse Villa",
+   "city": "Lome",
+   "country": "TG",
+   "lei": "2549003LUQ6579FHYJ10",
+   "name": "CORIS BANK INTERNATIONAL TOGO"
+  },
+  "EBIDTGTGXXX": {
+   "address": "128, BOULEVARD DU 13 JANVIER",
+   "city": "LOME",
+   "country": "TG",
+   "lei": "254900PFQCTY6E3ITY27",
+   "name": "ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT"
+  },
+  "ECOCTGTGXXX": {
+   "address": "20 Avenue Sylvanus Olympio",
+   "city": "Lome",
+   "country": "TG",
+   "lei": "2549004I3EACJ9G3IL08",
+   "name": "Ecobank - Togo"
+  },
+  "ORBKTGTGXXX": {
+   "address": "PLACE DE L INDEPENDANCE ANGLE AVENUES DES NIMES ET N GRUNITZKY",
+   "city": "LOME",
+   "country": "TG",
+   "lei": "254900Q0ZRUEH4K58231",
+   "name": "ORABANK TOGO SA"
+  }
+ },
+ "country": "TG",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

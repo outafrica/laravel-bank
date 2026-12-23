@@ -1,0 +1,392 @@
+{
+ "bics": {
+  "ASBPPAPAXXX": {
+   "address": "C/O Galindo, Arias Y Lopez",
+   "city": "Ciudad de Panama",
+   "country": "PA",
+   "lei": "549300MBB18HDMBPJK33",
+   "name": "ASB BANK CORP."
+  },
+  "ATPFPAP1XXX": {
+   "address": "9th Floor",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300JJ9X98J3496292",
+   "name": "ASPHALTOS TRADE S.A."
+  },
+  "BAALPAPAXXX": {
+   "address": "C/O Alfaro, Ferrer, Ramirez.",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "254900UUDVY0A0K83R63",
+   "name": "Banco Aliado S.A."
+  },
+  "BAGEPAPAXXX": {
+   "address": "C/O Galindo, Arias & Lopez",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300B5C08LGDFB7205",
+   "name": "BANCO GENERAL, S.A."
+  },
+  "BANSPAPAXXX": {
+   "address": "C/O ALFARO, FERRER & RAMIREZ",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "254900VYP7KBQ9UQJ808",
+   "name": "BANESCO (PANAMA), S.A."
+  },
+  "BAXBPAP1XXX": {
+   "address": "Edificio Banco Citibank Panama",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "U8K0SDHEW2A30M4SPI26",
+   "name": "Banco Citibank (Panama), S.A."
+  },
+  "BBOGPAPAXXX": {
+   "address": "C/O ALFARO, FERRER & RAMIREZ.",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "2549008XR506UE9RCV06",
+   "name": "BANCO DE BOGOTÁ (PANAMÁ), S.A."
+  },
+  "BCCEPAPAXXX": {
+   "address": "C/O ALEMAN CORDERO GALINDO & LEE",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "54930031LVHUHPFBGS67",
+   "name": "Banco Lafise Panamá S.A."
+  },
+  "BCINPAPAXXX": {
+   "address": "C/O GALINDO, ARIAS & LOPEZ",
+   "city": "PANAMA CITY",
+   "country": "PA",
+   "lei": "254900H3N5ML9ZS3SP86",
+   "name": "BAC INTERNATIONAL BANK, INC."
+  },
+  "BCPLPAPAXXX": {
+   "address": "JR. CENTENARIO NRO. 156 URB.",
+   "city": "LIMA",
+   "country": "PE",
+   "lei": "549300EQYQ8SCQZ4BY14",
+   "name": "BANCO DE CREDITO DEL PERU"
+  },
+  "BCTBPAPAXXX": {
+   "address": "C/O Morgan Y Morgan.",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900R239WHAL3QW943",
+   "name": "BCT BANK INTERNATIONAL S.A."
+  },
+  "BCTOPAPAXXX": {
+   "address": "C/O Infante & Perez Almillano",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300DJBPR1DS6OWL09",
+   "name": "ITAÚ (Panamá) S.A."
+  },
+  "BDSAPAPAXXX": {
+   "address": "C/O ARIAS, FABREGA & FABREGA",
+   "city": "PANAMA CITY",
+   "country": "PA",
+   "lei": "25490013P30Z4VD8U044",
+   "name": "BANCO DELTA, S.A."
+  },
+  "BHINPAPAXXX": {
+   "address": "C/O Dudley & Asociados",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "549300YDYVW90IFPHY85",
+   "name": "BHD INTERNATIONAL BANK (PANAMA) S.A."
+  },
+  "BIAKPAPAXXX": {
+   "address": "C/O Galindo,Arias Y Lopez",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900OK0NRLNZA63B03",
+   "name": "BI-BANK, S.A."
+  },
+  "BKCHPAPAXXX": {
+   "address": "Punta Pacifica, P.H. Oceania Business Plaza",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "984500BDB0DE6F1AF647",
+   "name": "BANK OF CHINA LIMITED"
+  },
+  "BLAEPAPAXXX": {
+   "address": "C/O Arias, Fabrega & Fabrega",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "549300CN3134K4LC0651",
+   "name": "BLADEX, INC."
+  },
+  "BPDOPAPAXXX": {
+   "address": "Avenida Aquilino de la Guardia y Calle 47E",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "549300WJBANT80U52C95",
+   "name": "POPULAR BANK LTD. INC."
+  },
+  "BRASPAP1XXX": {
+   "address": "Q SAUN QUADRA 5 BLOCO B TORRE I, II, III",
+   "city": "BRASILIA",
+   "country": "BR",
+   "lei": "QE0Q0253K88YAGNPE356",
+   "name": "BANCO DO BRASIL SA"
+  },
+  "CAFEPAPAXXX": {
+   "address": "C/O ALEMAN, CORDERO, GALINDO & LEE",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "5493009BEIPNNFLTGX12",
+   "name": "BANCO DAVIVIENDA (PANAMA) S.A."
+  },
+  "CAHRPAPAXXX": {
+   "address": "Via España y Calle Thais de Ponds",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "529900HEI7B4SG0ZV691",
+   "name": "Caja de Ahorros"
+  },
+  "CCIOPAP1XXX": {
+   "address": "C/O Morgan Y Morgan.",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900R239WHAL3QW943",
+   "name": "BCT BANK INTERNATIONAL S.A."
+  },
+  "CHASPAP1XXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIPAPAXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COLOPAPAXXX": {
+   "address": "C/O Icaza, Gonzalezruiz & Aleman.",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300MUW60SFUO8RP23",
+   "name": "BANCOLOMBIA (PANAMA), S.A."
+  },
+  "COLOPAPSXXX": {
+   "address": "CARRERA 48",
+   "city": "MEDELLIN",
+   "country": "CO",
+   "lei": "54930052NWJRPNMP1W58",
+   "name": "BANCOLOMBIA S.A."
+  },
+  "CRDAPAPAXXX": {
+   "address": "Punta Pacífica",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "98450052DF3M64CAD455",
+   "name": "CREAND SECURITIES PANAMA, S.A."
+  },
+  "CRLDPAPAXXX": {
+   "address": "Plaza Credicorp",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300XWKWI24LOY8Q43",
+   "name": "CREDICORP BANK S.A."
+  },
+  "CRNMPAP1XXX": {
+   "address": "Piso 9",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "5493007RO22WFBB4U784",
+   "name": "Banco Corficolombiana (Panama), S.A."
+  },
+  "DAVPPAPAXXX": {
+   "address": "C/O Aleman, Cordero, Galindo & Lee",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900FODXKLSFZSVP33",
+   "name": "BANCO DAVIVIENDA INTERNACIONAL (PANAMA), S.A."
+  },
+  "FCOHPAPAXXX": {
+   "address": "P.H Dream Plaza, Piso 16",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900ZLLJT544BDMF51",
+   "name": "BANCO FICOHSA (PANAMA), S.A."
+  },
+  "GEROPAPAXXX": {
+   "address": "Piso 9",
+   "city": "Bogota",
+   "country": "CO",
+   "lei": "5493009W53901OCHI065",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A."
+  },
+  "GLBLPAPAXXX": {
+   "address": "C/O ICAZA, GONZALEZRUIZ & ALEMAN",
+   "city": "PANAMA CITY",
+   "country": "PA",
+   "lei": "5493005ROG3FS85TE513",
+   "name": "GLOBAL BANK CORPORATION"
+  },
+  "GNBKPAPAXXX": {
+   "address": "C/O Bufete Tapia",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "254900R96LFN14RIWT74",
+   "name": "Gnb Sudameris Bank S.A."
+  },
+  "GUAYPAPAXXX": {
+   "address": "C/O SUCRE, ARIAS & REYES",
+   "city": "PANAMA CITY",
+   "country": "PA",
+   "lei": "549300NL8FP4YIVORV07",
+   "name": "BANISI, S.A."
+  },
+  "ICBCPAPAXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKPAPAXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "KEHPPAPAXXX": {
+   "address": "C/O FABREGA MOLINO",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "549300RF5ZFZKP1GRQ89",
+   "name": "PRIVAL BANK, S.A."
+  },
+  "KNALPAPAXXX": {
+   "address": "COSTA DEL ESTE, AVE",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "213800X1S9GLXITOH663",
+   "name": "CANAL BANK S. A."
+  },
+  "KOEXPAPAXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "LPTYPAPAXXX": {
+   "address": "C/O Sucre & Asociados",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900MDSWTYRJJPTY13",
+   "name": "CENTRAL LATINOAMERICANA DE VALORES, S.A."
+  },
+  "LYIEPAP1XXX": {
+   "address": "Generali Tower, Samuel Lewis Ave",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "5493008ORAD5BDMS3Q75",
+   "name": "LYON INVESTMENT SERVICES, CORP."
+  },
+  "METOPAPAXXX": {
+   "address": "C/O Galindo, Arias & Lopez",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "2549008IH6C21AWXH567",
+   "name": "METROBANK, S,A."
+  },
+  "MIDLPAPAXXX": {
+   "address": "C/O Morgan Y Morgan",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300E94AMW3HSSMU17",
+   "name": "BANISTMO S.A."
+  },
+  "MMGBPAPAXXX": {
+   "address": "C/O MORGAN Y MORGAN.",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "254900LFIGC1KYQ08566",
+   "name": "MMG BANK CORPORATION"
+  },
+  "MPANPAPAXXX": {
+   "address": "C/O GALINDO, ARIAS & LOPEZ",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900ORVG4V4IBXEG23",
+   "name": "Mercantil Banco, S.A."
+  },
+  "NAPAPAPAXXX": {
+   "address": "TORRE BANCONAL VIA ESPAÑA Y CALLE 55",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "529900H2Q7WMDKKIW109",
+   "name": "Banco Nacional de Panama"
+  },
+  "OCCIPAPAXXX": {
+   "address": "C/O Dudley Y Asociados",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900NEWFB5UM7XYD33",
+   "name": "BANCO DE OCCIDENTE (PANAMA), S. A."
+  },
+  "OPSOPAP2XXX": {
+   "address": "c/o Caporaso & Partners Law Office",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900AN0UK98N0XUJ80",
+   "name": "O.P.M. Security Corporation"
+  },
+  "PACIPAPXXXX": {
+   "address": "Torre de las Americas, Torre A, piso 4",
+   "city": "Punta Pacifica",
+   "country": "PA",
+   "lei": "549300B0GDNF3MD7KP64",
+   "name": "PACIFIC BANK, S.A."
+  },
+  "PCICPAP1XXX": {
+   "address": "C/O MORGAN Y MORGAN",
+   "city": "PANAMA",
+   "country": "PA",
+   "lei": "254900X8N6U00K3MEI66",
+   "name": "PAULLIER & CIA INTL, CORP."
+  },
+  "PICHPAPAXXX": {
+   "address": "Calle 50 con 55 Este,",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "254900UWZ15VL4481372",
+   "name": "Banco Pichincha Panama, S.A."
+  },
+  "PRBAPAP1XXX": {
+   "address": "Guanahani 580",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "lei": "579100JDDBCKJJEJC067",
+   "name": "Banco De La Provincia De Buenos Aires"
+  },
+  "STGBPAPAXXX": {
+   "address": "Calle 50 y 53 Obarrio, Edificio P.H",
+   "city": "Panama",
+   "country": "PA",
+   "lei": "549300RLDW1ENPACZR07",
+   "name": "ST. GEORGES BANK & COMPANY INC."
+  },
+  "TOWEPAPAXXX": {
+   "address": "Tower Financial Centre, Calle 50 Y Elvira Mendez",
+   "city": "Panama City",
+   "country": "PA",
+   "lei": "549300YOTKO8B9YFJL83",
+   "name": "TOWERBANK INTERNATIONAL, INC."
+  }
+ },
+ "country": "PA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

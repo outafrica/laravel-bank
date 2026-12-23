@@ -1,0 +1,126 @@
+{
+ "bics": {
+  "AEBKBY2XXXX": {
+   "address": "ул. В. Хоружей, д. 20-2",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "2534002LM3JWKX94A106",
+   "name": "Closed Joint-Stock Company \"Neo Bank Asia\""
+  },
+  "AKBBBY2XXXX": {
+   "address": "Проспект Дзержинского, 18",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400KGSSLCSJL4CX41",
+   "name": "Адкрытае акцыянернае таварыства \"Ашчадны банк Беларусбанк\""
+  },
+  "ALFABY2XXXX": {
+   "address": "ул. Сурганова, 43-47",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400CHFC0XZ6QMP406",
+   "name": "Закрытае акцыянернае таварыства «Альфа-Банк»"
+  },
+  "BAPBBY2XXXX": {
+   "address": "пр. Жукова, д. 3",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400MAWMM2E7FLBA26",
+   "name": "открытое акционерное общество \"Белагропромбанк\""
+  },
+  "BCSXBY22XXX": {
+   "address": "ул. Сурганова, 48а",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400BALNXYSEKDBB64",
+   "name": "Адкрытае акцыянернае таварыства \"Беларуская валютна-фондавая біржа\""
+  },
+  "BELBBY2XXXX": {
+   "address": "просп. Победителей, 29",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "25340038P8SYW80B9W34",
+   "name": "Адкрытае акцыянернае таварыства «Белзнешэканамбанк»"
+  },
+  "BLBBBY2XXXX": {
+   "address": "29, Masherova Avenue",
+   "city": "Minsk",
+   "country": "BY",
+   "lei": "253400XG24WV7PY3HY18",
+   "name": "Адкрытае акцыянернае таварыства \"Беларускi банк развiцця i рэканструкцыi \"Белiнвестбанк\""
+  },
+  "BRRBBY2XXXX": {
+   "address": "пр. Машерова, д. 35",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400D4JRB0M70A0687",
+   "name": "адкрытае акцыянернае таварыства \"Банк развiцця Рэспублiкi Беларусь\""
+  },
+  "MMBNBY22XXX": {
+   "address": "ул. Коммунистическая, д. 49",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400W29T5225G8X631",
+   "name": "Адкрытае акцыянернае таварыства \"Банк Дабрабыт\""
+  },
+  "MTBKBY22XXX": {
+   "address": "Партизанский проспект, 6-а",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "2534006V8K8528P81R91",
+   "name": "Закрытое акционерное общество \"МТБанк\""
+  },
+  "NBRBBY2XXXX": {
+   "address": "пр. Независимости, 20",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400AAUDQ6NK0HNK41",
+   "name": "National Bank of the Republic of Belarus"
+  },
+  "OLMPBY2XXXX": {
+   "address": "ул. Притыцкого, д. 60/2",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "549300V70RZ0HZW2DL27",
+   "name": "Сумеснае беларуска-расiйскае адкрытае акцыянернае таварыства «Белгазпромбанк»"
+  },
+  "PJCBBY2XXXX": {
+   "address": "31 V. KHORUZHAYA St., Bldg. a, (31A)",
+   "city": "Minsk",
+   "country": "BY",
+   "lei": "529900MHN9MPSBV5ST85",
+   "name": "Priorbank JSC"
+  },
+  "POISBY2XXXX": {
+   "address": "ул. Киселева, 61А",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "2534009ARDTY9AMF4752",
+   "name": "Адкрытае акцыянернае таварыства \"Парытэтбанк\""
+  },
+  "REDJBY22XXX": {
+   "address": "улица Краснозвездная, 18",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400LL9EMESVGBB783",
+   "name": "Закрытае акцыянернае таварыства \"Банк росту і развіцця бізнесу\""
+  },
+  "TECNBY22XXX": {
+   "address": "str. KROPOTKINA, 44 (44)",
+   "city": "Minsk",
+   "country": "BY",
+   "lei": "2549008761PL6SQJ1G04",
+   "name": "Адкрытае акцыянернае таварыства «Тэхнабанк»"
+  },
+  "UNBSBY2XXXX": {
+   "address": "пр-т Победителей, д. 23, к. 4",
+   "city": "Минск",
+   "country": "BY",
+   "lei": "253400W559GLXW7E4W37",
+   "name": "Закрытое акционерное общество \"Белорусско-Швейцарский Банк \"БСБ Банк\""
+  }
+ },
+ "country": "BY",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

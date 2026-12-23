@@ -1,0 +1,623 @@
+{
+ "bics": {
+  "ABOCVNVXXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ACBSVN21XXX": {
+   "address": "117 Nguyễn Đình Chiểu",
+   "city": "Hồ Chí Minh",
+   "country": "VN",
+   "lei": "2549004V2SJN1RVH9T31",
+   "name": "CÔNG TY TNHH CHỨNG KHOÁN ACB"
+  },
+  "AIACVNVXXXX": {
+   "address": "Toà Nhà SaiGon Centre tháp 2, 67 Lê Lợi",
+   "city": "Hồ Chí Minh",
+   "country": "VN",
+   "lei": "984500F0P425E944SB70",
+   "name": "Công Ty TNHH Bảo Hiểm Nhân Thọ AIA (Việt Nam)"
+  },
+  "ANZBVNVXXXX": {
+   "address": "10TH FLOOR, TOWER 2",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "549300RI8DC4PN54EQ93",
+   "name": "NGÂN HÀNG TNHH MỘT THÀNH VIÊN ANZ (VIỆT NAM)"
+  },
+  "ASCBVNVXXXX": {
+   "address": "422 Nguyễn Thị Minh Khai",
+   "city": "Hồ Chí Minh",
+   "country": "VN",
+   "lei": "5493001VSLUXY7LJS086",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN Á CHÂU"
+  },
+  "BATSVNV1XXX": {
+   "address": "KP 8, PHU?NG LONG BÌNH",
+   "city": "THÀNH PH? BIÊN HOÀ",
+   "country": "VN",
+   "lei": "213800PTNGQXCRUOIF04",
+   "name": "CÔNG TY LIÊN DOANH THUỐC LÁ BAT-VINATABA"
+  },
+  "BFCEVNVXXXX": {
+   "address": "7 PRO GERMAINE SABLON",
+   "city": "PARIS 13",
+   "country": "FR",
+   "lei": "9695005MSX1OYEMGDF46",
+   "name": "BPCE"
+  },
+  "BFTVVNVXXXX": {
+   "address": "198 Trần Quang Khải, P. Lý Thái Tổ",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "2549004TS5QUBFGAWE51",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN NGOẠI THƯƠNG VIỆT NAM"
+  },
+  "BIDVVNVXXXX": {
+   "address": "Tháp BIDV",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "254900FSO240QVE6NR86",
+   "name": "Ngân hàng thương mại cổ phần Đầu tư và Phát triển Việt Nam"
+  },
+  "BKCHVNVXXXX": {
+   "address": "14/F BANK OF CHINA TOWER, NO 1 GARDEN RD",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lei": "KNPC1X7GHDZW8U2ZSF89",
+   "name": "BANK OF CHINA (HONG KONG) LIMITED"
+  },
+  "BKIDVNVXXXX": {
+   "address": "ORIENTAL BUILDING",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "21380058KMSRJIL8C294",
+   "name": "BANK OF INDIA LIMITED"
+  },
+  "BKKBVNVXXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "BNPAVNVNXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BOTKVNVXXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BVSCVNV1XXX": {
+   "address": "NO 8, LE THAI TO, HOAN KIEM DISTRICT",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "549300UPTIIJ3IBNIR43",
+   "name": "BAO VIET SECURITIES JOINT STOCK COMPANY"
+  },
+  "CHASVNVXXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CITIVNVXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "COMMVNVXXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "CTCBVNVXXXX": {
+   "address": "No. 166, 168, 170, 186, 188, Jingmao 2nd Road",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300JI5RKNDKC3GU44",
+   "name": "中國信託商業銀行股份有限公司"
+  },
+  "CZNBVNVXXXX": {
+   "address": "서울특별시 영등포구 국제금융로8길 26 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300XXMOJSIW8P4769",
+   "name": "(주) 국민은행"
+  },
+  "DAEBVNVXXXX": {
+   "address": "대구광역시 수성구 달구벌대로 2310 (수성동2가)",
+   "city": "Daegu Metropolitan City",
+   "country": "KR",
+   "lei": "9884007K3OQBSO71FR40",
+   "name": "주식회사 아이엠뱅크"
+  },
+  "DBSSVNVXXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DCVMVNV2XXX": {
+   "address": "UNIT 1701-04, 17TH FLOOR, MELINH POINT TOWER",
+   "city": "HO CHI MINH",
+   "country": "VN",
+   "lei": "213800Q9L17H8Y9EPH80",
+   "name": "DRAGON CAPITAL VIETFUND MANAGEMENT JOINT STOCK COMPANY"
+  },
+  "DEUTVNVXXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "EAASVNV2XXX": {
+   "address": "Tăng 18 Thap A, Khu thương mại dịch vụ kết hợp nhà ở cao tầng tại lô đất 1-13",
+   "city": "Thành phố Hồ Chí Minh",
+   "country": "VN",
+   "lei": "8945005TJUSNYR0KGE81",
+   "name": "CÔNG TY TNHH DỊCH VỤ VÙNG ĐÔNG Á"
+  },
+  "EACBVNVXXXX": {
+   "address": "130 PHAN DANG LUU",
+   "city": "HO CHI MINH CITY",
+   "country": "VN",
+   "lei": "5493006ZC8YQM59L3N75",
+   "name": "DONGA JOINT STOCK COMMERCIAL BANK"
+  },
+  "EBVIVNVXXXX": {
+   "address": "LEVEL 8, SUITE NO. L8-01-11+16, VINCOM CENTER",
+   "city": "HO CHI MINH CITY",
+   "country": "VN",
+   "lei": "5493006MVKRCEOKQQT65",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN XUẤT NHẬP KHẨU VIỆT NAM"
+  },
+  "ESUNVNVXXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "FCBKVNVXXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "HDBCVNVXXXX": {
+   "address": "HD TOWER BUILDING",
+   "city": "HO CHI MINH CITY",
+   "country": "VN",
+   "lei": "549300JA2AF0TMGHY210",
+   "name": "HO CHI MINH CITY DEVELOPMENT JOINT STOCK COMMERCIAL BANK"
+  },
+  "HLBBVNVXXXX": {
+   "address": "Ground and 1st Floor, Centec Tower Building",
+   "city": "Ho Chi Minh",
+   "country": "VN",
+   "lei": "254900ND3AGXA6HSK906",
+   "name": "Ngan Hang Trach Nhiem Huu Han Mot Thanh Vien Hong Leong Viet Nam"
+  },
+  "HNBKVNVXXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HSBCVNVXXXX": {
+   "address": "TÒA NHÀ METROPOLITAN",
+   "city": "THÀNH PHO HO CHÍ MINH",
+   "country": "VN",
+   "lei": "213800H95OG9OHRT4Y78",
+   "name": "NGÂN HÀNG TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN HSBC (VIỆT NAM)"
+  },
+  "HSCCVN21XXX": {
+   "address": "LEVEL 2, 5, 6, 7, 11 & 12",
+   "city": "HO CHI MINH",
+   "country": "VN",
+   "lei": "213800SAZX6COB8ML838",
+   "name": "HO CHI MINH CITY SECURITIES CORPORATION"
+  },
+  "IBKOVNVXXXX": {
+   "address": "서울특별시 중구 을지로 79 (을지로2가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400RBIWE3YA18PK12",
+   "name": "중소기업은행"
+  },
+  "ICBCVNVXXXX": {
+   "address": "NO. 100 CHI-LIN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300GCRU5QIM9WHM73",
+   "name": "兆豐國際商業銀行股份有限公司"
+  },
+  "ICBKVNVNXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "ICBVVNVXXXX": {
+   "address": "108 TRAN HUNG DAO, CUA NAM WARD",
+   "city": "HANOI",
+   "country": "VN",
+   "lei": "213800LHW17DHRGTI512",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN CÔNG THƯƠNG VIỆT NAM"
+  },
+  "KASIVNVXXXX": {
+   "address": "1 SOI RAT BURANA 27/1, RAT BURANA ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "5493004COSQ54937AW41",
+   "name": "บริษัท ธนาคารกสิกรไทย จำกัด (มหาชน)"
+  },
+  "KODBVNVXXXX": {
+   "address": "서울특별시 영등포구 은행로 14 (여의도동)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300ML2LNRZUCS7149",
+   "name": "한국산업은행"
+  },
+  "KOEXVNVXXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "KVFMVNV2XXX": {
+   "address": "UNIT 1807-1808",
+   "city": "HO CHI MINH CITY",
+   "country": "VN",
+   "lei": "549300ZVEIQH73ZXGE62",
+   "name": "KIM VIETNAM FUND MANAGEMENT CO., LTD"
+  },
+  "LVBKVNVXXXX": {
+   "address": "Tháp LPB",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "2549005WQVD23RMNE850",
+   "name": "NGÂN HÀN THƯỢNG MAI CỔ PHẦN LỘC PHÁT VIỆT NAM"
+  },
+  "MAWMVNV1XXX": {
+   "address": "Tầng 7, Tòa nhà Le Meridien",
+   "city": "Ho Chi Minh",
+   "country": "VN",
+   "lei": "2549005E28O59364A755",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN MIRAE ASSET (VIỆT NAM)"
+  },
+  "MBBEVNVXXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "MCOBVNVXXXX": {
+   "address": "TNR TOWER",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493006M4N15PLU2B096",
+   "name": "VIETNAM MARITIME COMMERCIAL JOINT STOCK BANK"
+  },
+  "MHCBVNVXXXX": {
+   "address": "大手町1丁目5番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "RB0PEZSDGCO3JS6CEU02",
+   "name": "株式会社みずほ銀行"
+  },
+  "MKESVNV1XXX": {
+   "address": "VP-10-01, Tầng 10, Tòa nhà Pearl 5",
+   "city": "Thành phố Hồ Chí Minh",
+   "country": "VN",
+   "lei": "2549008OCTC9S985IM85",
+   "name": "Công ty TNHH Chứng khoán Maybank"
+  },
+  "MSCBVNVXXXX": {
+   "address": "18 LE VAN LUONG, YEN HOA WARD",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493007XE88E8JRNTJ93",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUÂN ĐỘI"
+  },
+  "NACFVNVHXXX": {
+   "address": "서울특별시 중구 통일로 120 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GSDJCW3LKJBD20",
+   "name": "농협은행 주식회사"
+  },
+  "OCBCVNVXXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "ORCOVNVXXXX": {
+   "address": "41 & 45 Le Duan",
+   "city": "Ho Chi Minh",
+   "country": "VN",
+   "lei": "254900ZRL1ESF8D3E374",
+   "name": "Ngân Hàng Thương Mại Cổ Phần Phương Đông"
+  },
+  "PCBCVNVXXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PHSTVNV2XXX": {
+   "address": "Tầng 21, Tòa Nhà Phú Mỹ Hưng",
+   "city": "Ho Chi Minh",
+   "country": "VN",
+   "lei": "2549006EK2L53MAY4J31",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN PHÚ HƯNG"
+  },
+  "PUSBVNVXXXX": {
+   "address": "부산광역시 남구 문현금융로 30 (문현동)",
+   "city": "Busan Metropolitan City",
+   "country": "KR",
+   "lei": "98840019Y9P721BO0L96",
+   "name": "(주)부산은행"
+  },
+  "SACLVNVXXXX": {
+   "address": "Ground Floor, Mezzanine floor, 1st to 8th floor of the Building",
+   "city": "Ho Chi Minh City",
+   "country": "VN",
+   "lei": "2549003IUT1BV50L7X69",
+   "name": "SAI GON JOINT STOCK COMMERCIAL BANK"
+  },
+  "SAEPVNV1XXX": {
+   "address": "72 NGUYEN HUE, SAI GON WARD",
+   "city": "HO CHI MINH",
+   "country": "VN",
+   "lei": "213800IF2RICE613K743",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN SSI"
+  },
+  "SCBLVNVXXXX": {
+   "address": "LEVEL 3, #CP1.L01 AND #CP2.L01",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493002W420BT9C14552",
+   "name": "STANDARD CHARTERED BANK (VIETNAM) LIMITED"
+  },
+  "SCSBVNVXXXX": {
+   "address": "NO. 2, SEC. 1, MINQUAN E. ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300TLB5ALPCGBHN23",
+   "name": "SHANGHAI COMMERCIAL AND SAVINGS BANK CO., LTD"
+  },
+  "SCVTVNV2XXX": {
+   "address": "Tầng 9, Tháp Đông",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "254900WM4YLSM4KFY159",
+   "name": "Công Ty Trách Nhiệm Hữu Hạn Chứng Khoán NH Việt Nam"
+  },
+  "SEAVVNVXXXX": {
+   "address": "198 Trần Quang Khải",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "254900YPVZXJCMTIN552",
+   "name": "Ngân hàng TMCP Đông Nam Á"
+  },
+  "SECTVN21XXX": {
+   "address": "Yen Trung",
+   "city": "Bắc Ninh",
+   "country": "VN",
+   "lei": "254900P9O0E8OG97WA38",
+   "name": "Công ty TNHH Samsung Electronics Việt Nam"
+  },
+  "SECTVN31XXX": {
+   "address": "Lô I-11",
+   "city": "Hồ Chí Minh",
+   "country": "VN",
+   "lei": "254900SHHC9DE6P8N928",
+   "name": "CÔNG TY TNHH ĐIỆN TỬ SAMSUNG HCMC CE COMPLEX"
+  },
+  "SECTVNV1XXX": {
+   "address": "F25, Tòa nhà Bitexco Financial",
+   "city": "Thành phố Hồ Chí Minh",
+   "country": "VN",
+   "lei": "254900UDOY5DHMH56386",
+   "name": "CÔNG TY TNHH ĐIỆN TỬ SAMSUNG VINA"
+  },
+  "SGNSVNV2XXX": {
+   "address": "Số 162-164 Đường Thái Hà",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "254900B4CEWABN6NH659",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN SÀI GÒN - HÀ NỘI"
+  },
+  "SGTTVNVXXXX": {
+   "address": "266-268 NAM KY KHOI NGHIA, VO THI SAU WARD, DISTRICT 3",
+   "city": "HO CHI MINH CITY",
+   "country": "VN",
+   "lei": "549300Y3VZJ8PV4GR334",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN SÀI GÒN THƯƠNG TÍN"
+  },
+  "SHBAVNVXXXX": {
+   "address": "Số 77 Trần Hưng Đạo",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "2549007HTI2GPELM0894",
+   "name": "Ngân hàng Thương mại cổ phần Sài Gòn-Hà Nội"
+  },
+  "SHBKVNVXXXX": {
+   "address": "Đường 3",
+   "city": "Ho Chi Minh",
+   "country": "VN",
+   "lei": "254900B3SJVEC9F7HN98",
+   "name": "Ngân hàng TNHH Một Thành Viên Shinhan Việt Nam"
+  },
+  "SICOVNVXXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "SINOVNVXXXX": {
+   "address": "NO. 36, NANJING EAST ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MTLEDCCBA8DW32",
+   "name": "永豐商業銀行股份有限公司"
+  },
+  "SMBCVNVXXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "STBVVNVXXXX": {
+   "address": "49 LY THAI TO, HOAN KIEM",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "549300VV8X5RR9JOCN38",
+   "name": "THE STATE BANK OF VIETNAM"
+  },
+  "TPBKVNVXXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TPBVVNVXXXX": {
+   "address": "TPBANK BUILDING",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493002OADU2ZO3ET964",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỎ PHẦN TIÊN PHONG"
+  },
+  "TVSTVNV2XXX": {
+   "address": "Tầng 17, Toà tháp VCCI Tower",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "984500C09DBM597ETD28",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN TÂN VIỆT"
+  },
+  "UOVBVNVXXXX": {
+   "address": "Central Plaza",
+   "city": "Ho Chi Minh City",
+   "country": "VN",
+   "lei": "894500YSPZUHTU8Z1U52",
+   "name": "United Overseas Bank (Vietnam) Limited"
+  },
+  "UWCBVNVXXXX": {
+   "address": "1ST FLOOR, NO.7, SONGREN ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493006DVOBII1E8FK30",
+   "name": "國泰世華商業銀行股份有限公司"
+  },
+  "VBAAVNVXXXX": {
+   "address": "No. 02 Lang Ha Street, Giang Vo Ward",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "529900J6KK7GJME3RU07",
+   "name": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM"
+  },
+  "VCBCVNVXXXX": {
+   "address": "NGUYEN THI MINH KHAI STREET 412",
+   "city": "HO CHI MINH",
+   "country": "VN",
+   "lei": "549300CI200LBT2L1X58",
+   "name": "VIET CAPITAL COMMERCIAL JOINT STOCK BANK"
+  },
+  "VCSJVNV1XXX": {
+   "address": "Tầng 15. Tòa nhà Bitexco Financial",
+   "city": "Thành phố Hồ Chí Minh",
+   "country": "VN",
+   "lei": "254900HKR2EAQLPDRS52",
+   "name": "Công Ty Cổ Phần Chứng Khoán Vietcap"
+  },
+  "VDSCVNV2XXX": {
+   "address": "Tầng 1 đến Tầng 8, Tòa nhà Viet Dragon, 141 Nguyễn Du",
+   "city": "Hồ Chí Minh",
+   "country": "VN",
+   "lei": "254900EBW2I8P32C3S89",
+   "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN RỒNG VIỆT"
+  },
+  "VIDPVNV5XXX": {
+   "address": "Tầng 1, tầng 10 và tầng 11",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "25490008Y63EPI9XB932",
+   "name": "Ngân hàng TNHH Một thành viên Public Việt Nam"
+  },
+  "VIEEVNV2XXX": {
+   "address": "Tầng 5-6-7-8, Tòa Nhà Capital",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "2549005EDRD72VJ2O895",
+   "name": "Công Ty TNHH Chứng Khoán Vietcombank"
+  },
+  "VJVCVNV2XXX": {
+   "address": "LOT 45C / I, STREET 7, VINH L?C INDUSTRIAL PARK",
+   "city": "HO CHI MINH",
+   "country": "VN",
+   "lei": "213800RNU2KSFXNZSH87",
+   "name": "CÔNG TY TNHH LIÊN DOANH VINA-BAT"
+  },
+  "VNIBVNVXXXX": {
+   "address": "Tầng 1 (tầng trệt) và Tầng 2",
+   "city": "Thành phố Hồ Chí Minh",
+   "country": "VN",
+   "lei": "549300R6G93N6J8LIC12",
+   "name": "Ngân hàng Thương mại cổ phần Quốc tế Việt Nam"
+  },
+  "VPBKVNVXXXX": {
+   "address": "89 P. Láng Hạ",
+   "city": "Hà Nội",
+   "country": "VN",
+   "lei": "254900A0PM1YPJVDW880",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN VIỆT NAM THỊNH VƯỢNG"
+  },
+  "VPSJVNV2XXX": {
+   "address": "21st Floor and 25th Floor",
+   "city": "Hanoi",
+   "country": "VN",
+   "lei": "254900AIRLJQPPQLAF34",
+   "name": "Công ty Cổ phần Chứng khoán VPBank"
+  },
+  "VTCBVNVXXXX": {
+   "address": "6 QUANG TRUNG STREET, TRAN HUNG DAO WARD HOAN KIEM DISTRICT",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493001XNKHV3FNIUD50",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN KỸ THƯƠNG VIỆT NAM"
+  }
+ },
+ "country": "VN",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

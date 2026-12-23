@@ -1,0 +1,161 @@
+{
+ "bics": {
+  "ADBLNPKAXXX": {
+   "address": "Ward NO",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900OU97NW4EGDR914",
+   "name": "Agricultural Development Bank Limited"
+  },
+  "CTZNNPKAXXX": {
+   "address": "Ward No. 31",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "25490050SRE49YK2FW92",
+   "name": "Citizens Bank International Limited"
+  },
+  "EVBLNPKAXXX": {
+   "address": "EBL House, Lazimpat",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900B33X8LSXQEGK34",
+   "name": "Everest Bank Limited"
+  },
+  "GLBBNPKAXXX": {
+   "address": "No. 28",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "25490098BAHUHJD9P581",
+   "name": "Global IME Bank Limited"
+  },
+  "HIMANPKAXXX": {
+   "address": "KAMALADI",
+   "city": "KATHMANDU",
+   "country": "NP",
+   "lei": "213800JT1H4W9XL5LT32",
+   "name": "HIMALAYAN BANK LIMITED"
+  },
+  "KMBLNPKAXXX": {
+   "address": "Sama Marg",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900LT6XJDNQSUIS05",
+   "name": "Kumari Bank Limited"
+  },
+  "LXBLNPKAXXX": {
+   "address": "Ward No. 1",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900NAZH4DXOL12Y19",
+   "name": "Laxmi Sunrise Bank Limited"
+  },
+  "MBLNNPKAXXX": {
+   "address": "Kathmandu Metropolitan City-1",
+   "city": "Pokhara",
+   "country": "NP",
+   "lei": "254900XGJZ2HSKBHD059",
+   "name": "Machhapuchchhre Bank Limited"
+  },
+  "NARBNPKAXXX": {
+   "address": "K.M.P.-1",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900860GPB3ZDW1548",
+   "name": "Nabil Bank Limited"
+  },
+  "NEBLNPKAXXX": {
+   "address": "Dharmapath Ward No. 22",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900C6L8RLKUF1AG24",
+   "name": "Nepal Bank Limited"
+  },
+  "NIBLNPKTXXX": {
+   "address": "DURBAR MARGA",
+   "city": "KATHMANDU",
+   "country": "NP",
+   "lei": "254900E1SXR08F7NJF80",
+   "name": "Nepal Investment Mega Bank Limited"
+  },
+  "NICENPKAXXX": {
+   "address": "Ward no. 11",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "2549009ZC8LA41IDFT17",
+   "name": "NIC Asia Bank Limited"
+  },
+  "NINFNPKAXXX": {
+   "address": "Baneshwor ward No. 10",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900SYTTO89QXJPM45",
+   "name": "Nepal Infrastructure Bank Limited"
+  },
+  "NMBBNPKAXXX": {
+   "address": "Ward No. 11",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900J5HFOUC3SLM620",
+   "name": "NMB Bank Limited"
+  },
+  "NRBLNPKAXXX": {
+   "address": "Baluwatar",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "25490000MX377HHPSR96",
+   "name": "Nepal Rastra Bank"
+  },
+  "NSBINPKAXXX": {
+   "address": "House No, Ward No., 1",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900K1C2UEEGN53M86",
+   "name": "NEPAL SBI BANK LIMITED"
+  },
+  "PCBLNPKAXXX": {
+   "address": "Bagmati Zone",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900W0PPBB7L75OH67",
+   "name": "PRIME COMMERCIAL BANK LIMITED"
+  },
+  "PRVUNPKAXXX": {
+   "address": "WARD NO.11",
+   "city": "KATHMANDU",
+   "country": "NP",
+   "lei": "2549005NFP04P9CJUJ84",
+   "name": "PRABHU BANK LIMITED"
+  },
+  "RBBANPKAXXX": {
+   "address": "Singhdurbarplaza",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900162IY7S2HXIG60",
+   "name": "Rastriya Banijya Bank Limited"
+  },
+  "SCBLNPKAXXX": {
+   "address": "MADAN BHANDARI MARG",
+   "city": "KATHMANDU",
+   "country": "NP",
+   "lei": "549300JUMW00QTZRX045",
+   "name": "STANDARD CHARTERED BANK NEPAL LIMITED"
+  },
+  "SIDDNPKAXXX": {
+   "address": "NAXAL",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "254900QBRJZY4ZF5KT45",
+   "name": "Siddhartha Bank Limited"
+  },
+  "SNMANPKAXXX": {
+   "address": "Alkapuri",
+   "city": "Kathmandu",
+   "country": "NP",
+   "lei": "25490043FER1B108XE95",
+   "name": "SANIMA BANK LIMITED"
+  }
+ },
+ "country": "NP",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

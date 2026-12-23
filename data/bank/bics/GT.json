@@ -1,0 +1,98 @@
+{
+ "bics": {
+  "AGROGTGCXXX": {
+   "address": "7A. AVENIDA 7-30 ZONA 9",
+   "city": "GUATEMALA CITY",
+   "country": "GT",
+   "lei": "549300LCTN5FC5FYWG51",
+   "name": "BANCO AGROMERCANTIL DE GUATEMALA"
+  },
+  "AMCNGTGTXXX": {
+   "address": "38-39 Avenida Petapa, Zona 12",
+   "city": "Ciudad de Guatemala",
+   "country": "GT",
+   "lei": "984500F3948B8U0CD152",
+   "name": "BANCO DE AMERICA CENTRAL SOCIEDAD ANONIMA"
+  },
+  "BAGUGTGCXXX": {
+   "address": "7a, Avenida 22-01, zona 1",
+   "city": "Guatemala",
+   "country": "GT",
+   "lei": "549300FPSYJVFTPAYC55",
+   "name": "BANCO DE GUATEMALA"
+  },
+  "BPRCGTGCXXX": {
+   "address": "15 CALLE 1-04 EDIFICIO CENTRICA PLAZA",
+   "city": "GUATEMALA",
+   "country": "GT",
+   "lei": "984500BM766F0XAF6938",
+   "name": "BANCO PROMERICA SOCIEDAD ANONIMA"
+  },
+  "BRRLGTGCXXX": {
+   "address": "AVENIDA REFORMA 9-30 ZONA 9",
+   "city": "GUATEMALA",
+   "country": "GT",
+   "lei": "9845002EF1ZE4F55ED20",
+   "name": "BANCO DE DESARROLLO RURAL, SOCIEDAD ANONIMA"
+  },
+  "CDSOGTG2XXX": {
+   "address": "1a. Av. 8-01 zona 10",
+   "city": "Guatemala",
+   "country": "GT",
+   "lei": "894500MQTMLL03QWLQ20",
+   "name": "Banco Credicorp, S.A."
+  },
+  "CEVIGTG1XXX": {
+   "address": "7 Avenida zona 4 Centro Financiero Torre 2, Nivel 9 5-10 Nivel 9",
+   "city": "Guatemala",
+   "country": "GT",
+   "lei": "959800TZGWJB4QZTJM05",
+   "name": "CENTRAL DE VALORES NACIONAL, S.A."
+  },
+  "CITIGTGCXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "FCOHGTGCXXX": {
+   "address": "19 Calle 5-47 Zona 10, C.C. Unicentro, Nivel 11",
+   "city": "Guatemala",
+   "country": "GT",
+   "lei": "984500A52EF63E91EB35",
+   "name": "BANCO FICOHSA GUATEMALA, SOCIEDAD ANONIMA"
+  },
+  "FNMVGTG2XXX": {
+   "address": "AV LAS AMERICAS 8-42 ZONA 13 EDIFICIO AMERICAS 10",
+   "city": "GUATEMALA",
+   "country": "GT",
+   "lei": "4469000001DYABDKDF96",
+   "name": "BANCO MULTIMONEY, S.A."
+  },
+  "GTCOGTGCXXX": {
+   "address": "6ta. Avenida 09-08, zona 09",
+   "city": "Guatemala",
+   "country": "GT",
+   "lei": "9598000NNC1N0T4EJJ11",
+   "name": "BANCO G & T CONTINENTAL, SOCIEDAD ANONIMA"
+  },
+  "INDLGTGCXXX": {
+   "address": "7 AVENIDA 5-10 ZONA 4, GUATEMALA, GUATEMALA",
+   "city": "GUATEMALA",
+   "country": "GT",
+   "lei": "529900GF99QF67JEQU85",
+   "name": "BANCO INDUSTRIAL, S.A."
+  },
+  "MHCIGTG2XXX": {
+   "address": "8VA CALLE 7-11 ZONA 9",
+   "city": "GUATEMALA",
+   "country": "GT",
+   "lei": "4469000001EVJZZSYY09",
+   "name": "MICROFINANCIERA DE AHORRO Y CRÉDITO GÉNESIS, S.A."
+  }
+ },
+ "country": "GT",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

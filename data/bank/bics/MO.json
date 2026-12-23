@@ -1,0 +1,217 @@
+{
+ "bics": {
+  "ABOCMOMMXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "BCOMMOMXXXX": {
+   "address": "Praça D. João I, nº 28",
+   "city": "Porto",
+   "country": "PT",
+   "lei": "JU1U6S0DG9YLT7N8ZV32",
+   "name": "BANCO COMERCIAL PORTUGUÊS S.A."
+  },
+  "BEASMOMXXXX": {
+   "address": "10 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "CO6GC26LCGGRTUESIP55",
+   "name": "THE BANK OF EAST ASIA, LIMITED"
+  },
+  "BKCHMOMAXXX": {
+   "address": "AVENIDA DR MARIO SOARES, NO. 323",
+   "city": "MACAU",
+   "country": "MO",
+   "lei": "254900RNAPG4A8PJNS85",
+   "name": "中國銀行（澳門）股份有限公司"
+  },
+  "BKCHMOMXXXX": {
+   "address": "Bank of China Building",
+   "city": "Macau",
+   "country": "MO",
+   "lei": "54930047DU4WCPOIO219",
+   "name": "Bank of China Limited, Macau Branch"
+  },
+  "BNULMOMXXXX": {
+   "address": "AVENIDA ALMEIDA RIBEIRO, NO.22",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "549300526KR9XDKDMS56",
+   "name": "BANCO NACIONAL ULTRAMARINO, S.A."
+  },
+  "CCBQMOMXXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "CITIMOMXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CMACMOMXXXX": {
+   "address": "AVENIDA DA PRAIA GRANDE, NO. 572",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "549300PP8OITZIFVRG78",
+   "name": "澳門商業銀行股份有限公司"
+  },
+  "COMMMOMXXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "DBSSMOMXXXX": {
+   "address": "11/F., The Center",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "JB11ZK3Z2RFU15QNWV97",
+   "name": "DBS BANK (HONG KONG) LIMITED"
+  },
+  "EVERMOMXXXX": {
+   "address": "UNIT A, 20/F AND UNIT A, 23/F, FINANCE AND IT CENTRE OF MACAO",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "254900VYCF3N6XY0PD58",
+   "name": "CHINA EVERBRIGHT BANK COMPANY LIMITED MACAO BRANCH"
+  },
+  "FCBKMOMXXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "GDBKMOMXXXX": {
+   "address": "新口岸宋玉生广场光辉商业中心18楼",
+   "city": "澳门",
+   "country": "MO",
+   "lei": "655600HHD98SR31WAH36",
+   "name": "广发银行股份有限公司澳门分行"
+  },
+  "HASEMOMXXXX": {
+   "address": "83 DES VOEUX ROAD",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "5493009Z5F07LWZYMK62",
+   "name": "恒生銀行有限公司"
+  },
+  "HMBAMOMMXXX": {
+   "address": "EDIFICIO QUARTZO",
+   "city": "LISBON",
+   "country": "PT",
+   "lei": "GDI8P8WHFH4PS5YTU851",
+   "name": "HAITONG BANK, S.A."
+  },
+  "HNBKMOMXXXX": {
+   "address": "NO. 123, SONGREN RD., XINYI DIST.,",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493000IRH8ZF2IJYY72",
+   "name": "HUA NAN COMMERCIAL BANK, LTD."
+  },
+  "HSBCMOMXXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "ICBKMOMXXXX": {
+   "address": "友谊大马路555号澳门置地广场工银（澳门）中心18楼",
+   "city": "澳门",
+   "country": "MO",
+   "lei": "30030037RFQWUFQG0Y77",
+   "name": "中国工商银行（澳门）股份有限公司"
+  },
+  "KWHKMOMXXXX": {
+   "address": "61-65 Des Voeux Road",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "54930034UPFJV0NHXV95",
+   "name": "China CITIC Bank International Limited"
+  },
+  "LCHBMOMXXXX": {
+   "address": "Ground Floor, Chong Hing Bank Centre",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300UE27D3HDTZET39",
+   "name": "Chong Hing Bank Limited"
+  },
+  "LUSOMOMXXXX": {
+   "address": "澳門蘇亞利斯博士大馬路",
+   "city": "澳门",
+   "country": "MO",
+   "lei": "30030056P5BEUFIKLS38",
+   "name": "澳門國際銀行股份有限公司"
+  },
+  "MCDEMOMMXXX": {
+   "address": "Alameda Dr. Carlos D'Assumpcao",
+   "city": "Macao",
+   "country": "MO",
+   "lei": "254900R4OLXK1ZOF0488",
+   "name": "澳門發展銀行股份有限公司"
+  },
+  "MCHNMOMXXXX": {
+   "address": "澳门南湾大马路101号华人银行大厦6楼",
+   "city": "澳门",
+   "country": "MO",
+   "lei": "836800A679U9U56B2G21",
+   "name": "澳门华人银行股份有限公司"
+  },
+  "MFAMMOMXXXX": {
+   "address": "CALÇADA DO GAIO, NO 24 E 26",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "I64VGYDQZPNN2ULXC257",
+   "name": "AUTORIDADE MONETÁRIA DE MACAU"
+  },
+  "SCBLMOMXXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SINOMOMXXXX": {
+   "address": "NO. 36, NANJING EAST ROAD",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300MTLEDCCBA8DW32",
+   "name": "永豐商業銀行股份有限公司"
+  },
+  "TFBLMOMXXXX": {
+   "address": "Alameda Dr. Carlos d'Assumpcao",
+   "city": "Macau",
+   "country": "MO",
+   "lei": "549300NYBMESYXTWIJ67",
+   "name": "TAI FUNG BANK LIMITED"
+  },
+  "WIHBMOMXXXX": {
+   "address": "AVENIDA ALMEIDA RIBEIRO, NO. 241",
+   "city": "MACAO",
+   "country": "MO",
+   "lei": "5493009OVS2ZWA6Y0H34",
+   "name": "BANCO OCBC (MACAU), S.A."
+  },
+  "WUBAMOMXXXX": {
+   "address": "45 Des Voeux Road Central",
+   "city": "Central and Western District",
+   "country": "HK",
+   "lei": "549300O8T6I5A7FBMN18",
+   "name": "CMB WING LUNG BANK LIMITED"
+  }
+ },
+ "country": "MO",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

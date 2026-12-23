@@ -1,0 +1,819 @@
+{
+ "bics": {
+  "ABBLBDDHXXX": {
+   "address": "The Skymark",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900GSWZ4BTRAK8C42",
+   "name": "AB BANK PLC."
+  },
+  "AGBKBDDHXXX": {
+   "address": "9/D, DILKUSHA, C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493006E5MYMOUBR7M83",
+   "name": "Agrani Bank PLC."
+  },
+  "ALARBDDHXXX": {
+   "address": "AL-ARAFAH TOWER, 63 , PURANA PALTAN",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300ZK0FWOO3P5J254",
+   "name": "AL-ARAFAH ISLAMI BANK PLC."
+  },
+  "ALFHBDDHXXX": {
+   "address": "168 Gulshan Avenue, Dhaka",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900LDYRNZ8O4YGP23",
+   "name": "Bank Alfalah Limited"
+  },
+  "BALBBDDHXXX": {
+   "address": "CORPORATE OFFICE, BANK ASIA TOWER, HOLDING NO. 32-34",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493008JECJRNEY1F082",
+   "name": "BANK ASIA PLC"
+  },
+  "BBHOBDDHXXX": {
+   "address": "Motijheel Commercial Area",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900TOIQCAA9IA5272",
+   "name": "Bangladesh Bank"
+  },
+  "BETBBDD1XXX": {
+   "address": "SYMPHONY TOWER, PLOT S.E.(F)-9",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300IBT66DQE0R7L71",
+   "name": "BRAC EPL STOCK BROKERAGE LIMITED"
+  },
+  "BRAKBDDHXXX": {
+   "address": "Aniik Tower",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900EHCK80ARTPIK21",
+   "name": "BRAC BANK PLC"
+  },
+  "BSONBDDHXXX": {
+   "address": "35-42, 44 Motijheel Commercial Area",
+   "city": "Motijheel",
+   "country": "BD",
+   "lei": "549300VE2H041QJDRU79",
+   "name": "Sonali Bank PLC"
+  },
+  "CCEYBDDHXXX": {
+   "address": "21, Bristol Street",
+   "city": "Colombo",
+   "country": "LK",
+   "lei": "254900XV5B725ZG6RS07",
+   "name": "Commercial Bank of Ceylon PLC"
+  },
+  "CIBLBDDHXXX": {
+   "address": "City Bank Center, Plot-SE(D)-3, 28",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "2549001O28ZENA1KKP30",
+   "name": "City Bank PLC"
+  },
+  "CITIBDDXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "DBBLBDDHXXX": {
+   "address": "47, Motijheel Commercial Area",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900O4T1UOVXPC2C53",
+   "name": "Dutch-Bangla Bank PLC."
+  },
+  "DHBLBDDHXXX": {
+   "address": "CWS(C)-10, Bir Uttam A. K. Khandakar Road",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "5493003VMS72RIUTGK58",
+   "name": "Dhaka Bank PLC"
+  },
+  "EBLDBDDHXXX": {
+   "address": "100 Gulshan Avenue",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "549300KRYIHU89KDBD86",
+   "name": "EASTERN BANK PLC."
+  },
+  "EXBKBDDHXXX": {
+   "address": "Plot # 15, Road # 15, Block# CWS(C), Bir Uttam A. K. Khondokar Road",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "5493008DWWBRUN4B9Y18",
+   "name": "Export Import Bank of Bangladesh PLC"
+  },
+  "FRMSBDDHXXX": {
+   "address": "JABBAR TOWER, 13TH FLOOR, 42 GULSHAN AVENUE",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "984500A540C777CF6Y33",
+   "name": "PADMA BANK LIMITED"
+  },
+  "FSEBBDDHBAN": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHBNG": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHCTD": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHDHA": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHDIL": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHGUL": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHKAR": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHMKH": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHMOT": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHOBU": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHTOP": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "FSEBBDDHXXX": {
+   "address": "23, Dilkusha C/A",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900541PJMQ5LPXI32",
+   "name": "First Security Islami Bank PLC."
+  },
+  "HABBBDDHXXX": {
+   "address": "9th Floor, Habib Bank Tower",
+   "city": "Islamabad",
+   "country": "PK",
+   "lei": "549300N63RJKPUYAY631",
+   "name": "HABIB BANK LIMITED"
+  },
+  "HSBCBDDHXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HVBKBDDHXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "IBBLBDDH024": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH026": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH102": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH105": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH109": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH110": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH118": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH123": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH129": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH130": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH131": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH136": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH145": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH157": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH177": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH179": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH191": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH197": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH205": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH206": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH207": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH209": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH210": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH213": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH215": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH222": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH223": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH224": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH226": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH240": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH274": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH276": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH283": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH290": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH311": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH332": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH342": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDH383": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDHFRD": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDHFTD": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IBBLBDDHXXX": {
+   "address": "ISLAMI BANK TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300Q1TD0UFF461I77",
+   "name": "ISLAMI BANK BANGLADESH PLC"
+  },
+  "IDLCBDD1XXX": {
+   "address": "DR Tower (4th Floor)",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900M8SVKRZ4V1VS89",
+   "name": "IDLC SECURITIES LIMITED"
+  },
+  "IFICBDDHXXX": {
+   "address": "IFIC TOWER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493006FM1YVEKAHEY94",
+   "name": "IFIC BANK PLC"
+  },
+  "JAMUBDDHXXX": {
+   "address": "JAMUNA BANK TOWER, PLOT-14, BLOCK-C",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300GOANEUFIDND260",
+   "name": "JAMUNA BANK PLC"
+  },
+  "JANBBDDHXXX": {
+   "address": "110, MOTIJHEEL",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300NP4O0KCIFBR344",
+   "name": "JANATA BANK PLC."
+  },
+  "MBLBBDDHCTP": {
+   "address": "61, DILKUSHA C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300MJXS7Z5FXV1597",
+   "name": "MERCANTILE BANK PLC"
+  },
+  "MBLBBDDHXXX": {
+   "address": "61, DILKUSHA C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300MJXS7Z5FXV1597",
+   "name": "MERCANTILE BANK PLC"
+  },
+  "MGBLBDDHXXX": {
+   "address": "Suvastu Imam Square (Level- 03 & Level- 06)",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900P55LEPDPBCO996",
+   "name": "Meghna Bank PLC"
+  },
+  "MODHBDDHXXX": {
+   "address": "Banglar Bani Bhaban, 81 Motijheel Road",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "984500JD651152F1B839",
+   "name": "Modhumoti Bank PLC."
+  },
+  "MTBLBDDHXXX": {
+   "address": "MTB Centre",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "549300SLLW8GF73Y2J74",
+   "name": "MUTUAL TRUST BANK PLC."
+  },
+  "NBLBBDDHXXX": {
+   "address": "116/1, Kazi Nazrul Islam Avenue",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "25490026JIOC977I1D10",
+   "name": "NATIONAL BANK LIMITED"
+  },
+  "NBPABDDHXXX": {
+   "address": "NBP Building, I.I. Chundrigar Road 1st Floor",
+   "city": "Karachi",
+   "country": "PK",
+   "lei": "391200B8N7KWZADUJM27",
+   "name": "National Bank of Pakistan"
+  },
+  "NCCLBDDHXXX": {
+   "address": "C/O NCC BANK BHABAN",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300BHOTYU0I7XC494",
+   "name": "NATIONAL CREDIT AND COMMERCE BANK PLC"
+  },
+  "PRBLBDDHXXX": {
+   "address": "PRIME VIEW, PLOT NO. SE(F) 07, BIR UTTAM MIR SHAWKAT SARAK",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300YFT14H8HRQ5D03",
+   "name": "PRIME BANK PLC."
+  },
+  "PRMRBDDHXXX": {
+   "address": "Iqbal Centre",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900XR8J1QA94DGB62",
+   "name": "The Premier Bank Limited"
+  },
+  "PUBABDDHXXX": {
+   "address": "26 Dilkusha Commercial Area",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900FW8U6F3HND5R90",
+   "name": "PUBALI BANK PLC."
+  },
+  "RUPBBDDHXXX": {
+   "address": "EUNOOS TRADE CENTER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300D2YK0Y2N2MU368",
+   "name": "RUPALI BANK PLC"
+  },
+  "SBINBDDHXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SCBLBDDXXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SDBLBDDH102": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH104": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH105": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH109": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH113": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH114": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH115": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH116": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH117": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH118": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH119": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH120": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH121": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDH122": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDHCTS": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDHOBU": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDHRMT": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SDBLBDDHXXX": {
+   "address": "122-124, MOTIJHEEL C/A",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "5493009EICRTF6I88I36",
+   "name": "STANDARD ISLAMI BANK PLC."
+  },
+  "SEBDBDDHXXX": {
+   "address": "EUNOOS TRADE CENTER",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "254900ZKUGDRQBO9MT80",
+   "name": "SOUTHEAST BANK PLC."
+  },
+  "SJBLBDDHXXX": {
+   "address": "Shahjalal Islami Bank Tower",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900MDHN871GDYZ694",
+   "name": "Shahjalal Islami Bank PLC"
+  },
+  "SOIVBDDHXXX": {
+   "address": "City Cente",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900IC7VG1FYLEXB61",
+   "name": "SOCIAL ISLAMI BANK PLC"
+  },
+  "TTBLBDDHXXX": {
+   "address": "Shadhinata Tower, Bir Srestha Shaheed Jahangir Gate, Dhaka Cantonment",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "89450031GVVN0UJ15A76",
+   "name": "Trust Bank Limited"
+  },
+  "UCBLBDDHXXX": {
+   "address": "PLOT: CWS(A)-1, ROAD 34",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "254900HRS4ZZY972VS37",
+   "name": "UNITED COMMERCIAL BANK PLC."
+  },
+  "UTBLBDDHXXX": {
+   "address": "HEAD OFFICE. 47",
+   "city": "DHAKA",
+   "country": "BD",
+   "lei": "549300R2L1ORP77W4R24",
+   "name": "UTTARA BANK PLC"
+  },
+  "VBSEBDD1XXX": {
+   "address": "Safura Tower",
+   "city": "Dhaka",
+   "country": "BD",
+   "lei": "254900UO9BS458120J61",
+   "name": "LankaBangla Securities Limited"
+  }
+ },
+ "country": "BD",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

@@ -1,0 +1,56 @@
+{
+ "bics": {
+  "ANZBFJFXXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "BARBFJFJXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BOSPFJFJXXX": {
+   "address": "SECTION 34, ALLOTMENTS 6 & 7, KLINKI STREET, WAIGANI DRIVE, HOHOLA, PORT MORESBY",
+   "city": "PORT MORESBY",
+   "country": "PG",
+   "lei": "549300000S0LQCY5B370",
+   "name": "BSP FINANCIAL GROUP LIMITED"
+  },
+  "BREDFJFJXXX": {
+   "address": "Level 5 Tappoo City Building",
+   "city": "Suva",
+   "country": "FJ",
+   "lei": "254900D888BEVRN84M24",
+   "name": "BRED BANK (FIJI) PTE LIMITED"
+  },
+  "HFCLFJFJXXX": {
+   "address": "HFC Centre",
+   "city": "Suva",
+   "country": "FJ",
+   "lei": "254900KI2PV4P8DPIQ57",
+   "name": "HFC Bank"
+  },
+  "RBFJFJFJXXX": {
+   "address": "18 Ellery St",
+   "city": "Suva",
+   "country": "FJ",
+   "lei": "254900KL7RT77MXQB485",
+   "name": "Reserve Bank Of Fiji"
+  },
+  "WPACFJFXXXX": {
+   "address": "C/O WESTPAC GROUP",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "EN5TNI6CI43VEPAMHL14",
+   "name": "WESTPAC BANKING CORPORATION"
+  }
+ },
+ "country": "FJ",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

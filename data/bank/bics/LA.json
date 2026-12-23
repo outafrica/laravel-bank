@@ -1,0 +1,105 @@
+{
+ "bics": {
+  "ANZBLALAXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "AYUDLALAXXX": {
+   "address": "1222 RAMA III ROAD, BANG PHONGPHANG, YAN NAWA DISTRICT",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300I1B1U1HB4HRH77",
+   "name": "บริษัท ธนาคารกรุงศรีอยุธยา จำกัด (มหาชน)"
+  },
+  "BKCHLALAXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BKKBLALAXXX": {
+   "address": "333 SILOM ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "549300CCL2BKJGMYXV60",
+   "name": "บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"
+  },
+  "FCBKLALAXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "ICBKLALAXXX": {
+   "address": "西城区复兴门内大街55号",
+   "city": "北京市",
+   "country": "CN",
+   "lei": "5493002ERZU2K9PZDL40",
+   "name": "中国工商银行股份有限公司"
+  },
+  "LAOBLALAXXX": {
+   "address": "Phonxay Village, Xaysettha District",
+   "city": "Vientiane",
+   "country": "LA",
+   "lei": "254900B30WSY6C7NY138",
+   "name": "LAO BULLION BANK CO., LTD"
+  },
+  "LPDRLALAXXX": {
+   "address": "YONNET ROAD, P.O.BOX 19",
+   "city": "VIENTIANE",
+   "country": "LA",
+   "lei": "549300AC3RD9IDVLRC39",
+   "name": "BANK OF THE LAO PDR"
+  },
+  "MBBELALAXXX": {
+   "address": "LEVEL 70, MENARA MERDEKA MAYBANK, PRESINTMERDEKA 118",
+   "city": "KUALA LUMPUR",
+   "country": "MY",
+   "lei": "5493004OT3TOY404V310",
+   "name": "MALAYAN BANKING BERHAD"
+  },
+  "MSCBLALAXXX": {
+   "address": "18 LE VAN LUONG, YEN HOA WARD",
+   "city": "HA NOI",
+   "country": "VN",
+   "lei": "5493007XE88E8JRNTJ93",
+   "name": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUÂN ĐỘI"
+  },
+  "PBBELALAXXX": {
+   "address": "27th Floor",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "lei": "549300L2RSQCVMOHGM20",
+   "name": "PUBLIC BANK BERHAD"
+  },
+  "PSVBLALAXXX": {
+   "address": "01, KAISONE PHOMVIHANH ROAD",
+   "city": "VIENTIANE",
+   "country": "LA",
+   "lei": "213800Z1OEDYC7RETU96",
+   "name": "PHONGSAVANH BANK LIMITED"
+  },
+  "SICOLALAXXX": {
+   "address": "9 RATCHADAPHISEK ROAD",
+   "city": "BANGKOK",
+   "country": "TH",
+   "lei": "54930068OELHUBHH1U03",
+   "name": "บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"
+  },
+  "TACBLALTXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  }
+ },
+ "country": "LA",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

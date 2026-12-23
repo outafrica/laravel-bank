@@ -1,0 +1,469 @@
+{
+ "bics": {
+  "AGKFHUH1XXX": {
+   "address": "Hungária körút 128",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900LC2PT3BE698348",
+   "name": "AGRIMPEX Terménykereskedelmi Kft."
+  },
+  "AGZRHUH1XXX": {
+   "address": "Benczúr utca 41.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900GQ606W47A5RG90",
+   "name": "AGROKONT zártkörű Részvénytársaság"
+  },
+  "AHIFHUH1XXX": {
+   "address": "Üllői út 1",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "213800DQISR6G49WXI83",
+   "name": "VIG Befektetési Alapkezelő Magyarország Zártkörűen Működő Részvénytársaság"
+  },
+  "AIFMHUH1XXX": {
+   "address": "Akadémia u. 7-9.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900D0PNF8K42XIT22",
+   "name": "ACCESS Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "AKKHHUHBXXX": {
+   "address": "Krisztina tér 2.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "5299008DH62LEB10JK83",
+   "name": "Államadósság Kezelő Központ Zártkörűen Működő Részvénytársaság"
+  },
+  "ALZRHUH1XXX": {
+   "address": "Alkotás utca 50",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "549300VH6ZT1KRXIUY60",
+   "name": "HOLD Alapforgalmazó Zártkörűen Működő Részvénytársaság"
+  },
+  "BACXHUHBCUS": {
+   "address": "SZABADSÁG TÉR 5-6.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "Y28RT6GGYJ696PMW8T44",
+   "name": "UNICREDIT BANK HUNGARY ZRT."
+  },
+  "BACXHUHBINM": {
+   "address": "SZABADSÁG TÉR 5-6.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "Y28RT6GGYJ696PMW8T44",
+   "name": "UNICREDIT BANK HUNGARY ZRT."
+  },
+  "BACXHUHBXXX": {
+   "address": "SZABADSÁG TÉR 5-6.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "Y28RT6GGYJ696PMW8T44",
+   "name": "UNICREDIT BANK HUNGARY ZRT."
+  },
+  "BBZMHUH1XXX": {
+   "address": "Damjanich utca 11-15",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900I6RHYIHVP4WA05",
+   "name": "BUDA-CASH Brókerház Zártkörűen Működő Részvénytársaság \"felszámolás alatt\""
+  },
+  "BCIRHU22XXX": {
+   "address": "2, BOULEVARD DE LA FOIRE",
+   "city": "LUXEMBOURG",
+   "country": "LU",
+   "lei": "213800W1NGBLERUS6M39",
+   "name": "BANKING CIRCLE S.A."
+  },
+  "BKCHHUHBXXX": {
+   "address": "József nádor tér 7.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900L6M79Q98YVU182",
+   "name": "Bank of China (Közép-Kelet-Európa) Zártkörűen Működő Részvénytársaság"
+  },
+  "BKCHHUHHXXX": {
+   "address": "复兴门内大街1号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "54930053HGCFWVHYZX42",
+   "name": "中国银行股份有限公司"
+  },
+  "BNPAHUHXXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BPZDHUH2XXX": {
+   "address": "Krisztina krt. 55. VI. em.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "875500CAESM4HL3OQT28",
+   "name": "BÉTx Pénzügyi Zártkörűen Működő Részvénytársaság"
+  },
+  "BUAZHUH1XXX": {
+   "address": "Benczúr utca 11",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900ZNGNYY5CBWHF14",
+   "name": "MBH Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "CCSNHUH1XXX": {
+   "address": "Torpe Utca 1/B 1. Em. 2. Ajto",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "097900BGMG0000058204",
+   "name": "CEE Active Asset Management Zártkörűen Működő Részvénytársaság"
+  },
+  "CIBHHUHBXXX": {
+   "address": "PETREZSELYEM UTCA 2-8.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "549300MSY5NIVC0BME80",
+   "name": "CIB BANK ZRT."
+  },
+  "CITIHUHXXXX": {
+   "address": "1 NORTH WALL QUAY",
+   "city": "DUBLIN",
+   "country": "IE",
+   "lei": "N1FBEDJ5J41VKZLO2475",
+   "name": "CITIBANK EUROPE PUBLIC LIMITED COMPANY"
+  },
+  "COEGHUH1XXX": {
+   "address": "Alkotás utca 55-61. 7.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "52990074UR5JKVFY4V57",
+   "name": "Concorde Értékpapír Zártkörűen Működő Részvénytársaság"
+  },
+  "DEUTHU2BXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DIATHUH1XXX": {
+   "address": "Váci út 17.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900OJ09XEP3OXHY73",
+   "name": "Gránit Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "EIFAHUH1XXX": {
+   "address": "Bécsi út 3-5. I. em. 1.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900X2JGG41VB42995",
+   "name": "EURÓPA Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "EQIEHUH1XXX": {
+   "address": "Pasaréti út 122-124.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900T1LKV7RHL9PV68",
+   "name": "EQUILOR Befektetési Zártköruen Muködö Részvénytársaság"
+  },
+  "ERSKHUH1XXX": {
+   "address": "Népfürdő utca 24-26 8",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "549300S5161J3XIURT65",
+   "name": "Erste Befektetési Zrt."
+  },
+  "FHJBHUHBXXX": {
+   "address": "Magyar Tudósok körútja 9. G. ép.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "5299007F4BUUY6S14E44",
+   "name": "MBH Jelzálogbank Nyilvánosan Működő Részvénytársaság"
+  },
+  "GHUNHUHBXXX": {
+   "address": "Vadász utca 31",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900GKTVN0H9L9L869",
+   "name": "GIRO Elszámolásforgalmi Zártkörűen Működő Részvénytársaság"
+  },
+  "GIBAHUHBXXX": {
+   "address": "NEPFURDO UTCA 24-26.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "549300XWJHRKLHU2PS28",
+   "name": "ERSTE BANK HUNGARY ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG"
+  },
+  "GNBAHUHBXXX": {
+   "address": "Váci út 17.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "549300423T3ZCEZ1PP02",
+   "name": "GRÁNIT BANK Nyrt"
+  },
+  "HBWEHUHBXXX": {
+   "address": "Andrássy út 98.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900ZI7XUPMMT8JF96",
+   "name": "MagNet Magyar Közösségi Bank Zrt."
+  },
+  "HEXIHUHBXXX": {
+   "address": "Nagymező u 46-48",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900O4UGETQ9Q3AA63",
+   "name": "Magyar Export-Import Bank Zártkörűen Működő Részvénytársaság"
+  },
+  "HUPOHUHBXXX": {
+   "address": "Dunavirág utca 2-6",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "213800RME8DSSB1XGC68",
+   "name": "Magyar Posta Zártkörűen Működő Részvénytársaság"
+  },
+  "HUZRHUH1XXX": {
+   "address": "Nagybányai út 76. A. ép.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "52990082Y8T8Z8LL7718",
+   "name": "HUNGAROGRAIN Szolgáltató Zártkörűen Működő Részvénytársaság \"végelszámolás alatt\""
+  },
+  "IKTKHUH1XXX": {
+   "address": "Burgert Róbert Agráripari Park hrsz 03/10.",
+   "city": "Nagyigmánd",
+   "country": "HU",
+   "lei": "529900YEORSYRARK4O31",
+   "name": "IKR-BRÓKER Tőzsdeügynöki Zártkörűen Működő Részvénytársaság"
+  },
+  "INGBHUHBXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "KBSEHUH1XXX": {
+   "address": "AVENUE DU PORT 2",
+   "city": "BRUSSEL",
+   "country": "BE",
+   "lei": "2138005SP78ELT822P61",
+   "name": "KBC SECURITIES"
+  },
+  "KELRHUHBXXX": {
+   "address": "Rákóczi út 70-72",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900MPT6BHOJRPB746",
+   "name": "KELER Központi Értéktár Zártkörűen Működő Részvénytársaság"
+  },
+  "KODBHUHBXXX": {
+   "address": "BUDAPEST BAJCSY-ZSILINSZKY 42-46",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "25940063825O2HW2DW43",
+   "name": "KDB BANK EURÓPA ZRT."
+  },
+  "KOVTHUH1XXX": {
+   "address": "Rákóczi u.32.",
+   "city": "Körmend",
+   "country": "HU",
+   "lei": "5299004RXOU0XHOBBX16",
+   "name": "Körmend és Vidéke Takarékszövetkezet \"végelszámolás alatt\""
+  },
+  "MANEHUHBXXX": {
+   "address": "SZABADSÁG TÉR 8-9.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "SS58IXU92ZSUMORZFG95",
+   "name": "MAGYAR NEMZETI BANK"
+  },
+  "MCBHHUHBXXX": {
+   "address": "TERÉZ KÖRÚT 55-57",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "213800A58YTPJWO3JX39",
+   "name": "MAGYAR COFIDIS BANK ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG"
+  },
+  "MKKBHUHBXXX": {
+   "address": "Váci u. 38.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "3H0Q3U74FVFED2SHZT16",
+   "name": "MBH Bank Nyilvánosan Működő Részvénytársaság"
+  },
+  "MRKBHUHBXXX": {
+   "address": "Föveny utca 4-6.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900GSC7FDT0V5KD37",
+   "name": "Merkantil Váltó és Vagyonbefektető Bank Zártkörűen Működő Részvénytársaság"
+  },
+  "OBKLHUHBXXX": {
+   "address": "Untere Donaulände 28",
+   "city": "Linz",
+   "country": "AT",
+   "lei": "RRUN0TCQ1K2JDV7MXO75",
+   "name": "Oberbank AG"
+  },
+  "OFSZHUHBXXX": {
+   "address": "Pasaréti út 83. 1. em.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "5299003IU8PGXES9RG25",
+   "name": "O.F.SZ. Országos Fizetési Szolgáltató Zrt."
+  },
+  "OIFMHUH1XXX": {
+   "address": "Riadó utca 5-9.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900R6WDVNFQNK8W55",
+   "name": "OTP Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "OKHBHUHBXXX": {
+   "address": "LECHNER ÖDÖN FASOR 9",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "KFUXYFTU2LHQFQZDQG45",
+   "name": "KERESKEDELMI ÉS HITELBANK ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG"
+  },
+  "OREIHUH1XXX": {
+   "address": "Riadó utca 5-11.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900WDHXINMDELJW09",
+   "name": "OTP Ingatlan Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "OTPJHUHBXXX": {
+   "address": "Váci út 135-139. D. ép.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900925TK5QIGTBH86",
+   "name": "OTP Jelzálogbank Zártkörűen Működő Részvénytársaság"
+  },
+  "OTPPHUH2XXX": {
+   "address": "Váci út 135-139. A. ép. 3. em",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "5299005WH4KLVOIMZF90",
+   "name": "OTP Pénztárszolgáltató és Tanácsadó zártkörűen működő Részvénytársaság"
+  },
+  "OTPVHUHBXXX": {
+   "address": "Nádor utca 16.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900W3MOO00A18X956",
+   "name": "OTP Bank Nyrt."
+  },
+  "PANXHUH2XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PCBCHUHBXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PFHBHUH2XXX": {
+   "address": "Lechner Ödön fasor 9",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "315700Q4XW9DOM0OJZ14",
+   "name": "Patria Finance Magyarországi Fióktelepe"
+  },
+  "POLBHU22XXX": {
+   "address": "Hősök útja 8.",
+   "city": "Polgár",
+   "country": "HU",
+   "lei": "5299005VTV9V4ZHC6L98",
+   "name": "Polgári Bank Zártkörűen Működő Részvénytársaság"
+  },
+  "QIFMHUH1XXX": {
+   "address": "Váci út 30.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900JQT1T21AYM5H56",
+   "name": "QUAESTOR Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság"
+  },
+  "QUENHUH1XXX": {
+   "address": "Damjanich utca 11-15. 1./124.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900LHOJZ6N3S96W11",
+   "name": "QUAESTOR Értékpapírkereskedelmi és Befektetési Zártkörűen Működő Részvénytársaság \"felszámolás alatt\""
+  },
+  "REVOHUHBXXX": {
+   "address": "Konstitucijos pr. 21B",
+   "city": "Vilnius",
+   "country": "LT",
+   "lei": "485100NUOK3CEDCUTW40",
+   "name": "Revolut Bank UAB"
+  },
+  "RIFMHUH1XXX": {
+   "address": "VÁCI ÚT 116-118.",
+   "city": "BUDAPEST",
+   "country": "HU",
+   "lei": "549300Z8KI41ZN43L794",
+   "name": "RAIFFEISEN BEFEKTETÉSI ALAPKEZELŐ ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG"
+  },
+  "SCAZHUH1XXX": {
+   "address": "Váci út 1-3. C. ép. VI. em. 2.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900HKWQGIQOADA484",
+   "name": "Solar Capital Markets Értékpapír Kereskedelmi Zártkörűen Működő Részvénytársaság"
+  },
+  "SECTHUH1XXX": {
+   "address": "SAMSUNG TÉR 1.",
+   "city": "JÁSZFÉNYSZARU",
+   "country": "HU",
+   "lei": "549300ER47Y3A5QX4S12",
+   "name": "SAMSUNG ELECTRONICS MAGYAR ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG"
+  },
+  "TAFMHUH1XXX": {
+   "address": "Pethényi köz 10.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900B7ITYD24TYVQ48",
+   "name": "Takarék Alapkezelõ Zártkörûen Müködõ Részvénytársaság"
+  },
+  "UBRTHUHBXXX": {
+   "address": "Váci út 116-118.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "5493001U1K6M7JOL5W45",
+   "name": "Raiffeisen Bank Zártkörűen Működő Részvénytársaság"
+  },
+  "VPAYHUH2XXX": {
+   "address": "ΑΜΑΡΟΥΣΙΟΥ ΧΑΛΑΝΔΡΙΟΥ 18-20",
+   "city": "ΑΜΑΡΟΥΣΙΟΥ",
+   "country": "GR",
+   "lei": "213800A3YBCKWVF3DM64",
+   "name": "VIVABANK ΤΡΑΠΕΖΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+  },
+  "WEIVHUH1XXX": {
+   "address": "Váci út 30.",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "529900JB92A5OMF93D63",
+   "name": "QUAESTOR Pénzügyi Tanácsadó Zártkörűen Működő Részvénytársaság"
+  },
+  "XBUDHUH1XXX": {
+   "address": "Krisztina körút 55 VI",
+   "city": "Budapest",
+   "country": "HU",
+   "lei": "54930094UMSXWVWJMT48",
+   "name": "Budapesti Értéktőzsde Nyilvánosan Működő Részvénytársaság"
+  }
+ },
+ "country": "HU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

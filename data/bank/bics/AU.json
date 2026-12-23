@@ -1,0 +1,2919 @@
+{
+ "bics": {
+  "ABAOAU41XXX": {
+   "address": "LEVEL 29 RIVERSIDE CENTRE",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "21380062NCGSFNJ3LR64",
+   "name": "MORGANS FINANCIAL LIMITED"
+  },
+  "ABOCAU2SXXX": {
+   "address": "东城区建国门内大街69号",
+   "city": "东城区",
+   "country": "CN",
+   "lei": "549300E7TSGLCOVSY746",
+   "name": "中国农业银行股份有限公司"
+  },
+  "ABXAAU41XXX": {
+   "address": "Level 3,10 Market Street",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "54930025L3BH5VB6D378",
+   "name": "Allocated Bullion Exchange Limited"
+  },
+  "ACCAAU31XXX": {
+   "address": "LEVEL 4, 2 RUSSELL STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800U948ND5S746O10",
+   "name": "ACORN CAPITAL LIMITED"
+  },
+  "ACLOAUS2XXX": {
+   "address": "Level 27, 39 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300USWUR0S7VMM868",
+   "name": "ASX CLEARING CORPORATION LIMITED"
+  },
+  "ACLRAU2SXXX": {
+   "address": "Level 27, 39 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300SW1A0SWG24LO05",
+   "name": "AUSTRACLEAR LTD"
+  },
+  "ACVTAU31XXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300HTWZSIRRZQ2683",
+   "name": "AUSTREO COMMERCIAL VENTURES PTY LTD"
+  },
+  "AEIAAU21XXX": {
+   "address": "12 Shelley Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "529900JUEZO6DICGJN97",
+   "name": "American Express International, Inc. (Australia Branch)"
+  },
+  "AETLAUS1XXX": {
+   "address": "161 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "222100SXDSRCT6QIB307",
+   "name": "AUSTRALIAN EXECUTOR TRUSTEES LIMITED"
+  },
+  "AFFPAU22XXX": {
+   "address": "SUITE 202",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900DQINFNTQ6ZBV51",
+   "name": "AUSSIE FOREX & FINANCE PTY LTD"
+  },
+  "AFMYAU32XXX": {
+   "address": "C/O PERTA THOMSON PARTNERS",
+   "city": "SHEPPARTON",
+   "country": "AU",
+   "lei": "254900DYURWLL5O6A705",
+   "name": "ALEXANDER FUNDS MANAGEMENT PTY LTD"
+  },
+  "AFTPAU22XXX": {
+   "address": "100 BARANGAROO AVENUE",
+   "city": "BARANGAROO",
+   "country": "AU",
+   "lei": "9845005C3CA9AA76F434",
+   "name": "AIRPAY FINANCIAL TECHNOLOGIES PTY LTD"
+  },
+  "AIMGAU21XXX": {
+   "address": "Level 13,56 Pitt Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300ZRNEMNQKP28436",
+   "name": "Arnhem Investment Management Pty Ltd"
+  },
+  "AIPTAU32XXX": {
+   "address": "Level 7",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900I5RXUAW6X2GH89",
+   "name": "AIRWALLEX PTY LTD"
+  },
+  "AISYAU32XXX": {
+   "address": "Level 7",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900CHH58VT9D1SL44",
+   "name": "AIRWALLEX SVF PTY LTD"
+  },
+  "AMCIAU2XXXX": {
+   "address": "Level 29",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300N0URHBPBOWLW22",
+   "name": "NATIONAL MUTUAL FUNDS MANAGEMENT LTD."
+  },
+  "AMLIAU21XXX": {
+   "address": "LEVEL 20",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "HZ2UJ1VIET2YWDH4V256",
+   "name": "RESOLUTION LIFE AUSTRALASIA LIMITED"
+  },
+  "AMPBAU2SXXX": {
+   "address": "Level 29, 50 Bridge Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "54930000180UOFFDPN22",
+   "name": "AMP BANK LIMITED"
+  },
+  "AMXAAU22XXX": {
+   "address": "'American Express' House L 1",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300EY0GEGN85IG135",
+   "name": "AMERICAN EXPRESS AUSTRALIA LIMITED"
+  },
+  "ANZBAU3MXXX": {
+   "address": "c/o ANZ CENTRE MELBOURNE, Level 9, 833 Collins Street, Docklands",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "JHE42UYNWWTJB8YTTU19",
+   "name": "AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"
+  },
+  "ANZSAU31XXX": {
+   "address": "833 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300W5XTNPZO7IM271",
+   "name": "ANZ SECURITIES LIMITED"
+  },
+  "APFNAU31XXX": {
+   "address": "Level 30",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900W62XO7KDK9DQ10",
+   "name": "Dexus Asset Management Limited"
+  },
+  "ARABAU2SXXX": {
+   "address": "LEVEL 7",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2138007YQFTUALU3GX55",
+   "name": "ARAB BANK AUSTRALIA LIMITED"
+  },
+  "AREEAU61XXX": {
+   "address": "'ALLENDALE SQUARE' LEVEL 30",
+   "city": "PERTH",
+   "country": "AU",
+   "lei": "213800WD22EFMZ5NUC40",
+   "name": "ARGONAUT SECURITIES PTY LIMITED"
+  },
+  "ARMYAUS2XXX": {
+   "address": "Level 8",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549002IV33Y1OTI7O73",
+   "name": "ARGAMON MARKETS PTY LTD"
+  },
+  "ARTIAU44XXX": {
+   "address": "Level 28, 266 George Street",
+   "city": "Brisbane City",
+   "country": "AU",
+   "lei": "54930042G33ECZ4DXW77",
+   "name": "ART GROUP SERVICES LTD"
+  },
+  "ARYTAU22XXX": {
+   "address": "156-158 PACIFIC HIGHWAY",
+   "city": "GREENWICH",
+   "country": "AU",
+   "lei": "984500P91088CK2C7188",
+   "name": "ARRIVEE AU PTY LTD"
+  },
+  "ASLLAU2CXXX": {
+   "address": "Level 11, 345 George Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "894500MMZD2DV81YTQ41",
+   "name": "AUSTRALIAN SETTLEMENTS LIMITED"
+  },
+  "ASNTAU31XXX": {
+   "address": "Level 44",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900HQ1EH3CFGR1D17",
+   "name": "K2 ASSET MANAGEMENT LTD"
+  },
+  "ATCYAU21XXX": {
+   "address": "LEVEL 22",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500HA439A14E3EI66",
+   "name": "ATTUNGA CAPITAL PTY LTD"
+  },
+  "ATMXAU22XXX": {
+   "address": "126-130 PHILLIP STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500D7E2D1CDE1AC14",
+   "name": "AUTOMIC MARKETS PTY LTD"
+  },
+  "ATRMAU22XXX": {
+   "address": "LEVEL 9",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300MK9FT787B71R64",
+   "name": "ATRIUM INVESTMENT MANAGEMENT PTY LTD"
+  },
+  "AUIVAU2SXXX": {
+   "address": "'Grosvenor Place' Level 27",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800CAHL6BV66NEZ11",
+   "name": "AUSBIL INVESTMENT MANAGEMENT LIMITED"
+  },
+  "AUSQAU2SXXX": {
+   "address": "1-7 BLIGH STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "222100OVTRNXJKD79806",
+   "name": "CLEARSTREAM AUSTRALIA LIMITED"
+  },
+  "AUSWAU41XXX": {
+   "address": "Level 3 Auswide Bank Head Office,16-20 Barolin Street",
+   "city": "Bundaberg",
+   "country": "AU",
+   "lei": "549300J4GJ6K0JZPI032",
+   "name": "AUSWIDE BANK LTD"
+  },
+  "AXCFAU21XXX": {
+   "address": "Level 27, 39 Martin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300ZD7BBOVZFVHK49",
+   "name": "ASX CLEAR (FUTURES) PTY LIMITED"
+  },
+  "BABCAU51XXX": {
+   "address": "LEVEL 10, 70 FRANKLIN STREET",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "213800PDDFTVZ8MAK774",
+   "name": "BABCOCK PTY LTD"
+  },
+  "BAILAU31XXX": {
+   "address": "Level 22",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "2549003CT61K58T27J39",
+   "name": "E.L. & C. Baillieu Limited"
+  },
+  "BARBAU2SXXX": {
+   "address": "C 26, G BLOCK, BARODA CORPORATE CENTER",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "549300CQ6M9Q0TJEZR23",
+   "name": "BANK OF BARODA"
+  },
+  "BARCAUSSXXX": {
+   "address": "1 CHURCHILL PLACE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "G5GSEF7VJP5I7OUK5573",
+   "name": "BARCLAYS BANK PLC"
+  },
+  "BAWPAU32XXX": {
+   "address": "1510 PASCOE VALE ROAD",
+   "city": "COOLAROO",
+   "country": "AU",
+   "lei": "984500DJ3A614A6ANB75",
+   "name": "BAKAAL WORLDWIDE PTY LTD"
+  },
+  "BAYSAU51XXX": {
+   "address": "LEVEL 6, 121 KING WILLIAM STREET",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "213800I1YVSBZ1Y7U510",
+   "name": "BAKER YOUNG STOCKBROKERS LIMITED"
+  },
+  "BCIRAU22XXX": {
+   "address": "LEVEL 11, 10 CARRINGTON STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300GDMRAOFNOMKY53",
+   "name": "RIPPLE PAYMENTS AUSTRALIA PTY LTD"
+  },
+  "BCITAU2SXXX": {
+   "address": "PIAZZA SAN CARLO, 156",
+   "city": "TORINO",
+   "country": "IT",
+   "lei": "2W8N8UU78PMDQKZENC08",
+   "name": "INTESA SANPAOLO SPA"
+  },
+  "BEAIAUS1XXX": {
+   "address": "Level 46, 180 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493001L8F4AE6ODE579",
+   "name": "BETASHARES CAPITAL LTD"
+  },
+  "BEAMAUA1XXX": {
+   "address": "Level 30, 101 Collins Street",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300KP1F33MIYFFP74",
+   "name": "BELL ASSET MANAGEMENT LIMITED"
+  },
+  "BEFMAU31XXX": {
+   "address": "Level 25",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900MWZH3SC35JUR20",
+   "name": "ANTIPODES FUND SERVICES LIMITED"
+  },
+  "BENDAU3BXXX": {
+   "address": "The Bendigo Centre, 22-44 Bath Lane",
+   "city": "BENDIGO",
+   "country": "AU",
+   "lei": "549300Y9URD6W70K0360",
+   "name": "BENDIGO AND ADELAIDE BANK LIMITED"
+  },
+  "BKCHAU2AXXX": {
+   "address": "140 SUSSEX STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300WTHUV5DF3HHH67",
+   "name": "BANK OF CHINA (AUSTRALIA) LIMITED"
+  },
+  "BKCHAU2SXXX": {
+   "address": "140 Sussex Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "25490064D4J0UOZ7XS89",
+   "name": "Bank of China Limited"
+  },
+  "BKTWAUS2XXX": {
+   "address": "120. SECTION 1",
+   "city": "TAIPEI CITY",
+   "country": "TW",
+   "lei": "549300QBHSCPTZ7YV010",
+   "name": "臺灣銀行股份有限公司"
+  },
+  "BNOPAU22XXX": {
+   "address": "Level 13",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900U1NRD6XZPBAQ82",
+   "name": "BANO PTY LTD"
+  },
+  "BNPAAU2SXXX": {
+   "address": "16 BOULEVARD DES ITALIENS",
+   "city": "PARIS",
+   "country": "FR",
+   "lei": "R0MUWSFPU8MPRO8K5P83",
+   "name": "BNP PARIBAS"
+  },
+  "BNYMAU2SXXX": {
+   "address": "240 E Greenwich St",
+   "city": "New York",
+   "country": "US",
+   "lei": "HPFHU0OQ28E4N0NFVK49",
+   "name": "The Bank of New York Mellon"
+  },
+  "BOFAAUSXXXX": {
+   "address": "100 North Tryon Street",
+   "city": "Charlotte",
+   "country": "US",
+   "lei": "B4TYDEB6GKMZO031MB27",
+   "name": "Bank Of America, National Association"
+  },
+  "BOTKAU2XXXX": {
+   "address": "丸の内一丁目4番5号",
+   "city": "東京都 千代田区",
+   "country": "JP",
+   "lei": "C3GTMMZIHMY46P4OIX74",
+   "name": "株式会社三菱UFJ銀行"
+  },
+  "BPUPAU21XXX": {
+   "address": "LEVEL 56, SUITE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300EWSJTPKI0VTV84",
+   "name": "BGC PARTNERS (AUSTRALIA) PTY LIMITED"
+  },
+  "BRJYAU2SXXX": {
+   "address": "'QUAY QUARTER TOWER' LEVEL 19",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500B5B4F7C8F1EF30",
+   "name": "BARRENJOEY MARKETS PTY LIMITED"
+  },
+  "BSBTAU31XXX": {
+   "address": "LEVEL 15, 271 SPRING STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "261700BS5TBCO1QZTM95",
+   "name": "AUSTRALIAN UNITY BANK LIMITED"
+  },
+  "BSUIAU2SXXX": {
+   "address": "12 PLACE DES ETATS UNIS",
+   "city": "MONTROUGE",
+   "country": "FR",
+   "lei": "1VUV7VQFKUOQSJ21A208",
+   "name": "CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK"
+  },
+  "BTAUAU21XXX": {
+   "address": "15 LIME STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2138008TN5EE8G988R66",
+   "name": "BTIG AUSTRALIA LIMITED"
+  },
+  "CAGUAU31XXX": {
+   "address": "120 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300KDZJWLZSXF0618",
+   "name": "FRANKLIN TEMPLETON AUSTRALIA LIMITED"
+  },
+  "CAYAAU31XXX": {
+   "address": "C/O Mutual Trust",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "25490076B734BP7UYI53",
+   "name": "Canaccord Genuity (Australia) Limited"
+  },
+  "CAYPAU22XXX": {
+   "address": "219-227 ELIZABETH STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500B7968FFBAFC142",
+   "name": "CORPORATE ALLIANCE PAYMENTS PTY LTD"
+  },
+  "CBHGAU66XXX": {
+   "address": "Level 6",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "254900YOL2GZB0NJCS61",
+   "name": "CBH GRAIN PTY LTD"
+  },
+  "CCPYAU22XXX": {
+   "address": "Level 12, 77 Castlereagh Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493000UXSRXS3VBC140",
+   "name": "COLUMBUS CAPITAL PTY. LIMITED"
+  },
+  "CECYAU31XXX": {
+   "address": "C/O Pitcher Partners",
+   "city": "Adelaide",
+   "country": "AU",
+   "lei": "254900XBIJPC64W6KK94",
+   "name": "CERES CAPITAL PTY LTD"
+  },
+  "CEEYAU22XXX": {
+   "address": "1/1 Station Road",
+   "city": "Auburn",
+   "country": "AU",
+   "lei": "8945002BAOEKE71SHF17",
+   "name": "Ceylon Exchange Pty Ltd"
+  },
+  "CFMTAU22XXX": {
+   "address": "'Quay Quarter Tower' Suite 2 Level 48",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900WGYV2P1RC6TP86",
+   "name": "CATALYST FUNDS MANAGEMENT PTY LTD"
+  },
+  "CFSGAU21XXX": {
+   "address": "Level 2, 5 Martin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "529900ACCCAOHJ2V3169",
+   "name": "CHALLENGER LIMITED"
+  },
+  "CFSMAU2SXXX": {
+   "address": "Level 15, 400 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "13Y3SXL8Z04FPZVDWE47",
+   "name": "COLONIAL FIRST STATE INVESTMENTS LIMITED"
+  },
+  "CFSMAU3MXXX": {
+   "address": "Level 5, Tower 3",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300MACVLN46DK7389",
+   "name": "FIRST SENTIER INVESTORS (AUSTRALIA) IM LTD"
+  },
+  "CGHPAUS2XXX": {
+   "address": "SUITE 3 LEVEL 10, 35 CLARENCE STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493007XWHWZTWWMZP88",
+   "name": "EBONFX AUSTRALIA PTY LTD"
+  },
+  "CHASAU2XXXX": {
+   "address": "1111 Polaris Pkwy",
+   "city": "Columbus",
+   "country": "US",
+   "lei": "7H6GLXDRUGQFU57RNE97",
+   "name": "JPMorgan Chase Bank, National Association"
+  },
+  "CHAYAU41XXX": {
+   "address": "'WATERFRONT PLACE' LEVEL 19",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "984500E4FEFCYA0F5D10",
+   "name": "CHANNEL CAPITAL PTY LTD"
+  },
+  "CHLGAU2SXXX": {
+   "address": "Level 2, 5 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493005O4YX1ELFKST70",
+   "name": "CHALLENGER GROUP SERVICES PTY. LTD."
+  },
+  "CHPTAU31XXX": {
+   "address": "349 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300PBTCTIHYDVKO13",
+   "name": "CHIMAERA CAPITAL LTD"
+  },
+  "CHSYAU22XXX": {
+   "address": "4 Lotus Crescent",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "2549001BV3F3ILGEVK83",
+   "name": "CHAVAL PROPERTIES PTY LTD"
+  },
+  "CIAYAU22XXX": {
+   "address": "PWC, 'Tower One International Towers Sydney', Level 17, 100 Barangaroo Avenue",
+   "city": "Barangaroo",
+   "country": "AU",
+   "lei": "549300AEF28JOPLFGB80",
+   "name": "Contrarius Investment Advisory Pty Limited"
+  },
+  "CIBCAU2SXXX": {
+   "address": "81 BAY ST",
+   "city": "TORONTO",
+   "country": "CA",
+   "lei": "2IGI19DL77OX0HC3ZE78",
+   "name": "Canadian Imperial Bank of Commerce"
+  },
+  "CITIAUSXXXX": {
+   "address": "5800 S Corporate Place",
+   "city": "Sioux Falls",
+   "country": "US",
+   "lei": "E57ODZWZ7FF32TWEFA76",
+   "name": "Citibank, National Association"
+  },
+  "CLSAAU21XXX": {
+   "address": "LEVEL 35, 225 GEORGE STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800B9W4D1EISCLP26",
+   "name": "CITIC SECURITIES AUSTRALIA PTY LTD"
+  },
+  "CMAYAU2SXXX": {
+   "address": "Citigroup Center, 2 Park Street, Suite D 38th Floor",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300MTX6LYJRGAEC56",
+   "name": "CAMBRIDGE MERCANTILE (AUSTRALIA) PTY. LTD."
+  },
+  "CMBCAU2SXXX": {
+   "address": "L39",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900SEWBR5POA0TF02",
+   "name": "CHINA MERCHANTS BANK CO., LTD."
+  },
+  "CMCKAUSSXXX": {
+   "address": "Tower 3 International Towers Level 20, 300 Barangaroo Avenue",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300RSVYIR4EIGET64",
+   "name": "CMC MARKETS ASIA PACIFIC PTY LTD"
+  },
+  "CMMTAU21XXX": {
+   "address": "Tower 3 International Towers, Level 20,300 Barangaroo Avenue",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300EEJ7DSM34FA898",
+   "name": "CMC MARKETS STOCKBROKING LIMITED"
+  },
+  "CNAYAU22XXX": {
+   "address": "Level 12",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300XVKZNJ4UTCN573",
+   "name": "Convera Australia Pty Ltd"
+  },
+  "CNECAU22XXX": {
+   "address": "2 Starling Street",
+   "city": "Burleigh Heads",
+   "country": "AU",
+   "lei": "8755005J98TCSUU6D056",
+   "name": "Currenc Pty Ltd"
+  },
+  "CNMYAU44XXX": {
+   "address": "'WATERFRONT PLACE' LEVEL 19",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "213800A2J4WCES8TPM32",
+   "name": "CHANNEL INVESTMENT MANAGEMENT LIMITED"
+  },
+  "CNORAU3MXXX": {
+   "address": "50 S La Salle St",
+   "city": "Chicago",
+   "country": "US",
+   "lei": "6PTKHDJ8HDUF78PFWH30",
+   "name": "The Northern Trust Company"
+  },
+  "CNPYAU32XXX": {
+   "address": "Level 1",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900ZBUQB30JETT713",
+   "name": "Canopy Investors Pty Ltd"
+  },
+  "COAMAU2SXXX": {
+   "address": "Level 13 Coca-Cola Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "JOR7RJTXUXBRJ4UA5G70",
+   "name": "Coca-Cola Europacific Partners API Pty Ltd"
+  },
+  "COEEAU21XXX": {
+   "address": "Ground Floor",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300FBHFW3O5LH5M18",
+   "name": "COMMONWEALTH SECURITIES LIMITED"
+  },
+  "COMMAU2SXXX": {
+   "address": "银城中路188号",
+   "city": "上海市",
+   "country": "CN",
+   "lei": "549300AX1UM10U30HK09",
+   "name": "交通银行股份有限公司"
+  },
+  "CPIPAU31XXX": {
+   "address": "80 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "9845005ED4DB63F5KD45",
+   "name": "COPIA INVESTMENT PARTNERS LTD"
+  },
+  "CPPAAU21XXX": {
+   "address": "'GATEWAY' L 46, 1 MACQUARIE PLACE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493008O0NTORWW31M67",
+   "name": "REGAL PARTNERS (RE) LIMITED"
+  },
+  "CPSNAU21XXX": {
+   "address": "LEVEL 3",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900GSGCMREWGRAD08",
+   "name": "Coolabah Capital Institutional Investments Pty Limited"
+  },
+  "CPSUAU51XXX": {
+   "address": "Level 12, 100 Waymouth Street",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "5493003NV2XWP1P9SH09",
+   "name": "BEYOND BANK AUSTRALIA LIMITED"
+  },
+  "CPTCAU22XXX": {
+   "address": "Suite 1204, 219-227 Elizabeth Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "984500D1D115CCC3DD33",
+   "name": "CORPORATE ALLIANCE GROUP PTY LTD"
+  },
+  "CRWMAU2SXXX": {
+   "address": "Chifley Tower Level 32",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "25490029SAA3XR1IFK27",
+   "name": "LGT WEALTH MANAGEMENT LIMITED"
+  },
+  "CSEPAU21XXX": {
+   "address": "Level 26",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549009KRSS9RD6GH491",
+   "name": "CCZ Equities Australia Pty Ltd"
+  },
+  "CSPYAU22XXX": {
+   "address": "4 MAGNOLIA CLOSE",
+   "city": "CASULA",
+   "country": "AU",
+   "lei": "984500BA945594A0BC27",
+   "name": "COSMOREMIT PTY LTD"
+  },
+  "CTBAAU2SCLS": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTBAAU2SITS": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTBAAU2SOBU": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTBAAU2SXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTBAAUSRXXX": {
+   "address": "Commonwealth Bank Place South, Level 1,11 Harbour Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "MSFSBD3QN1GSN7Q6C537",
+   "name": "COMMONWEALTH BANK OF AUSTRALIA"
+  },
+  "CTPAAU31XXX": {
+   "address": "LEVEL 45",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300Y1QVH6DZTMEJ73",
+   "name": "L1 CAPITAL PTY LTD"
+  },
+  "CUAUAU41XXX": {
+   "address": "Level 27,300 George Street",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "549300F9KV0I87Q6XY59",
+   "name": "CREDIT UNION AUSTRALIA LTD"
+  },
+  "CUPTAU22XXX": {
+   "address": "BARANGAROO AVENUE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300GCKIGJD6DZHF25",
+   "name": "CURRENCYCLOUD PTY LTD"
+  },
+  "CUSCAU2SXXX": {
+   "address": "Level 11",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300UW56DH4EXVZS92",
+   "name": "Cuscal Limited"
+  },
+  "DATPAU22XXX": {
+   "address": "63-73 ANN STREET",
+   "city": "SURRY HILLS",
+   "country": "AU",
+   "lei": "9845008EBR7KDAF4AD21",
+   "name": "DAMISA TECHNOLOGIES PTY LTD"
+  },
+  "DBSSAU2SXXX": {
+   "address": "12 MARINA BOULEVARD, MARINA BAY FINANCIAL CENTRE",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "ATUEL7OJR5057F2PV266",
+   "name": "DBS BANK LTD."
+  },
+  "DCMAAU2SXXX": {
+   "address": "'Level', 16 Deutsche Bank Place Corner Hunter &, Phillip Streets",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "529900J30GWJRSJWJL27",
+   "name": "DEUTSCHE CAPITAL MARKETS AUSTRALIA LIMITED"
+  },
+  "DEAYAU22XXX": {
+   "address": "120B UNDERWOOD STREET",
+   "city": "PADDINGTON",
+   "country": "AU",
+   "lei": "984500F8692E5FF6B956",
+   "name": "DECADE PARTNERS PTY LTD"
+  },
+  "DEUTAU2SXXX": {
+   "address": "Taunusanlage 12",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+  },
+  "DMAAAU31XXX": {
+   "address": "Level 23",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "2549008016PV8V3NK464",
+   "name": "DMP ASSET MANAGEMENT LTD"
+  },
+  "DTGPAU22XXX": {
+   "address": "Level 10 1 Market Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "894500B3PHXTCRJHJE78",
+   "name": "DASH TECHNOLOGY GROUP PTY LIMITED"
+  },
+  "DTZLAU21XXX": {
+   "address": "Level 10,40 Miller Street,North Sydney",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300OPUPG8HEI23I42",
+   "name": "UGL Services Pty Ltd"
+  },
+  "EAAPAU22XXX": {
+   "address": "161 William Street",
+   "city": "Darlinghurst",
+   "country": "AU",
+   "lei": "549300VX33ASV5049Z96",
+   "name": "EASTERN & ALLIED PTY LTD"
+  },
+  "EBPBAU22XXX": {
+   "address": "LEVEL 1, 53 BERRY STREET",
+   "city": "NORTH SYDNEY",
+   "country": "AU",
+   "lei": "213800OF417GZWJGBY93",
+   "name": "EBURY PARTNERS AUSTRALIA PTY LTD"
+  },
+  "EFPTAU22XXX": {
+   "address": "Level 4 113 Wicks Rd",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "894500I8ZP6556ZYWJ31",
+   "name": "EFTEX PTY. LIMITED"
+  },
+  "ELCIAU21XXX": {
+   "address": "LEVEL 11",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300M22LOA28OSLV51",
+   "name": "ELLERSTON CAPITAL LIMITED"
+  },
+  "ENAMAU31XXX": {
+   "address": "Suite 4",
+   "city": "Albert Park",
+   "country": "AU",
+   "lei": "254900QYQ1A6IXVMJT30",
+   "name": "Endeavor Asset Management Pty Ltd"
+  },
+  "EONXAU32XXX": {
+   "address": "ROSE PARTNERS PTY. LTD.",
+   "city": "SOUTH MELBOURNE",
+   "country": "AU",
+   "lei": "984500KD8AE1A49ED771",
+   "name": "EONX SERVICES PTY LTD"
+  },
+  "EQPYAU31XXX": {
+   "address": "Level 12, 330 Collins Street",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300HLUZPRXNY01L75",
+   "name": "TOGETHR TRUSTEES PTY LTD"
+  },
+  "EQTRAU31XXX": {
+   "address": "Level 22, 530 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300JQ5583E0CEKQ61",
+   "name": "EQUITY TRUSTEES LIMITED"
+  },
+  "ESFHAU21XXX": {
+   "address": "Level 2, Margaret Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300OWXQEVZB2YGC46",
+   "name": "86 400 LTD"
+  },
+  "ESUNAUSSXXX": {
+   "address": "NO.115 & 117, SEC.3, MINSHENG E.RD., SONGSHAN DISTRICT",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300AMYZRPPY6D9P76",
+   "name": "E.SUN COMMERCIAL BANK, LTD."
+  },
+  "ETMAAU21XXX": {
+   "address": "Level 9",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "213800PL6I726XOBAO45",
+   "name": "Global X Management (AUS) Limited"
+  },
+  "EVERAU2SXXX": {
+   "address": "LEVEL 28, INTERNATIONAL TOWER ONE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300UKYQ6UFK6ZV089",
+   "name": "CHINA EVERBRIGHT BANK CO., LTD."
+  },
+  "EVPPAU31XXX": {
+   "address": "Level 9, 171 Collins Street",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300AMJD0BQTO2MI46",
+   "name": "EVANS AND PARTNERS PTY. LTD."
+  },
+  "EZPTAU62XXX": {
+   "address": "Unit 55",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "25490091H73KBDI8H717",
+   "name": "EZREMIT PTY LTD"
+  },
+  "FAATAUS2XXX": {
+   "address": "Level 4",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900OSW69BEDF9FE11",
+   "name": "Flag Asset Management Pty Ltd"
+  },
+  "FCBKAU4BXXX": {
+   "address": "NO. 30, SEC. 1, CHUNG KING S. RD.",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "5493003NOCSC6LUWUF03",
+   "name": "FIRST COMMERCIAL BANK, LTD."
+  },
+  "FCSPAU21XXX": {
+   "address": "Suite 1 Level 8, 255 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493007UORKUC7B3R009",
+   "name": "ABN AMRO CLEARING AUSTRALIA PTY LTD"
+  },
+  "FEATAUS2XXX": {
+   "address": "Level 20",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900PRKQG1WPAXSP39",
+   "name": "FIFTH ESTATE ASSET MANAGEMENT PTY LTD"
+  },
+  "FFFXAU21XXX": {
+   "address": "10205 101 Street",
+   "city": "EDMONTON",
+   "country": "CA",
+   "lei": "5493003CO4FTPCMQC869",
+   "name": "FIRMA FOREIGN EXCHANGE CORPORATION"
+  },
+  "FIILAU21XXX": {
+   "address": "L 17, 60 MARTIN PL",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300IEQ7T1V5YROD12",
+   "name": "FIL Investment Management (Australia) Limited"
+  },
+  "FINYAU42XXX": {
+   "address": "Level 19, 307 Queen Street",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "5493004PW54L6NTET292",
+   "name": "FIRETRAIL INVESTMENTS PTY LIMITED"
+  },
+  "FIURAU41XXX": {
+   "address": "Level 11, 55 Market Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300I60GKWXEE6II40",
+   "name": "FIIG SECURITIES LIMITED"
+  },
+  "FIYTAU21XXX": {
+   "address": "Level 5",
+   "city": "North Sydney",
+   "country": "AU",
+   "lei": "254900U22Q6FT73OE058",
+   "name": "FinClear Pty Ltd"
+  },
+  "FLPPAU22XXX": {
+   "address": "Level 26, 1 Bligh Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "8945002MOJUDT5WTBM47",
+   "name": "FLASH PARTNERS PTY LTD"
+  },
+  "FLPTAU32XXX": {
+   "address": "LEVEL 1, 293 SWANSTON STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "2138004FGNVZBPPAW663",
+   "name": "FLEXEWALLET PTY LTD"
+  },
+  "FMGLAU6PXXX": {
+   "address": "Ground Floor",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "529900VEJFORCO6I4826",
+   "name": "Fortescue Ltd"
+  },
+  "FNZUAU22XXX": {
+   "address": "LEVEL 1",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845005485080AC77953",
+   "name": "FNZ CUSTODIANS (AUSTRALIA) PTY LTD"
+  },
+  "FOXYAU32XXX": {
+   "address": "Level 1, 459-465 Toorak Road",
+   "city": "TOORAK",
+   "country": "AU",
+   "lei": "894500Z778S7RK7FKA49",
+   "name": "FOXFIRE PTY LTD"
+  },
+  "FPOSAU21XXX": {
+   "address": "LEVEL 4",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845005568B646BE0B51",
+   "name": "FIDUCIAN PORTFOLIO SERVICES LIMITED"
+  },
+  "FRIPAUS1XXX": {
+   "address": "LEVEL 15, 135 KING STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800TTKLDKHAMM6G29",
+   "name": "FITCH AUSTRALIA PTY LTD"
+  },
+  "FSIEAU22XXX": {
+   "address": "Level 3/ 31 Alfred St",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "8945008UKBK7XKN3PQ89",
+   "name": "FUTURE GROUP INVESTMENT MANAGEMENT PTY LTD"
+  },
+  "FSRUAU52XXX": {
+   "address": "22 Chancery Lane",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "9845005UE43DN986EL71",
+   "name": "FIRE SERVICE CREDIT UNION LIMITED"
+  },
+  "FSSTAU2SXXX": {
+   "address": "Level 28, 388 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300UCNQ45LBI1QT80",
+   "name": "AWARE SUPER PTY LTD"
+  },
+  "FSTPAU21XXX": {
+   "address": "52 Martin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900MW342USEPDYT03",
+   "name": "FOSTER STOCKBROKING PTY LIMITED"
+  },
+  "FUMAAU21XXX": {
+   "address": "WESTPAC PLACE, LEVEL 18, 275 KENT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300K9HQYU0EZRPV93",
+   "name": "BT FUNDS MANAGEMENT LIMITED"
+  },
+  "FUNPAU2SXXX": {
+   "address": "12-20 SHELLEY STREET",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "894500NQJEO56BD3E993",
+   "name": "APEX FUND SERVICES PTY LTD"
+  },
+  "GCOPAU61XXX": {
+   "address": "310 HAY STREET",
+   "city": "EAST PERTH",
+   "country": "AU",
+   "lei": "213800HQZYBMURES6D84",
+   "name": "GOLD CORPORATION"
+  },
+  "GCQFAU22XXX": {
+   "address": "Level 14",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900OPRXCJZ7ZX8N52",
+   "name": "GCQ FUNDS MANAGEMENT PTY LTD"
+  },
+  "GCRUAU21XXX": {
+   "address": "LEVEL 10",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800XKTLHCRXD3Y345",
+   "name": "GATEWAY BANK LTD"
+  },
+  "GELFAU52XXX": {
+   "address": "447 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "9845001A72BR94B8CD72",
+   "name": "GENERATION LIFE LIMITED"
+  },
+  "GLASAU22XXX": {
+   "address": "10 Old Bailey",
+   "city": "London",
+   "country": "GB",
+   "lei": "254900K0TO9Y5JZ8HF52",
+   "name": "GLOBAL LOAN AGENCY SERVICES LIMITED"
+  },
+  "GMOAAU21XXX": {
+   "address": "Suite 43.02",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300YKP7BZLLJB3318",
+   "name": "GMO AUSTRALIA LIMITED"
+  },
+  "GOLDAU2SXXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "RWESXOGR61NDWTFBLX79",
+   "name": "GOLDMAN SACHS FINANCIAL MARKETS PTY LTD"
+  },
+  "GOLPAU22XXX": {
+   "address": "SUITE E LEVEL 18, 2-26 PARK STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493005LU8MAGKYH3Z24",
+   "name": "GOLDMATE PTY. LTD."
+  },
+  "GOMNAU61XXX": {
+   "address": "Level 14",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "254900HHOGPLQPYBQZ41",
+   "name": "BNK BANKING CORPORATION LIMITED"
+  },
+  "GPMTAU42XXX": {
+   "address": "LEVEL 9",
+   "city": "BOWEN HILLS",
+   "country": "AU",
+   "lei": "984500C0OB1B77FD6309",
+   "name": "GLOBAL PAYMENTS AUSTRALIA 1 PTY LTD"
+  },
+  "GRIYAU32XXX": {
+   "address": "165 COLEMAN PARADE",
+   "city": "GLEN WAVERLEY",
+   "country": "AU",
+   "lei": "984500D93F456E0J1209",
+   "name": "GREAT INTERNATIONAL PTY LTD"
+  },
+  "GSAOAU31XXX": {
+   "address": "LEVEL 22, 101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5V8AKSARQCPN7NTUBB15",
+   "name": "GOLDMAN SACHS AUSTRALIA GROUP HOLDINGS PTY LTD"
+  },
+  "GSAVAU31XXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5493005L61XSW58ODD41",
+   "name": "GOLDMAN SACHS AUSTRALIA SERVICES PTY LTD"
+  },
+  "GSHAAU31XXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5493002E08DEK5SKFZ03",
+   "name": "GOLDMAN SACHS HOLDINGS ANZ PTY LIMITED"
+  },
+  "GSSMAU31XXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300ZYM1ZRTMQ77Q48",
+   "name": "GOLDMAN SACHS ASSET MANAGEMENT AUSTRALIA PTY LTD"
+  },
+  "GSUCAU31XXX": {
+   "address": "LEVEL 22",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "FGGD2R1VDFRPRIX22S49",
+   "name": "GOLDMAN SACHS AUSTRALIA CAPITAL MARKETS PTY LTD"
+  },
+  "HAMYAU42XXX": {
+   "address": "300 ADELAIDE STREET",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "984500Q7VF0CBD1EC477",
+   "name": "HAMILTON12 PTY LTD"
+  },
+  "HARPAU61XXX": {
+   "address": "LEVEL 37 QV1, 250 ST GEORGES TCE",
+   "city": "PERTH",
+   "country": "AU",
+   "lei": "213800FIIH91HWEUVI79",
+   "name": "EUROZ HARTLEYS LIMITED"
+  },
+  "HBSLAU4TXXX": {
+   "address": "400 RUTHVEN STREET",
+   "city": "TOOWOOMBA",
+   "country": "AU",
+   "lei": "549300L09D57A4VEVO78",
+   "name": "HERITAGE AND PEOPLE'S CHOICE LIMITED"
+  },
+  "HECYAU22XXX": {
+   "address": "'THE COMMONS', 388 GEORGE STREET",
+   "city": "SYDNEY NSW",
+   "country": "AU",
+   "lei": "894500VGB194SQNBSL14",
+   "name": "HELLO CLEVER PTY LTD"
+  },
+  "HHIMAU21XXX": {
+   "address": "'27 01 GOVERNOR PHILLIP TOWER' LEVEL 27",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300087OYRZCY57P88",
+   "name": "PENGANA INVESTMENT MANAGEMENT LIMITED"
+  },
+  "HICNAU31XXX": {
+   "address": "360 COLLINS STREET",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300HUC4LOMA9OKQ03",
+   "name": "SG HISCOCK & COMPANY LIMITED"
+  },
+  "HIFXAU2SXXX": {
+   "address": "1/75 Castlereagh Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "894500UUX2FYTG9YFH69",
+   "name": "HIFX AUSTRALIA PTY LTD"
+  },
+  "HKBAAU2SXXX": {
+   "address": "580 GEORGE STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "DY9DBNI4W8J63Z298033",
+   "name": "HSBC BANK AUSTRALIA LIMITED"
+  },
+  "HLAGAU21XXX": {
+   "address": "Level 9",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900461UF6GC9HCO98",
+   "name": "HARVEST LANE ASSET MANAGEMENT PTY LTD"
+  },
+  "HNBKAU2SXXX": {
+   "address": "Suite 603 Level 6, 60 Carrington Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "98450058CBBDEF565A55",
+   "name": "HUA NAN COMMERCIAL BANK LTD."
+  },
+  "HSATAU21XXX": {
+   "address": "Governor Macquarie Tower",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "54930005XCDE0V0KOV19",
+   "name": "HYPERWALLET SYSTEMS AUSTRALIA PTY LTD"
+  },
+  "HSBCAU2SXXX": {
+   "address": "HSBC MAIN BUILDING",
+   "city": "CENTRAL",
+   "country": "HK",
+   "lei": "2HI3YI5320L3RW6NJ957",
+   "name": "HONGKONG AND SHANGHAI BANKING CORPORATION LIMITED -THE-"
+  },
+  "HSEPAU21XXX": {
+   "address": "Level 2",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900D1S310A93IWY20",
+   "name": "HUB24 Custodial Services Ltd"
+  },
+  "HUIPAU22XXX": {
+   "address": "25 LIME STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500DBFF2E7LF82D92",
+   "name": "HUMMINGBIRD INTERCOMS PTY LTD"
+  },
+  "HVBKAU2SXXX": {
+   "address": "서울특별시 중구 소공로 51 (회현동1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "549300VUVMRL6RE7R376",
+   "name": "(주) 우리은행"
+  },
+  "HYANAU41XXX": {
+   "address": "307 Queen Street",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "549300WA6XI46HDQ4V17",
+   "name": "HYPERION ASSET MANAGEMENT LIMITED"
+  },
+  "HYMOAU21XXX": {
+   "address": "77 Peter Brock Drive",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549007FENPV277DG028",
+   "name": "Mobis Parts Australia Pty Limited"
+  },
+  "IBKRAU2SXXX": {
+   "address": "Level 40",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300YLBTRGPV0WJ896",
+   "name": "INTERACTIVE BROKERS AUSTRALIA PTY LTD"
+  },
+  "ICBCAU2SXXX": {
+   "address": "Level 8",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900CR5T960ZKW5652",
+   "name": "Mega International Commercial Bank Co., Ltd."
+  },
+  "ICBKAU2SXXX": {
+   "address": "Tower 1 International Towers",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549005QXSCD8MSHQU78",
+   "name": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA LIMITED"
+  },
+  "IDLTAU42XXX": {
+   "address": "DARLING PARK TOWER 1",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900RNC4MVLNWS6G28",
+   "name": "INDUE LTD"
+  },
+  "IFAYAU21XXX": {
+   "address": "Level 27",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2138002PRXSLSTN6CN40",
+   "name": "ICAP FUTURES (AUSTRALIA) PTY LTD"
+  },
+  "IFMPAU33XXX": {
+   "address": "50 LONSDALE STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5493002BVK0QI7KW7H93",
+   "name": "IFM INVESTORS PTY LTD"
+  },
+  "IIGPAU31XXX": {
+   "address": "9 Prince Patrick Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "2549009TRYUHTING7J42",
+   "name": "Imperia Investment Group Pty Ltd"
+  },
+  "IINEAU22XXX": {
+   "address": "Level 11, 2 Bulletin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900K8PTSXF2HPTR70",
+   "name": "Instreet Investment Limited"
+  },
+  "IMPPAUS1XXX": {
+   "address": "Level 42",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "213800D85UTZM852ER89",
+   "name": "IMC PACIFIC PTY LTD"
+  },
+  "IMTIAU21XXX": {
+   "address": "47 BURELLI STREET",
+   "city": "WOLLONGONG",
+   "country": "AU",
+   "lei": "549300P2EFHKIRHCYB07",
+   "name": "IMB LTD"
+  },
+  "INGAAU2SXXX": {
+   "address": "BIJLMERDREEF 106",
+   "city": "AMSTERDAM",
+   "country": "NL",
+   "lei": "3TK20IVIUJ8J3ZU0QE75",
+   "name": "ING BANK N.V."
+  },
+  "INGBAU2SXXX": {
+   "address": "LEVEL 28, 60 MARGARET STREET",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "70UN1RCXO6LO7KWNC831",
+   "name": "ING BANK (AUSTRALIA) LIMITED"
+  },
+  "INMUAU21XXX": {
+   "address": "'01' L 15, 39 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493001DL8CEOEIK0K74",
+   "name": "INVESTORS MUTUAL LIMITED"
+  },
+  "INSUAU21XXX": {
+   "address": "LEVEL 5",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300ZL72WM5JM4I209",
+   "name": "PHILLIP CAPITAL LIMITED"
+  },
+  "INYTAU31XXX": {
+   "address": "Bennelong House 9",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "2549000BIG2459P3YB08",
+   "name": "4D Infrastructure Pty Ltd"
+  },
+  "IPFMAU22XXX": {
+   "address": "ALLWORTHS, 'Suite 23 08 The Great' Room L23",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2138007WOMB3LIL5D546",
+   "name": "INDIAN PACIFIC FUNDS MANAGEMENT PTY LTD"
+  },
+  "IPLXAU3MXXX": {
+   "address": "Level 8",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900UW2F3BKV6Z9V18",
+   "name": "DYNO NOBEL LIMITED"
+  },
+  "IRESAU2SXXX": {
+   "address": "Level 32",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "5493006KZJMJI8PQXA35",
+   "name": "IRESS LIMITED"
+  },
+  "ISEPAU31XXX": {
+   "address": "456 Victoria Parade",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800IWUC3ZNPKG2D93",
+   "name": "ISIGNTHIS EMONEY (AU) PTY LTD"
+  },
+  "ISIGAU31XXX": {
+   "address": "456 VICTORIA PARADE",
+   "city": "EAST MELBOURNE",
+   "country": "AU",
+   "lei": "261700JDCORGI3NZ4G11",
+   "name": "ISIGNTHIS LTD"
+  },
+  "ISNTAU21XXX": {
+   "address": "'Governor Phillip Tower' Level 41, 1 Farrer Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493000V6EFTSRJ06G76",
+   "name": "INSTINET AUSTRALIA PTY LIMITED"
+  },
+  "ISTPAU22XXX": {
+   "address": "121 CASTLEREAGH STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900MF2FHM154QPF67",
+   "name": "INSTANTIAPAY PTY LTD"
+  },
+  "ITIFAU21XXX": {
+   "address": "LEVEL 11",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500A3BEAV07478E36",
+   "name": "FORAGER FUNDS MANAGEMENT PTY LTD"
+  },
+  "IVECAU21XXX": {
+   "address": "LEVEL 23, THE CHIFLEY TOWER",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "21380084NPZQSVLFJ124",
+   "name": "INVESTEC AUSTRALIA LIMITED"
+  },
+  "IVMMAUS1XXX": {
+   "address": "Level 14",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493002TDQ0RJOVCSN43",
+   "name": "Pendal Institutional Limited"
+  },
+  "JAAPAU22XXX": {
+   "address": "1 FARRER PLACE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493008L7X1TYN17K544",
+   "name": "JARDEN AUSTRALIA PTY LTD"
+  },
+  "JBWLAU31XXX": {
+   "address": "101 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300GGFLRSTQ15VF10",
+   "name": "GOLDMAN SACHS AUSTRALIA PTY LTD"
+  },
+  "JEFFAU2XXXX": {
+   "address": "Level 20,60 Martin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300ISNP33VX5SGO89",
+   "name": "JEFFERIES (AUSTRALIA) SECURITIES PTY LTD"
+  },
+  "JIMPAU21XXX": {
+   "address": "Level 23",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300DJTBJ235LYP212",
+   "name": "TRIBECA INVESTMENT PARTNERS PTY LTD"
+  },
+  "JOTPAU31XXX": {
+   "address": "LEVEL 29",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800EM6BT4AHJDKX45",
+   "name": "BELL POTTER SECURITIES LIMITED"
+  },
+  "JPALAU21XXX": {
+   "address": "Level 7",
+   "city": "Sydney NSW Australia",
+   "country": "AU",
+   "lei": "894500YDBW99X66UMN80",
+   "name": "Joseph Palmer & Sons"
+  },
+  "JPMAAU2XXXX": {
+   "address": "LEVEL 18",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300Z0AVQF0QSFQV15",
+   "name": "J.P. MORGAN SECURITIES AUSTRALIA LIMITED"
+  },
+  "JPMSAU21XXX": {
+   "address": "LEVEL 18",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300Z0AVQF0QSFQV15",
+   "name": "J.P. MORGAN SECURITIES AUSTRALIA LIMITED"
+  },
+  "KACPAU32XXX": {
+   "address": "Level 45",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900C1IPMK2ZHE1802",
+   "name": "KARDINIA CAPITAL PTY LTD"
+  },
+  "KCPPAU21XXX": {
+   "address": "SUITE 501, 60 PITT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800QOYKM6VP77V440",
+   "name": "HEJAZ FUNDS MANAGEMENT PTY LTD"
+  },
+  "KOEXAU2SXXX": {
+   "address": "서울특별시 중구 을지로 35 (을지로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "6RPK2YDJN6L35AS0M510",
+   "name": "주식회사 하나은행"
+  },
+  "LAAYAU52XXX": {
+   "address": "Level 1, 16 Vardon Avenue",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "254900GEFSVMJ07O7491",
+   "name": "LANYON ASSET MANAGEMENT PTY LIMITED"
+  },
+  "LAMNAU21XXX": {
+   "address": "Level 12",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493002QW7GPHZS0WR97",
+   "name": "Lazard Asset Management Pacific Co."
+  },
+  "LBOTAU4BXXX": {
+   "address": "No. 46",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300RSNEVPCE8HET83",
+   "name": "臺灣土地銀行股份有限公司"
+  },
+  "LCATAU21XXX": {
+   "address": "LEVEL 15, 347 KENT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800I716W5Q5RJF918",
+   "name": "MAKO TRADING AUSTRALIA PTY LTD"
+  },
+  "LCPTAU41XXX": {
+   "address": "307 Queen Street",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "5493007AQZQ9CPBJ0X54",
+   "name": "LONGWAVE CAPITAL PARTNERS PTY LTD"
+  },
+  "LENFAU2SXXX": {
+   "address": "Level 14",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493002EE2IQRQ3JUP44",
+   "name": "LENDLEASE FINANCE LIMITED"
+  },
+  "LHCCAU21XXX": {
+   "address": "Level 11",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900DMG3QZBSUGMJ39",
+   "name": "LHC CAPITAL PTY LTD"
+  },
+  "LIAPAU21XXX": {
+   "address": "LEVEL 29, SUITE #2",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "21380062Q7VI4YDKSS36",
+   "name": "TP ICAP MARKETS (AUSTRALIA) PTY LTD"
+  },
+  "LIIDAU31XXX": {
+   "address": "40 CITY ROAD",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "984500A7ADE2D0E9FC19",
+   "name": "LINCOLN INDICATORS PTY LTD"
+  },
+  "LIKIAU2SXXX": {
+   "address": "LEVEL 1, 62 PITT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800SKGQNZQT4HFB16",
+   "name": "BANK OF SYDNEY LTD"
+  },
+  "LIMPAU21XXX": {
+   "address": "23-25 Hunter Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900CZ9OUYNSNMCY34",
+   "name": "Vertium Asset Management Pty Ltd"
+  },
+  "LLLAAU51XXX": {
+   "address": "175 ARCHER STREET",
+   "city": "NORTH ADELAIDE",
+   "country": "AU",
+   "lei": "984500A74EE9153B5Y48",
+   "name": "LUTHERAN LAYPEOPLE'S LEAGUE OF AUSTRALIA LIMITED"
+  },
+  "LODGAU31XXX": {
+   "address": "Level 10, 369 Royal Parade",
+   "city": "PARKVILLE",
+   "country": "AU",
+   "lei": "213800N4WZ773G6JFA94",
+   "name": "LODGE PARTNERS PTY LTD"
+  },
+  "LONSAU31XXX": {
+   "address": "Level 8, 118 Mount Street",
+   "city": "North Sydney",
+   "country": "AU",
+   "lei": "254900NXESTX2ZCFWI66",
+   "name": "FINCLEAR EXECUTION LIMITED"
+  },
+  "MAAYAU21XXX": {
+   "address": "Level 11",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900N9EZ53VXHHWB31",
+   "name": "MORPHIC ASSET MANAGEMENT PTY LIMITED"
+  },
+  "MACQAU2IXXX": {
+   "address": "Level 1, 1 Elizabeth Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300D4WYNPHRHJY271",
+   "name": "MACQUARIE INVESTMENT MANAGEMENT GLOBAL LIMITED"
+  },
+  "MACQAU2SXXX": {
+   "address": "Level 1, 1 Elizabeth Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "4ZHCHI4KYZG2WVRT8631",
+   "name": "MACQUARIE BANK LIMITED"
+  },
+  "MAEYAU21XXX": {
+   "address": "LEVEL 31, GOVERNOR MACQUARIE TOWER",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800QQ3P2K8TO2L655",
+   "name": "MICROEQUITIES ASSET MANAGEMENT PTY LTD"
+  },
+  "MASYAU21XXX": {
+   "address": "Level 27, Brookfield Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549009HRIBJ205Z3974",
+   "name": "MA MOELIS AUSTRALIA SECURITIES PTY LTD"
+  },
+  "MATYAU21XXX": {
+   "address": "Level 26",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900404F0X4A4UKR70",
+   "name": "MASON STEVENS PTY LIMITED"
+  },
+  "MBBTAU2SXXX": {
+   "address": "No. 30, Tacheng Street",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "254900930YMK9AXL9O17",
+   "name": "臺灣中小企業銀行股份有限公司"
+  },
+  "METYAU22XXX": {
+   "address": "31 MARKET STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "98450043BC5D5E8E6F64",
+   "name": "METAGATE PTY LTD"
+  },
+  "MFHPAU21XXX": {
+   "address": "1 ELIZABETH STREET",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "6FYBQSG3XP4VJEZXK273",
+   "name": "Macquarie Financial Limited"
+  },
+  "MFSTAU21XXX": {
+   "address": "LEVEL 13, 14 MARTIN PLACE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800QOWEG1BEBH4976",
+   "name": "MST FINANCIAL SERVICES PTY. LTD."
+  },
+  "MGAGAU21XXX": {
+   "address": "Quay Quarter Tower Level 19, 50 Bridge Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493000W631Z9PDM6T64",
+   "name": "BARRENJOEY INVESTMENT MANAGEMENT LIMITED"
+  },
+  "MGIVAU21XXX": {
+   "address": "Level 2,1 Bligh Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2ZQTMYGDRJZ57CRSPU33",
+   "name": "BNY MELLON INVESTMENT MANAGEMENT AUSTRALIA LTD"
+  },
+  "MGPYAU22XXX": {
+   "address": "Suite 1802",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900NPYV6MWT44DJ03",
+   "name": "MONTAKA GLOBAL PTY LTD"
+  },
+  "MHCBAU2SXXX": {
+   "address": "Level 33",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900O5B06Y1EPP2H33",
+   "name": "Mizuho Bank, Ltd."
+  },
+  "MIEPAU21XXX": {
+   "address": "Level 14, 1 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493003XVU27FQRN5N67",
+   "name": "MOODY'S INVESTORS SERVICE PTY LIMITED"
+  },
+  "MIMGAU31XXX": {
+   "address": "Level 10",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900CX55KAA7CP9628",
+   "name": "Monterrey Investment Management Limited"
+  },
+  "MKCPAU22XXX": {
+   "address": "1 CHIFLEY SQUARE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "984500F93UBA93FBC372",
+   "name": "MKR CAPITAL PTY LIMITED"
+  },
+  "MLEQAU2SXXX": {
+   "address": "Level 38",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493000ZISK51SMQFR40",
+   "name": "MERRILL LYNCH EQUITIES (AUSTRALIA) LIMITED"
+  },
+  "MOEPAU21XXX": {
+   "address": "'AUSTRALIA SQUARE TOWER' LEVEL 38, 264-278 GEORGE STREET",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "98450057112B8F61DD40",
+   "name": "MORRISON SECURITIES PTY LIMITED"
+  },
+  "MOIGAU21XXX": {
+   "address": "Level 5",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900LJ936XJ6498436",
+   "name": "Montgomery Investment Management Pty. Ltd."
+  },
+  "MOPTAU21XXX": {
+   "address": "Suite 1, Level 5, 28 Margaret Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "894500M0NMG2AX7GY683",
+   "name": "INVESTMENT ADMINISTRATION SERVICES PTY LIMITED"
+  },
+  "MOYHAU22XXX": {
+   "address": "Suite 3, Level 11",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2138002YAB7Z9KO21397",
+   "name": "MONOOVA GLOBAL PAYMENTS PTY LTD"
+  },
+  "MOYTAU22XXX": {
+   "address": "2D Auburn Road",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900U70P9NIRZR4994",
+   "name": "MONEYCHAIN PTY LTD"
+  },
+  "MSAUAU21XXX": {
+   "address": "LEVEL 1, 1 ELIZABETH STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300BIAWNNPUVFP581",
+   "name": "MACQUARIE SECURITIES (AUSTRALIA) LIMITED"
+  },
+  "MSDIAU21XXX": {
+   "address": "Level 61",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "6NYZXKE9GUP7XNI56S88",
+   "name": "MORGAN STANLEY AUSTRALIA SECURITIES LIMITED"
+  },
+  "MSFPAU22XXX": {
+   "address": "Level 4, 11-17 York Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "984500907T5553C61040",
+   "name": "MIST FINANCIAL PTY LTD"
+  },
+  "MSMAAU22XXX": {
+   "address": "'BROOKFIELD PLACE' LEVEL 27",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "894500X5LOB8MGH4SU94",
+   "name": "MA ASSET MANAGEMENT LTD"
+  },
+  "MUANAU32XXX": {
+   "address": "80 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800KN1ILJ9VYH5B29",
+   "name": "MUNRO ASSET MANAGEMENT LIMITED"
+  },
+  "MUTTAU32XXX": {
+   "address": "LEVEL 32, 360 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "98450036BC54O907A846",
+   "name": "MUTUAL TRUST PTY LTD"
+  },
+  "MWCPAU31XXX": {
+   "address": "Level 19",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "984500CD9P74D0648863",
+   "name": "MWH CAPITAL PTY. LTD."
+  },
+  "MYSTAU71XXX": {
+   "address": "137 HARRINGTON STREET",
+   "city": "HOBART",
+   "country": "AU",
+   "lei": "549300ORMHFZGQWBPU71",
+   "name": "MYSTATE BANK LIMITED"
+  },
+  "NACFAU2SXXX": {
+   "address": "서울특별시 중구 통일로 120 (충정로1가)",
+   "city": "Seoul",
+   "country": "KR",
+   "lei": "988400GSDJCW3LKJBD20",
+   "name": "농협은행 주식회사"
+  },
+  "NANUAU22XXX": {
+   "address": "Level 17, 20 Bond Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300REBU71LYBCPN39",
+   "name": "NANUK ASSET MANAGEMENT PTY LTD"
+  },
+  "NAOSAU21XXX": {
+   "address": "MLC CENTRE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800398WCKXP4LS328",
+   "name": "NAOS ASSET MANAGEMENT LIMITED"
+  },
+  "NATAAU33XXX": {
+   "address": "LEVEL 28, 395 BOURKE STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "F8SB4JFBSYQFRQEH3Z21",
+   "name": "NATIONAL AUSTRALIA BANK LIMITED"
+  },
+  "NETYAU32XXX": {
+   "address": "470 ST KILDA ROAD",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "98450085T17B967D4B94",
+   "name": "NEXTTELLER PTY LTD"
+  },
+  "NEWGAU2SXXX": {
+   "address": "25th Floor, 1-7 Bligh Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300NTSMOFLP23EQ17",
+   "name": "SOCIETE GENERALE SECURITIES AUSTRALIA PTY LTD"
+  },
+  "NEXPAU32XXX": {
+   "address": "Suite 103/Level 1, 181-185 St.Kilda Rd",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300UIBQ7XLY26GA19",
+   "name": "NEXT PAYMENTS PTY LTD"
+  },
+  "NIKEAU31XXX": {
+   "address": "Level 3, 161 Collins Street",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5493000U6RN3F3IKLU03",
+   "name": "NIKE AUSTRALIA PTY. LTD."
+  },
+  "NIPTAU32XXX": {
+   "address": "OFF 131 L 5 152 ELIZABETH ST",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "254900XQCWEZNFD26W96",
+   "name": "NIUM PTY LIMITED"
+  },
+  "NOAUAU2SXXX": {
+   "address": "Level 25",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300W23MQR2V0LXU65",
+   "name": "NOMURA AUSTRALIA LTD"
+  },
+  "NOSCAU2SXXX": {
+   "address": "1709 HOLLIS ST",
+   "city": "HALIFAX",
+   "country": "CA",
+   "lei": "L3I9ZG2KFGXZ61BMYR72",
+   "name": "THE BANK OF NOVA SCOTIA"
+  },
+  "NPBOAU21XXX": {
+   "address": "307 King Street",
+   "city": "NEWCASTLE",
+   "country": "AU",
+   "lei": "261700JSQJSBGJLHAK44",
+   "name": "NEWCASTLE GREATER MUTUAL GROUP LTD"
+  },
+  "NPTYAU22XXX": {
+   "address": "222 PITT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845007F1DA00944M408",
+   "name": "NONPUBLIC PTY LTD"
+  },
+  "NSWRAU2BXXX": {
+   "address": "Level 7",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "TC7LRO17HPNPLTAV0H77",
+   "name": "NEW SOUTH WALES TREASURY CORPORATION"
+  },
+  "NSWRAU2SXXX": {
+   "address": "Level 7",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "TC7LRO17HPNPLTAV0H77",
+   "name": "NEW SOUTH WALES TREASURY CORPORATION"
+  },
+  "NSWTAU21XXX": {
+   "address": "Level 7",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "TC7LRO17HPNPLTAV0H77",
+   "name": "NEW SOUTH WALES TREASURY CORPORATION"
+  },
+  "OCBCAU2SXXX": {
+   "address": "63 CHULIA STREET #10-00 OCBC Centre East",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "5493007O3QFXCPOGWK22",
+   "name": "OVERSEA-CHINESE BANKING CORPORATION LIMITED"
+  },
+  "OCMYAU22XXX": {
+   "address": "Suite 701, 38 Gawler Place",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "9845008CE538BE109B10",
+   "name": "OPAL CAPITAL MANAGEMENT PTY LTD"
+  },
+  "OMGIAU31XXX": {
+   "address": "Level 18",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300Q063PWQEPK4W29",
+   "name": "OMEGA GLOBAL INVESTORS PTY LTD"
+  },
+  "OMGLAU61XXX": {
+   "address": "LEVEL 42",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800Z3MVLUUB93BX21",
+   "name": "CANACCORD GENUITY FINANCIAL LIMITED"
+  },
+  "OMLPAU22XXX": {
+   "address": "SUITE 3 LEVEL 36",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845005572F5857D4144",
+   "name": "OMIPAY GLOBAL PTY LTD"
+  },
+  "OPANAU21XXX": {
+   "address": "Level 27",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300KOZUWUZDRQ8F66",
+   "name": "OPHIR ASSET MANAGEMENT PTY LTD"
+  },
+  "OPAPAU21XXX": {
+   "address": "Level 32, 275 Kent Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300XPU45RE2JYBH21",
+   "name": "OPTIVER AUSTRALIA PTY LIMITED"
+  },
+  "OPAUAU31XXX": {
+   "address": "Level 5,500 COLLINS STREET",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300O38070NP5ORC46",
+   "name": "OPENMARKETS AUSTRALIA LIMITED"
+  },
+  "ORDSAU21XXX": {
+   "address": "'GROSVENOR PLACE' LEVEL 18",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2617008FV86BTKAECX26",
+   "name": "ORD MINNETT LIMITED"
+  },
+  "OZFXAU2SXXX": {
+   "address": "Level 19, 60 Margaret Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300VKP0NBT4LWRR84",
+   "name": "OZFOREX LIMITED"
+  },
+  "PATHAU22XXX": {
+   "address": "Level 17, 2 Chifley Square",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845008A1D001PFE9284",
+   "name": "PAYNOW TECHNOLOGY PTY LTD"
+  },
+  "PCBCAU2SXXX": {
+   "address": "金融大街25号",
+   "city": "西城区",
+   "country": "CN",
+   "lei": "5493001KQW6DM7KEDR62",
+   "name": "中国建设银行股份有限公司"
+  },
+  "PCRNAU51XXX": {
+   "address": "17-23 CARRINGTON STREET",
+   "city": "ADELAIDE",
+   "country": "AU",
+   "lei": "984500EAA6DFEU42S988",
+   "name": "POLICE CREDIT UNION LIMITED"
+  },
+  "PEAPAU21XXX": {
+   "address": "LEVEL 3, 8-10 KING STREET",
+   "city": "ROCKDALE",
+   "country": "AU",
+   "lei": "213800XR79PEP5ADGN30",
+   "name": "PETRA CAPITAL PTY LTD"
+  },
+  "PEIPAU31XXX": {
+   "address": "Level 24,303 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300FEBVI8PEQ2M505",
+   "name": "Perennial Investment Partners Limited"
+  },
+  "PENCAU21XXX": {
+   "address": "'27 01 GOVERNOR PHILLIP TOWER' LEVEL 27",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "261700940X0QTYN20828",
+   "name": "PENGANA CAPITAL LTD"
+  },
+  "PEVMAU2BXXX": {
+   "address": "Level 27",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300XBB2JNZKOQH435",
+   "name": "Perennial Value Management Limited"
+  },
+  "PFFPAU32XXX": {
+   "address": "403/189B South Center Road",
+   "city": "Tullamarine",
+   "country": "AU",
+   "lei": "89450085M5AAL48UPE74",
+   "name": "PFG Forex Pty Ltd"
+  },
+  "PFPTAU22XXX": {
+   "address": "'NO' SUITE 203",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "98450077494LE3EF1406",
+   "name": "PELLA FUNDS PTY LIMITED"
+  },
+  "PFSAAU21XXX": {
+   "address": "LEVEL 8",
+   "city": "NORTH SYDNEY",
+   "country": "AU",
+   "lei": "5493008201YNLL3CPG58",
+   "name": "FINCLEAR SERVICES PTY LTD"
+  },
+  "PHGYAU31XXX": {
+   "address": "8 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900C2V6HER80MMP86",
+   "name": "THE PORTLAND HOUSE GROUP PTY. LIMITED"
+  },
+  "PIIEAU41XXX": {
+   "address": "Level 19, 307 Queen Street",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "549300QKYNEBBVKNKX30",
+   "name": "ANTIPODES PARTNERS LIMITED"
+  },
+  "PIMAAU21XXX": {
+   "address": "Level 19",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300RE60KX7TX1DZ43",
+   "name": "PIMCO AUSTRALIA PTY LIMITED"
+  },
+  "PIMTAU21XXX": {
+   "address": "27th Floor Chifley Tower, 2 Chifley Sq",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300CSU762LFH7U134",
+   "name": "PARADICE INVESTMENT MANAGEMENT PTY LTD"
+  },
+  "PLNSAU61XXX": {
+   "address": "Level 7,130 Stirling Street",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "549300TNFJKKHMUPIB82",
+   "name": "Police & Nurses Limited"
+  },
+  "PLPYAU32XXX": {
+   "address": "c/o BLUE ROCK AUSTRALIA, 'Podium East Rialto' Level 2, 525 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "529900Y4FNWYB71LJI96",
+   "name": "Payment Logic Pty Ltd"
+  },
+  "PLSMAU21XXX": {
+   "address": "Governor Phillip Tower",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900I9E5MN7X1K9D47",
+   "name": "Platypus Asset Management Pty Limited"
+  },
+  "PNUTAU32XXX": {
+   "address": "140 WILLIAM STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "9845009BCN44F3BE4F43",
+   "name": "PAY IT NOW AUS PTY LTD"
+  },
+  "POFVAU31XXX": {
+   "address": "505 LITTLE COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "984500F2F00481C3JF35",
+   "name": "POLICE FINANCIAL SERVICES LIMITED"
+  },
+  "POHLAU41XXX": {
+   "address": "Level 12",
+   "city": "Gold Coast",
+   "country": "AU",
+   "lei": "2549000K7N9T4QREED49",
+   "name": "EC POHL & CO PTY LTD"
+  },
+  "POIEAU21XXX": {
+   "address": "25 Pelican Street",
+   "city": "Surry Hills",
+   "country": "AU",
+   "lei": "89450082UDEH3GB0XG85",
+   "name": "POLICE BANK LTD"
+  },
+  "POKPAU32XXX": {
+   "address": "Level 17, Tower4, 727 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "894500DQE9BF0UJFXX30",
+   "name": "e-Pocket Pty Ltd"
+  },
+  "POPYAU22XXX": {
+   "address": "276 FLINDERS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "9845009454DE1XFE5493",
+   "name": "MX51 POSPAY PTY LTD"
+  },
+  "PPTYAU21XXX": {
+   "address": "Level 24",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900LF1GONZCZ9ZN63",
+   "name": "Prodigal Pty Ltd"
+  },
+  "PRHTAU22XXX": {
+   "address": "Suite 1",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900KS8PHTSRE9NI50",
+   "name": "Primary Technology Pty Ltd"
+  },
+  "PRTYAU31XXX": {
+   "address": "LEVEL 22, 120 SPENCER STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "549300H3PKOQSQPFL934",
+   "name": "ZAI AUSTRALIA PTY LTD"
+  },
+  "PSALAU21XXX": {
+   "address": "LEVEL 8",
+   "city": "NORTH SYDNEY",
+   "country": "AU",
+   "lei": "5493008201YNLL3CPG58",
+   "name": "FINCLEAR SERVICES PTY LTD"
+  },
+  "PSMPAU22XXX": {
+   "address": "131 Macquarie Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549006K0YM46HY0A607",
+   "name": "PLAYFAIR ASSET MANAGEMENT PTY LTD"
+  },
+  "PTYPAUS1XXX": {
+   "address": "1 Castlereagh Street Leve 14",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300R18H3UOREEZ255",
+   "name": "FX CORP PTY LTD"
+  },
+  "PVAAAU31XXX": {
+   "address": "Level 9, 34 Queen Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "875500XB3D72YNPOI114",
+   "name": "Prime Value Asset Management Limited"
+  },
+  "QBANAU4BXXX": {
+   "address": "Level 3, 100 Skyring Terrace, Newstead",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "549300WFIN7T02UKDG08",
+   "name": "BANK OF QUEENSLAND LIMITED"
+  },
+  "QCCNAU41XXX": {
+   "address": "333 ROSS RIVER ROAD",
+   "city": "AITKENVALE",
+   "country": "AU",
+   "lei": "984500EFECE5FB1DEG93",
+   "name": "QUEENSLAND COUNTRY BANK LIMITED"
+  },
+  "QGIPAU21XXX": {
+   "address": "Bennelong House 9",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "254900KUM539TUS0QN07",
+   "name": "Quay Global Investors Pty Ltd"
+  },
+  "QGSPAU2SXXX": {
+   "address": "Level 18, 388 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300658NC6LF1HP143",
+   "name": "QBE GROUP SERVICES PTY LTD"
+  },
+  "QICBAU44XXX": {
+   "address": "Level 28",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "FSYF6LD38E2T7VTXIN35",
+   "name": "QIC LIMITED"
+  },
+  "QLDTAU4BXXX": {
+   "address": "Level 30, 111 Eagle Street",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "98INKCEEHOU5YJS0HQ88",
+   "name": "Queensland Treasury Corporation"
+  },
+  "QMSPAU21XXX": {
+   "address": "Level 18, 388 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300T1ND8WS37KEK40",
+   "name": "QBE MANAGEMENT SERVICES PTY LTD"
+  },
+  "QPUUAU41XXX": {
+   "address": "Level 1",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "254900T85H1LUOJB5F74",
+   "name": "QPCU LIMITED"
+  },
+  "RABOAU2BXXX": {
+   "address": "Level 16",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "YD1UKK50ZKDG6RHUUW75",
+   "name": "RABOBANK AUSTRALIA LIMITED"
+  },
+  "RABOAUSSXXX": {
+   "address": "Croeselaan 18",
+   "city": "Utrecht",
+   "country": "NL",
+   "lei": "DG3RU1DBUFHT4ZF9WN62",
+   "name": "Coöperatieve Rabobank U.A."
+  },
+  "RAIRAU21XXX": {
+   "address": "Level 13, 35 Clarence Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300JIEINNUZB0YC91",
+   "name": "CLEARBRIDGE INVESTMENTS LIMITED"
+  },
+  "RARUAU41XXX": {
+   "address": "Level 1",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "25490096QJS5N3LGYX92",
+   "name": "RAILWAYS CREDIT UNION LIMITED"
+  },
+  "RBCMAU21XXX": {
+   "address": "C/O Corporation Service Company",
+   "city": "Roseville",
+   "country": "US",
+   "lei": "549300LCO2FLSSVFFR64",
+   "name": "RBC Capital Markets, LLC"
+  },
+  "RECPAU21XXX": {
+   "address": "20 Bond Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300JKGKT4PJ43H784",
+   "name": "RESOLUTION CAPITAL LIMITED"
+  },
+  "ROCYAU22XXX": {
+   "address": "Suite 3A, Level 23, 25 Martin Place",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300WIJHQXSA4U2I97",
+   "name": "ROCHFORD CAPITAL PTY LIMITED"
+  },
+  "ROYCAU2SXXX": {
+   "address": "1 place Ville-Marie",
+   "city": "Montreal",
+   "country": "CA",
+   "lei": "ES7IP3U3RHIGC71XBU11",
+   "name": "Royal Bank of Canada"
+  },
+  "RSBKAU2SXXX": {
+   "address": "65 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "5493003GYPR7VI37GG77",
+   "name": "RESERVE BANK OF AUSTRALIA"
+  },
+  "SAAYAUS1XXX": {
+   "address": "307 Queen Street",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "5493004KM0QG4EINTK66",
+   "name": "SPHERIA ASSET MANAGEMENT PTY LIMITED"
+  },
+  "SATRAU31XXX": {
+   "address": "THE BENDIGO CENTRE",
+   "city": "BENDIGO",
+   "country": "AU",
+   "lei": "549300X0WSE3RPNKMN22",
+   "name": "SANDHURST TRUSTEES LIMITED"
+  },
+  "SBINAU2SXXX": {
+   "address": "C/O STATE BANK BHAVAN MADAME CAMA ROAD NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493001JZ37UBBZF6L49",
+   "name": "STATE BANK OF INDIA"
+  },
+  "SBOSAU2XXXX": {
+   "address": "155 Federal Street, Suite 700",
+   "city": "Boston",
+   "country": "US",
+   "lei": "571474TGEMMWANRLN572",
+   "name": "State Street Bank and Trust Company"
+  },
+  "SCBLAU2SXXX": {
+   "address": "1 BASINGHALL AVENUE",
+   "city": "LONDON",
+   "country": "GB",
+   "lei": "RILFO74KP1CM8P6PCT96",
+   "name": "STANDARD CHARTERED BANK"
+  },
+  "SCDUAU22XXX": {
+   "address": "LEVEL 2",
+   "city": "KINGSCLIFF",
+   "country": "AU",
+   "lei": "2549004QXOW7DKYI4H53",
+   "name": "SOUTHERN CROSS CREDIT UNION LTD"
+  },
+  "SECTAU21XXX": {
+   "address": "3 Murray Rose Avenue",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900WESHWMX07AB417",
+   "name": "SAMSUNG ELECTRONICS AUSTRALIA PTY LTD"
+  },
+  "SEUMAU21XXX": {
+   "address": "LEVEL 3, 10 BRIDGE STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800HPLDT7UBN2AO37",
+   "name": "SELECTOR FUNDS MANAGEMENT LIMITED"
+  },
+  "SEYTAU42XXX": {
+   "address": "Level 1, 44 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "98450011AEDA89496E29",
+   "name": "SENDFX LIMITED"
+  },
+  "SHBKAU2SXXX": {
+   "address": "Suite 2503",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900UQ2MNJ7VJCDO08",
+   "name": "SHINHAN BANK CO., LTD"
+  },
+  "SHFPAU22XXX": {
+   "address": "177 PACIFIC HIGHWAY",
+   "city": "NORTH SYDNEY",
+   "country": "AU",
+   "lei": "984500F9558E3P4Y4609",
+   "name": "SHIFT FINANCIAL PTY LTD"
+  },
+  "SHSGAU21XXX": {
+   "address": "Level 7 Chifley Tower",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549006IZSSRYT8L1609",
+   "name": "SHAW AND PARTNERS LIMITED"
+  },
+  "SIMAAU21XXX": {
+   "address": "C/O SCHRODER INVESTMENT MANAGEMENT AUSTRALIA LIMITED",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "21380025TE85ILLXNU42",
+   "name": "SCHRODER INVESTMENT MANAGEMENT AUSTRALIA LIMITED"
+  },
+  "SIMPAU21XXX": {
+   "address": "Level 20",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900FEDUJGADB5OW08",
+   "name": "CHARTER HALL PROPERTY SECURITIES MANAGEMENT LIMITED"
+  },
+  "SKMGAU21XXX": {
+   "address": "100 Christie Street,St Leonards",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300EBX17C1B77S338",
+   "name": "Sinclair Knight Merz Pty Limited"
+  },
+  "SMBCAU2SXXX": {
+   "address": "丸の内一丁目1番2号",
+   "city": "東京都",
+   "country": "JP",
+   "lei": "5U0XI89JRFVHWIBS4F54",
+   "name": "株式会社三井住友銀行"
+  },
+  "SMIAAU21XXX": {
+   "address": "Suite 903",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "2549009PV9M05UBLJ540",
+   "name": "Smallco Investment Manager Limited"
+  },
+  "SMSTAU42XXX": {
+   "address": "Suite 16",
+   "city": "Brisbane",
+   "country": "AU",
+   "lei": "2549007G9H7FOWOUFD75",
+   "name": "SMARTITUDE SOLUTIONS PTY LTD"
+  },
+  "SOITAU41XXX": {
+   "address": "66 EAGLE STREET",
+   "city": "Brisbane City",
+   "country": "AU",
+   "lei": "984500PAFF0898AA6673",
+   "name": "SOLARIS INVESTMENT MANAGEMENT LIMITED"
+  },
+  "SOKIAU22XXX": {
+   "address": "1 MARGARET STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "9845007593F99OG08177",
+   "name": "SOKIN AUSTRALIA PTY LTD"
+  },
+  "SPDPAU32XXX": {
+   "address": "'GATEWAY BUILDING' SUITE 12 LEVEL 3",
+   "city": "MONA VALE",
+   "country": "AU",
+   "lei": "984500E94AADNFAAE833",
+   "name": "SQUARE PEG ADVISORS PTY LTD"
+  },
+  "SPPYAU22XXX": {
+   "address": "UNIT 3",
+   "city": "BYRON BAY",
+   "country": "AU",
+   "lei": "984500UK2D89B6B9A527",
+   "name": "ZEPTO PAYMENTS PTY LTD"
+  },
+  "SQPTAU22XXX": {
+   "address": "Baker McKenzie, Tower One - International Towers Sydney,100 Barangaroo Avenue,Barngaroo",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493006J5NMDODO63853",
+   "name": "SQUARE AU PTY LTD"
+  },
+  "SRPIAU22XXX": {
+   "address": "LEVEL 18 383 - 395 KENT STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300TW4DBR7TK3OX31",
+   "name": "STRIPE PAYMENTS AUSTRALIA PTY LTD"
+  },
+  "SSBSAU2SXXX": {
+   "address": "Level 23, 2-26 Park Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "D5FWQUJWZY07LV3DO749",
+   "name": "CITIGROUP GLOBAL MARKETS AUSTRALIA PTY LIMITED"
+  },
+  "SSGDAU21XXX": {
+   "address": "LEVEL 14",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "TGXMDCOL1HNZDMIM4I06",
+   "name": "STATE STREET GLOBAL ADVISORS, AUSTRALIA, LIMITED"
+  },
+  "STHEAU21XXX": {
+   "address": "UNIT 201, 19 GROSVENOR STREET",
+   "city": "NEUTRAL BAY",
+   "country": "AU",
+   "lei": "875500KZB4M0Q74CKK47",
+   "name": "LANTERNE FUND SERVICES PTY LTD"
+  },
+  "STHHAU4BXXX": {
+   "address": "LEVEL 2, 100 ST GEORGES TERRACE",
+   "city": "PERTH",
+   "country": "AU",
+   "lei": "213800LAZNPXSBKVHR17",
+   "name": "SOUTH32 LIMITED"
+  },
+  "STTYAU22XXX": {
+   "address": "Level 2, 55 York Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "875500MDLINCZUYM7L63",
+   "name": "Stropro Operations Pty Ltd"
+  },
+  "SWHQAU2SXXX": {
+   "address": "Avenue Adèle 1",
+   "city": "La Hulpe",
+   "country": "BE",
+   "lei": "HB7FFAZI0OMZ8PP8OE26",
+   "name": "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
+  },
+  "TACBAU2SXXX": {
+   "address": "No. 225",
+   "city": "Taipei",
+   "country": "TW",
+   "lei": "549300YDSMM4FBAIKF69",
+   "name": "合作金庫商業銀行股份有限公司"
+  },
+  "TAEMAU32XXX": {
+   "address": "LEVEL 14, 330 COLLINS STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800GIM1G1SBZ3QX36",
+   "name": "TALARIA ASSET MANAGEMENT PTY LTD"
+  },
+  "TAFGAU21XXX": {
+   "address": "Level 40,88 Phillip Street,Suite 2",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300HS42SEOHJU6P64",
+   "name": "Taurus Funds Management Pty Limited"
+  },
+  "TAMTAU21XXX": {
+   "address": "Level 6, 151 MACQUARIE STREET",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "213800KPXGCCKECC4779",
+   "name": "TOTUS ALPHA MANAGEMENT PTY LTD"
+  },
+  "TAPYAU22XXX": {
+   "address": "Suite 208/33 lexington Drive",
+   "city": "Bella Vista",
+   "country": "AU",
+   "lei": "894500M6STW831WSJ881",
+   "name": "TAT FX PTY LTD"
+  },
+  "TAYLAU51XXX": {
+   "address": "Level 16",
+   "city": "Adelaide",
+   "country": "AU",
+   "lei": "25490033CJ9CFTSR8044",
+   "name": "TAYLOR COLLISON LIMITED"
+  },
+  "TCBUAU32XXX": {
+   "address": "LEVEL 22 WESLEY PLACE 130 LONSDALE STREET",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "213800JB8XU8L1AO8W51",
+   "name": "THE TRUSTEE FOR CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND"
+  },
+  "TCIAAU22XXX": {
+   "address": "TOWER ONE",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900FPRT06I2HV4F97",
+   "name": "TEN CAP INVESTMENT MANAGEMENT PTY LTD"
+  },
+  "TIPTAU22XXX": {
+   "address": "Suite 65, 650 George Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "98450010CBE8E8B1A726",
+   "name": "TIANZI PTY LTD"
+  },
+  "TLSCAU33XXX": {
+   "address": "LEVEL 41, 242 EXHIBITION STREET, MELBOURNE,",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "PCTXNQGRJVR3OG33JG65",
+   "name": "TELSTRA CORPORATION LIMITED"
+  },
+  "TMUTAU21XXX": {
+   "address": "Level 7, 10 Shelley Street",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300II25ZWSHX8W615",
+   "name": "TEACHERS MUTUAL BANK LIMITED"
+  },
+  "TOAUAU21XXX": {
+   "address": "Level 16, 357-363 George Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300EATU2ZYDIZ8J04",
+   "name": "TAL LIFE LIMITED"
+  },
+  "TOPTAU42XXX": {
+   "address": "SUITE 202, 25 ELKHORN AVENUE",
+   "city": "QUEENSLAND",
+   "country": "AU",
+   "lei": "2138003KFKE6J3SQT654",
+   "name": "TOR FX PTY LIMITED"
+  },
+  "TPBKAU2SXXX": {
+   "address": "1, 2, 3, 5, 8 AND 12, NO. 50, SECTION 2",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300RMHF1NLJ25CP94",
+   "name": "台北富邦商業銀行股份有限公司"
+  },
+  "TRAVAU21XXX": {
+   "address": "'Suite 4501' Level 45, 25 Martin Place",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "2138007BQ69NDVLRWH55",
+   "name": "TRAVELEX LIMITED"
+  },
+  "TRBYAU22XXX": {
+   "address": "3/259-261 Maroubra Road",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900HNYPSC75XQRF37",
+   "name": "TRANSACTOR BDC PTY LTD"
+  },
+  "TRCUAU21XXX": {
+   "address": "Level 14",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300ZERON8OJWRR841",
+   "name": "THE TRUST COMPANY LIMITED"
+  },
+  "TRNBAU33XXX": {
+   "address": "'Tower Five Collins Square' Level 31, 727 Collins Street",
+   "city": "Docklands",
+   "country": "AU",
+   "lei": "549300QILLZSH3EROB92",
+   "name": "TRANSURBAN LIMITED"
+  },
+  "TRWIAUS1XXX": {
+   "address": "Suite 1 Level 11, 66 Goulburn Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "254900HZP49SOKTNGZ43",
+   "name": "WISE AUSTRALIA PTY LTD"
+  },
+  "TSIBAU44XXX": {
+   "address": "1ST FLOOR",
+   "city": "TAIPEI",
+   "country": "TW",
+   "lei": "549300ZFPYDS135LU078",
+   "name": "台新國際商業銀行股份有限公司"
+  },
+  "TSWPAU22XXX": {
+   "address": "UNIT 1",
+   "city": "CHATSWOOD",
+   "country": "AU",
+   "lei": "984500F368F25C9DF746",
+   "name": "TSW PTY LTD"
+  },
+  "UBINAU2SXXX": {
+   "address": "UNION BANK BUILDING CENTRAL OFFICE 239 BACKBAY RECLAMATION POST BOX NO.93A NARIMAN POINT",
+   "city": "MUMBAI",
+   "country": "IN",
+   "lei": "5493000P4HD6132SQ711",
+   "name": "UNION BANK OF INDIA"
+  },
+  "UBSWAU2SXXX": {
+   "address": "Bahnhofstrasse 45",
+   "city": "Zurich",
+   "country": "CH",
+   "lei": "BFM8T61CT2L1QCEMIK50",
+   "name": "UBS AG"
+  },
+  "UCFMAU31XXX": {
+   "address": "130 LONSDALE STREET",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "21380045XBJYPVI1FJ72",
+   "name": "UNITING ETHICAL INVESTORS LIMITED"
+  },
+  "UGAMAU21XXX": {
+   "address": "Level 16",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300UV4C6WSBB8SL67",
+   "name": "UBS ASSET MANAGEMENT (AUSTRALIA) LTD"
+  },
+  "UGLLAU21XXX": {
+   "address": "Level 10,40 Miller Street,North Sydney",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "54930036U7LMU1MVCW18",
+   "name": "UGL Engineering Pty Ltd"
+  },
+  "UNMAAU3MXXX": {
+   "address": "Level 1, 385 Bourke Street",
+   "city": "MELBOURNE",
+   "country": "AU",
+   "lei": "5493005GQBEN3Z0YPV46",
+   "name": "UNISUPER LIMITED"
+  },
+  "UOVBAU2SXXX": {
+   "address": "80 RAFFLES PLACE, UOB PLAZA",
+   "city": "SINGAPORE",
+   "country": "SG",
+   "lei": "IO66REGK3RCBAMA8HR66",
+   "name": "UNITED OVERSEAS BANK LIMITED"
+  },
+  "UWAEAU21XXX": {
+   "address": "Level 16",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "5493003HEK7SMADQJE10",
+   "name": "UBS SECURITIES AUSTRALIA LTD"
+  },
+  "VFMCAU31XXX": {
+   "address": "101 Collins Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "549300DFDJKTCGIT4K93",
+   "name": "Victorian Funds Management Corporation"
+  },
+  "VITCAU31XXX": {
+   "address": "117 CAMBERWELL ROAD",
+   "city": "HAWTHORN EAST",
+   "country": "AU",
+   "lei": "984500B4BESECBD8A111",
+   "name": "VICTORIA TEACHERS LIMITED"
+  },
+  "WAEPAU22XXX": {
+   "address": "Shop 9/15 Mary St",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900ATNKY6IPI95J86",
+   "name": "WACAN EXPRESS PTY. LTD."
+  },
+  "WAMIAUS1XXX": {
+   "address": "Level 26",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900NQZO2L83ARDI27",
+   "name": "WILSON ASSET MANAGEMENT (INTERNATIONAL) PTY LTD"
+  },
+  "WEFFAU6PXXX": {
+   "address": "Brookfield Place Tower 2, Level 14, 123 St Georges Terrace",
+   "city": "PERTH",
+   "country": "AU",
+   "lei": "5493003L32ZX9557ST85",
+   "name": "WESFARMERS LIMITED"
+  },
+  "WHSPAU22XXX": {
+   "address": "Level 8",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300G2Q3P6ZVNC1465",
+   "name": "WHSP HOLDINGS PTY LIMITED"
+  },
+  "WIHTAU41XXX": {
+   "address": "111 EAGLE STREET",
+   "city": "BRISBANE",
+   "country": "AU",
+   "lei": "213800WHBEMCI8A1YX25",
+   "name": "WILSONS ADVISORY AND STOCKBROKING LIMITED"
+  },
+  "WOFPAU21XXX": {
+   "address": "Level 17, 55 Clarence Street",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "549300HCVL7RP9R6YK30",
+   "name": "WORLD FIRST PTY LTD"
+  },
+  "WOGPAU22XXX": {
+   "address": "Unit 205",
+   "city": "Cathedral City",
+   "country": "AU",
+   "lei": "254900ZNLBE9V2YDDJ29",
+   "name": "JD GLOBAL TRADING PTY LTD"
+  },
+  "WOPEAU6PXXX": {
+   "address": "11 Mount Street",
+   "city": "Perth",
+   "country": "AU",
+   "lei": "2549005ZC5RXAOO7FH41",
+   "name": "WOODSIDE ENERGY GROUP LTD"
+  },
+  "WPACAU2SXXX": {
+   "address": "C/O WESTPAC GROUP",
+   "city": "SYDNEY",
+   "country": "AU",
+   "lei": "EN5TNI6CI43VEPAMHL14",
+   "name": "WESTPAC BANKING CORPORATION"
+  },
+  "WSPCAU21XXX": {
+   "address": "Level 14",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "254900CV4BQYQLH2KI62",
+   "name": "WASHINGTON H. SOUL PATTINSON AND COMPANY LIMITED"
+  },
+  "XASXAU2SXXX": {
+   "address": "Level 27, 39 Martin Place,",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300SDXT36XYPVWI79",
+   "name": "ASX OPERATIONS PTY. LTD."
+  },
+  "XINJAU22XXX": {
+   "address": "Grosvenor Place Level 12",
+   "city": "Sydney",
+   "country": "AU",
+   "lei": "549300J0Q7EXSG12P147",
+   "name": "XINJA BANK LIMITED"
+  },
+  "ZEAUAU32XXX": {
+   "address": "Level 5, 246 Bourke Street",
+   "city": "Melbourne",
+   "country": "AU",
+   "lei": "894500P3YX950T85FX41",
+   "name": "ZELLER AUSTRALIA PTY LTD"
+  }
+ },
+ "country": "AU",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

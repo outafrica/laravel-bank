@@ -1,0 +1,70 @@
+{
+ "bics": {
+  "ARTNDMD1XXX": {
+   "address": "2nd Floor 36 Cork Street",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "894500YRHNGCPZLXTF49",
+   "name": "Finext Eastern Bank Corporation"
+  },
+  "BCBKDMD1XXX": {
+   "address": "2ND FLOOR, 36 GREAT GEORGE STREET",
+   "city": "ROSEAU",
+   "country": "DM",
+   "lei": "213800EQPT6S3LB2Z440",
+   "name": "BARNETT CAPITAL BANK CORPORATION"
+  },
+  "CMBKDMDMXXX": {
+   "address": "1st Floor, #4",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "25490029OUUQVDHTBV14",
+   "name": "Compass Bank and Trust Corporation"
+  },
+  "CMWBDMDMXXX": {
+   "address": "KENNEDY AVENUE, FINANCIAL CENTRE",
+   "city": "ROSEAU",
+   "country": "DM",
+   "lei": "213800YFILWI652F2I48",
+   "name": "COMMONWEALTH BANK & TRUST LIMITED"
+  },
+  "GITRDMD2XXX": {
+   "address": "2nd Floor 36 Great George Street, George",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "89450059E1235UCFBH02",
+   "name": "GUARDIAN INTERNATIONAL BANK AND TRUST CORPORATION"
+  },
+  "KICPDMD2XXX": {
+   "address": "First Floor, 43 Great George Street,",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "894500N4DISL2NEIR756",
+   "name": "The Kingdom Bank Corporation"
+  },
+  "NCDMDMDMXXX": {
+   "address": "64 Hillsborough Street",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "254900B364RLEOL74F94",
+   "name": "National Bank of Dominica Ltd."
+  },
+  "PAXUDMDMXXX": {
+   "address": "Centre Cross Lane",
+   "city": "Roseau",
+   "country": "DM",
+   "lei": "894500HUOIAQLKV8MR88",
+   "name": "PAXUM BANK LIMITED"
+  },
+  "ZUMADMDMXXX": {
+   "address": "42-2 KENNEDY AVENUE",
+   "city": "ROSEAU",
+   "country": "DM",
+   "lei": "213800F2325Q6YL2VA03",
+   "name": "ZUMA BANK CORPORATION"
+  }
+ },
+ "country": "DM",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

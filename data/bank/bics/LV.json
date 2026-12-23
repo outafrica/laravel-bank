@@ -1,0 +1,245 @@
+{
+ "bics": {
+  "AIZKLV22XXX": {
+   "address": "Mihaila Tāla iela 1",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "549300IHIJ7SCANBWN17",
+   "name": "ABLV Bank, AS"
+  },
+  "AOSALV22XXX": {
+   "address": "Skanstes iela 25",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "6488XKPG1589BQE68886",
+   "name": "AP OPERATIONS SIA"
+  },
+  "BIGKLV21XXX": {
+   "address": "Riia tn 2",
+   "city": "Tartu",
+   "country": "EE",
+   "lei": "5493007SWCCN9S3J2748",
+   "name": "BIGBANK AS"
+  },
+  "CBBRLV22XXX": {
+   "address": "Smilsu iela 6",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "54930080G2M7EJ097A27",
+   "name": "BluOr Bank AS"
+  },
+  "HABALV22TIP": {
+   "address": "Balasta dambis 15",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "549300FXBIWWGK7T0Y98",
+   "name": "\"Swedbank\" AS"
+  },
+  "HABALV22XXX": {
+   "address": "Balasta dambis 15",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "549300FXBIWWGK7T0Y98",
+   "name": "\"Swedbank\" AS"
+  },
+  "IDXOLV22XXX": {
+   "address": "Roberta Hirša iela 1",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "875500LY35QI0UMK4S27",
+   "name": "AS INDEXO Banka"
+  },
+  "IIPALV22XXX": {
+   "address": "Krišjāņa Valdemāra iela 21 - 11",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "6488AID1XH49S462F484",
+   "name": "Pace FS SIA"
+  },
+  "JOPSLV22XXX": {
+   "address": "Dzirnavu iela 91 - 10",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "9845003BY87BBSBCB046",
+   "name": "Sabiedrība ar ierobežotu atbildību \"JOOL PAY\""
+  },
+  "JSSILV21XXX": {
+   "address": "RIGA Marijas 2A",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "259400SKTDDROKYI3Y90",
+   "name": "DUKASCOPY EUROPE IBS AS"
+  },
+  "KKSLLV22XXX": {
+   "address": "Ausekļa iela 3 - 60",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "984500D1KB7C42A7L371",
+   "name": "Kooperatīvā krājaizdevu sabiedrība \"AlfaBeta\""
+  },
+  "LACBLV2XXXX": {
+   "address": "KRISJANA VALDEMARA IELA 2A",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "H0HWWEVOF2OSX76KYU55",
+   "name": "LATVIJAS BANKA"
+  },
+  "LAPBLV2XXXX": {
+   "address": "RIGA BRIVIBAS 54",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "259400YE9CCQBVY41L71",
+   "name": "MAGNETIQ BANK, AS"
+  },
+  "LATSLV21XXX": {
+   "address": "Valguma iela 15",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "9845006D89060B3L1198",
+   "name": "Sabiedrība ar ierobežotu atbildību \"E LATS\""
+  },
+  "LAVFLV22XXX": {
+   "address": "Box 947",
+   "city": "Borås",
+   "country": "SE",
+   "lei": "529900BGZZZTLLBR1X49",
+   "name": "Avarda Bank AB"
+  },
+  "LCDELV22XXX": {
+   "address": "Vaļņu iela 1",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "485100001PLJJ09NZT59",
+   "name": "Nasdaq CSD SE"
+  },
+  "LLBBLV2XXXX": {
+   "address": "Antonijas iela 3",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "2534005A84927EKSR789",
+   "name": "Signet Bank AS"
+  },
+  "MIMKLV22XXX": {
+   "address": "Skanstes iela 50",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "213800CDJOF7ZZVSKW68",
+   "name": "AS Mintos Marketplace"
+  },
+  "MOXSLV21XXX": {
+   "address": "Lāčplēša iela 88",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "894500X4IVGV5L5Z7X59",
+   "name": "Akciju sabiedrība \"Money Express\""
+  },
+  "MULTLV2XXXX": {
+   "address": "Muitas iela 1",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "213800M5SZU3KLAROZ16",
+   "name": "AS Industra Bank"
+  },
+  "OKOYLV2XXXX": {
+   "address": "Gebhardinaukio 1",
+   "city": "Helsinki",
+   "country": "FI",
+   "lei": "549300NQ588N7RWKBP98",
+   "name": "OP Yrityspankki Oyj"
+  },
+  "PANXLV22XXX": {
+   "address": "AVENUE REINE ASTRID 92A",
+   "city": "BRUSSELS",
+   "country": "BE",
+   "lei": "5493000RZ2KSLKCYNN98",
+   "name": "Banqup"
+  },
+  "PARXLV22XXX": {
+   "address": "REPUBLIKAS LAUKUMS 2A",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "2138009Y59EAR7H1UO97",
+   "name": "CITADELE BANKA, AKCIJU SABIEDRĪBA"
+  },
+  "PYSILV22XXX": {
+   "address": "Vīlandes iela 2 - 4",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "6488GKH17O8XT1326F66",
+   "name": "SIA GR8 PAY"
+  },
+  "RIBRLV22XXX": {
+   "address": "Jura Alunana Iela 2",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "549300OMTXWX1144LP69",
+   "name": "Akciju sabiedrība \"Reģionālā investīciju banka\""
+  },
+  "RIKOLV2XXXX": {
+   "address": "LIIVALAIA TN 45",
+   "city": "TALLINN",
+   "country": "EE",
+   "lei": "213800JD2L89GGG7LF07",
+   "name": "LUMINOR BANK AS"
+  },
+  "RTMBLV2XXXX": {
+   "address": "VESETAS IELA 7",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "2138007F5HA5FFJROB80",
+   "name": "RIETUMU BANKA, AKCIJU SABIEDRĪBA"
+  },
+  "SECTLV21XXX": {
+   "address": "DUNTES IELA 6",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "549300Q25E47PLNDRB53",
+   "name": "\"SAMSUNG ELECTRONICS BALTICS\" SIA"
+  },
+  "SIAXLV22XXX": {
+   "address": "Dzirnavu iela 42",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "984500A663B1FTB0F017",
+   "name": "SIA \"xpate\""
+  },
+  "SIMZLV21XXX": {
+   "address": "Blaumaņa iela 5A - 10",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "894500OK9EYVB6ZLOV56",
+   "name": "Monetizator, SIA"
+  },
+  "TGSILV22XXX": {
+   "address": "Skanstes 7 k-1",
+   "city": "Rīga",
+   "country": "LV",
+   "lei": "8945008H66NVADJUD141",
+   "name": "TigSiPay SIA"
+  },
+  "TRELLV22XXX": {
+   "address": "Smilsu iela 1",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "25490002QDEB2KTLNK39",
+   "name": "Latvijas Republika, ko pārstāv Latvijas Republikas Valsts kase"
+  },
+  "UNLALV2XXXX": {
+   "address": "RIGA, ELIZABETES IELA 95",
+   "city": "RIGA",
+   "country": "LV",
+   "lei": "549300YW95G1VBBGGV07",
+   "name": "AS \"SEB BANKA\""
+  },
+  "XRISLV21XXX": {
+   "address": "Valļņu iela 1",
+   "city": "Riga",
+   "country": "LV",
+   "lei": "549300YRBS4XYCVIH803",
+   "name": "Akciju sabiedriba \"Nasdaq Riga\""
+  }
+ },
+ "country": "LV",
+ "date": "2026-11-27",
+ "source": "gleif"
+}

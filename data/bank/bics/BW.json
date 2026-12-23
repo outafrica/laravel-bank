@@ -1,0 +1,105 @@
+{
+ "bics": {
+  "BARCBWGXCBS": {
+   "address": "Plot 2482b",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "549300NGP68ESFZN6010",
+   "name": "Absa Bank Botswana Limited"
+  },
+  "BARCBWGXCUS": {
+   "address": "Plot 2482b",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "549300NGP68ESFZN6010",
+   "name": "Absa Bank Botswana Limited"
+  },
+  "BARCBWGXXXX": {
+   "address": "Plot 2482b",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "549300NGP68ESFZN6010",
+   "name": "Absa Bank Botswana Limited"
+  },
+  "BATSBW21XXX": {
+   "address": "PLOT 2482 B, TSHEKEDI CRESCENT, EXTENSION 9",
+   "city": "GABORONE",
+   "country": "BW",
+   "lei": "213800HRR5TJL8BV2R18",
+   "name": "BRITISH AMERICAN TOBACCO BOTSWANA PROPRIETARY LIMITED"
+  },
+  "BBOTBWGXXXX": {
+   "address": "17938, Khama Crescent",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "9OHRLVP761BPMNU1LB96",
+   "name": "Bank of Botswana"
+  },
+  "BIFMBWGAXXX": {
+   "address": "Plot 66458",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "254900XZZG8BK9ZCA648",
+   "name": "Botswana Insurance Fund Management Limited"
+  },
+  "FIRNBWGXXXX": {
+   "address": "First Place",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "254900YHIYL96MQAN669",
+   "name": "First National Bank Botswana Limited"
+  },
+  "FMBZBWGAXXX": {
+   "address": "PLOT 62433",
+   "city": "GABORONE",
+   "country": "BW",
+   "lei": "549300WF5C22WL5IE637",
+   "name": "Access Bank Botswana Limited"
+  },
+  "FRCGBWGAXXX": {
+   "address": "Plot 50370",
+   "city": "Gaborne",
+   "country": "BW",
+   "lei": "254900FAGLCIFUKMNS41",
+   "name": "First Capital Bank Limited"
+  },
+  "MOSYBWG1XXX": {
+   "address": "Plot 20695",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "254900H6V9SBGVVG4G43",
+   "name": "Motswedi Securities Proprietary Limited"
+  },
+  "PCPYBWG1XXX": {
+   "address": "Lot 50362, Fairgrounds",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "529900A1989GF4C72K37",
+   "name": "PAA CAPITAL (PROPRIETARY) LIMITED"
+  },
+  "SBICBWGXXXX": {
+   "address": "C/O Dps Consulting Services (Proprietary) Limited",
+   "city": "Gaborone",
+   "country": "BW",
+   "lei": "254900CFACP5V9H8W758",
+   "name": "Stanbic Bank Botswana Limited"
+  },
+  "SCHBBWGXXXX": {
+   "address": "5TH FLOOR, STANDARD HOUSE",
+   "city": "GABORONE",
+   "country": "BW",
+   "lei": "5493007VY27WWF8FF542",
+   "name": "STANDARD CHARTERED BANK BOTSWANA LIMITED"
+  },
+  "STOOBWG1XXX": {
+   "address": "PLOT 50370, FAIRGROUNDS EAST WING, ACUMEN PARK",
+   "city": "GABORONE",
+   "country": "BW",
+   "lei": "213800P7ACFS66ZLR993",
+   "name": "STOCKBROKERS BOTSWANA LIMITED"
+  }
+ },
+ "country": "BW",
+ "date": "2026-11-27",
+ "source": "gleif"
+}
