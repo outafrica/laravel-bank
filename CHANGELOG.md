@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - `Requirements::collection()` in PHP, `bank.CollectionRequirements()` in Go and `laravel_bank::requirements::collection()` in Rust: the fields to ask a payer for so money can be collected from their account, such as by direct debit, in the IBAN countries and the twelve countries and territories with national details. Every answer asks for the account holder's name.
 - A `Requirement` can list `values`, the only values its field takes, as the account type does in the US, India and South Africa. In Rust, `Requirement` gains the `values` field.
